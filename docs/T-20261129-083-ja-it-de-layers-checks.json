@@ -1,0 +1,723 @@
+[
+  {
+    "lang": "ja",
+    "source_sha256": "60b41b341e5b919c5336ca0fdf505c3fee8524dd787e77c11f9c706a2c9682d6",
+    "candidate_sha256": "f12dc22adc7e2474b8f7709d04c183f247ebeb2368d4898b08c296dbc0b58409",
+    "pages": [
+      {
+        "page": 1,
+        "marks": [
+          {
+            "text": "© Teranova Group · teranovagroup.com · 原本書類",
+            "bbox": [
+              218.451416015625,
+              815.9259033203125,
+              376.413330078125,
+              825.2919311523438
+            ],
+            "min": 158,
+            "max": 230
+          },
+          {
+            "text": "TERANOVA GROUP",
+            "bbox": [
+              136.89797973632812,
+              366.5347900390625,
+              458.06201171875,
+              413.2507629394531
+            ],
+            "min": 11,
+            "max": 232
+          }
+        ],
+        "counter_equal": true
+      },
+      {
+        "page": 2,
+        "marks": [
+          {
+            "text": "© Teranova Group · teranovagroup.com · 原本書類",
+            "bbox": [
+              218.451416015625,
+              815.9259033203125,
+              376.413330078125,
+              825.2919311523438
+            ],
+            "min": 158,
+            "max": 255
+          },
+          {
+            "text": "TERANOVA GROUP",
+            "bbox": [
+              136.89797973632812,
+              391.79241943359375,
+              458.06201171875,
+              438.5083923339844
+            ],
+            "min": 219,
+            "max": 255
+          }
+        ],
+        "counter_equal": true
+      },
+      {
+        "page": 3,
+        "marks": [
+          {
+            "text": "© Teranova Group · teranovagroup.com · 原本書類",
+            "bbox": [
+              218.451416015625,
+              815.9259033203125,
+              376.413330078125,
+              825.2919311523438
+            ],
+            "min": 158,
+            "max": 255
+          },
+          {
+            "text": "TERANOVA GROUP",
+            "bbox": [
+              136.89797973632812,
+              543.3380126953125,
+              458.06201171875,
+              590.0540161132812
+            ],
+            "min": 219,
+            "max": 255
+          }
+        ],
+        "counter_equal": true
+      },
+      {
+        "page": 4,
+        "marks": [
+          {
+            "text": "© Teranova Group · teranovagroup.com · 原本書類",
+            "bbox": [
+              218.451416015625,
+              815.9259033203125,
+              376.413330078125,
+              825.2919311523438
+            ],
+            "min": 158,
+            "max": 255
+          },
+          {
+            "text": "TERANOVA GROUP",
+            "bbox": [
+              136.89797973632812,
+              366.5347900390625,
+              458.06201171875,
+              413.2507629394531
+            ],
+            "min": 219,
+            "max": 255
+          }
+        ],
+        "counter_equal": true
+      },
+      {
+        "page": 5,
+        "marks": [
+          {
+            "text": "© Teranova Group · teranovagroup.com · 原本書類",
+            "bbox": [
+              218.451416015625,
+              815.9259033203125,
+              376.413330078125,
+              825.2919311523438
+            ],
+            "min": 158,
+            "max": 255
+          },
+          {
+            "text": "TERANOVA GROUP",
+            "bbox": [
+              136.89797973632812,
+              417.04998779296875,
+              458.06201171875,
+              463.7659912109375
+            ],
+            "min": 219,
+            "max": 255
+          }
+        ],
+        "counter_equal": true
+      },
+      {
+        "page": 6,
+        "marks": [
+          {
+            "text": "© Teranova Group · teranovagroup.com · 原本書類",
+            "bbox": [
+              218.451416015625,
+              815.9259033203125,
+              376.413330078125,
+              825.2919311523438
+            ],
+            "min": 158,
+            "max": 255
+          },
+          {
+            "text": "TERANOVA GROUP",
+            "bbox": [
+              136.89797973632812,
+              366.5347900390625,
+              458.06201171875,
+              413.2507629394531
+            ],
+            "min": 219,
+            "max": 255
+          }
+        ],
+        "counter_equal": true
+      },
+      {
+        "page": 7,
+        "marks": [
+          {
+            "text": "© Teranova Group · teranovagroup.com · 原本書類",
+            "bbox": [
+              218.451416015625,
+              815.9259033203125,
+              376.413330078125,
+              825.2919311523438
+            ],
+            "min": 158,
+            "max": 255
+          },
+          {
+            "text": "TERANOVA GROUP",
+            "bbox": [
+              136.89797973632812,
+              366.5347900390625,
+              458.06201171875,
+              413.2507629394531
+            ],
+            "min": 219,
+            "max": 255
+          }
+        ],
+        "counter_equal": true
+      }
+    ]
+  },
+  {
+    "lang": "it",
+    "source_sha256": "e0d1b92ee48e34db82ea25b592d10bc8445759fb3d1057b2cf161162eabb8351",
+    "candidate_sha256": "12ccd436f27e4105520d2af181754db3a656b01e98f987451adcaa80b82a2031",
+    "pages": [
+      {
+        "page": 1,
+        "marks": [
+          {
+            "text": "© Teranova Group · teranovagroup.com · documento originale",
+            "bbox": [
+              200.930908203125,
+              815.9259033203125,
+              393.90673828125,
+              825.2919311523438
+            ],
+            "min": 158,
+            "max": 230
+          },
+          {
+            "text": "TERANOVA GROUP",
+            "bbox": [
+              136.89797973632812,
+              366.5347900390625,
+              458.06201171875,
+              413.2507629394531
+            ],
+            "min": 11,
+            "max": 232
+          }
+        ],
+        "counter_equal": true
+      },
+      {
+        "page": 2,
+        "marks": [
+          {
+            "text": "© Teranova Group · teranovagroup.com · documento originale",
+            "bbox": [
+              200.930908203125,
+              815.9259033203125,
+              393.90673828125,
+              825.2919311523438
+            ],
+            "min": 158,
+            "max": 255
+          },
+          {
+            "text": "TERANOVA GROUP",
+            "bbox": [
+              136.89797973632812,
+              442.3076171875,
+              458.06201171875,
+              489.0235900878906
+            ],
+            "min": 175,
+            "max": 255
+          }
+        ],
+        "counter_equal": true
+      },
+      {
+        "page": 3,
+        "marks": [
+          {
+            "text": "© Teranova Group · teranovagroup.com · documento originale",
+            "bbox": [
+              200.930908203125,
+              815.9259033203125,
+              393.90673828125,
+              825.2919311523438
+            ],
+            "min": 158,
+            "max": 255
+          },
+          {
+            "text": "TERANOVA GROUP",
+            "bbox": [
+              136.89797973632812,
+              366.5347900390625,
+              458.06201171875,
+              413.2507629394531
+            ],
+            "min": 219,
+            "max": 255
+          }
+        ],
+        "counter_equal": true
+      },
+      {
+        "page": 4,
+        "marks": [
+          {
+            "text": "© Teranova Group · teranovagroup.com · documento originale",
+            "bbox": [
+              200.930908203125,
+              815.9259033203125,
+              393.90673828125,
+              825.2919311523438
+            ],
+            "min": 158,
+            "max": 255
+          },
+          {
+            "text": "TERANOVA GROUP",
+            "bbox": [
+              136.89797973632812,
+              366.5347900390625,
+              458.06201171875,
+              413.2507629394531
+            ],
+            "min": 219,
+            "max": 255
+          }
+        ],
+        "counter_equal": true
+      },
+      {
+        "page": 5,
+        "marks": [
+          {
+            "text": "© Teranova Group · teranovagroup.com · documento originale",
+            "bbox": [
+              200.930908203125,
+              815.9259033203125,
+              393.90673828125,
+              825.2919311523438
+            ],
+            "min": 158,
+            "max": 255
+          },
+          {
+            "text": "TERANOVA GROUP",
+            "bbox": [
+              136.89797973632812,
+              366.5347900390625,
+              458.06201171875,
+              413.2507629394531
+            ],
+            "min": 219,
+            "max": 255
+          }
+        ],
+        "counter_equal": true
+      },
+      {
+        "page": 6,
+        "marks": [
+          {
+            "text": "© Teranova Group · teranovagroup.com · documento originale",
+            "bbox": [
+              200.930908203125,
+              815.9259033203125,
+              393.90673828125,
+              825.2919311523438
+            ],
+            "min": 158,
+            "max": 255
+          },
+          {
+            "text": "TERANOVA GROUP",
+            "bbox": [
+              136.89797973632812,
+              366.5347900390625,
+              458.06201171875,
+              413.2507629394531
+            ],
+            "min": 219,
+            "max": 255
+          }
+        ],
+        "counter_equal": true
+      },
+      {
+        "page": 7,
+        "marks": [
+          {
+            "text": "© Teranova Group · teranovagroup.com · documento originale",
+            "bbox": [
+              200.930908203125,
+              815.9259033203125,
+              393.90673828125,
+              825.2919311523438
+            ],
+            "min": 158,
+            "max": 255
+          },
+          {
+            "text": "TERANOVA GROUP",
+            "bbox": [
+              136.89797973632812,
+              417.04998779296875,
+              458.06201171875,
+              463.7659912109375
+            ],
+            "min": 219,
+            "max": 255
+          }
+        ],
+        "counter_equal": true
+      },
+      {
+        "page": 8,
+        "marks": [
+          {
+            "text": "© Teranova Group · teranovagroup.com · documento originale",
+            "bbox": [
+              200.930908203125,
+              815.9259033203125,
+              393.90673828125,
+              825.2919311523438
+            ],
+            "min": 158,
+            "max": 255
+          },
+          {
+            "text": "TERANOVA GROUP",
+            "bbox": [
+              136.89797973632812,
+              366.5347900390625,
+              458.06201171875,
+              413.2507629394531
+            ],
+            "min": 219,
+            "max": 255
+          }
+        ],
+        "counter_equal": true
+      },
+      {
+        "page": 9,
+        "marks": [
+          {
+            "text": "© Teranova Group · teranovagroup.com · documento originale",
+            "bbox": [
+              200.930908203125,
+              815.9259033203125,
+              393.90673828125,
+              825.2919311523438
+            ],
+            "min": 158,
+            "max": 255
+          },
+          {
+            "text": "TERANOVA GROUP",
+            "bbox": [
+              136.89797973632812,
+              366.5347900390625,
+              458.06201171875,
+              413.2507629394531
+            ],
+            "min": 219,
+            "max": 255
+          }
+        ],
+        "counter_equal": true
+      }
+    ]
+  },
+  {
+    "lang": "de",
+    "source_sha256": "cfb244e41394ef7e311a1427d38193285485401706579ce811c85a9dbf74a570",
+    "candidate_sha256": "c0eb7bbc30836f9f363c1443d02b5b3e6c3ceae61ee55848368abf7c83305bee",
+    "pages": [
+      {
+        "page": 1,
+        "marks": [
+          {
+            "text": "© Teranova Group · teranovagroup.com · Originaldokument",
+            "bbox": [
+              205.0205078125,
+              815.9259033203125,
+              389.8203430175781,
+              825.2919311523438
+            ],
+            "min": 158,
+            "max": 230
+          },
+          {
+            "text": "TERANOVA GROUP",
+            "bbox": [
+              136.89797973632812,
+              366.5347900390625,
+              458.06201171875,
+              413.2507629394531
+            ],
+            "min": 11,
+            "max": 232
+          }
+        ],
+        "counter_equal": true
+      },
+      {
+        "page": 2,
+        "marks": [
+          {
+            "text": "© Teranova Group · teranovagroup.com · Originaldokument",
+            "bbox": [
+              205.0205078125,
+              815.9259033203125,
+              389.8203430175781,
+              825.2919311523438
+            ],
+            "min": 158,
+            "max": 255
+          },
+          {
+            "text": "TERANOVA GROUP",
+            "bbox": [
+              136.89797973632812,
+              442.3076171875,
+              458.06201171875,
+              489.0235900878906
+            ],
+            "min": 219,
+            "max": 255
+          }
+        ],
+        "counter_equal": true
+      },
+      {
+        "page": 3,
+        "marks": [
+          {
+            "text": "© Teranova Group · teranovagroup.com · Originaldokument",
+            "bbox": [
+              205.0205078125,
+              815.9259033203125,
+              389.8203430175781,
+              825.2919311523438
+            ],
+            "min": 158,
+            "max": 255
+          },
+          {
+            "text": "TERANOVA GROUP",
+            "bbox": [
+              136.89797973632812,
+              366.5347900390625,
+              458.06201171875,
+              413.2507629394531
+            ],
+            "min": 219,
+            "max": 255
+          }
+        ],
+        "counter_equal": true
+      },
+      {
+        "page": 4,
+        "marks": [
+          {
+            "text": "© Teranova Group · teranovagroup.com · Originaldokument",
+            "bbox": [
+              205.0205078125,
+              815.9259033203125,
+              389.8203430175781,
+              825.2919311523438
+            ],
+            "min": 158,
+            "max": 255
+          },
+          {
+            "text": "TERANOVA GROUP",
+            "bbox": [
+              136.89797973632812,
+              366.5347900390625,
+              458.06201171875,
+              413.2507629394531
+            ],
+            "min": 219,
+            "max": 255
+          }
+        ],
+        "counter_equal": true
+      },
+      {
+        "page": 5,
+        "marks": [
+          {
+            "text": "© Teranova Group · teranovagroup.com · Originaldokument",
+            "bbox": [
+              205.0205078125,
+              815.9259033203125,
+              389.8203430175781,
+              825.2919311523438
+            ],
+            "min": 158,
+            "max": 255
+          },
+          {
+            "text": "TERANOVA GROUP",
+            "bbox": [
+              136.89797973632812,
+              366.5347900390625,
+              458.06201171875,
+              413.2507629394531
+            ],
+            "min": 219,
+            "max": 255
+          }
+        ],
+        "counter_equal": true
+      },
+      {
+        "page": 6,
+        "marks": [
+          {
+            "text": "© Teranova Group · teranovagroup.com · Originaldokument",
+            "bbox": [
+              205.0205078125,
+              815.9259033203125,
+              389.8203430175781,
+              825.2919311523438
+            ],
+            "min": 158,
+            "max": 255
+          },
+          {
+            "text": "TERANOVA GROUP",
+            "bbox": [
+              136.89797973632812,
+              366.5347900390625,
+              458.06201171875,
+              413.2507629394531
+            ],
+            "min": 219,
+            "max": 255
+          }
+        ],
+        "counter_equal": true
+      },
+      {
+        "page": 7,
+        "marks": [
+          {
+            "text": "© Teranova Group · teranovagroup.com · Originaldokument",
+            "bbox": [
+              205.0205078125,
+              815.9259033203125,
+              389.8203430175781,
+              825.2919311523438
+            ],
+            "min": 158,
+            "max": 255
+          },
+          {
+            "text": "TERANOVA GROUP",
+            "bbox": [
+              136.89797973632812,
+              417.04998779296875,
+              458.06201171875,
+              463.7659912109375
+            ],
+            "min": 219,
+            "max": 255
+          }
+        ],
+        "counter_equal": true
+      },
+      {
+        "page": 8,
+        "marks": [
+          {
+            "text": "© Teranova Group · teranovagroup.com · Originaldokument",
+            "bbox": [
+              205.0205078125,
+              815.9259033203125,
+              389.8203430175781,
+              825.2919311523438
+            ],
+            "min": 158,
+            "max": 255
+          },
+          {
+            "text": "TERANOVA GROUP",
+            "bbox": [
+              136.89797973632812,
+              366.5347900390625,
+              458.06201171875,
+              413.2507629394531
+            ],
+            "min": 219,
+            "max": 255
+          }
+        ],
+        "counter_equal": true
+      },
+      {
+        "page": 9,
+        "marks": [
+          {
+            "text": "© Teranova Group · teranovagroup.com · Originaldokument",
+            "bbox": [
+              205.0205078125,
+              815.9259033203125,
+              389.8203430175781,
+              825.2919311523438
+            ],
+            "min": 158,
+            "max": 255
+          },
+          {
+            "text": "TERANOVA GROUP",
+            "bbox": [
+              136.89797973632812,
+              366.5347900390625,
+              458.06201171875,
+              413.2507629394531
+            ],
+            "min": 219,
+            "max": 255
+          }
+        ],
+        "counter_equal": true
+      }
+    ]
+  }
+]

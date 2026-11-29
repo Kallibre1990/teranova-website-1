@@ -1,0 +1,179 @@
+[
+  {
+    "lang": "fr",
+    "pdf_sha256": "42b9ebf8bc21afc3833fa3f8c28acff293d481a8746901224a44d0a52a1d518c",
+    "pages": [
+      {
+        "page": 1,
+        "render": "/private/tmp/T-20261129-083-pdf-repair/fr-layers-1.png",
+        "sha256": "c23f6a0f789c5cbc8d94cd2a112de89a5f07cc90148d12ce40d66751e5175076",
+        "visually_inspected": true
+      },
+      {
+        "page": 2,
+        "render": "/private/tmp/T-20261129-083-pdf-repair/fr-layers-2.png",
+        "sha256": "c99af33c90f034b3034ccda04236dbb5b87ec05548b69e17f86c5d5592775303",
+        "visually_inspected": true
+      },
+      {
+        "page": 3,
+        "render": "/private/tmp/T-20261129-083-pdf-repair/fr-layers-3.png",
+        "sha256": "d50e108cd4a972e4c03402545e77d429206bfde706ca01f6d13f370f80d91acf",
+        "visually_inspected": true
+      },
+      {
+        "page": 4,
+        "render": "/private/tmp/T-20261129-083-pdf-repair/fr-layers-4.png",
+        "sha256": "1c2fc936084d630470696c9d76646844b7738440199e345db61630f8f51ee669",
+        "visually_inspected": true
+      },
+      {
+        "page": 5,
+        "render": "/private/tmp/T-20261129-083-pdf-repair/fr-layers-5.png",
+        "sha256": "fd9e0040dad3e99627ba2611d5a0ed190583975de01fd2c36137e4cf2de58ae4",
+        "visually_inspected": true
+      },
+      {
+        "page": 6,
+        "render": "/private/tmp/T-20261129-083-pdf-repair/fr-layers-6.png",
+        "sha256": "63ff9c5da0bb8726c9243b9c021f79a6bdfe542740014472fb27b8a42f9b5371",
+        "visually_inspected": true
+      },
+      {
+        "page": 7,
+        "render": "/private/tmp/T-20261129-083-pdf-repair/fr-layers-7.png",
+        "sha256": "02b5c73686f66e60619c5d98ff755662f6d66fc8756eb5db2dccbd1723d27071",
+        "visually_inspected": true
+      },
+      {
+        "page": 8,
+        "render": "/private/tmp/T-20261129-083-pdf-repair/fr-layers-8.png",
+        "sha256": "1a3bdff2c641d4a1b4c8b1a3a6807fa0fc1f7d6ec754cf6927725ae665eea5ad",
+        "visually_inspected": true
+      },
+      {
+        "page": 9,
+        "render": "/private/tmp/T-20261129-083-pdf-repair/fr-layers-9.png",
+        "sha256": "6773ca55fb9d9ae3b0967e942829345fce67022de6ddee5ef2580fa0100253c1",
+        "visually_inspected": true
+      }
+    ],
+    "result": "All pages visually inspected individually at 1.2 scale; stamps visible; no visible clipping or overlap of product text. Not semantic translation review or web layout QA."
+  },
+  {
+    "lang": "tr",
+    "pdf_sha256": "bfee853c315aa07c25512f8550b3e4a38a802fc5ca655c860265148631d17863",
+    "pages": [
+      {
+        "page": 1,
+        "render": "/private/tmp/T-20261129-083-pdf-repair/tr-layers-1.png",
+        "sha256": "fd32fbb99bffcf7b24c0f34102bfdc644891a443b4812c3e03c487daa1cc416c",
+        "visually_inspected": true
+      },
+      {
+        "page": 2,
+        "render": "/private/tmp/T-20261129-083-pdf-repair/tr-layers-2.png",
+        "sha256": "ef09b658e1baf4f823b574292c6a6e7161801db02fde8cd43942e6f89f1a6173",
+        "visually_inspected": true
+      },
+      {
+        "page": 3,
+        "render": "/private/tmp/T-20261129-083-pdf-repair/tr-layers-3.png",
+        "sha256": "85b1e1212370dd6f33cce0e4a9eed6423368cc0d96ef00f3a1dd15468c46bb5f",
+        "visually_inspected": true
+      },
+      {
+        "page": 4,
+        "render": "/private/tmp/T-20261129-083-pdf-repair/tr-layers-4.png",
+        "sha256": "d1fab5901b7d9e238554081bdb501bd7200a414c23aba1fd68c155b10693ceeb",
+        "visually_inspected": true
+      },
+      {
+        "page": 5,
+        "render": "/private/tmp/T-20261129-083-pdf-repair/tr-layers-5.png",
+        "sha256": "5b3d7e29f3a9a0ec7ee1d7bc60e8524037489583462148191c4d4bedd513ef2b",
+        "visually_inspected": true
+      },
+      {
+        "page": 6,
+        "render": "/private/tmp/T-20261129-083-pdf-repair/tr-layers-6.png",
+        "sha256": "4ed12b86e7d4c0a9dbb99e69c5a3805d71a730e5f40232dd02ee38d941324d36",
+        "visually_inspected": true
+      },
+      {
+        "page": 7,
+        "render": "/private/tmp/T-20261129-083-pdf-repair/tr-layers-7.png",
+        "sha256": "03ffbad353269bc2141493c7ec80975fe30f8b7a02aa47b80b487edf6910bcc3",
+        "visually_inspected": true
+      },
+      {
+        "page": 8,
+        "render": "/private/tmp/T-20261129-083-pdf-repair/tr-layers-8.png",
+        "sha256": "8269d0fba4aaf7d9b498538a366af7a34ab67333775f405a2fa172b736048876",
+        "visually_inspected": true
+      }
+    ],
+    "result": "All pages visually inspected individually at 1.2 scale; stamps visible; no visible clipping or overlap of product text. Not semantic translation review or web layout QA."
+  },
+  {
+    "lang": "es",
+    "pdf_sha256": "0590f173ef3b345b291df4958bb80eeec62d7061206f94c0159593e96ca10fcc",
+    "pages": [
+      {
+        "page": 1,
+        "render": "/private/tmp/T-20261129-083-pdf-repair/es-layers-1.png",
+        "sha256": "72fe7e1501061b6638560c90557bd4f2c8050920a09a400dd39dfed0e0fe26af",
+        "visually_inspected": true
+      },
+      {
+        "page": 2,
+        "render": "/private/tmp/T-20261129-083-pdf-repair/es-layers-2.png",
+        "sha256": "344e877320650e94df16a892eaab71bfe5aa5aeb63e1b4a956a83dcfe5cc3993",
+        "visually_inspected": true
+      },
+      {
+        "page": 3,
+        "render": "/private/tmp/T-20261129-083-pdf-repair/es-layers-3.png",
+        "sha256": "dc009f604a46351f1045f37bd92f5ebb9e75cb9a3ec94e8457f42c1fdd238de1",
+        "visually_inspected": true
+      },
+      {
+        "page": 4,
+        "render": "/private/tmp/T-20261129-083-pdf-repair/es-layers-4.png",
+        "sha256": "601bbd69c96ed85bf20bdedb80364aafa64790364d5f25c7cd8a86766d05654a",
+        "visually_inspected": true
+      },
+      {
+        "page": 5,
+        "render": "/private/tmp/T-20261129-083-pdf-repair/es-layers-5.png",
+        "sha256": "60000e24075d33536660e8f050b96496703816b523781a0da58dba395907d5d9",
+        "visually_inspected": true
+      },
+      {
+        "page": 6,
+        "render": "/private/tmp/T-20261129-083-pdf-repair/es-layers-6.png",
+        "sha256": "3e5f62901617c1685bbadd3b9b3bfbd2d828d9dbe00e2b8551ce550e54c48b51",
+        "visually_inspected": true
+      },
+      {
+        "page": 7,
+        "render": "/private/tmp/T-20261129-083-pdf-repair/es-layers-7.png",
+        "sha256": "50b600aba6c0230b452595ff5018dceebf04fd0d63f489bac8ba0204113786bb",
+        "visually_inspected": true
+      },
+      {
+        "page": 8,
+        "render": "/private/tmp/T-20261129-083-pdf-repair/es-layers-8.png",
+        "sha256": "88f3d8c684c99169db96b818ddfd24ce51691e6cdb5e182e47893e19cd16689c",
+        "visually_inspected": true
+      },
+      {
+        "page": 9,
+        "render": "/private/tmp/T-20261129-083-pdf-repair/es-layers-9.png",
+        "sha256": "d32d031380795f8752af84cb5cc33286ce09e16addb21af9e8f8a084e24e2df9",
+        "visually_inspected": true
+      }
+    ],
+    "result": "All pages visually inspected individually at 1.2 scale; stamps visible; no visible clipping or overlap of product text. Not semantic translation review or web layout QA."
+  }
+]

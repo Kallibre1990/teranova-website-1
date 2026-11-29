@@ -1,0 +1,115 @@
+{
+  "observed_at": "2026-11-29T14:58:21.202521+00:00",
+  "agent": "codex",
+  "rows": [
+    {
+      "lang": "pt",
+      "pdf_sha256": "9119254e130952ffa01d4d7fc3aa48617549faa114e899fd379619341b8f9c75",
+      "reviewed_pages_this_pass": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "renders": [
+        {
+          "page": 1,
+          "render": "/private/tmp/T-20261129-083-pdf-repair/pt-layers-1.png",
+          "sha256": "0bcb6d92bfc7266ce4377475d149a181c24ce6b2cce7cfc6ea65b1564748f64a"
+        },
+        {
+          "page": 3,
+          "render": "/private/tmp/T-20261129-083-pdf-repair/pt-layers-3.png",
+          "sha256": "5cec1e2e7aa919a8347fd4481f9fd59b26cd065731f0dcdaa4f5667746d8016d"
+        },
+        {
+          "page": 4,
+          "render": "/private/tmp/T-20261129-083-pdf-repair/pt-layers-4.png",
+          "sha256": "ba309772a751dc3051c9852bff444abdb4d4c3348faaed0f7c2d6a90dbc6f8eb"
+        },
+        {
+          "page": 5,
+          "render": "/private/tmp/T-20261129-083-pdf-repair/pt-layers-5.png",
+          "sha256": "4c81b231857c101f9adf3bdd739177ff81398cc00cfdceb7fdbeda68211dcc6b"
+        },
+        {
+          "page": 6,
+          "render": "/private/tmp/T-20261129-083-pdf-repair/pt-layers-6.png",
+          "sha256": "482f47d342b3ba3023b20f0cbce905cb03d6657385439b23df6b496b84106d1e"
+        },
+        {
+          "page": 7,
+          "render": "/private/tmp/T-20261129-083-pdf-repair/pt-layers-7.png",
+          "sha256": "3f85d99f3c157d9e36be7b5b4ee3b276dcce3bb481669523c2cb0221142c043e"
+        },
+        {
+          "page": 8,
+          "render": "/private/tmp/T-20261129-083-pdf-repair/pt-layers-8.png",
+          "sha256": "1864e9730462c358755b0af8aae782913f757cc9010b51f4a776be713114fbc1"
+        },
+        {
+          "page": 9,
+          "render": "/private/tmp/T-20261129-083-pdf-repair/pt-layers-9.png",
+          "sha256": "45d4ff9fa0af01725503cff3d9136c4b77947e32c9b92fb989ec72c8bebd2697"
+        }
+      ],
+      "visual_result": "No visible clipping or overlap of product text, stamps visible. Hebrew semantic editing not assessed."
+    },
+    {
+      "lang": "he",
+      "pdf_sha256": "45e8b9b3fa3ccf2675993c0e6dae853270bb7e92df04ed9ec7efb76536d33c74",
+      "reviewed_pages_this_pass": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "renders": [
+        {
+          "page": 1,
+          "render": "/private/tmp/T-20261129-083-pdf-repair/he-layers-1.png",
+          "sha256": "6b48ef486231e78bea46310c8daf9f838eaff2c6e1dcfdca8873ced1c1d81246"
+        },
+        {
+          "page": 3,
+          "render": "/private/tmp/T-20261129-083-pdf-repair/he-layers-3.png",
+          "sha256": "6040df0da80f5fc39e5c158d1e4c5d153d7ae9db1e2d086a30f8d3039232ddbf"
+        },
+        {
+          "page": 4,
+          "render": "/private/tmp/T-20261129-083-pdf-repair/he-layers-4.png",
+          "sha256": "3d4f5875c21cd5ea85090b55f962f04e72b1fc7b8c3947b5b985c9baef262f39"
+        },
+        {
+          "page": 5,
+          "render": "/private/tmp/T-20261129-083-pdf-repair/he-layers-5.png",
+          "sha256": "5d2b08ce8dac3f83a9b4d4915e1383827046aef0d851f083ed267e10ef16bc30"
+        },
+        {
+          "page": 6,
+          "render": "/private/tmp/T-20261129-083-pdf-repair/he-layers-6.png",
+          "sha256": "07b8773a63589264d5d72d1521bfc388010823fcd898589e8ab2c4b389f7ff18"
+        },
+        {
+          "page": 7,
+          "render": "/private/tmp/T-20261129-083-pdf-repair/he-layers-7.png",
+          "sha256": "5e2d4b6a52081adb1f1795dd3f695171a3492c8623a045117c3fbffa63dedb55"
+        },
+        {
+          "page": 8,
+          "render": "/private/tmp/T-20261129-083-pdf-repair/he-layers-8.png",
+          "sha256": "7ef6b167302e92c5b38e5f5008d86a1ede19f04e43b2304be3d518f3c8d9c0ba"
+        }
+      ],
+      "visual_result": "No visible clipping or overlap of product text, stamps visible. Hebrew semantic editing not assessed."
+    }
+  ],
+  "scope": "PDF visual QA only; page 2 reviewed in preceding pass; web layout not assessed"
+}

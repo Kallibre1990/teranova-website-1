@@ -1,0 +1,143 @@
+[
+  {
+    "lang": "hi",
+    "pdf_sha256": "ce18e7021289182ed14c6305abb9f21452065e23f594939f23a5b7c4436440e2",
+    "pages": [
+      {
+        "page": 1,
+        "render_sha256": "e650fb85f170afe9ceacb4aeb61de8cbd4763ca40ac8a919540707c085248895",
+        "visually_reviewed": true
+      },
+      {
+        "page": 2,
+        "render_sha256": "e32129c8e13959ad2dd6a134f8a52a88ea92965fd69194353ac53a5e235c4e36",
+        "visually_reviewed": true
+      },
+      {
+        "page": 3,
+        "render_sha256": "7a590536dd7ea9cc03f911a7bbfacb456a6345ef07b12efe09d9a994c5714a3c",
+        "visually_reviewed": true
+      },
+      {
+        "page": 4,
+        "render_sha256": "5e7dae453f834e1bf616c044d0ce604b9ba4a4df4d4b0a1515a271aa5c7cb5fb",
+        "visually_reviewed": true
+      },
+      {
+        "page": 5,
+        "render_sha256": "30ae0f1dd5aedd59900d3a5780e299a93c768b05a06d2f96b7e961b688733972",
+        "visually_reviewed": true
+      },
+      {
+        "page": 6,
+        "render_sha256": "ba54486db4771bc09cfd43a912275b861590d756718923f7212bfd61efc3383f",
+        "visually_reviewed": true
+      },
+      {
+        "page": 7,
+        "render_sha256": "277f1d09d5e18874d3ec13d323fe474bbe5967f7c4c7d942100a11b0a5b22936",
+        "visually_reviewed": true
+      },
+      {
+        "page": 8,
+        "render_sha256": "fdc8417575e4468606f4a232e0f3e91de96901cc0651707a41bcfce54921ede5",
+        "visually_reviewed": true
+      }
+    ],
+    "result": "Stamps visible; no visible clipping or overlap with product text. Translation semantics not certified."
+  },
+  {
+    "lang": "ar",
+    "pdf_sha256": "922b6e0702cec79fc3592bf693252bfbd8e95a5727d9bc3073b1a65cec6a7be0",
+    "pages": [
+      {
+        "page": 1,
+        "render_sha256": "38d01db079f8facfab5e5fe5ef4cc6c53cfc09a1dafe06ef1cd93913f3a6bfa3",
+        "visually_reviewed": true
+      },
+      {
+        "page": 2,
+        "render_sha256": "917319b9e4e425c4ee8f9db26c9e1b6c9551a240141a85874f781ad9917ae265",
+        "visually_reviewed": true
+      },
+      {
+        "page": 3,
+        "render_sha256": "95165889f5c4d9613bd411524aa402150ff6412cad72bcadafce1fcb9c428c75",
+        "visually_reviewed": true
+      },
+      {
+        "page": 4,
+        "render_sha256": "ac7ef8ff8b4faab22724d08b840a0224d58861fcfe818c1ca915f49fe017fc17",
+        "visually_reviewed": true
+      },
+      {
+        "page": 5,
+        "render_sha256": "9a4d180a8948ae4a93d13dbadff5bd5a6c4f82e79c0e561f2d1edd5ff2b81d98",
+        "visually_reviewed": true
+      },
+      {
+        "page": 6,
+        "render_sha256": "ce5cb70392bcaa99609114d753d24c018805799aaf92d7cfe0e090ff1fd12105",
+        "visually_reviewed": true
+      },
+      {
+        "page": 7,
+        "render_sha256": "6533b993fc46e07de0f611b41fc9cbfbec20fe8285e445c4e209664d1bd05c2e",
+        "visually_reviewed": true
+      },
+      {
+        "page": 8,
+        "render_sha256": "17cdc6448578161e6868b573edfabf2e042c87008144e843889613098514ea79",
+        "visually_reviewed": true
+      }
+    ],
+    "result": "Stamps visible; no visible clipping or overlap with product text. Translation semantics not certified."
+  },
+  {
+    "lang": "en",
+    "pdf_sha256": "45afdaab94fbdcae630bda467d9f67f8b8c089b151906075c50dddb96ed11f7c",
+    "pages": [
+      {
+        "page": 1,
+        "render_sha256": "62fccba21b8fe5182450dca31186e702642a3d238fedeebb6d5471fb2735d2c8",
+        "visually_reviewed": true
+      },
+      {
+        "page": 2,
+        "render_sha256": "d2cf5d0dd14d58c83b9d8a90198ed80d42ea5e0f724e1accd3d37472a3286abc",
+        "visually_reviewed": true
+      },
+      {
+        "page": 3,
+        "render_sha256": "023197b72043d11658a844b6bd18bb90d59487569de34697cce2303fa12bb60f",
+        "visually_reviewed": true
+      },
+      {
+        "page": 4,
+        "render_sha256": "8e5e9a90067183e0cadd414fd12cf15a545fb063296eb82d93f7db7ed85f371d",
+        "visually_reviewed": true
+      },
+      {
+        "page": 5,
+        "render_sha256": "8d561c274c2627d33ae4ab5b4c0417dc25164d2c13878c6cbe098c9682f011e0",
+        "visually_reviewed": true
+      },
+      {
+        "page": 6,
+        "render_sha256": "6d61d71a1e5249b052e12e55a2368de9690b87db26856eaaebd707fc80018980",
+        "visually_reviewed": true
+      },
+      {
+        "page": 7,
+        "render_sha256": "94f9842ea6d0b7b7b665327eba06f4cdcd64c222014990b7addbc1cb72e1090b",
+        "visually_reviewed": true
+      },
+      {
+        "page": 8,
+        "render_sha256": "8f386802be769bb7c719232badfbc49702b18e747017b3b3f6c5a9aa907659d1",
+        "visually_reviewed": true
+      }
+    ],
+    "result": "Stamps visible; no visible clipping or overlap with product text. Translation semantics not certified."
+  }
+]
