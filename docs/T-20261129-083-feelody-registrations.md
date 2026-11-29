@@ -34,3 +34,11 @@ Production baseline probe: all 14 profile URLs returned HTTP 403 from Python url
 Stage 3 remains open. Next pass: add equivalent `ui.certs_note` text to zh/ja/it only; then remaining languages in batches of at most three. Do not repeat shared array changes. Inspect PDF generation and update only PDF sections containing registration lists. No PDFs updated yet.
 
 Still required: remaining 11 translations, PDF audit/update, build, i18n parity, confidentiality checks, layout at 390/768/1280, independent accepted verdict, release, production read-back and result delivery. No merge, push or deploy has been performed. Parent goal must remain open.
+
+## Second bounded pass: zh/ja/it
+
+Updated only ui.certs_note in zh, ja and it. Each note names the same four products, attributes registration to company information, and distinguishes MoCRA registration/listing from certification or FDA approval. Separate editorial reread completed. JSON parse and comparison against previous commit prove no other fields changed; git diff --check passed. Repository i18n parity returned 0 errors and 28 warnings; dist is absent, so built-page checks were skipped. These results do not prove layout or production readiness.
+
+PDF generator inspection: scripts/gen-supplier-pdfs.mjs Feelody configuration (around line 192) includes presentation and a general CGMP/ISO certificate list. Its presentation renders certs_note. PDF regeneration remains pending after all translations; do not extend the general certificate list to all products.
+
+Next exact batch: de/fr/tr ui.certs_note; then es/pt/he and hi/ar in later passes. Eight translations remain. Shared arrays and ru/en/ko/zh/ja/it are already updated. Stage 3 remains open; no release performed.
