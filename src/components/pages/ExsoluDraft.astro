@@ -14,6 +14,11 @@ const ranges = [
 ];
 const company = view === 'company';
 const products = c.skincareProducts;
+// Blog articles aren't translated into every ExsoluLocale yet (he/hi are
+// staged for the blog in locale-policy.mjs, unlike the catalog profile) —
+// link only to the ones that exist for this language, same gate as the
+// blog route itself, instead of asserting every post is translated.
+const translatedPosts = exsoluPosts.filter(post => post.i18n[lang]);
 ---
 
 <article class="exsolu">
@@ -35,11 +40,10 @@ const products = c.skincareProducts;
         <figure><img src={product.image} alt={product.name} loading="lazy" decoding="async" /></figure><h3>{product.name}</h3><p>{product.description}</p>
       </a>)}</div>
     </section>)}</div>
-    <section class="articles" aria-labelledby="articles-title"><h2 id="articles-title">{ui.articles}</h2><div class="article-grid">{exsoluPosts.map(post => {
-      const text = post.i18n[lang];
-      if (!text) throw Error(`EXSOLU article translation missing: ${lang}/${post.slug}`);
+    {translatedPosts.length > 0 && <section class="articles" aria-labelledby="articles-title"><h2 id="articles-title">{ui.articles}</h2><div class="article-grid">{translatedPosts.map(post => {
+      const text = post.i18n[lang]!;
       return <a class="article-card" href={localizePath('/blog/' + post.slug, lang)}><figure><img src={post.hero} alt="" loading="lazy" decoding="async" /></figure><h3>{text.title}</h3></a>;
-    })}</div></section>
+    })}</div></section>}
   </> : <>
     <p class="note">{c.attribution}</p>
     <p class="note">{c.compositionNote}</p>

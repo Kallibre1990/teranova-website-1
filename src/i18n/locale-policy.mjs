@@ -28,11 +28,14 @@ export const publicLocaleCodes = Object.keys(localeDefinitions)
 export const sectionDefaultLocale = 'ru';
 export const homeDefaultLocale = 'en';
 
-/** EXSOLU's approved task scope contains eleven translations, not he/hi —
- * covers both the catalog profile/line pages and its blog articles. */
+/** T-20261129-060 round 2: EXSOLU's catalog profile (src/data/exsolu-he.ts,
+ * exsolu-hi.ts) now covers all 14 public locales, including he/hi. The blog
+ * articles (src/data/blog-exsolu.ts) still have no he/hi translation and no
+ * independent fact-check for those two languages — keep them staged until a
+ * follow-up task adds and fact-checks them. */
 export function pageLocaleCodes(path) {
   const clean = '/' + path.replace(/^\/+|\/+$/g, '');
-  return /^\/catalog\/exsolu(?:\/|$)/.test(clean) || /^\/blog\/exsolu-/.test(clean)
+  return /^\/blog\/exsolu-/.test(clean)
     ? publicLocaleCodes.filter(code => code !== 'he' && code !== 'hi')
     : publicLocaleCodes;
 }

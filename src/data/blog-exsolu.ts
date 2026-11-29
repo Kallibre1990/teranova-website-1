@@ -1,8 +1,13 @@
 /* EXSOLU / NOVAMEDINTL blog articles (T-20261126-026). Imported into blog.ts
-   with all 11 locales (ru/en/ko/zh/ja/it/de/fr/tr/es/pt — EXSOLU's approved
-   scope per locale-policy.mjs pageLocaleCodes() excludes he/hi, matching
-   exsoluDraftLocales in src/data/exsolu.ts) after an independent fact-check.
-   RU is the source of truth (defaultLang). Facts come only from the three
+   with 12 locales (ru/en/ko/zh/ja/it/de/fr/tr/es/pt/ar) after an independent
+   fact-check. he/hi are intentionally not yet translated here (unlike the
+   catalog profile in src/data/exsolu.ts, which covers all 14 locales since
+   T-20261129-060 round 2): these articles carry dense, cited factual and
+   regulatory claims, and a new-locale translation needs the same
+   independent fact-check as the other 12 before publishing, not a quick
+   pass. locale-policy.mjs pageLocaleCodes() excludes he/hi for
+   /blog/exsolu-* only, pending that follow-up. RU is the source of truth
+   (defaultLang). Facts come only from the three
    source PDFs (docs/exsolu/source-manifest.json / products.json) and from
    the already-reviewed public profile copy in src/data/exsolu.ts (accepted
    in T-20261126-025) — booster descriptions are reused verbatim/paraphrased
