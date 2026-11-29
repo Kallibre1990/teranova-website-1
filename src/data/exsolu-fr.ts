@@ -2,14 +2,14 @@
 export const frenchCopy = {
   company: 'NOVAMEDINTL / EXSOLU', professionalTitle: 'Soins cosmétiques professionnels', skincare: 'Soins quotidiens de la peau',
   about: 'Nous développons et fabriquons des cosmétiques professionnels et des soins quotidiens sous notre marque EXSOLU. Notre travail comprend la recherche sur les formules, le développement personnalisé OEM/ODM et le contrôle qualité de la production.',
-  story: 'EXSOLU réunit les mots « Extraordinary » et « Solution ». Nos deux gammes complémentaires relient les soins professionnels aux soins quotidiens à domicile.',
+  story: 'EXSOLU réunit les mots « Extraordinary » et « Solution ». Nous proposons notre gamme de soins EXSOLU pour les soins quotidiens à domicile.',
   ingredients: 'Principaux ingrédients', description: 'Description du produit', pack: 'Conditionnement',
   attribution: 'Les descriptions et les effets ci-dessous sont ceux présentés par NOVAMEDINTL dans sa documentation produit. Ils décrivent des produits cosmétiques et ne constituent pas des résultats cliniques établis de manière indépendante.',
   caution: 'Nous fournissons la documentation cosmétique standard pour notre gamme professionnelle. La classification et les usages autorisés dépendent du marché de destination. Respectez les instructions du produit ; ce catalogue ne fournit aucun protocole de traitement.',
   compositionNote: 'Nous indiquons certains ingrédients mentionnés dans notre documentation produit. Ces listes ne remplacent pas une déclaration INCI complète.',
   professional: 'Notre gamme professionnelle comprend 17 produits, dont des formules à base de biopolymères, d’exosomes et d’ingrédients destinés aux soins de la peau et du cuir chevelu.',
   daily: 'Nos cinq soins comprennent un masque de nuit et des sérums pour l’hydratation, la fermeté et un teint visiblement plus éclatant.',
-  notice: 'Respectez les instructions du produit et les exigences du marché de destination.',
+  notice: 'Respectez les instructions du produit et les exigences du marché de destination. La quantité minimale de commande est disponible sur demande.',
   nad: 'Instruction du fabricant : ne pas injecter. Format pour nébuliseur ; respectez les instructions du fabricant.',
 };
 export const frenchBoosters: Record<string, { description: string; ingredients: string }> = {

@@ -2,14 +2,14 @@
 export const portugueseCopy = {
   company: 'NOVAMEDINTL / EXSOLU', professionalTitle: 'Cuidados cosméticos profissionais', skincare: 'Cuidados diários da pele',
   about: 'Desenvolvemos e fabricamos cosméticos profissionais e produtos para os cuidados diários da pele sob a nossa marca EXSOLU. O nosso trabalho inclui a investigação de formulações, o desenvolvimento personalizado OEM/ODM e o controlo de qualidade da produção.',
-  story: 'EXSOLU combina as palavras «Extraordinary» e «Solution». Ligamos os cuidados profissionais da pele aos cuidados diários em casa através de duas linhas complementares.',
+  story: 'EXSOLU combina as palavras «Extraordinary» e «Solution». Oferecemos a nossa linha de cuidados da pele EXSOLU para os cuidados diários em casa.',
   ingredients: 'Ingredientes principais', description: 'Descrição do produto', pack: 'Apresentação',
   attribution: 'As descrições e os efeitos abaixo são os declarados pela NOVAMEDINTL na documentação dos seus produtos. São descrições de produtos cosméticos e não resultados clínicos comprovados de forma independente.',
   caution: 'Fornecemos a documentação cosmética padrão da linha profissional. A classificação dos produtos e as utilizações permitidas dependem do mercado de destino. Siga as instruções do produto; este catálogo não fornece protocolos de tratamento.',
   compositionNote: 'Apresentamos alguns dos ingredientes indicados na nossa documentação de produtos. Estas listas não substituem uma declaração INCI completa.',
   professional: 'A nossa linha profissional inclui 17 produtos, entre os quais formulações com biopolímeros, exossomas e ingredientes para os cuidados da pele e do couro cabeludo.',
   daily: 'Os nossos cinco produtos para os cuidados da pele incluem uma máscara de noite e séruns para hidratação, firmeza e um tom de pele de aparência mais luminosa.',
-  notice: 'Siga as instruções do produto e os requisitos do mercado de destino.',
+  notice: 'Siga as instruções do produto e os requisitos do mercado de destino. A quantidade mínima de encomenda está disponível mediante pedido.',
   nad: 'Instrução do fabricante: não injetar. Formato para nebulizador; siga as instruções do fabricante.',
 };
 export const portugueseBoosters: Record<string, { description: string; ingredients: string }> = {

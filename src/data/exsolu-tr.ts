@@ -2,14 +2,14 @@
 export const turkishCopy = {
   company: 'NOVAMEDINTL / EXSOLU', professionalTitle: 'Profesyonel kozmetik bakım', skincare: 'Günlük cilt bakımı',
   about: 'EXSOLU markamız altında profesyonel kozmetik ürünler ve günlük cilt bakım ürünleri geliştiriyor ve üretiyoruz. Formül araştırması, özel OEM/ODM geliştirme ve üretimde kalite kontrolü çalışmalarımızın bir parçasıdır.',
-  story: 'EXSOLU adı, “Extraordinary” ve “Solution” sözcüklerini bir araya getirir. Birbirini tamamlayan iki ürün serisiyle profesyonel cilt bakımını günlük ev bakımıyla buluşturuyoruz.',
+  story: 'EXSOLU adı, “Extraordinary” ve “Solution” sözcüklerini bir araya getirir. Günlük ev bakımı için EXSOLU cilt bakım serimizi sunuyoruz.',
   ingredients: 'Başlıca bileşenler', description: 'Ürün açıklaması', pack: 'Ambalaj',
   attribution: 'Aşağıdaki açıklamalar ve etkiler, NOVAMEDINTL tarafından ürün belgelerinde belirtilmiştir. Bunlar kozmetik ürün açıklamalarıdır; bağımsız olarak doğrulanmış klinik sonuçlar değildir.',
   caution: 'Profesyonel serimiz için standart kozmetik belgeleri sağlıyoruz. Ürün sınıflandırması ve izin verilen kullanım, hedef pazara bağlıdır. Ürün talimatlarına uyun; bu katalog bir tedavi protokolü sunmaz.',
   compositionNote: 'Ürün belgelerimizde açıklanan bazı bileşenler burada gösterilmiştir. Bu listeler tam INCI beyanının yerini tutmaz.',
   professional: 'Profesyonel serimizde biyopolimerler, eksozomlar ve cilt ile saç derisi bakımına yönelik bileşenler içeren formüller dahil 17 ürün sunuyoruz.',
   daily: 'Beş cilt bakım ürünümüz arasında bir gece maskesi ile nemlendirme, sıkılık ve daha aydınlık bir cilt görünümü için serumlar bulunur.',
-  notice: 'Ürün talimatlarına ve hedef pazarın gerekliliklerine uyun.',
+  notice: 'Ürün talimatlarına ve hedef pazarın gerekliliklerine uyun. Minimum sipariş miktarı talep üzerine bildirilir.',
   nad: 'Üretici talimatı: enjekte etmeyin. Nebülizatör formatındadır; üreticinin talimatlarına uyun.',
 };
 export const turkishBoosters: Record<string, { description: string; ingredients: string }> = {

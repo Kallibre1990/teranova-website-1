@@ -8,11 +8,10 @@ interface Props { lang: ExsoluLocale; view: ExsoluView }
 const { lang, view } = Astro.props;
 const c = exsoluContent(lang);
 const path = '/catalog/exsolu' + (view === 'company' ? '' : '/' + view);
-const title = view === 'company' ? c.company : view === 'skin-boosters' ? c.professionalTitle : c.skincare;
-const description = view === 'company' ? c.about : view === 'skin-boosters' ? c.professional : c.daily;
+const title = view === 'company' ? c.company : c.skincare;
+const description = view === 'company' ? c.about : c.daily;
 const links = [
   { view: 'company', path: '/catalog/exsolu', label: c.company },
-  { view: 'skin-boosters', path: '/catalog/exsolu/skin-boosters', label: c.professionalTitle },
   { view: 'skincare', path: '/catalog/exsolu/skincare', label: c.skincare },
 ];
 const site = 'https://teranovagroup.com';
@@ -30,7 +29,7 @@ const breadcrumb = {
   itemListElement: (view === 'company' ? [links[0]] : [links[0], links.find(link => link.view === view)!])
     .map((link, i) => ({ '@type': 'ListItem', position: i + 1, name: link.label, item: absoluteUrl(link.path) })),
 };
-const products = view === 'company' ? [] : (view === 'skin-boosters' ? c.boosters : c.skincareProducts)
+const products = view === 'company' ? [] : c.skincareProducts
   .map(product => ({
     '@context': 'https://schema.org', '@type': 'Product',
     '@id': url + '#' + product.id, name: product.name,

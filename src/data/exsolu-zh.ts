@@ -2,14 +2,14 @@
 export const chineseCopy = {
   company: 'NOVAMEDINTL / EXSOLU', professionalTitle: '专业美容护理', skincare: '日常肌肤护理',
   about: '我们以自有品牌EXSOLU开发和生产专业化妆品及日常护肤产品，开展配方研究、定制OEM/ODM开发和生产质量控制。',
-  story: 'EXSOLU的名称结合了Extraordinary与Solution。通过两个相辅相成的产品系列，我们将专业肌肤护理与日常居家护理相连接。',
+  story: 'EXSOLU的名称结合了Extraordinary与Solution。我们为日常居家护理提供EXSOLU护肤系列。',
   ingredients: '主要成分', description: '产品说明', pack: '包装',
   attribution: '以下产品说明及功效表述来自NOVAMEDINTL的产品资料，属于化妆品描述，并非经独立验证确立的临床结果。',
   caution: '我们为专业系列提供常规化妆品相关文件。产品分类及允许的使用方式取决于目标市场。请遵循产品说明；本目录不提供操作方案。',
   compositionNote: '此处列出产品资料中披露的部分成分，不代表完整的INCI成分表。',
   professional: '我们的专业系列包含17款产品，涵盖含生物聚合物、外泌体以及肌肤和头皮护理成分的配方。',
   daily: '我们的日常护肤系列包含五款产品，包括夜间面膜，以及用于保湿、紧致和改善肌肤光泽感的精华液。',
-  notice: '请遵循产品说明及目标市场的要求。',
+  notice: '请遵循产品说明及目标市场的要求。最小起订量，欢迎垂询。',
   nad: '制造商提示：禁止注射。雾化器使用形式；请遵循制造商的使用说明。',
 } as const;
 
