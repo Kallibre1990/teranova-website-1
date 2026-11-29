@@ -64,6 +64,11 @@ export const hiddenSupplierSlugs = [
   // Split into wati-for-skin + dr-papirub (T-20261127-042); kept only as the
   // brand-family hub at its old URL, out of catalog grids/counters.
   'two-tigers',
+  // JCOSLAB (CETERA) asked for a draft approval pass before publication
+  // (letter 11.11.2026); published overnight without it (T-20261129-012).
+  // Out of catalog/sitemap/search; page stays reachable by direct link for
+  // the approval draft. Return: remove this line once JCOSLAB approves.
+  'cetera',
 ] as const;
 export const isHiddenSupplier = (slug: string): boolean =>
   (hiddenSupplierSlugs as readonly string[]).includes(slug);
