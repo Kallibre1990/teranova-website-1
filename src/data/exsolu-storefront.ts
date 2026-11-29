@@ -12,6 +12,8 @@ export const storefront = {
   pt: { products: 'produtos', explore: 'Conheça a linha', articles: 'Artigos sobre EXSOLU', catalogue: 'Gama de produtos', unavailable: 'Fotografia do produto indisponível' },
   tr: { products: 'ürün', explore: 'Ürün serisini inceleyin', articles: 'EXSOLU yazıları', catalogue: 'Ürün yelpazesi', unavailable: 'Ürün fotoğrafı mevcut değil' },
   ar: { products: 'منتجات', explore: 'استعرض الخط', articles: 'مقالات عن EXSOLU', catalogue: 'تشكيلة المنتجات', unavailable: 'صورة المنتج غير متوفرة' },
+  he: { products: 'מוצרים', explore: 'עיינו בקו המוצרים', articles: 'מאמרים על EXSOLU', catalogue: 'מגוון המוצרים', unavailable: 'תמונת המוצר אינה זמינה' },
+  hi: { products: 'उत्पाद', explore: 'लाइन देखें', articles: 'EXSOLU पर लेख', catalogue: 'उत्पाद रेंज', unavailable: 'उत्पाद की फोटो उपलब्ध नहीं है' },
 } as const;
 
 // Official supplier thumbnails are valid at their natural size (T-20261127-052).

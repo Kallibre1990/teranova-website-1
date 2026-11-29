@@ -18,3 +18,33 @@
 # presentations instead (T-20261031-019).
 /docs/ooznary-brand-ko.pdf /docs/ooznary-presentation-ko.pdf 301
 /docs/ooznary-brand-en.pdf /docs/ooznary-presentation-en.pdf 301
+
+# EXSOLU's 17-product skin-boosters line was removed from the profile
+# (T-20261129-060): a cosmetics-only skincare line replaced it. Same
+# stale-cache pattern as above — route the retired URL (and its 11 locale
+# prefixes) to the skincare line instead of letting an edge cache keep
+# serving the removed line until its own TTL expires (T-20261129-060 round 2).
+/catalog/exsolu/skin-boosters/ /catalog/exsolu/skincare/ 301
+/catalog/exsolu/skin-boosters /catalog/exsolu/skincare/ 301
+/en/catalog/exsolu/skin-boosters/ /en/catalog/exsolu/skincare/ 301
+/en/catalog/exsolu/skin-boosters /en/catalog/exsolu/skincare/ 301
+/ko/catalog/exsolu/skin-boosters/ /ko/catalog/exsolu/skincare/ 301
+/ko/catalog/exsolu/skin-boosters /ko/catalog/exsolu/skincare/ 301
+/ja/catalog/exsolu/skin-boosters/ /ja/catalog/exsolu/skincare/ 301
+/ja/catalog/exsolu/skin-boosters /ja/catalog/exsolu/skincare/ 301
+/zh/catalog/exsolu/skin-boosters/ /zh/catalog/exsolu/skincare/ 301
+/zh/catalog/exsolu/skin-boosters /zh/catalog/exsolu/skincare/ 301
+/de/catalog/exsolu/skin-boosters/ /de/catalog/exsolu/skincare/ 301
+/de/catalog/exsolu/skin-boosters /de/catalog/exsolu/skincare/ 301
+/fr/catalog/exsolu/skin-boosters/ /fr/catalog/exsolu/skincare/ 301
+/fr/catalog/exsolu/skin-boosters /fr/catalog/exsolu/skincare/ 301
+/it/catalog/exsolu/skin-boosters/ /it/catalog/exsolu/skincare/ 301
+/it/catalog/exsolu/skin-boosters /it/catalog/exsolu/skincare/ 301
+/es/catalog/exsolu/skin-boosters/ /es/catalog/exsolu/skincare/ 301
+/es/catalog/exsolu/skin-boosters /es/catalog/exsolu/skincare/ 301
+/pt/catalog/exsolu/skin-boosters/ /pt/catalog/exsolu/skincare/ 301
+/pt/catalog/exsolu/skin-boosters /pt/catalog/exsolu/skincare/ 301
+/tr/catalog/exsolu/skin-boosters/ /tr/catalog/exsolu/skincare/ 301
+/tr/catalog/exsolu/skin-boosters /tr/catalog/exsolu/skincare/ 301
+/ar/catalog/exsolu/skin-boosters/ /ar/catalog/exsolu/skincare/ 301
+/ar/catalog/exsolu/skin-boosters /ar/catalog/exsolu/skincare/ 301

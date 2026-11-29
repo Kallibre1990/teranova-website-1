@@ -21,12 +21,18 @@ import { turkishCopy, turkishBoosters, turkishSkincare } from './exsolu-tr';
 
 import { arabicCopy, arabicBoosters, arabicSkincare } from './exsolu-ar';
 
-export const exsoluDraftLocales = ['en', 'ru', 'ko', 'ja', 'zh', 'de', 'fr', 'it', 'es', 'pt', 'tr', 'ar'] as const;
+import { hebrewCopy, hebrewSkincare } from './exsolu-he';
+
+import { hindiCopy, hindiSkincare } from './exsolu-hi';
+
+export const exsoluDraftLocales = ['en', 'ru', 'ko', 'ja', 'zh', 'de', 'fr', 'it', 'es', 'pt', 'tr', 'ar', 'he', 'hi'] as const;
 export type ExsoluLocale = typeof exsoluDraftLocales[number];
 export type ExsoluView = 'company' | 'skin-boosters' | 'skincare';
 
 const copy = {
   ar: arabicCopy,
+  he: hebrewCopy,
+  hi: hindiCopy,
   tr: turkishCopy,
   pt: portugueseCopy,
   es: spanishCopy,
@@ -104,6 +110,8 @@ function localPack(pack: string, lang: ExsoluLocale) {
   if (lang === 'ja') return pack.replace(/vials/g, 'バイアル').replace(/vial/g, 'バイアル').replace(/box/g, '箱').replace(/ea/g, '個');
   if (lang === 'ko') return pack.replace(/vials/g, '바이알').replace(/vial/g, '바이알').replace(/box/g, '상자').replace(/ea/g, '개');
   if (lang === 'ar') return pack.replace(/vials/g, 'فيالات').replace(/vial/g, 'فيال').replace(/box/g, 'علبة').replace(/ea/g, 'قطعة');
+  if (lang === 'he') return pack.replace(/vials/g, 'בקבוקונים').replace(/vial/g, 'בקבוקון').replace(/box/g, 'קופסה').replace(/ea/g, 'יח\'');
+  if (lang === 'hi') return pack.replace(/vials/g, 'वायल्स').replace(/vial/g, 'वायल').replace(/box/g, 'डिब्बा').replace(/ea/g, 'यूनिट');
   return pack.replace(/mL/g, 'мл').replace(/mg/g, 'мг').replace(/\b4 vials\b/g, '4 флакона').replace(/vials/g, 'флаконов').replace(/vial/g, 'флакон').replace(/box/g, 'коробка').replace(/ea/g, 'шт.');
 }
 
@@ -123,9 +131,9 @@ export function exsoluContent(lang: ExsoluLocale) {
     };
   }));
   const skincare = source.lines.skincare.products.map((product) => ({
-    id: product.code.toLowerCase(), name: lang === 'ar' ? arabicSkincare[product.code].name : lang === 'tr' ? turkishSkincare[product.code].name : lang === 'pt' ? portugueseSkincare[product.code].name : lang === 'es' ? spanishSkincare[product.code].name : lang === 'it' ? italianSkincare[product.code].name : lang === 'fr' ? frenchSkincare[product.code].name : lang === 'de' ? germanSkincare[product.code].name : lang === 'zh' ? chineseSkincare[product.code].name : lang === 'ja' ? japaneseSkincare[product.code].name : lang === 'ko' ? koreanSkincare[product.code].name : product[`name_${lang}`], image: imageFor(product.code.toLowerCase()),
-    pack: localPack(product.pack, lang), description: lang === 'ar' ? arabicSkincare[product.code].description : lang === 'tr' ? turkishSkincare[product.code].description : lang === 'pt' ? portugueseSkincare[product.code].description : lang === 'es' ? spanishSkincare[product.code].description : lang === 'it' ? italianSkincare[product.code].description : lang === 'fr' ? frenchSkincare[product.code].description : lang === 'de' ? germanSkincare[product.code].description : lang === 'zh' ? chineseSkincare[product.code].description : lang === 'ja' ? japaneseSkincare[product.code].description : lang === 'ko' ? koreanSkincare[product.code].description : product[`directions_${lang}`],
-    ingredients: lang === 'ar' ? arabicSkincare[product.code].ingredients : lang === 'tr' ? turkishSkincare[product.code].ingredients : lang === 'pt' ? portugueseSkincare[product.code].ingredients : lang === 'es' ? spanishSkincare[product.code].ingredients : lang === 'it' ? italianSkincare[product.code].ingredients : lang === 'fr' ? frenchSkincare[product.code].ingredients : lang === 'de' ? germanSkincare[product.code].ingredients : lang === 'zh' ? chineseSkincare[product.code].ingredients : lang === 'ja' ? japaneseSkincare[product.code].ingredients : lang === 'ko' ? koreanSkincare[product.code].ingredients : product[`key_ingredients_${lang}`], caution: '',
+    id: product.code.toLowerCase(), name: lang === 'he' ? hebrewSkincare[product.code].name : lang === 'hi' ? hindiSkincare[product.code].name : lang === 'ar' ? arabicSkincare[product.code].name : lang === 'tr' ? turkishSkincare[product.code].name : lang === 'pt' ? portugueseSkincare[product.code].name : lang === 'es' ? spanishSkincare[product.code].name : lang === 'it' ? italianSkincare[product.code].name : lang === 'fr' ? frenchSkincare[product.code].name : lang === 'de' ? germanSkincare[product.code].name : lang === 'zh' ? chineseSkincare[product.code].name : lang === 'ja' ? japaneseSkincare[product.code].name : lang === 'ko' ? koreanSkincare[product.code].name : product[`name_${lang}`], image: imageFor(product.code.toLowerCase()),
+    pack: localPack(product.pack, lang), description: lang === 'he' ? hebrewSkincare[product.code].description : lang === 'hi' ? hindiSkincare[product.code].description : lang === 'ar' ? arabicSkincare[product.code].description : lang === 'tr' ? turkishSkincare[product.code].description : lang === 'pt' ? portugueseSkincare[product.code].description : lang === 'es' ? spanishSkincare[product.code].description : lang === 'it' ? italianSkincare[product.code].description : lang === 'fr' ? frenchSkincare[product.code].description : lang === 'de' ? germanSkincare[product.code].description : lang === 'zh' ? chineseSkincare[product.code].description : lang === 'ja' ? japaneseSkincare[product.code].description : lang === 'ko' ? koreanSkincare[product.code].description : product[`directions_${lang}`],
+    ingredients: lang === 'he' ? hebrewSkincare[product.code].ingredients : lang === 'hi' ? hindiSkincare[product.code].ingredients : lang === 'ar' ? arabicSkincare[product.code].ingredients : lang === 'tr' ? turkishSkincare[product.code].ingredients : lang === 'pt' ? portugueseSkincare[product.code].ingredients : lang === 'es' ? spanishSkincare[product.code].ingredients : lang === 'it' ? italianSkincare[product.code].ingredients : lang === 'fr' ? frenchSkincare[product.code].ingredients : lang === 'de' ? germanSkincare[product.code].ingredients : lang === 'zh' ? chineseSkincare[product.code].ingredients : lang === 'ja' ? japaneseSkincare[product.code].ingredients : lang === 'ko' ? koreanSkincare[product.code].ingredients : product[`key_ingredients_${lang}`], caution: '',
   }));
   return { ...copy[lang], boosters, skincareProducts: skincare };
 }
