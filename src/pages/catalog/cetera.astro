@@ -1,11 +1,15 @@
 ---
 /* Профиль поставщика: cetera — JCOSLAB Co., Ltd. (주식회사 제이코스랩), бренд CETERA.
    Материалы и принципиальное согласие на публикацию профиля и товарных страниц —
-   письмо компании от 11.11.2026. T-20261129-009. */
+   письмо компании от 11.11.2026. T-20261129-009.
+   Компания просила прислать черновик на одобрение до публикации — не сделали
+   (T-20261129-012). Скрыт из каталога/карты сайта/поиска через hiddenSupplierSlugs
+   (noindex ниже), страница открывается по прямой ссылке для черновика. */
 import Base from '../../layouts/Base.astro';
 import SupplierProfile from '../../components/pages/SupplierProfile.astro';
 import { supplierBySlug, supplierContent } from '../../data/suppliers';
 import { supplierJsonLd } from '../../data/jsonld';
+import { isHiddenSupplier } from '../../data/site';
 
 const lang = 'ru' as const;
 const profile = supplierBySlug('cetera')!;
@@ -13,6 +17,6 @@ const c = supplierContent(profile, lang);
 const jsonLd = supplierJsonLd(lang, profile);
 ---
 
-<Base lang={lang} path={`/catalog/${profile.slug}`} title={c.seoTitle} description={c.seoDesc} image={`/brand/og-${profile.slug}.png`} jsonLd={jsonLd}>
+<Base lang={lang} path={`/catalog/${profile.slug}`} title={c.seoTitle} description={c.seoDesc} image={`/brand/og-${profile.slug}.png`} jsonLd={jsonLd} noindex={isHiddenSupplier(profile.slug)}>
   <SupplierProfile lang={lang} profile={profile} />
 </Base>
