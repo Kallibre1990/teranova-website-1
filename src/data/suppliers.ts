@@ -2044,9 +2044,14 @@ export const suppliers: SupplierProfile[] = [
     voice: 'playful',
     /* "All-in-One Cream" names two SKUs at once (Miracle Mask Cream + Air Glow
        Cream); the auto-matched shot showed only the first. KIFT sent this photo
-       of both jars together on 7 Sep 2026 asking for exactly this fix. */
+       of both jars together on 7 Sep 2026 asking for exactly this fix.
+       "All-in-One Mask" auto-matched on the word "mask" to the Miracle Mask
+       Cream jar instead of the Super Bubble Mask bottle — the same word also
+       appears in that cream's name. KIFT flagged this mismatch on 7 Sep 2026;
+       pointing at the bottle's own product photo fixes it. */
     lineShots: {
       'All-in-One Cream': '/img/suppliers/kift/lines/all-in-one-cream.jpg',
+      'All-in-One Mask': '/img/suppliers/kift/products/super-bubble-mask-all-in-one-100ml.jpg',
     },
     catalog: kiftCatalog as { line: string; items: { name: string; img: string }[] }[],
     termsFile: {
