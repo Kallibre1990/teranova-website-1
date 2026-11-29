@@ -9,7 +9,7 @@ export const frenchCopy = {
   compositionNote: 'Nous indiquons certains ingrédients mentionnés dans notre documentation produit. Ces listes ne remplacent pas une déclaration INCI complète.',
   professional: 'Notre gamme professionnelle comprend 17 produits, dont des formules à base de biopolymères, d’exosomes et d’ingrédients destinés aux soins de la peau et du cuir chevelu.',
   daily: 'Nos cinq soins comprennent un masque de nuit et des sérums pour l’hydratation, la fermeté et un teint visiblement plus éclatant.',
-  notice: 'Respectez les instructions du produit et les exigences du marché de destination.',
+  notice: 'Respectez les instructions du produit et les exigences du marché de destination. La quantité minimale de commande est disponible sur demande.',
   nad: 'Instruction du fabricant : ne pas injecter. Format pour nébuliseur ; respectez les instructions du fabricant.',
 };
 export const frenchBoosters: Record<string, { description: string; ingredients: string }> = {

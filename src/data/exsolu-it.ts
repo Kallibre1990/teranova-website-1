@@ -9,7 +9,7 @@ export const italianCopy = {
   compositionNote: 'Indichiamo alcuni ingredienti riportati nella nostra documentazione dei prodotti. Questi elenchi non sostituiscono una dichiarazione INCI completa.',
   professional: 'La nostra linea professionale comprende 17 prodotti, tra cui formulazioni con biopolimeri, esosomi e ingredienti per la cura della pelle e del cuoio capelluto.',
   daily: 'I nostri cinque prodotti per la cura della pelle comprendono una maschera notte e sieri per l’idratazione, la compattezza e un incarnato dall’aspetto più luminoso.',
-  notice: 'Seguite le istruzioni del prodotto e i requisiti del mercato di destinazione.',
+  notice: 'Seguite le istruzioni del prodotto e i requisiti del mercato di destinazione. La quantità minima d’ordine è disponibile su richiesta.',
   nad: 'Istruzione del produttore: non iniettare. Formato per nebulizzatore; seguite le istruzioni del produttore.',
 };
 export const italianBoosters: Record<string, { description: string; ingredients: string }> = {

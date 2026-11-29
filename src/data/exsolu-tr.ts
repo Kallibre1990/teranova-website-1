@@ -9,7 +9,7 @@ export const turkishCopy = {
   compositionNote: 'Ürün belgelerimizde açıklanan bazı bileşenler burada gösterilmiştir. Bu listeler tam INCI beyanının yerini tutmaz.',
   professional: 'Profesyonel serimizde biyopolimerler, eksozomlar ve cilt ile saç derisi bakımına yönelik bileşenler içeren formüller dahil 17 ürün sunuyoruz.',
   daily: 'Beş cilt bakım ürünümüz arasında bir gece maskesi ile nemlendirme, sıkılık ve daha aydınlık bir cilt görünümü için serumlar bulunur.',
-  notice: 'Ürün talimatlarına ve hedef pazarın gerekliliklerine uyun.',
+  notice: 'Ürün talimatlarına ve hedef pazarın gerekliliklerine uyun. Minimum sipariş miktarı talep üzerine bildirilir.',
   nad: 'Üretici talimatı: enjekte etmeyin. Nebülizatör formatındadır; üreticinin talimatlarına uyun.',
 };
 export const turkishBoosters: Record<string, { description: string; ingredients: string }> = {

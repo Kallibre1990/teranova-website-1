@@ -46,7 +46,7 @@ const copy = {
     compositionNote: 'Selected ingredients are shown where disclosed in our product materials; these lists are not complete INCI declarations.',
     professional: 'We offer 17 products in our professional range, including formulations with biopolymers, exosomes and ingredients for skin and scalp care.',
     daily: 'Our five skincare products include a night mask and serums for hydration, firmness and a more radiant-looking complexion.',
-    notice: 'Follow the product instructions and the requirements of the destination market.',
+    notice: 'Follow the product instructions and the requirements of the destination market. Minimum order quantity is available on request.',
     nad: 'Manufacturer instruction: Do not inject. Nebulizer format; follow the manufacturer’s instructions.',
   },
   ru: {
@@ -59,7 +59,7 @@ const copy = {
     compositionNote: 'Указаны отдельные ингредиенты, раскрытые в наших материалах о продукции. Эти списки не заменяют полный состав INCI.',
     professional: 'В профессиональной линейке 17 продуктов, включая рецептуры с биополимерами, экзосомами и ингредиентами для ухода за кожей и кожей головы.',
     daily: 'Пять средств для ухода включают ночную маску и сыворотки для увлажнения, упругости и более сияющего вида кожи.',
-    notice: 'Соблюдайте инструкцию к продукту и требования рынка назначения.',
+    notice: 'Соблюдайте инструкцию к продукту и требования рынка назначения. Минимальный объём заказа — по запросу.',
     nad: 'Указание производителя: не вводить инъекционно. Формат для небулайзера; соблюдайте инструкцию производителя.',
   },
 } as const;
