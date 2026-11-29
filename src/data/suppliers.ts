@@ -1649,6 +1649,7 @@ export const suppliers: SupplierProfile[] = [
     brand: 'Dreamcos Group',
     legalRole: 'owner',
     status: 'visited',
+    legalRole: 'manufacturer',
     visitDate: '2026-07-31',
     visitGallery: [
       '/img/suppliers/dreamcos/visit/visit-1.jpg',
@@ -2094,6 +2095,7 @@ export const suppliers: SupplierProfile[] = [
     name: 'CAYCLLY CO., LTD.',
     brand: 'CAYCLLY',
     status: 'provided',
+    legalRole: 'owner',
     brandColors: { deep: '#5a2230', sky: '#c98b93', accent: '#a8394a', bg: '#faf1f1' },
     voice: 'clinical',
     catalog: cayclyCatalog as { line: string; items: { name: string; img: string }[] }[],
@@ -2124,6 +2126,7 @@ export const suppliers: SupplierProfile[] = [
     name: 'KIFT COMPANY',
     brand: 'KIFT',
     status: 'provided',
+    legalRole: 'owner',
     brandColors: { deep: '#2a2350', sky: '#8f86e0', accent: '#f5c518', bg: '#f4f2fd' },
     voice: 'playful',
     /* "All-in-One Cream" names two SKUs at once (Miracle Mask Cream + Air Glow
@@ -2329,6 +2332,7 @@ export const suppliers: SupplierProfile[] = [
     name: 'DOOBOM Co., Ltd.',
     brand: 'DOOBOM',
     status: 'provided',
+    legalRole: 'owner',
     /* Мятно-бирюзовый — с их презентации бренда. */
     brandColors: { deep: '#14504a', sky: '#5cc2b1', accent: '#2f9c8a', bg: '#eef7f5' },
     voice: 'clinical',
@@ -2364,6 +2368,7 @@ export const suppliers: SupplierProfile[] = [
     name: 'COCOSPACK Co., Ltd.',
     brand: 'COCOSPACK',
     status: 'provided',
+    legalRole: 'manufacturer',
     /* Индиго — точный цвет их логотипа. */
     brandColors: { deep: '#0c0060', sky: '#5b5bd6', accent: '#2d2da8', bg: '#eeeefc' },
     voice: 'clinical',
@@ -2474,6 +2479,7 @@ export const suppliers: SupplierProfile[] = [
     name: 'HANSCOS CO., LTD',
     brand: 'HANSCOS',
     status: 'visited',
+    legalRole: 'manufacturer',
     visitDate: '2026-08-27',
     /* Визит на площадку в Инчхоне 27.08.2026. Своих снимков мы там не делали:
        фотографии завода и цехов компания передала нам после встречи, вместе с
@@ -2582,6 +2588,7 @@ export const suppliers: SupplierProfile[] = [
     /* Service copy belongs to the localized descriptor, not Brand/alternateName. */
     brand: 'SkinRoom',
     status: 'provided',
+    legalRole: 'manufacturer',
     /* Тёплый графит и латунь: студия, а не лаборатория. Отстраиваем от страницы
        MAOOM, чтобы два профиля одной компании не читались как одна страница. */
     brandColors: { deep: '#231f1c', sky: '#6b5a48', accent: '#c9a227', bg: '#f7f4ef' },
@@ -2683,6 +2690,7 @@ export const suppliers: SupplierProfile[] = [
     name: 'Sunpure Extracts Pvt. Ltd.',
     brand: 'Sunpure',
     status: 'provided',
+    legalRole: 'manufacturer',
     /* Зелень листа и тёплое золото куркумы — гамма их собственной брошюры. */
     brandColors: { deep: '#1d4a2b', sky: '#4e9a5f', accent: '#d9a441', bg: '#eef5ee' },
     voice: 'natural',
@@ -2993,6 +3001,7 @@ export const suppliers: SupplierProfile[] = [
     name: 'FAU CO., LTD.',
     brand: 'FAU',
     status: 'provided',
+    legalRole: 'manufacturer',
     /* Чёрный и тыквенно-оранжевый — гамма их собственного каталога 2026. */
     brandColors: { deep: '#231F20', sky: '#F7A072', accent: '#EE6C1F', bg: '#FDF7F2' },
     voice: 'clinical',
@@ -3025,6 +3034,7 @@ export const suppliers: SupplierProfile[] = [
        line still needs to render (T-20261129-067 review finding #2). */
     legalRole: 'manufacturer',
     status: 'provided',
+    legalRole: 'manufacturer',
     /* Светлее и теплее профессиональной страницы: линия розничная. */
     brandColors: { deep: '#C2410C', sky: '#FDBA74', accent: '#F97316', bg: '#FFF7ED' },
     voice: 'pop',
@@ -3071,6 +3081,7 @@ export const suppliers: SupplierProfile[] = [
     name: 'SPRX KOREA CO., LTD.',
     brand: 'SPRX',
     status: 'provided',
+    legalRole: 'manufacturer',
     /* Гамма их упаковки: почти чёрная типографика на белом и пыльно-розовый
        градиент со стика Watermix Zero. */
     brandColors: { deep: '#2E2A2B', sky: '#D6A9AF', accent: '#B9616D', bg: '#F8F4F3' },
@@ -3103,6 +3114,7 @@ export const suppliers: SupplierProfile[] = [
     name: 'BTF',
     brand: 'BTF · Ultrasonic Duo',
     status: 'provided',
+    legalRole: 'manufacturer',
     /* Тёплый оранжевый и тёмно-графитовый — с их собственных фото устройства
        (Product Description PDF, стр. 1) и логотипа на корпусе. */
     brandColors: { deep: '#1B1F27', sky: '#D98A4A', accent: '#E2691F', bg: '#FBF2E8' },
@@ -3375,6 +3387,7 @@ export const suppliers: SupplierProfile[] = [
     name: 'ACFIT',
     brand: 'ACFIT · V-SANG BETA-G',
     status: 'provided',
+    legalRole: 'owner',
     brandColors: { deep: '#1C3F60', sky: '#8FB7D6', accent: '#275F92', bg: '#F1F6FA' },
     voice: 'clinical',
     /* T-20261026-041, Human-gate Антона в чате HQ 26.10.2026 («Сделай сам без
