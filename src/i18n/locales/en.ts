@@ -71,6 +71,8 @@ export const en: UIDict = {
     card_provided_d: 'Information provided by the supplier — a personal visit has not happened yet.',
     note: 'Quality terms are fixed in the contract with the supplier. We do not publish suppliers’ personal contacts — all communication goes through Teranova.',
     link: 'How we verify',
+    role_owner: 'Brand owner',
+    role_manufacturer: 'Manufacturer',
   },
 
   countries: {

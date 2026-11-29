@@ -66,6 +66,8 @@ const tr: DeepPartial<UIDict> = {
     card_provided_d: "Tedarikçi tarafından sağlanan bilgiler — henüz bizzat ziyaret gerçekleşmedi.",
     note: "Kalite koşulları tedarikçiyle yapılan sözleşmede sabitlenir. Tedarikçilerin kişisel iletişim bilgilerini yayınlamıyoruz — tüm iletişim Teranova üzerinden gerçekleşir.",
     link: "Nasıl doğruluyoruz",
+    role_owner: "Marka sahibi",
+    role_manufacturer: "Üretici",
   },
 
   categories: {

@@ -66,6 +66,8 @@ const zh: DeepPartial<UIDict> = {
     card_provided_d: "信息由供应商提供——尚未进行实地走访。",
     note: "质量条款在与供应商签订的合同中明确约定。我们不公开供应商的个人联系方式——所有沟通均通过 Teranova 进行。",
     link: "我们如何核验",
+    role_owner: "品牌所有方",
+    role_manufacturer: "生产商",
   },
 
   categories: {

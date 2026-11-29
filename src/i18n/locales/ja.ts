@@ -66,6 +66,8 @@ const ja: DeepPartial<UIDict> = {
     card_provided_d: "サプライヤーから提供された情報です。直接の訪問はまだ実施されていません。",
     note: "品質条件はサプライヤーとの契約で定めます。サプライヤーの個人的な連絡先は公開しておりません。すべての連絡は Teranova を通じて行われます。",
     link: "検証の方法",
+    role_owner: "ブランド保有企業",
+    role_manufacturer: "製造元",
   },
 
   categories: {

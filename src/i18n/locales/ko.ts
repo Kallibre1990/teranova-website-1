@@ -63,6 +63,8 @@ export const ko: UIDict = {
     card_provided_d: '공급업체가 제공한 정보이며, 아직 직접 방문하지 않았습니다.',
     note: '품질 조건은 공급업체와의 계약에 명시됩니다. 공급업체의 개인 연락처는 공개하지 않으며 모든 소통은 Teranova를 통해 이루어집니다.',
     link: '검증 방식 보기',
+    role_owner: '브랜드 소유사',
+    role_manufacturer: '제조사',
   },
 
   countries: {

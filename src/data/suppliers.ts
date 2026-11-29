@@ -1073,6 +1073,13 @@ export interface SupplierProfile {
   countryUnconfirmed?: boolean;
   name: string; // company display name (language-neutral)
   brand: string; // primary brand (language-neutral)
+  /* When `name` (the legal entity) differs from `brand` (what buyers recognise),
+     the profile header discloses the entity's relationship to the brand as a
+     separate line next to the H1 — not invented, taken from the company's own
+     "about" text (T-20261129-067 audit: docs/T-20261129-067/brand-headers-audit.md).
+     owner = holds/runs the brand without a stated own factory; manufacturer =
+     the company states it makes the product itself (own plant, "производит/выпускает"). */
+  legalRole?: 'owner' | 'manufacturer';
   status: 'visited' | 'provided';
   visitDate?: string;
   visitGallery?: string[];
@@ -1515,6 +1522,7 @@ export const suppliers: SupplierProfile[] = [
   {
     slug: 'dr-papirub', category: 'cosmetics', country: 'kr',
     name: 'Two Tigers Corp', brand: 'Dr.Papirub', status: 'provided',
+    legalRole: 'owner',
     // T-041: seven available identities and official packshots from accepted T-100.
     brandColors: { deep: '#141414', sky: '#1A1A1A', accent: '#E3A62F', bg: '#FAFAFA' },
     voice: 'clinical',
@@ -1549,6 +1557,7 @@ export const suppliers: SupplierProfile[] = [
     name: 'Two Tigers Corp',
     brand: 'Wati For Skin',
     status: 'provided',
+    legalRole: 'owner',
     // T-20261127-040: identities, properties and packshots from accepted T-100 manifest.
     brandColors: { deep: '#241B19', sky: '#C8433A', accent: '#C8433A', bg: '#FBF6F2' },
     voice: 'clinical',
@@ -1589,6 +1598,7 @@ export const suppliers: SupplierProfile[] = [
     name: 'SANTE COSMETICS',
     brand: 'Dr.SANTE',
     status: 'provided',
+    legalRole: 'manufacturer',
     brandColors: { deep: '#12306e', sky: '#4ca6fc', accent: '#ff2552', bg: '#f3f8ff' },
     voice: 'clinical',
     /* Collagen Leader, Hyalquad Core and Hair Care are in the price list but had
@@ -1827,6 +1837,7 @@ export const suppliers: SupplierProfile[] = [
     name: 'ARTFACE CO.,LTD',
     brand: 'TENZERO · MOOLDA',
     status: 'provided',
+    legalRole: 'owner',
     brandColors: { deep: '#0e5a37', sky: '#2fa363', accent: '#e0574e', bg: '#f0f7f2' },
     voice: 'natural',
     catalog: artfaceCatalog as { line: string; items: { name: string; img: string }[] }[],
@@ -1850,6 +1861,7 @@ export const suppliers: SupplierProfile[] = [
     name: 'DONGDONGGURIMOO',
     brand: 'LEBELAGE · HEEYUL',
     status: 'visited',
+    legalRole: 'owner',
     visitDate: '2026-07-30',
     visitGallery: [
       '/img/suppliers/dongdonggurimoo/visit/visit-1.jpg',
@@ -1931,6 +1943,7 @@ export const suppliers: SupplierProfile[] = [
     name: 'CK REGEON',
     brand: 'DermaRegeon',
     status: 'provided',
+    legalRole: 'owner',
     brandColors: { deep: '#10353f', sky: '#2e7d8f', accent: '#4fbfae', bg: '#eff7f7' },
     voice: 'clinical',
     catalog: ckRegeonCatalog as { line: string; items: { name: string; img: string }[] }[],
@@ -1981,6 +1994,7 @@ export const suppliers: SupplierProfile[] = [
     name: 'JETSGLOBAL',
     brand: 'TOM-TIT-TOT',
     status: 'provided',
+    legalRole: 'owner',
     brandColors: { deep: '#26282f', sky: '#9aa0ad', accent: '#f2621f', bg: '#f6f4f0' },
     voice: 'minimal',
     /* The lines block names lines by positioning, the catalog by product family —
@@ -2030,6 +2044,7 @@ export const suppliers: SupplierProfile[] = [
     name: 'PINE WORLD',
     brand: 'RAVIEL',
     status: 'provided',
+    legalRole: 'owner',
     brandColors: { deep: '#4a3350', sky: '#b48fc4', accent: '#e08bb0', bg: '#f9f3f8' },
     voice: 'soft',
     lineShots: {
@@ -2152,6 +2167,7 @@ export const suppliers: SupplierProfile[] = [
     name: 'iCELmedi Co., Ltd.',
     brand: 'cellmedics · KERASON',
     status: 'provided',
+    legalRole: 'manufacturer',
     brandColors: { deep: '#0e3b4a', sky: '#3c93a8', accent: '#17788f', bg: '#eef6f9' },
     voice: 'clinical',
     catalog: icelmediCatalog as { line: string; items: { name: string; img: string }[] }[],
@@ -2185,6 +2201,7 @@ export const suppliers: SupplierProfile[] = [
     name: 'THREE DAYS LOVE CO., LTD.',
     brand: 'ThreeDaysLove · RETURN 10 · TIME 72 · EXOMERE',
     status: 'provided',
+    legalRole: 'manufacturer',
     brandColors: { deep: '#7a2415', sky: '#f0a184', accent: '#e0562e', bg: '#fdf0ea' },
     voice: 'premium',
     /* Карточку линии RETURN 10 поставщик 20.08.2026 попросил показывать
@@ -2235,6 +2252,7 @@ export const suppliers: SupplierProfile[] = [
     name: 'Limetree Co., Ltd.',
     brand: 'LICORNE Cosmetics',
     status: 'provided',
+    legalRole: 'owner',
     brandColors: { deep: '#2f5d3a', sky: '#a9d4b5', accent: '#4e9c6b', bg: '#eef7f0' },
     voice: 'natural',
     lineShots: {
@@ -2276,6 +2294,7 @@ export const suppliers: SupplierProfile[] = [
     name: 'CUBE CAP CO., LTD.',
     brand: 'COCAPS',
     status: 'provided',
+    legalRole: 'manufacturer',
     /* Фиолетовый — с их собственной упаковки COCAPS; синий — из логотипа. */
     brandColors: { deep: '#3b2a63', sky: '#8b7ac0', accent: '#1f7ec4', bg: '#f3f0f9' },
     voice: 'clinical',
@@ -2601,6 +2620,7 @@ export const suppliers: SupplierProfile[] = [
     name: 'Joycos Ltd.',
     brand: 'HUKSAMSOO · TRUE ISLAND · HOPE GIRL',
     status: 'provided',
+    legalRole: 'owner',
     /* Тёплое золото мёда и чёрного женьшеня — гамма их же каталогов. */
     brandColors: { deep: '#4a3524', sky: '#a9793a', accent: '#e0b15f', bg: '#faf4ea' },
     voice: 'natural',
@@ -2701,6 +2721,7 @@ export const suppliers: SupplierProfile[] = [
     name: 'BIOPT Co., Ltd.',
     brand: 'VENDERMA',
     status: 'visited',
+    legalRole: 'manufacturer',
     visitDate: '2026-08-13',
     visitGallery: [
       '/img/suppliers/biopt/visit/visit-1.jpg',
@@ -2753,6 +2774,7 @@ export const suppliers: SupplierProfile[] = [
     name: 'SEUNGGUN COSMETICS CO., LTD.',
     brand: 'LOOBEE',
     status: 'provided',
+    legalRole: 'manufacturer',
     /* Мягкая зелень с их собственного каталога: бренд подан как clean beauty. */
     brandColors: { deep: '#1f5f45', sky: '#8fc7ac', accent: '#3e9b72', bg: '#edf6f1' },
     voice: 'natural',
@@ -2790,6 +2812,7 @@ export const suppliers: SupplierProfile[] = [
     name: 'TeamPass',
     brand: 'SLOW LOUNGE',
     status: 'provided',
+    legalRole: 'manufacturer',
     /* Тёплый гриж с их бренд-буклета, тёмно-коричневый с этикетки Stressfree и
        охра, которой у них набраны подзаголовки. */
     brandColors: { deep: '#3E3128', sky: '#CBBBA6', accent: '#B8823C', bg: '#EFEFE9' },
@@ -2839,6 +2862,7 @@ export const suppliers: SupplierProfile[] = [
     name: 'Lubedecacorn Global Co., Ltd.',
     brand: 'ABEREDE',
     status: 'provided',
+    legalRole: 'manufacturer',
     /* Красный знак с их логотипа и упаковки, тёплый белый фон бренд-буклета. */
     brandColors: { deep: '#A8272C', sky: '#E3B7B4', accent: '#CE3A32', bg: '#FBF6F4' },
     /* Дерма-косметика с патентами и протоколами испытаний — подача лабораторная. */
@@ -2885,6 +2909,7 @@ export const suppliers: SupplierProfile[] = [
     name: 'Red Purple Blue Co., Ltd',
     brand: 'aoi',
     status: 'provided',
+    legalRole: 'manufacturer',
     /* Пудровый розовый бренд-бука и тёмная слива подписей на их же макетах. */
     brandColors: { deep: '#6E4256', sky: '#F2C6D6', accent: '#D96A93', bg: '#FDF5F8' },
     /* Бренд объясняется процентами активов и протоколами испытаний — подача лабораторная. */
@@ -2926,6 +2951,7 @@ export const suppliers: SupplierProfile[] = [
     name: 'AGERA BioTech, Inc.',
     brand: 'AGERIN',
     status: 'provided',
+    legalRole: 'manufacturer',
     /* Глубокий зелёный снят с крышки тюбика, светлый фон — с их собственных
        пакшотов. Вся съёмка бренда выдержана в ботанически-лабораторной гамме. */
     brandColors: { deep: '#173A32', sky: '#7FA88C', accent: '#2E7D5B', bg: '#F3F6EF' },
@@ -3016,6 +3042,7 @@ export const suppliers: SupplierProfile[] = [
     name: 'RNH BIO CO., LTD.',
     brand: 'EXOLUNA',
     status: 'provided',
+    legalRole: 'manufacturer',
     /* Из логотипа компании: синий «RnH» и зелёный «Bio». Глубокий сине-зелёный
        под текст, зелёный акцент, светлый фон с тем же холодным подтоном. */
     brandColors: { deep: '#0E3A43', sky: '#2E8FA0', accent: '#67BE45', bg: '#EDF6F5' },
@@ -3098,6 +3125,7 @@ export const suppliers: SupplierProfile[] = [
     name: 'BEAUTYBLVD',
     brand: 'DESERT FREE',
     status: 'provided',
+    legalRole: 'owner',
     /* Цвета взяты с официальных packshot DESERT FREE: графитовая типографика,
        песочный фон, коралловый акцент и светлая зелень Cactide. */
     brandColors: { deep: '#24201E', sky: '#D6C7A5', accent: '#F05B4F', bg: '#FAF7EF' },
@@ -3166,6 +3194,7 @@ export const suppliers: SupplierProfile[] = [
     name: 'Enveco Cosmetic Co., Ltd.',
     brand: 'ARMING',
     status: 'provided',
+    legalRole: 'manufacturer',
     brandColors: { deep: '#1F3350', sky: '#B9C8DD', accent: '#2F4F8A', bg: '#F4F7FB' },
     voice: 'clinical',
     /* Письменное согласие 14.09.2026 на отдельный профиль Enveco Cosmetic /
@@ -3202,6 +3231,7 @@ export const suppliers: SupplierProfile[] = [
     name: 'ENS Korea Co., Ltd.',
     brand: 'WHAMISA',
     status: 'provided',
+    legalRole: 'manufacturer',
     brandColors: { deep: '#2E3A22', sky: '#AFC29B', accent: '#5E7C3D', bg: '#F4F7EE' },
     voice: 'natural',
     /* Подписанное согласие ENS Korea от 21.09.2026 на профиль ENS Korea / WHAMISA
@@ -3313,6 +3343,7 @@ export const suppliers: SupplierProfile[] = [
     name: 'Twelve Global Inc.',
     brand: 'CHAEWUN',
     status: 'provided',
+    legalRole: 'owner',
     brandColors: { deep: '#281A18', sky: '#E9B6C7', accent: '#CE6F93', bg: '#FBF5F1' },
     voice: 'soft',
     /* Twelve Global Inc. gave written permission on 16.09.2026 for a company
@@ -3441,6 +3472,7 @@ export const suppliers: SupplierProfile[] = [
     name: 'DOTS CORPORATION',
     brand: 'Ooznary',
     status: 'provided',
+    legalRole: 'owner',
     brandColors: { deep: '#1F2019', sky: '#DDE3B4', accent: '#7C8A3E', bg: '#F7F7EE' },
     voice: 'minimal',
     /* DOTS CORPORATION gave written, non-exclusive permission on 14.10.2026
@@ -3660,6 +3692,7 @@ export const suppliers: SupplierProfile[] = [
     name: 'Channel Swan Co., Ltd.',
     brand: 'OAVO',
     status: 'provided',
+    legalRole: 'owner',
     /* Тёплый беж и графит — по оформлению их сайта oavo.global. */
     brandColors: { deep: '#2A2723', sky: '#D9D2C3', accent: '#9C7A4E', bg: '#F5F3EE' },
     voice: 'minimal',
@@ -3703,6 +3736,7 @@ export const suppliers: SupplierProfile[] = [
     name: 'Brandholder Inc.',
     brand: 'KOY',
     status: 'provided',
+    legalRole: 'owner',
     /* Тёплый серо-коричневый — по оформлению их сайта koybeauty.kr. */
     brandColors: { deep: '#3B3330', sky: '#E4DCD6', accent: '#8D7D75', bg: '#F7F4F1' },
     voice: 'minimal',
@@ -3804,6 +3838,7 @@ export const suppliers: SupplierProfile[] = [
     name: 'Cheon365 Co., Ltd.',
     brand: 'Scott Hamish',
     status: 'provided',
+    legalRole: 'owner',
     /* Сдержанная сине-серая гамма — по оформлению их сайта scotthamish.com
        (линия Blue Blended). */
     brandColors: { deep: '#1F2A44', sky: '#D7DEE8', accent: '#2B4C7E', bg: '#F4F5F7' },
@@ -3846,6 +3881,7 @@ export const suppliers: SupplierProfile[] = [
     name: 'AD International Corp.',
     brand: 'DAILY COMMA',
     status: 'provided',
+    legalRole: 'manufacturer',
     /* Мягкая розово-сливовая гамма парфюмерного бренда (voice 'pop' для
        категории fragrance по комментарию типа выше); продукты сняты на белом
        фоне студийно, бренд-палитра своим сайтом не задокументирована. */
@@ -3883,6 +3919,7 @@ export const suppliers: SupplierProfile[] = [
     name: 'UNIC Cosmetic (유니씨코스메틱)',
     brand: 'ABELTY',
     status: 'provided',
+    legalRole: 'owner',
     /* Кремовый фон и золотисто-охряной акцент сняты с их собственных
        пакшотов (рисовые колосья, кремовая упаковка) — фирменных цветов в
        векторе бренд не присылал. Профиль собран по поручению Антона
@@ -3936,6 +3973,7 @@ export const suppliers: SupplierProfile[] = [
     name: 'ESTC INTERNATIONAL',
     brand: 'CELLAHEAL',
     status: 'provided',
+    legalRole: 'owner',
     /* Красный (SPOTLESS) и оранжевый (PORELESS) — фирменные цвета линеек на
        собственных пакшотах бренда (белая упаковка, шестиугольный логотип
        CELLAHEAL в цвет линейки); отдельного брендбука поставщик не прислал.
@@ -4013,6 +4051,7 @@ export const suppliers: SupplierProfile[] = [
     name: 'JCOSLAB Co., Ltd. (주식회사 제이코스랩)',
     brand: 'CETERA',
     status: 'provided',
+    legalRole: 'owner',
     /* Профиль собран по письму JCOSLAB от 11.11.2026 (принципиальное согласие
        на создание и публикацию профиля и товарных страниц на основе
        Company Introduction и продуктового леафлета). Цвета — с реальных

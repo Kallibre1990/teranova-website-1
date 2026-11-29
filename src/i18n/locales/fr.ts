@@ -66,6 +66,8 @@ const fr: DeepPartial<UIDict> = {
     card_provided_d: "Informations communiquées par le fournisseur — une visite en personne n'a pas encore eu lieu.",
     note: "Les conditions de qualité sont fixées dans le contrat avec le fournisseur. Nous ne publions pas les coordonnées personnelles des fournisseurs — toute communication passe par Teranova.",
     link: "Notre vérification",
+    role_owner: "Propriétaire de la marque",
+    role_manufacturer: "Fabricant",
   },
 
   categories: {

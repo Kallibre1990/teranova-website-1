@@ -66,6 +66,8 @@ const de: DeepPartial<UIDict> = {
     card_provided_d: "Vom Lieferanten bereitgestellte Informationen — ein persönlicher Besuch hat noch nicht stattgefunden.",
     note: "Die Qualitätsbedingungen werden im Vertrag mit dem Lieferanten festgelegt. Persönliche Kontaktdaten der Lieferanten veröffentlichen wir nicht — die gesamte Kommunikation läuft über Teranova.",
     link: "Wie wir prüfen",
+    role_owner: "Markeninhaber",
+    role_manufacturer: "Hersteller",
   },
 
   categories: {
