@@ -48,3 +48,11 @@ Next exact batch: de/fr/tr ui.certs_note; then es/pt/he and hi/ar in later passe
 Updated one key per language, ui.certs_note, in German, French and Turkish. Editorial reread confirms company attribution, the same four product names, and registration/listing distinguished from certification and FDA approval. JSON comparison against HEAD confirms every other field unchanged; diff whitespace check passed. Repository parity: 0 errors, 28 pre-existing warnings; dist absent, so no built-page or layout claim. Nine of fourteen notes are now updated.
 
 Next exact batch: es/pt/he, then hi/ar. PDF regeneration, build, confidentiality scan, layout 390/768/1280, independent review and authorized release/read-back remain pending. Stage 3 and parent goal remain open. This pass performs no publication.
+
+## Fourth bounded pass: es/pt/he
+
+Updated only ui.certs_note in Spanish, Portuguese and Hebrew. Separate editorial reread confirms company attribution, the same four products and the distinction between registration/listing and certification or FDA approval. JSON comparison against HEAD proves all other fields unchanged; all fourteen Feelody locale files parse and git diff --check passes. Twelve of fourteen notes are updated.
+
+Parity was rerun with the explicit worktree path: 0 errors, 28 warnings; dist is absent. The shared parity script currently enumerates eleven languages, so this is not proof of full fourteen-language parity; Hebrew JSON was additionally parsed and its unchanged fields compared directly. An initial invocation used the script's default main-worktree path and is not evidence for this branch.
+
+Next exact batch: hi/ar ui.certs_note. Then inspect and regenerate affected PDFs, build, check all fourteen locales including he/hi/ar, confidential data and layout 390/768/1280, obtain independent reviewer verdict and follow the authorized release/read-back process. Stage 3 and parent T-20261129-082 remain open. No merge, push, deploy or publication performed.
