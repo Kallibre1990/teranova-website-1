@@ -42,3 +42,9 @@ Updated only ui.certs_note in zh, ja and it. Each note names the same four produ
 PDF generator inspection: scripts/gen-supplier-pdfs.mjs Feelody configuration (around line 192) includes presentation and a general CGMP/ISO certificate list. Its presentation renders certs_note. PDF regeneration remains pending after all translations; do not extend the general certificate list to all products.
 
 Next exact batch: de/fr/tr ui.certs_note; then es/pt/he and hi/ar in later passes. Eight translations remain. Shared arrays and ru/en/ko/zh/ja/it are already updated. Stage 3 remains open; no release performed.
+
+## Third bounded pass: de/fr/tr
+
+Updated one key per language, ui.certs_note, in German, French and Turkish. Editorial reread confirms company attribution, the same four product names, and registration/listing distinguished from certification and FDA approval. JSON comparison against HEAD confirms every other field unchanged; diff whitespace check passed. Repository parity: 0 errors, 28 pre-existing warnings; dist absent, so no built-page or layout claim. Nine of fourteen notes are now updated.
+
+Next exact batch: es/pt/he, then hi/ar. PDF regeneration, build, confidentiality scan, layout 390/768/1280, independent review and authorized release/read-back remain pending. Stage 3 and parent goal remain open. This pass performs no publication.
