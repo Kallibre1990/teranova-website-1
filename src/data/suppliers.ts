@@ -1553,6 +1553,16 @@ export const suppliers: SupplierProfile[] = [
     brandColors: { deep: '#241B19', sky: '#C8433A', accent: '#C8433A', bg: '#FBF6F2' },
     voice: 'clinical',
     catalog: watiForSkinCatalog as SupplierProfile['catalog'],
+    // T-20261129-064: the Russian line summary groups several catalog groups under
+    // one name ("Уход за телом, волосами и руками" = Hair Care + Body Lotion & Wash
+    // + Hand & Foot Cream) or translates it ("Уход за губами" = Lip Care), so the
+    // English-keyed catalog match in lineShot() misses them and the overview card
+    // falls back to a drawn initials mark even though a real product photo exists.
+    lineShots: {
+      'Уход за кожей вокруг глаз': '/img/suppliers/two-tigers/products/wati-24-2.webp',
+      'Уход за губами': '/img/suppliers/two-tigers/products/wati-39-1.webp',
+      'Уход за телом, волосами и руками': '/img/suppliers/two-tigers/products/wati-62-2.webp',
+    },
     i18n: {
       ru: mk(watiForSkinRu as any),
       en: mk(watiForSkinEn as any),
