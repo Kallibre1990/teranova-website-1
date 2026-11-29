@@ -6,12 +6,18 @@
 ## Группа A — name ≈ brand (совпадают по корню/бренд входит в название юрлица)
 
 Строка-роль не нужна: юрлицо и бренд — по факту одна и та же сущность, разница только в
-корпоративном суффиксе (CO., LTD. / Inc. / Group) или в том, что brand-строка уже сама
-называет юрлицо (например «Glow Pumpkin by FAU»). H1 показывает `profile.brand` как есть.
+корпоративном суффиксе (CO., LTD. / Inc. / Group). H1 показывает `profile.brand` как есть.
 
-dreamcos, feelody, oanic, cayclly, kift, doobom, hanscos, maoom, skinroom, fau, glow-pumpkin,
+dreamcos, feelody, oanic, cayclly, kift, doobom, hanscos, maoom, skinroom, fau,
 btf, dr-pelo, themaqueen, vegan-nature, acfit, du-cosmetic, hiyo, aromaflavum, jellyko
-(20 позиций).
+(19 позиций).
+
+**Поправка после возврата проверяющего (повторный проход 29.11.2026):** glow-pumpkin
+перенесён в группу B. То, что brand-строка «Glow Pumpkin by FAU» называет FAU, не
+освобождает от строки роли: код проверяет `profile.name !== profile.brand` как точные
+строки, а они разные («FAU CO., LTD.» ≠ «Glow Pumpkin by FAU»). Собственный about-текст
+glow-pumpkin (about[2]) прямо называет производителя: «Производитель тот же — FAU
+CO., LTD.».
 
 ## Группа B — name ≠ brand: нужна отдельная строка роли
 
@@ -54,10 +60,18 @@ btf, dr-pelo, themaqueen, vegan-nature, acfit, du-cosmetic, hiyo, aromaflavum, j
 | abelty | UNIC Cosmetic (유니씨코스메틱) | ABELTY | owner | производство не заявлено |
 | cellaheal | ESTC INTERNATIONAL | CELLAHEAL | owner | производство не заявлено |
 | cetera | JCOSLAB Co., Ltd. (주식회사 제이코스랩) | CETERA | owner | «развивающая бренд» — без явного производства |
+| glow-pumpkin | FAU CO., LTD. | Glow Pumpkin by FAU | manufacturer | about[2]: «Производитель тот же — FAU CO., LTD.» |
+| two-tigers (хаб) | Two Tigers Corp | Wati for Skin · Dr.Papirub | owner | тот же факт, что у dr-papirub/wati-for-skin: «владеющая двумя брендами» |
 
-two-tigers (хаб-страница) не включён: это страница самого юрлица Two Tigers Corp
-(TwoTigersHub.astro со своим `<h1>Two Tigers Corp</h1>`), не брендовая карточка —
-смешения бренд/юрлицо там нет.
+**Поправка после возврата проверяющего:** two-tigers (хаб-страница) прежде был
+исключён как «страница самого юрлица, не брендовая карточка». Проверяющий указал,
+что это тоже профиль категории cosmetics и подпадает под общее правило. Хаб
+рендерится отдельным компонентом `TwoTigersHub.astro` (не через `SupplierProfile.astro`),
+поэтому H1 и строка роли добавлены туда по тому же шаблону: H1 = `profile.brand`
+(«Wati for Skin · Dr.Papirub»), под ним — локализованная роль + `profile.name`
+(«Two Tigers Corp»), как у dongdonggurimoo (та же форма «владелец двух брендов»).
 
-Итог: группа A — 20, группа B — 32 (18 owner + 14 manufacturer). Всего карточек
-косметики: 52 + хаб two-tigers = 53.
+Итог: группа A — 19, группа B — 33 (18 owner + 15 manufacturer) — glow-pumpkin
+перешёл из A в B, сумма карточек без хаба не изменилась (52). Плюс хаб
+two-tigers (owner, отдельный шаблон). Всего карточек косметики: 52 + хаб
+two-tigers = 53.

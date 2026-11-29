@@ -3020,6 +3020,10 @@ export const suppliers: SupplierProfile[] = [
     country: 'kr',
     name: 'FAU CO., LTD.',
     brand: 'Glow Pumpkin by FAU',
+    /* "Производитель тот же — FAU CO., LTD." (about[2]): name !== brand
+       string-wise even though the brand itself names FAU, so the legal-role
+       line still needs to render (T-20261129-067 review finding #2). */
+    legalRole: 'manufacturer',
     status: 'provided',
     /* Светлее и теплее профессиональной страницы: линия розничная. */
     brandColors: { deep: '#C2410C', sky: '#FDBA74', accent: '#F97316', bg: '#FFF7ED' },
@@ -4022,6 +4026,10 @@ export const suppliers: SupplierProfile[] = [
     country: 'kr',
     name: 'Two Tigers Corp',
     brand: 'Wati for Skin · Dr.Papirub',
+    /* Same owner role as the two standalone brand profiles below — the hub's
+       own H1/legal line (TwoTigersHub.astro) reads this too (T-20261129-067
+       review finding #1). */
+    legalRole: 'owner',
     status: 'provided',
     /* Met at K-Beauty Expo 2026 (subject line of their own follow-up mail);
        catalogue and brand deck sent directly by the company's sales team,
