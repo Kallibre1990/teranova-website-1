@@ -8,6 +8,7 @@ import { Image } from 'astro:assets';
 import { localizePath, anchorHref, pickDoc } from '../../i18n/utils';
 import { ui, type Lang } from '../../i18n/ui';
 import { catalogText, catalogList } from '../../i18n/strict-content';
+import { effectNotStated } from '../../data/sku-effect-labels';
 import { supplierContent, linePages, type SupplierProfile } from '../../data/suppliers';
 import { postsBySupplier, postContent } from '../../data/blog';
 import { hairScalp } from '../../data/hair-scalp';
@@ -509,6 +510,8 @@ function monogram(name: string): string {
                 <div class="sp-catgrp__grid" id={profile.slug === 'two-tigers' ? `catalog-items-${gi}` : undefined}>
                   {grp.items.map((it, ii) => {
                     const note = c.catalog_notes?.[base + ii];
+                    const showEffect = ['wati-for-skin', 'dr-papirub'].includes(profile.slug);
+                    const effects = showEffect && it.actives?.length ? catalogList(it.actives, it.activesI18n, lang) : [];
                     return (
                       <button class={it.img ? 'sp-prod' : 'sp-prod sp-prod--nopic'} type="button" data-full={it.img} data-manifest-id={it.manifestId} data-name={[it.brand, catalogText(it.name, it.nameI18n, lang)].filter(Boolean).join(' · ')}>
                         {/* Позиция без фотографии — не пустая рамка и не битая картинка,
@@ -527,7 +530,7 @@ function monogram(name: string): string {
                           {it.certs && it.certs.length > 0 && (
                             <span class="sp-prod__certs">{it.certs.map((cc) => <span>{cc}</span>)}</span>
                           )}
-                          {it.actives && it.actives.length > 0 && (
+                          {!showEffect && it.actives && it.actives.length > 0 && (
                             <span class="sp-prod__act">{catalogList(it.actives, it.activesI18n, lang).map((a) => <span>{a}</span>)}</span>
                           )}
                           {(it.price || it.moq) && (
@@ -537,6 +540,7 @@ function monogram(name: string): string {
                               {it.moq && <span class="sp-prod__moq">MOQ {it.moq}</span>}
                             </span>
                           )}
+                          {showEffect && <span class="sp-prod__effect" data-source-status={effects.length ? 'stated' : 'not_stated'}>{effects.length ? effects.join(' · ') : effectNotStated[lang]}</span>}
                         </span>
                       </button>
                     );
@@ -1007,6 +1011,9 @@ function monogram(name: string): string {
   .sp-prod__nm { font-size: 0.84rem; font-weight: 700; color: var(--ds-deep); line-height: 1.3; }
   .sp-prod__vol { font-weight: 500; color: #7c8aa0; }
   .sp-prod__desc { font-size: 0.75rem; color: #5a6a80; line-height: 1.45; margin-top: 6px; }
+  .sp-prod__effect { display: block; margin-top: auto; padding-top: 12px; font-size: .75rem; line-height: 1.45; color: #46566c; overflow-wrap: anywhere; }
+  .sp[data-supplier='wati-for-skin'] .sp-prod__body,
+  .sp[data-supplier='dr-papirub'] .sp-prod__body { flex: 1; }
   .sp-prod__certs { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 9px; }
   .sp-prod__certs span { font-size: 0.62rem; font-weight: 700; color: var(--ds-deep); background: color-mix(in srgb, var(--ds-sky) 12%, #fff); border: 1px solid color-mix(in srgb, var(--ds-sky) 26%, transparent); border-radius: 5px; padding: 2px 6px; }
   .sp-prod__act { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 6px; }
