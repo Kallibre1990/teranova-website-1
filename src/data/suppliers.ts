@@ -1688,14 +1688,23 @@ export const suppliers: SupplierProfile[] = [
     brandColors: { deep: '#0e6b5c', sky: '#5fc9b0', accent: '#ff5a8a', bg: '#f1faf7' },
     voice: 'natural',
     catalog: feelodyCatalog as { line: string; items: { name: string; img: string }[] }[],
-    /* Official presentation photography (Feelody Introduction_202611_Eng_revised.pdf),
-       lossless crops from the presentation's own embedded images / page renders —
+    /* Official brand logo (wordmark, Pantone 326C teal) from Feelody's own
+       Logos folder (Drive, LVX materials, read via Irina's token 29.11.2026). */
+    logoUrl: '/img/suppliers/feelody/logo.png',
+    logoAlt: 'Feelody',
+    /* Official presentation photography (Feelody Introduction_202611_Eng_revised.pdf)
+       plus, from 29.11.2026, the official studio photography in the same Drive
+       folder Dale shared (LVX and Feeling Studio sets): packaging, texture
+       (제형컷), ingredient (원물연출컷), styled/daily (데일리연출컷, 화이트배경
+       일반연출컷) and per-product group shots (Feeling Studio) — lossless,
        product unchanged (docs/IMAGERY.md class 1). No status change to 'visited':
        no one from Teranova has been to Feelody's site or a trade-show booth, so no
        visitGallery/visitDate is added (see aoi.ru.json gallery_note for the same
-       pattern: supplier-provided material, not a personal visit). Booth/pop-up-store
-       and influencer/celebrity pages from the deck are excluded — people's image
-       rights are not ours (HQ instruction 28.11.2026). */
+       pattern: supplier-provided material, not a personal visit). Booth/pop-up-store,
+       influencer/celebrity content and any shot with a person in frame are excluded
+       — people's image rights are not ours (HQ instruction 28.11.2026); the Miri
+       Canvas and Signature Studio subfolders and all ad/interview videos were
+       skipped for the same reason, independent of the brand-film check below. */
     gallery: [
       '/img/suppliers/feelody/gallery/teen-line-group.webp',
       '/img/suppliers/feelody/gallery/derma-line-group.webp',
@@ -1714,6 +1723,55 @@ export const suppliers: SupplierProfile[] = [
       '/img/suppliers/feelody/gallery/all-day-shield-texture.webp',
       '/img/suppliers/feelody/gallery/all-day-shield-cream.webp',
       '/img/suppliers/feelody/gallery/all-day-shield-boxed.webp',
+      '/img/suppliers/feelody/gallery/lvx-package-1.webp',
+      '/img/suppliers/feelody/gallery/lvx-package-2.webp',
+      '/img/suppliers/feelody/gallery/lvx-texture-1.webp',
+      '/img/suppliers/feelody/gallery/lvx-texture-2.webp',
+      '/img/suppliers/feelody/gallery/lvx-texture-3.webp',
+      '/img/suppliers/feelody/gallery/lvx-texture-4.webp',
+      '/img/suppliers/feelody/gallery/lvx-texture-5.webp',
+      '/img/suppliers/feelody/gallery/lvx-texture-6.webp',
+      '/img/suppliers/feelody/gallery/lvx-ingredient-1.webp',
+      '/img/suppliers/feelody/gallery/lvx-ingredient-2.webp',
+      '/img/suppliers/feelody/gallery/lvx-ingredient-3.webp',
+      '/img/suppliers/feelody/gallery/lvx-styled-1.webp',
+      '/img/suppliers/feelody/gallery/lvx-styled-2.webp',
+      '/img/suppliers/feelody/gallery/lvx-styled-3.webp',
+      '/img/suppliers/feelody/gallery/lvx-styled-4.webp',
+      '/img/suppliers/feelody/gallery/lvx-styled-5.webp',
+      '/img/suppliers/feelody/gallery/lvx-daily-1.webp',
+      '/img/suppliers/feelody/gallery/lvx-daily-2.webp',
+      '/img/suppliers/feelody/gallery/lvx-daily-3.webp',
+      '/img/suppliers/feelody/gallery/lvx-daily-4.webp',
+      '/img/suppliers/feelody/gallery/lvx-daily-5.webp',
+      '/img/suppliers/feelody/gallery/lvx-daily-6.webp',
+      '/img/suppliers/feelody/gallery/lvx-daily-7.webp',
+      '/img/suppliers/feelody/gallery/lvx-daily-8.webp',
+      '/img/suppliers/feelody/gallery/studio-group-1.webp',
+      '/img/suppliers/feelody/gallery/studio-group-2.webp',
+      '/img/suppliers/feelody/gallery/studio-group-3.webp',
+      '/img/suppliers/feelody/gallery/studio-group-4.webp',
+      '/img/suppliers/feelody/gallery/studio-group-5.webp',
+      '/img/suppliers/feelody/gallery/studio-nightflex-1.webp',
+      '/img/suppliers/feelody/gallery/studio-nightflex-2.webp',
+      '/img/suppliers/feelody/gallery/studio-daysupreme-1.webp',
+      '/img/suppliers/feelody/gallery/studio-daysupreme-2.webp',
+      '/img/suppliers/feelody/gallery/studio-acnewonder-1.webp',
+      '/img/suppliers/feelody/gallery/studio-acnewonder-2.webp',
+      '/img/suppliers/feelody/gallery/studio-booster-1.webp',
+      '/img/suppliers/feelody/gallery/studio-booster-2.webp',
+      '/img/suppliers/feelody/gallery/studio-service-1.webp',
+      '/img/suppliers/feelody/gallery/studio-service-2.webp',
+    ],
+    /* One short official brand-film clip (19s, Drive folder 브랜드필름영상 →
+       편집본 → "가로 19초.mp4" — the finished horizontal edit, not a raw
+       numbered clip). Re-encoded locally to 1280px/H.264 for web delivery
+       (169MB 4K master → 3.3MB); poster frame only loads on page load, the
+       clip itself loads on click like every other videos[] entry. Full
+       19.7s reviewed frame-by-frame before publishing: pure product/CGI
+       footage, no people, no price/contact/factory info. */
+    videos: [
+      { src: '/video/feelody/brand-film.mp4', poster: '/video/feelody/brand-film-poster.jpg', name: 'Feelody' },
     ],
     /* Agregate of per-product certs below (feelody.lines.json/feelody.catalog.json),
        sourced from Feelody's letter of 23.11.2026 (feelody.official@gmail.com,
