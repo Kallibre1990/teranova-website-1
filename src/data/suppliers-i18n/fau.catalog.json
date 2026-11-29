@@ -196,6 +196,7 @@
       },
       {
         "name": "Spotlight Whitening Cream",
+        "img": "/img/suppliers/fau/products/spotlight-whitening-cream.jpg",
         "volume": "80 ml"
       },
       {
@@ -355,6 +356,15 @@
         "name": "Multi-Active Nutrition Cream",
         "img": "/img/suppliers/fau/products/multi-active-nutrition-cream.jpg",
         "volume": "100 ml"
+      }
+    ]
+  },
+  {
+    "line": "Beauty Devices",
+    "items": [
+      {
+        "name": "Nano MTS MESO 400",
+        "img": "/img/suppliers/fau/products/nano-mts-meso-400.jpg"
       }
     ]
   }
