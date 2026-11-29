@@ -1,0 +1,162 @@
+{
+  "task": "T-20261129-083",
+  "observed_at": "2026-11-29T15:24:57.128963+00:00",
+  "baseline": "0690005e",
+  "checks": [
+    "catalog and lines baseline: only MoCRA changes"
+  ],
+  "profiles": [
+    {
+      "lang": "ru",
+      "path": "catalog/feelody/",
+      "sha256": "33aa071a93dddd822b8dee66bbbb87d7765e3a5673c8d67a900911117cfd3ad0",
+      "products": 5,
+      "MoCRA_products": 4,
+      "note_exact": true,
+      "canonical_and_15_alternates": true,
+      "other_locale_fields_unchanged": true
+    },
+    {
+      "lang": "en",
+      "path": "en/catalog/feelody/",
+      "sha256": "4b84f05cb5cacde5f8116bf4cc4c7807eb135051b0c87d7e7fddb58aac6d1d8f",
+      "products": 5,
+      "MoCRA_products": 4,
+      "note_exact": true,
+      "canonical_and_15_alternates": true,
+      "other_locale_fields_unchanged": true
+    },
+    {
+      "lang": "ko",
+      "path": "ko/catalog/feelody/",
+      "sha256": "262a84716487a73cbd064e2fe31fc228c75a1878e46a9d5b5b9378d5dff3c097",
+      "products": 5,
+      "MoCRA_products": 4,
+      "note_exact": true,
+      "canonical_and_15_alternates": true,
+      "other_locale_fields_unchanged": true
+    },
+    {
+      "lang": "zh",
+      "path": "zh/catalog/feelody/",
+      "sha256": "7be7cc151ffb13917576acfaa31238cbb5e6af17ea23d41ba1ef563624717580",
+      "products": 5,
+      "MoCRA_products": 4,
+      "note_exact": true,
+      "canonical_and_15_alternates": true,
+      "other_locale_fields_unchanged": true
+    },
+    {
+      "lang": "ja",
+      "path": "ja/catalog/feelody/",
+      "sha256": "c45f2f69aab510334a3cfa1ddd8cd5240459a285dedb65244d90ec8a095df9b1",
+      "products": 5,
+      "MoCRA_products": 4,
+      "note_exact": true,
+      "canonical_and_15_alternates": true,
+      "other_locale_fields_unchanged": true
+    },
+    {
+      "lang": "it",
+      "path": "it/catalog/feelody/",
+      "sha256": "483fc2d6ad376b56cbec7a001b037dbc52024afca20bbe7bbb26175a090f3066",
+      "products": 5,
+      "MoCRA_products": 4,
+      "note_exact": true,
+      "canonical_and_15_alternates": true,
+      "other_locale_fields_unchanged": true
+    },
+    {
+      "lang": "de",
+      "path": "de/catalog/feelody/",
+      "sha256": "292fb6239af249b280460803cb6f48ed00a00d71ea8cb65c286874ea99de22a0",
+      "products": 5,
+      "MoCRA_products": 4,
+      "note_exact": true,
+      "canonical_and_15_alternates": true,
+      "other_locale_fields_unchanged": true
+    },
+    {
+      "lang": "fr",
+      "path": "fr/catalog/feelody/",
+      "sha256": "e9dc8cb12036bb9a3f5b32649f8e5d7a6f165354d5276682431b38853a48c307",
+      "products": 5,
+      "MoCRA_products": 4,
+      "note_exact": true,
+      "canonical_and_15_alternates": true,
+      "other_locale_fields_unchanged": true
+    },
+    {
+      "lang": "tr",
+      "path": "tr/catalog/feelody/",
+      "sha256": "a9e11167393fde1b7ef56ec5a4c6678d77b3ab199074aed002cf44028101bec7",
+      "products": 5,
+      "MoCRA_products": 4,
+      "note_exact": true,
+      "canonical_and_15_alternates": true,
+      "other_locale_fields_unchanged": true
+    },
+    {
+      "lang": "es",
+      "path": "es/catalog/feelody/",
+      "sha256": "56afd17f64ef139add30bfe51c2910a8c339624b4ec671b26d4cbf928cab0cfc",
+      "products": 5,
+      "MoCRA_products": 4,
+      "note_exact": true,
+      "canonical_and_15_alternates": true,
+      "other_locale_fields_unchanged": true
+    },
+    {
+      "lang": "pt",
+      "path": "pt/catalog/feelody/",
+      "sha256": "85f2ae1379469f83102ae708ad6a28739bf629e7a37b6d53674d490aafb909cf",
+      "products": 5,
+      "MoCRA_products": 4,
+      "note_exact": true,
+      "canonical_and_15_alternates": true,
+      "other_locale_fields_unchanged": true
+    },
+    {
+      "lang": "he",
+      "path": "he/catalog/feelody/",
+      "sha256": "60e8d2a7a0ddcc4bbfc90a8f45d430e886f974526d339a5cb94113e0a0ce5039",
+      "products": 5,
+      "MoCRA_products": 4,
+      "note_exact": true,
+      "canonical_and_15_alternates": true,
+      "other_locale_fields_unchanged": true
+    },
+    {
+      "lang": "hi",
+      "path": "hi/catalog/feelody/",
+      "sha256": "8bea8a0cda012df0d85677037932f82442b0c82d012420976a8d427ef952da82",
+      "products": 5,
+      "MoCRA_products": 4,
+      "note_exact": true,
+      "canonical_and_15_alternates": true,
+      "other_locale_fields_unchanged": true
+    },
+    {
+      "lang": "ar",
+      "path": "ar/catalog/feelody/",
+      "sha256": "d36d85f249562b9710c7b7d368774cc1528ab3a46c66c1923ded5cd413a91c66",
+      "products": 5,
+      "MoCRA_products": 4,
+      "note_exact": true,
+      "canonical_and_15_alternates": true,
+      "other_locale_fields_unchanged": true
+    }
+  ],
+  "build": "PASS 4694 pages; prebuild guards and home-locale PASS",
+  "layout": {
+    "status": "NOT CHECKED",
+    "widths": [
+      390,
+      768,
+      1280
+    ],
+    "reason": "Chrome about:blank exits 134 before document load; no browser tool or running local CDP endpoint available"
+  },
+  "general_parity": "previous checker reports 985 errors/28 warnings; not asserted PASS",
+  "publication": "not performed"
+}

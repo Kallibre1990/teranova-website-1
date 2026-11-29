@@ -1826,6 +1826,9 @@ export const suppliers: SupplierProfile[] = [
     // Preview only. Written final approval from OANIC is required before main/production.
     slug: 'oanic', category: 'cosmetics', country: 'kr',
     name: 'OANIC GLOBAL CO., LTD.', brand: 'OANIC', status: 'provided',
+    /* about[0]: "разрабатывает уход" — развитие бренда, без заявления о
+       собственном производстве. */
+    legalRole: 'owner',
     brandColors: { deep: '#16485F', sky: '#65B8D1', accent: '#B79662', bg: '#F4F9FB' },
     voice: 'clinical', catalog: oanicCatalog,
     termsFile: { ru: '/docs/oanic-terms-ru.pdf', en: '/docs/oanic-terms-en.pdf', ko: '/docs/oanic-terms-ko.pdf', zh: '/docs/oanic-terms-zh.pdf', ja: '/docs/oanic-terms-ja.pdf', it: '/docs/oanic-terms-it.pdf', de: '/docs/oanic-terms-de.pdf', fr: '/docs/oanic-terms-fr.pdf', es: '/docs/oanic-terms-es.pdf', pt: '/docs/oanic-terms-pt.pdf', tr: '/docs/oanic-terms-tr.pdf' },
@@ -2094,6 +2097,9 @@ export const suppliers: SupplierProfile[] = [
     name: 'CAYCLLY CO., LTD.',
     brand: 'CAYCLLY',
     status: 'provided',
+    /* Собственная команда разрабатывает рецептуры, производство — на заводе-
+       партнёре с сертификатом GMP (их же профильный текст, about[0]). */
+    legalRole: 'owner',
     brandColors: { deep: '#5a2230', sky: '#c98b93', accent: '#a8394a', bg: '#faf1f1' },
     voice: 'clinical',
     catalog: cayclyCatalog as { line: string; items: { name: string; img: string }[] }[],
@@ -2124,6 +2130,9 @@ export const suppliers: SupplierProfile[] = [
     name: 'KIFT COMPANY',
     brand: 'KIFT',
     status: 'provided',
+    /* Их seoDesc прямо называет KIFT владельцем бренда; производство — через
+       сертифицированных партнёров (descriptor). */
+    legalRole: 'owner',
     brandColors: { deep: '#2a2350', sky: '#8f86e0', accent: '#f5c518', bg: '#f4f2fd' },
     voice: 'playful',
     /* "All-in-One Cream" names two SKUs at once (Miracle Mask Cream + Air Glow
@@ -2329,6 +2338,9 @@ export const suppliers: SupplierProfile[] = [
     name: 'DOOBOM Co., Ltd.',
     brand: 'DOOBOM',
     status: 'provided',
+    /* Себя компания определяет как R&D-компанию (about[0]); производство не
+       заявлено как собственное. */
+    legalRole: 'owner',
     /* Мятно-бирюзовый — с их презентации бренда. */
     brandColors: { deep: '#14504a', sky: '#5cc2b1', accent: '#2f9c8a', bg: '#eef7f5' },
     voice: 'clinical',
@@ -2475,6 +2487,9 @@ export const suppliers: SupplierProfile[] = [
     name: 'HANSCOS CO., LTD',
     brand: 'HANSCOS',
     status: 'visited',
+    /* Их же descriptor: "корейский OEM/ODM-производитель... собственное
+       производство упаковки"; about[0] — "производитель косметики полного цикла". */
+    legalRole: 'manufacturer',
     visitDate: '2026-08-27',
     /* Визит на площадку в Инчхоне 27.08.2026. Своих снимков мы там не делали:
        фотографии завода и цехов компания передала нам после встречи, вместе с
@@ -2583,6 +2598,9 @@ export const suppliers: SupplierProfile[] = [
     /* Service copy belongs to the localized descriptor, not Brand/alternateName. */
     brand: 'SkinRoom',
     status: 'provided',
+    /* descriptor: "придумывает марку, разрабатывает формулу, производит и
+       оформляет экспорт" — производство заявлено прямо. */
+    legalRole: 'manufacturer',
     /* Тёплый графит и латунь: студия, а не лаборатория. Отстраиваем от страницы
        MAOOM, чтобы два профиля одной компании не читались как одна страница. */
     brandColors: { deep: '#231f1c', sky: '#6b5a48', accent: '#c9a227', bg: '#f7f4ef' },
@@ -2684,6 +2702,9 @@ export const suppliers: SupplierProfile[] = [
     name: 'Sunpure Extracts Pvt. Ltd.',
     brand: 'Sunpure',
     status: 'provided',
+    /* about[0]: "индийский производитель натуральных косметических
+       ингредиентов" — прямое заявление. */
+    legalRole: 'manufacturer',
     /* Зелень листа и тёплое золото куркумы — гамма их собственной брошюры. */
     brandColors: { deep: '#1d4a2b', sky: '#4e9a5f', accent: '#d9a441', bg: '#eef5ee' },
     voice: 'natural',
@@ -2994,6 +3015,9 @@ export const suppliers: SupplierProfile[] = [
     name: 'FAU CO., LTD.',
     brand: 'FAU',
     status: 'provided',
+    /* Нет заявления о собственном производстве в их материалах — только о
+       соответствии стандартам cGMP/ISO 22716 (about[1]); консервативно owner. */
+    legalRole: 'owner',
     /* Чёрный и тыквенно-оранжевый — гамма их собственного каталога 2026. */
     brandColors: { deep: '#231F20', sky: '#F7A072', accent: '#EE6C1F', bg: '#FDF7F2' },
     voice: 'clinical',
@@ -3072,6 +3096,9 @@ export const suppliers: SupplierProfile[] = [
     name: 'SPRX KOREA CO., LTD.',
     brand: 'SPRX',
     status: 'provided',
+    /* descriptor: "производит по стандартам GMP и HACCP" — прямое заявление
+       о собственном производстве. */
+    legalRole: 'manufacturer',
     /* Гамма их упаковки: почти чёрная типографика на белом и пыльно-розовый
        градиент со стика Watermix Zero. */
     brandColors: { deep: '#2E2A2B', sky: '#D6A9AF', accent: '#B9616D', bg: '#F8F4F3' },
@@ -3104,6 +3131,9 @@ export const suppliers: SupplierProfile[] = [
     name: 'BTF',
     brand: 'BTF · Ultrasonic Duo',
     status: 'provided',
+    /* about[1]: "ведёт полный цикл разработки... производство и финальная
+       сборка — как для своих устройств, так и для партнёров по OEM/ODM". */
+    legalRole: 'manufacturer',
     /* Тёплый оранжевый и тёмно-графитовый — с их собственных фото устройства
        (Product Description PDF, стр. 1) и логотипа на корпусе. */
     brandColors: { deep: '#1B1F27', sky: '#D98A4A', accent: '#E2691F', bg: '#FBF2E8' },
@@ -3376,6 +3406,9 @@ export const suppliers: SupplierProfile[] = [
     name: 'ACFIT',
     brand: 'ACFIT · V-SANG BETA-G',
     status: 'provided',
+    /* Нет заявления о собственном производстве в материалах компании —
+       консервативно owner. */
+    legalRole: 'owner',
     brandColors: { deep: '#1C3F60', sky: '#8FB7D6', accent: '#275F92', bg: '#F1F6FA' },
     voice: 'clinical',
     /* T-20261026-041, Human-gate Антона в чате HQ 26.10.2026 («Сделай сам без
@@ -3457,6 +3490,9 @@ export const suppliers: SupplierProfile[] = [
     name: 'DU Cosmetic Co., Ltd.',
     brand: 'DU Cosmetic',
     status: 'provided',
+    /* descriptor/about[0]: "корейский производитель декоративной косметики
+       для массового рынка" — прямое заявление. */
+    legalRole: 'manufacturer',
     brandColors: { deep: '#2A1E1F', sky: '#E2B5AE', accent: '#B5605A', bg: '#FAF4F2' },
     voice: 'playful',
     /* DU Cosmetic gave written permission on 07.10.2026 for a company/brand
@@ -3720,6 +3756,9 @@ export const suppliers: SupplierProfile[] = [
     name: 'A’ROMAFLAVUM Co., Ltd.',
     brand: 'A’ROMAFLAVUM',
     status: 'provided',
+    /* about[0]: "работает как OEM/ODM-производитель на базе собственного
+       производства отдушек" — прямое заявление. */
+    legalRole: 'manufacturer',
     /* Тёмно-синий и бирюзово-синий — по оформлению их сайта aromaflavum.com. */
     brandColors: { deep: '#0A255B', sky: '#BFD6E6', accent: '#076AA3', bg: '#F2F6FA' },
     voice: 'minimal',
@@ -4067,7 +4106,11 @@ export const suppliers: SupplierProfile[] = [
        Company Introduction и продуктового леафлета). Цвета — с реальных
        пакшотов компании (чёрный корпус, тёплый серебристо-бежевый металлик
        крышки, кремово-золотистые флаконы); фирменной палитры компания не
-       присылала. T-20261129-009. */
+       присылала. T-20261129-009.
+       Финальное одобрение черновика — письмо JCOSLAB от 29.11.2026 17:38 KST
+       («최종 승인 드립니다», msg 1a22674798796114, ящик Антона); тем же письмом
+       отдельно даётся согласие на использование материалов профиля в
+       соцсетях — YouTube, Instagram, Telegram, LinkedIn. T-20261129-053. */
     brandColors: { deep: '#1A1A1A', sky: '#B9B2A6', accent: '#C9A876', bg: '#F7F4EF' },
     voice: 'natural',
     logoUrl: '/img/suppliers/cetera/logo-black.png',

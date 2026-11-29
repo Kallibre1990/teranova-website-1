@@ -1,0 +1,32 @@
+{
+  "task_id": "T-20261129-083",
+  "checked_at": "2026-11-29T15:21:22.296Z",
+  "checked_by": "HQ outside sandboxed worker under R-042",
+  "browser": "Chrome CDP 158.0.8127.88",
+  "build_base_url": "http://127.0.0.1:8740",
+  "locales": ["ru", "en", "ko", "zh", "ja", "it", "de", "fr", "tr", "es", "pt", "he", "hi", "ar"],
+  "viewport_widths": [390, 768, 1280],
+  "measurement_count": 42,
+  "result": "pass",
+  "failure_count": 0,
+  "assertions_per_measurement": {
+    "document_scroll_width_equals_viewport_width": true,
+    "fonts_loaded": true,
+    "broken_images": 0,
+    "product_cards": 5,
+    "mocra_product_cards": 4,
+    "mocra_card_indexes": [1, 2, 3, 4],
+    "sunscreen_has_mocra": false
+  },
+  "mocra_products": [
+    "Night Flex Calming Ampoule",
+    "Acne Wonder Bubble Foam Cleansing",
+    "Vital Surge Skin Booster",
+    "All Day Shield Barrier Cream"
+  ],
+  "notes": [
+    "All 81 page images were forced eager and the page was scrolled to the bottom before measurement.",
+    "The hidden lightbox image without a src was excluded from broken-image checks.",
+    "The exact reproducible CDP script is docs/T-20261129-083-layout-hq.mjs."
+  ]
+}

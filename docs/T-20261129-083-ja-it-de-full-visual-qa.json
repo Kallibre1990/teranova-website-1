@@ -1,0 +1,138 @@
+{
+  "task": "T-20261129-083",
+  "reviewer": "codex",
+  "scope": "visual composition; no semantic translation or web-layout claim",
+  "results": [
+    {
+      "lang": "ja",
+      "pdf_sha256": "f12dc22adc7e2474b8f7709d04c183f247ebeb2368d4898b08c296dbc0b58409",
+      "pages_reviewed_this_pass": [
+        {
+          "page": 1,
+          "render_sha256": "21e3bbf5de38be1dad6ce96f01274de387cf2dea0c03f1f28e6f90972243b859",
+          "visual": "stamp and copyright visible; no visible clipping or text overlap"
+        },
+        {
+          "page": 3,
+          "render_sha256": "747a04842b7969a123d5ca0e1fc24169789c9f9e0fce807378489d4f4b78252a",
+          "visual": "stamp and copyright visible; no visible clipping or text overlap"
+        },
+        {
+          "page": 4,
+          "render_sha256": "975de733d9f1a7123da5bb3107e06859536555ec5d1bd1b3b3227d34396e4c1d",
+          "visual": "stamp and copyright visible; no visible clipping or text overlap"
+        },
+        {
+          "page": 5,
+          "render_sha256": "994d082a73671364c73f70ac9217e7f536e0ffd97ccd849b4048467bb80fd5db",
+          "visual": "stamp and copyright visible; no visible clipping or text overlap"
+        },
+        {
+          "page": 6,
+          "render_sha256": "40138e53f561026e9e77a8f475c7ee09385589e20915fd5e517854e44a822c8e",
+          "visual": "stamp and copyright visible; no visible clipping or text overlap"
+        },
+        {
+          "page": 7,
+          "render_sha256": "fdb75b38442cefbd5d3df133c73ec312901d02b8f69a92ffe7e9c3a4dbc61e79",
+          "visual": "stamp and copyright visible; no visible clipping or text overlap"
+        }
+      ],
+      "page_2": "reviewed previous pass; same PDF hash"
+    },
+    {
+      "lang": "it",
+      "pdf_sha256": "12ccd436f27e4105520d2af181754db3a656b01e98f987451adcaa80b82a2031",
+      "pages_reviewed_this_pass": [
+        {
+          "page": 1,
+          "render_sha256": "db2455faf3d97b08779e59b30cb3787024c8442f3f35b346bce6ddbb07b0e801",
+          "visual": "stamp and copyright visible; no visible clipping or text overlap"
+        },
+        {
+          "page": 3,
+          "render_sha256": "0ac6e68459e35a1953fbbc684fd567b552f52106a00ecaf9066b003ecb9b8c4e",
+          "visual": "stamp and copyright visible; no visible clipping or text overlap"
+        },
+        {
+          "page": 4,
+          "render_sha256": "a862424d7d43aacea0efb6a6bfbb3ce881f3f662da50adba752e422fe26ff19f",
+          "visual": "stamp and copyright visible; no visible clipping or text overlap"
+        },
+        {
+          "page": 5,
+          "render_sha256": "2dccb124da5b702d75809d21a17a8c9e81253e9f934726f944deb283dab2c18d",
+          "visual": "stamp and copyright visible; no visible clipping or text overlap"
+        },
+        {
+          "page": 6,
+          "render_sha256": "8dc25036eb02b8f2fc2b96e2ec1bf03425672ace8146581584b49f73e4d01956",
+          "visual": "stamp and copyright visible; no visible clipping or text overlap"
+        },
+        {
+          "page": 7,
+          "render_sha256": "3d70449d52f076804a4fb19a4ac0d730c1a167c62034013bf645fef65399390a",
+          "visual": "stamp and copyright visible; no visible clipping or text overlap"
+        },
+        {
+          "page": 8,
+          "render_sha256": "113450150d1ab4b23c3690a76a85e19ae5d3becb4bbe6eef9802e378f1b46aae",
+          "visual": "stamp and copyright visible; no visible clipping or text overlap"
+        },
+        {
+          "page": 9,
+          "render_sha256": "e95ea5fdbc0beed913601c36faecca43010cdf279912cd908be733b75b957c24",
+          "visual": "stamp and copyright visible; no visible clipping or text overlap"
+        }
+      ],
+      "page_2": "reviewed previous pass; same PDF hash"
+    },
+    {
+      "lang": "de",
+      "pdf_sha256": "c0eb7bbc30836f9f363c1443d02b5b3e6c3ceae61ee55848368abf7c83305bee",
+      "pages_reviewed_this_pass": [
+        {
+          "page": 1,
+          "render_sha256": "b2f9811b82da5bbaaf0c13aae252445e56598258aacc125223d4e60ab66fde4f",
+          "visual": "stamp and copyright visible; no visible clipping or text overlap"
+        },
+        {
+          "page": 3,
+          "render_sha256": "bc261131282b93809fa696e1b31cbb950eaba5783f6fa0a6f48a0c1fffa59408",
+          "visual": "stamp and copyright visible; no visible clipping or text overlap"
+        },
+        {
+          "page": 4,
+          "render_sha256": "1c6d37a529156f31b67e544467483b87b364e44aca94d706dc2852fdc9d45beb",
+          "visual": "stamp and copyright visible; no visible clipping or text overlap"
+        },
+        {
+          "page": 5,
+          "render_sha256": "7d29e6564195b07fa817b0fe97f40786b138f0ea439525426274d845fe7416b4",
+          "visual": "stamp and copyright visible; no visible clipping or text overlap"
+        },
+        {
+          "page": 6,
+          "render_sha256": "2c6d56d91fcae3d53d1ddb20f3cd1325bece7984367a2948632ef88009e39c18",
+          "visual": "stamp and copyright visible; no visible clipping or text overlap"
+        },
+        {
+          "page": 7,
+          "render_sha256": "c1b1d9b91d4b624bc8361aeb70f44aefd61c8fb9e617be83470af6d08847e925",
+          "visual": "stamp and copyright visible; no visible clipping or text overlap"
+        },
+        {
+          "page": 8,
+          "render_sha256": "7697aaa74257549b8d82b77a247aba160c3c175a30ee1ac6766d85c1b54a2dff",
+          "visual": "stamp and copyright visible; no visible clipping or text overlap"
+        },
+        {
+          "page": 9,
+          "render_sha256": "65002a39e78cc89ad98aff61ccf0fab7aa64f555c798c91e02795629d8b0ea83",
+          "visual": "stamp and copyright visible; no visible clipping or text overlap"
+        }
+      ],
+      "page_2": "reviewed previous pass; same PDF hash"
+    }
+  ]
+}
