@@ -2,7 +2,7 @@
 export const japaneseCopy = {
   company: 'NOVAMEDINTL / EXSOLU', professionalTitle: 'プロフェッショナル向け化粧品', skincare: '毎日のスキンケア',
   about: '私たちは、自社ブランドEXSOLUのプロフェッショナル向け化粧品と毎日のスキンケア製品を開発・製造しています。処方の研究、お客様の要望に応じたOEM・ODM開発、生産品質管理に取り組んでいます。',
-  story: 'EXSOLUは、ExtraordinaryとSolutionを組み合わせた名前です。相互に補完する2つの製品ラインを通じて、プロフェッショナルのスキンケアと日々のホームケアをつなぎます。',
+  story: 'EXSOLUは、ExtraordinaryとSolutionを組み合わせた名前です。日々のホームケアのためにEXSOLUのスキンケアラインをご提供しています。',
   ingredients: '主な配合成分', description: '製品説明', pack: '包装',
   attribution: '以下の説明と効果は、NOVAMEDINTLの製品資料に記載されたものです。化粧品の説明であり、独立した検証によって確立された臨床結果を示すものではありません。',
   caution: 'プロフェッショナル向け製品ラインには、通常の化粧品関連書類を提供しています。製品の分類と認められる使用方法は、仕向け先の市場によって異なります。製品の使用説明書に従ってください。このカタログは施術手順を提供するものではありません。',

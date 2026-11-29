@@ -24,7 +24,6 @@ export const exsoluPosts: BlogPost[] = [
     supplier: 'exsolu',
     hero: '/images/exsolu/s1.png',
     productLinks: [
-      { slug: 'skin-boosters', name: 'EXSOLU Professional Skin Boosters' },
       { slug: 'skincare', name: 'EXSOLU Skincare' },
     ],
     sources: [
@@ -936,7 +935,6 @@ export const exsoluPosts: BlogPost[] = [
     supplier: 'exsolu',
     hero: '/images/exsolu/boost-solution.png',
     productLinks: [
-      { slug: 'skin-boosters', name: 'EXSOLU Professional Skin Boosters' },
       { slug: 'skincare', name: 'EXSOLU Skincare' },
     ],
     sources: [

@@ -39,7 +39,7 @@ const copy = {
   en: {
     company: 'NOVAMEDINTL / EXSOLU', professionalTitle: 'Professional cosmetic care', skincare: 'Everyday skincare',
     about: 'We develop and manufacture professional cosmetic products and everyday skincare under our EXSOLU brand. Our work includes formulation research, customized OEM/ODM development and production quality control.',
-    story: 'EXSOLU brings together “Extraordinary” and “Solution”. We connect professional skincare with daily home care through two complementary product ranges.',
+    story: 'EXSOLU brings together “Extraordinary” and “Solution”. We offer our EXSOLU skincare line for everyday home care.',
     ingredients: 'Key ingredients', description: 'Product description', pack: 'Pack',
     attribution: 'The descriptions and effects below are stated by NOVAMEDINTL in its product materials. They are cosmetic product descriptions, rather than independently established clinical outcomes.',
     caution: 'We provide standard cosmetic documentation for the professional range. Product classification and permitted use depend on the destination market. Follow the product instructions; this catalog does not provide a treatment protocol.',
@@ -52,7 +52,7 @@ const copy = {
   ru: {
     company: 'NOVAMEDINTL / EXSOLU', professionalTitle: 'Профессиональный косметический уход', skincare: 'Ежедневный уход за кожей',
     about: 'Мы разрабатываем и производим профессиональную косметику и средства для ежедневного ухода под собственным брендом EXSOLU. Занимаемся исследованием рецептур, индивидуальной разработкой OEM/ODM и контролем качества производства.',
-    story: 'Название EXSOLU соединяет слова Extraordinary и Solution. В двух взаимодополняющих линейках мы связываем профессиональный уход за кожей с повседневным домашним уходом.',
+    story: 'Название EXSOLU соединяет слова Extraordinary и Solution. Мы предлагаем линейку EXSOLU для повседневного домашнего ухода за кожей.',
     ingredients: 'Ключевые ингредиенты', description: 'Описание продукта', pack: 'Упаковка',
     attribution: 'Описания и эффекты ниже заявлены NOVAMEDINTL в материалах о продукции. Это описания косметических средств, а не независимо подтверждённые клинические результаты.',
     caution: 'Для профессиональной линейки мы предоставляем стандартную косметическую документацию. Классификация и допустимое применение зависят от рынка назначения. Следуйте инструкции к продукту; каталог не содержит протоколов процедур.',

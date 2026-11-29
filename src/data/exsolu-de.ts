@@ -2,7 +2,7 @@
 export const germanCopy = {
   company: 'NOVAMEDINTL / EXSOLU', professionalTitle: 'Professionelle kosmetische Pflege', skincare: 'Tägliche Hautpflege',
   about: 'Wir entwickeln und produzieren professionelle Kosmetik und Produkte für die tägliche Hautpflege unter unserer Marke EXSOLU. Zu unseren Aufgaben gehören die Erforschung von Rezepturen, die individuelle OEM/ODM-Entwicklung und die Qualitätskontrolle in der Produktion.',
-  story: 'EXSOLU verbindet die Wörter „Extraordinary“ und „Solution“. Mit zwei einander ergänzenden Produktlinien verbinden wir professionelle Hautpflege mit der täglichen Pflege zu Hause.',
+  story: 'EXSOLU verbindet die Wörter „Extraordinary“ und „Solution“. Wir bieten unsere EXSOLU-Hautpflegelinie für die tägliche Pflege zu Hause an.',
   ingredients: 'Ausgewählte Inhaltsstoffe', description: 'Produktbeschreibung', pack: 'Packung',
   attribution: 'Die folgenden Beschreibungen und Wirkungen stammen aus den Produktunterlagen von NOVAMEDINTL. Es handelt sich um Beschreibungen kosmetischer Produkte, nicht um unabhängig bestätigte klinische Ergebnisse.',
   caution: 'Für unsere professionelle Produktlinie stellen wir die übliche Dokumentation für Kosmetikprodukte bereit. Die Einstufung und die zulässige Verwendung hängen vom Zielmarkt ab. Beachten Sie die Produktanleitung; dieser Katalog enthält keine Behandlungsprotokolle.',

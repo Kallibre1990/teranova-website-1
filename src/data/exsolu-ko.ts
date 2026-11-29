@@ -2,7 +2,7 @@
 export const koreanCopy = {
   company: 'NOVAMEDINTL / EXSOLU', professionalTitle: '전문가용 화장품', skincare: '데일리 스킨케어',
   about: '저희는 EXSOLU 브랜드로 전문가용 화장품과 일상적인 피부 관리 제품을 개발하고 제조합니다. 처방 연구, 맞춤형 OEM/ODM 개발 및 생산 품질 관리를 수행합니다.',
-  story: 'EXSOLU는 Extraordinary와 Solution을 결합한 이름입니다. 서로 보완하는 두 제품군을 통해 전문적인 피부 관리와 일상적인 홈케어를 연결합니다.',
+  story: 'EXSOLU는 Extraordinary와 Solution을 결합한 이름입니다. 저희는 일상적인 홈케어를 위한 EXSOLU 스킨케어 라인을 선보입니다.',
   ingredients: '주요 성분', description: '제품 설명', pack: '포장',
   attribution: '아래 설명과 효과는 NOVAMEDINTL의 제품 자료에 기재된 내용입니다. 화장품에 대한 설명이며, 독립적으로 입증된 임상 결과를 의미하지 않습니다.',
   caution: '전문가용 제품군에 대해 일반적인 화장품 서류를 제공합니다. 제품 분류와 허용되는 사용 범위는 수출 대상 시장에 따라 다릅니다. 제품 사용 설명서를 따르십시오. 이 카탈로그는 시술 지침을 제공하지 않습니다.',
