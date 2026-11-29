@@ -12,7 +12,7 @@
     "Kendi markaları: TENZERO (cilt bakımı) ve MOOLDA (makyaj)",
     "TENZERO — çeşitlilikte 300'ü aşkın ürün",
     "2023'ten bu yana Myeongdong'da amiral mağaza",
-    "Bulunduğu bölgeler: Amerika, Japonya, Avrupa, Rusya, Güneydoğu Asya"
+    "25'ten fazla ülkede bulunuyor; bunların 10'unda münhasır anlaşmalar var (Polonya, Filipinler, Vietnam, Brezilya ve diğerleri)"
   ],
   "channels": [
     "Kozmetik ithalatçıları ve dağıtıcıları",
@@ -80,8 +80,12 @@
     "Vücut, el ve ayak bakımı",
     "Saç ve saç derisi bakımı"
   ],
-  "exportNote": "TENZERO ürünleri Kuzey ve Güney Amerika, Japonya, Avrupa, Rusya ve Güneydoğu Asya'da — perakende zincirleri, duty-free mağazaları ve çevrimiçi kanallar aracılığıyla sunulmaktadır. Markanın profili ve materyalleri Teranova platformunda yayımlanır; ihracat koşulları Teranova üzerinden görüşülür.",
+  "exportNote": "TENZERO ürünleri, Kuzey ve Güney Amerika, Japonya, Avrupa, Rusya ve Güneydoğu Asya dahil 25'ten fazla ülke ve bölgede bulunmaktadır. Marka; Polonya, Yunanistan, Kıbrıs, Mauritius, Rodrigues, Filipinler, Nepal, Vietnam, Çin ve Brezilya'da münhasır dağıtım anlaşmalarına sahiptir; Rusya'da münhasırlık yalnızca belirli ürün hatlarıyla sınırlıdır. Ayrıca Japonya, Moğolistan, Ukrayna, Azerbaycan, tüm BDT ülkeleri, ABD, Kanada, Meksika, Uruguay, Paraguay, Kolombiya, Mısır, Tayvan, Çek Cumhuriyeti, Almanya, Birleşik Krallık ve diğer pazarlarda münhasır olmayan satışlar da sürmektedir. Markanın profili ve materyalleri Teranova platformunda yayımlanır; ihracat koşulları Teranova üzerinden görüşülür.",
   "terms": [
+    {
+      "label": "Münhasırlık",
+      "value": "Polonya, Yunanistan, Kıbrıs, Mauritius, Rodrigues, Filipinler, Nepal, Vietnam, Çin ve Brezilya için münhasır dağıtım anlaşmaları geçerlidir. Rusya'da münhasırlık yalnızca belirli ürün hatlarıyla sınırlıdır. Diğer tüm pazarlar münhasır değildir; yeni münhasırlık koşulları Teranova üzerinden görüşülür."
+    },
     {
       "label": "İş birliği biçimleri",
       "value": "TENZERO ve MOOLDA markaları altında hazır ürünlerin toptan tedariki. Özel sipariş biçimi işlem aşamasında netleştirilir."
