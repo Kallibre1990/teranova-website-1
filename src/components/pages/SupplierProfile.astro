@@ -540,7 +540,7 @@ function monogram(name: string): string {
                               {it.moq && <span class="sp-prod__moq">MOQ {it.moq}</span>}
                             </span>
                           )}
-                          {showEffect && <span class="sp-prod__effect" data-source-status={effects.length ? 'stated' : 'not_stated'}>{effects.length ? effects.join(' · ') : effectNotStated[lang]}</span>}
+                          {showEffect && !(profile.slug === 'dr-papirub' && note) && <span class="sp-prod__effect" data-source-status={effects.length ? 'stated' : 'not_stated'}>{effects.length ? effects.join(' · ') : effectNotStated[lang]}</span>}
                         </span>
                       </button>
                     );
