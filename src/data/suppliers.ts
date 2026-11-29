@@ -1649,7 +1649,6 @@ export const suppliers: SupplierProfile[] = [
     brand: 'Dreamcos Group',
     legalRole: 'owner',
     status: 'visited',
-    legalRole: 'manufacturer',
     visitDate: '2026-07-31',
     visitGallery: [
       '/img/suppliers/dreamcos/visit/visit-1.jpg',
@@ -3034,7 +3033,6 @@ export const suppliers: SupplierProfile[] = [
        line still needs to render (T-20261129-067 review finding #2). */
     legalRole: 'manufacturer',
     status: 'provided',
-    legalRole: 'manufacturer',
     /* Светлее и теплее профессиональной страницы: линия розничная. */
     brandColors: { deep: '#C2410C', sky: '#FDBA74', accent: '#F97316', bg: '#FFF7ED' },
     voice: 'pop',
