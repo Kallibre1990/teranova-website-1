@@ -571,6 +571,21 @@ import biomebiolabsHe from './suppliers-i18n/biomebiolabs.he.json';
 import biomebiolabsHi from './suppliers-i18n/biomebiolabs.hi.json';
 import biomebiolabsAr from './suppliers-i18n/biomebiolabs.ar.json';
 import biomebiolabsCatalog from './suppliers-i18n/biomebiolabs.catalog.json';
+import naapRu from './suppliers-i18n/naap.ru.json';
+import naapEn from './suppliers-i18n/naap.en.json';
+import naapKo from './suppliers-i18n/naap.ko.json';
+import naapZh from './suppliers-i18n/naap.zh.json';
+import naapJa from './suppliers-i18n/naap.ja.json';
+import naapIt from './suppliers-i18n/naap.it.json';
+import naapDe from './suppliers-i18n/naap.de.json';
+import naapFr from './suppliers-i18n/naap.fr.json';
+import naapTr from './suppliers-i18n/naap.tr.json';
+import naapEs from './suppliers-i18n/naap.es.json';
+import naapPt from './suppliers-i18n/naap.pt.json';
+import naapHe from './suppliers-i18n/naap.he.json';
+import naapHi from './suppliers-i18n/naap.hi.json';
+import naapAr from './suppliers-i18n/naap.ar.json';
+import naapCatalog from './suppliers-i18n/naap.catalog.json';
 import cellahealRu from './suppliers-i18n/cellaheal.ru.json';
 import cellahealEn from './suppliers-i18n/cellaheal.en.json';
 import cellahealKo from './suppliers-i18n/cellaheal.ko.json';
@@ -4157,6 +4172,32 @@ export const suppliers: SupplierProfile[] = [
     },
     i18n: {
       ru: mk(ceteraRu as any), en: mk(ceteraEn as any), ko: mk(ceteraKo as any), zh: mk(ceteraZh as any), ja: mk(ceteraJa as any), it: mk(ceteraIt as any), de: mk(ceteraDe as any), fr: mk(ceteraFr as any), tr: mk(ceteraTr as any), es: mk(ceteraEs as any), pt: mk(ceteraPt as any), he: mk(ceteraHe as any), hi: mk(ceteraHi as any), ar: mk(ceteraAr as any),
+    },
+  },
+  {
+    slug: 'naap',
+    category: 'cosmetics',
+    country: 'kr',
+    name: 'GNE Global Co., Ltd.',
+    brand: 'NAAP',
+    status: 'provided',
+    legalRole: 'owner',
+    /* Согласие на публикацию профиля и соцсетей — письмо Инны Ким 30.11.2026
+       13:30 KST (msg 1a22ab868d7869b4, ящик Антона): «да, мы согласны
+       опубликовать карточку на сайте Teranova Group» + «да, согласны»
+       (соцсети). Производство не указываем по прямой просьбе компании:
+       «производство мы сейчас хотим поменять, поэтому если можно пока не
+       указывайте эту информацию». Парагвай и Бразилия закрыты для
+       предложения (там уже есть поставщики бренда). CPNP указан только у
+       Reti Core 2.0 и Reju Core 4.0 (номера из прайс-листа компании,
+       раздел D). Цены и MOQ не публикуются. T-20261130-082
+       (из T-20261130-041). */
+    brandColors: { deep: '#2a2420', sky: '#E8DCC8', accent: '#B98A52', bg: '#FAF6EE' },
+    logoUrl: '/img/suppliers/naap/logo.png',
+    catalog: naapCatalog,
+    certs: [],
+    i18n: {
+      ru: mk(naapRu as any), en: mk(naapEn as any), ko: mk(naapKo as any), zh: mk(naapZh as any), ja: mk(naapJa as any), it: mk(naapIt as any), de: mk(naapDe as any), fr: mk(naapFr as any), tr: mk(naapTr as any), es: mk(naapEs as any), pt: mk(naapPt as any), he: mk(naapHe as any), hi: mk(naapHi as any), ar: mk(naapAr as any),
     },
   },
   {
