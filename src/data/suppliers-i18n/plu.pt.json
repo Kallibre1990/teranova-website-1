@@ -1,0 +1,46 @@
+{
+  "content": {
+    "tagline": "Esfoliantes e cuidados corporais perfumados",
+    "descriptor": "Marca coreana de cuidados corporais",
+    "origin": "Coreia",
+    "about": [
+      "Produzimos esfoliantes, géis de banho e loções corporais da marca PLU. Esta seleção inclui Original Body Scrub, Scrub Wash, Therapy Body Wash e Therapy Body Lotion com base nos materiais que fornecemos à Teranova.",
+      "O nosso fabricante é a ZIVON COSMETIC CO., LTD., na Coreia. O certificado ISO 22716:2007 fornecido abrange a produção de produtos para os cuidados da pele, do corpo e do cabelo. O documento CGMP refere-se às instalações de fabrico, não à autorização de cada produto."
+    ],
+    "facts": ["Quatro linhas de cuidados corporais", "Produtos de enxaguamento e loções", "Fabricado na Coreia"],
+    "channels": [],
+    "lines": [
+      {"name": "Original Body Scrub", "note": "Esfoliantes espumantes com pó de casca de noz para remover células mortas superficiais. Aplique na pele molhada, massaje suavemente e enxague bem. Ajuste a quantidade e a frequência ao estado da sua pele."},
+      {"name": "Scrub Wash", "note": "Limpeza e esfoliação num único produto de enxaguamento, com pó de casca de noz e extratos vegetais. Massaje suavemente na pele molhada até formar espuma e enxague com água morna."},
+      {"name": "Therapy Body Wash", "note": "Géis de banho espumantes com glicerina em três combinações de fragrâncias. Faça espuma numa toalha de banho ou esponja, massaje o corpo e enxague com água morna."},
+      {"name": "Therapy Body Lotion", "note": "Loções com péptidos e extratos vegetais para hidratar e suavizar a pele. Após o banho, seque a pele com uma toalha e massaje suavemente a quantidade necessária no corpo. Os nossos materiais descrevem um acabamento leve e não pegajoso."}
+    ],
+    "tech": [
+      {"name": "Esfoliação física", "note": "Utilizamos pó de casca de noz em Original Body Scrub e Scrub Wash. A textura espumante ajuda a distribuir o produto sobre a pele molhada."},
+      {"name": "Cuidados após o banho", "note": "As loções Therapy complementam a limpeza com hidratação e suavidade sem enxaguamento. Escolha a fragrância separadamente da função do produto."}
+    ],
+    "formats": ["Original Body Scrub: 200 g", "Scrub Wash: 300 g", "Therapy Body Wash: 500 g", "Therapy Body Lotion: 200 ml"],
+    "exportNote": "A Teranova coordena os pedidos de informação sobre o sortido e a documentação para o mercado de destino. A disponibilidade de cada variante e a rotulagem atual são verificadas em cada pedido.",
+    "consentNote": "Este perfil e as fotografias oficiais utilizam materiais fornecidos pela PLU, com consentimento de publicação de 30 de novembro de 2026. Os ingredientes e as propriedades cosméticas baseiam-se nos materiais da marca; as descrições apresentam ingredientes selecionados, não listas INCI completas. Os certificados dizem respeito ao fabricante. A Teranova não realizou ensaios independentes dos produtos.",
+    "seoTitle": "PLU — Esfoliantes, géis de banho e loções da Coreia | Teranova",
+    "seoDesc": "Cuidados corporais PLU: Original Body Scrub, Scrub Wash, Therapy Body Wash e Therapy Body Lotion. Fotos oficiais, ingredientes e modo de utilização. Contacte através da Teranova.",
+    "catalog_notes": [
+      "Berry Mix: esfoliante espumante com pó de casca de noz e fragrância de frutos vermelhos. Remove células mortas superficiais para uma sensação de pele mais suave. Massaje suavemente na pele molhada e enxague bem.",
+      "Cotton Blossom: esfoliante com pó de casca de noz e notas de fragrância de sabonete e flores. Forma espuma com água e ajuda a deixar uma sensação de pele mais suave. Aplique na pele molhada, massaje suavemente e enxague.",
+      "Rosemary Herb: esfoliante com pó de casca de noz e fragrância de alecrim e ervas. Para limpar e esfoliar a pele do corpo. Espalhe suavemente na pele molhada e enxague bem.",
+      "White Musk: esfoliante com pó de casca de noz e fragrância de rosa e almíscar. Limpa e remove células mortas superficiais. Massaje suavemente na pele molhada sem exercer pressão forte e enxague.",
+      "Lime Grape: esfoliante de limpeza com pó de casca de noz e extratos de lima, uva, erva-cidreira e kiwi. Combina limpeza e esfoliação. Faça espuma suavemente na pele molhada e enxague com água morna.",
+      "Raspberry Mint: esfoliante de limpeza com pó de casca de noz e extratos de framboesa, mirtilo, morango e hortelã-verde. Limpa e ajuda a deixar uma sensação de pele mais suave. Faça espuma suavemente na pele molhada e enxague.",
+      "Grapefruit Peach: esfoliante de limpeza com pó de casca de noz e extratos de toranja, laranja, pêssego e romã. Para limpeza e esfoliação. Massaje suavemente na pele molhada e enxague com água morna.",
+      "Basil Eucalyptus: gel de banho com glicerina e extratos de manjericão, eucalipto e erva-príncipe. Limpa a pele com uma fragrância herbal. Faça espuma numa toalha de banho ou esponja, massaje o corpo e enxague.",
+      "Bergamot Lavender: gel de banho com glicerina, extrato de lavanda e extrato de folha de bergamota. Limpa a pele com uma fragrância de lavanda e citrinos. Faça espuma numa toalha de banho ou esponja, massaje o corpo e enxague.",
+      "Lily Vanilla: gel de banho com glicerina e extratos de fruto de baunilha, flor de açucena e folha de hortelã-pimenta. Limpa a pele com uma fragrância floral de baunilha. Faça espuma, massaje o corpo e enxague.",
+      "Basil Eucalyptus: loção com óleos de azeitona e de grainha de uva, péptidos e extratos de centelha-asiática, erva-príncipe, manjericão e eucalipto. Para hidratar e suavizar a pele. Após o banho, aplique na pele previamente seca com uma toalha e massaje suavemente; não enxague.",
+      "Bergamot Lavender: loção com péptidos e extratos de folha de bergamota, centelha-asiática, lavanda e camomila. Hidrata e suaviza a pele com uma fragrância de lavanda e bergamota. Aplique suavemente na pele previamente seca com uma toalha após o banho; não enxague.",
+      "Lily Vanilla: loção com péptidos e extratos de centelha-asiática, folha de bergamota, baunilha e açucena. Hidrata e suaviza a pele com uma fragrância floral de baunilha. Após o banho, aplique na pele previamente seca com uma toalha e massaje suavemente; não enxague."
+    ]
+  },
+  "ui": {
+    "profile_sup": "Perfil da marca", "about_h": "Sobre a PLU", "for_whom": "Canais de venda", "lines_h": "Linhas de cuidados corporais", "catalog_h": "Produtos", "tech_h": "Ingredientes e cuidados", "products_h": "Cuidados corporais", "products_note": "13 variantes em quatro linhas. Fotografias fornecidas pela PLU. As propriedades e o modo de utilização baseiam-se nos materiais da marca.", "formats_h": "Formatos", "export_h": "Pedidos de informação sobre produtos", "cta_h": "Tem interesse nos produtos PLU?", "cta_d": "A Teranova coordena os pedidos de informação sobre o sortido e a documentação para o seu mercado.", "cta_btn": "Contactar através da Teranova", "more": "Ver perfil →", "verified_suppliers": "Fornecedores", "certs_h": "Documentos do fabricante", "certs_note": "A PLU forneceu o certificado ISO 22716:2007 KR004479 da ZIVON COSMETIC CO., LTD., válido até 28 de dezembro de 2027, e o documento CGMP 2026-A1-0732 de 12 de maio de 2026. Estes dizem respeito às instalações de fabrico, não à autorização de cada referência para comercialização. A Teranova não consultou os registos dos organismos emissores.", "gallery_h": "Fotografias oficiais", "gallery_note": "Dos materiais que a PLU forneceu para este perfil."
+  }
+}
