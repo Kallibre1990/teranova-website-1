@@ -889,6 +889,11 @@ function monogram(name: string): string {
     box-shadow: 0 26px 60px color-mix(in srgb, var(--ds-deep) 26%, transparent);
     border: 1px solid rgba(255, 255, 255, 0.7);
   }
+  /* Tall PLU packshots must not push the brand heading below the first screen. */
+  .sp[data-supplier="plu"] .sp-hero__photo :global(img) {
+    width: auto; height: min(380px, 48vh); max-width: 100%; object-fit: contain;
+    border: 0; border-radius: 0; box-shadow: none;
+  }
   .sp-showcase { display: grid; grid-template-columns: 0.95fr 1.05fr; gap: clamp(28px, 5vw, 56px); align-items: center; }
   .sp-showcase__img { margin: 0; }
   .sp-showcase__img :global(img) { width: 100%; height: auto; border-radius: 20px; box-shadow: var(--sh-m); }
