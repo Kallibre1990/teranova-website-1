@@ -1,0 +1,574 @@
+[
+  {
+    "line": "Lactocell — Facial Skincare",
+    "lineI18n": {
+      "ru": "Lactocell — уход за кожей лица",
+      "ko": "Lactocell — 페이셜 스킨케어",
+      "zh": "Lactocell — 面部护肤",
+      "ja": "Lactocell — フェイシャルスキンケア",
+      "it": "Lactocell — Skincare viso",
+      "de": "Lactocell — Gesichtspflege",
+      "fr": "Lactocell — Soin du visage",
+      "tr": "Lactocell — Yüz bakımı",
+      "es": "Lactocell — Cuidado facial",
+      "pt": "Lactocell — Cuidado facial",
+      "he": "Lactocell — טיפוח פנים",
+      "hi": "Lactocell — फेशियल स्किनकेयर",
+      "ar": "Lactocell — العناية بالوجه"
+    },
+    "items": [
+      {
+        "name": "Lactocell Glossy Coating Mist",
+        "img": "/img/suppliers/biomebiolabs/products/glossy-coating-mist.jpg",
+        "volume": "120 ml",
+        "actives": [
+          "Lactococcus ferment lysate",
+          "Niacinamide",
+          "Adenosine"
+        ],
+        "activesI18n": {
+          "ru": [
+            "Лизат фермента Lactococcus",
+            "Ниацинамид",
+            "Аденозин"
+          ],
+          "ko": [
+            "락토코커스 발효 여과물",
+            "나이아신아마이드",
+            "아데노신"
+          ],
+          "zh": [
+            "乳球菌发酵裂解物",
+            "烟酰胺",
+            "腺苷"
+          ],
+          "ja": [
+            "ラクトコッカス発酵溶解物",
+            "ナイアシンアミド",
+            "アデノシン"
+          ],
+          "it": [
+            "Lisato di fermento di Lactococcus",
+            "Niacinamide",
+            "Adenosina"
+          ],
+          "de": [
+            "Lactococcus-Fermentlysat",
+            "Niacinamid",
+            "Adenosin"
+          ],
+          "fr": [
+            "Lysat de ferment de Lactococcus",
+            "Niacinamide",
+            "Adénosine"
+          ],
+          "tr": [
+            "Lactococcus fermenti lizatı",
+            "Niasinamid",
+            "Adenozin"
+          ],
+          "es": [
+            "Lisado de fermento de Lactococcus",
+            "Niacinamida",
+            "Adenosina"
+          ],
+          "pt": [
+            "Lisado de fermento de Lactococcus",
+            "Niacinamida",
+            "Adenosina"
+          ],
+          "he": [
+            "ליזט תסיסת Lactococcus",
+            "ניאצינאמיד",
+            "אדנוזין"
+          ],
+          "hi": [
+            "लैक्टोकोकस फर्मेंट लाइसेट",
+            "नियासिनमाइड",
+            "एडेनोसिन"
+          ],
+          "ar": [
+            "محلل تخمر اللاكتوكوكوس",
+            "نياسيناميد",
+            "أدينوزين"
+          ]
+        }
+      },
+      {
+        "name": "Lactocell Essence Ampoule",
+        "img": "/img/suppliers/biomebiolabs/products/essence-ampoule.jpg",
+        "volume": "100 ml",
+        "actives": [
+          "Lactococcus ferment lysate",
+          "Niacinamide",
+          "Adenosine"
+        ],
+        "activesI18n": {
+          "ru": [
+            "Лизат фермента Lactococcus",
+            "Ниацинамид",
+            "Аденозин"
+          ],
+          "ko": [
+            "락토코커스 발효 여과물",
+            "나이아신아마이드",
+            "아데노신"
+          ],
+          "zh": [
+            "乳球菌发酵裂解物",
+            "烟酰胺",
+            "腺苷"
+          ],
+          "ja": [
+            "ラクトコッカス発酵溶解物",
+            "ナイアシンアミド",
+            "アデノシン"
+          ],
+          "it": [
+            "Lisato di fermento di Lactococcus",
+            "Niacinamide",
+            "Adenosina"
+          ],
+          "de": [
+            "Lactococcus-Fermentlysat",
+            "Niacinamid",
+            "Adenosin"
+          ],
+          "fr": [
+            "Lysat de ferment de Lactococcus",
+            "Niacinamide",
+            "Adénosine"
+          ],
+          "tr": [
+            "Lactococcus fermenti lizatı",
+            "Niasinamid",
+            "Adenozin"
+          ],
+          "es": [
+            "Lisado de fermento de Lactococcus",
+            "Niacinamida",
+            "Adenosina"
+          ],
+          "pt": [
+            "Lisado de fermento de Lactococcus",
+            "Niacinamida",
+            "Adenosina"
+          ],
+          "he": [
+            "ליזט תסיסת Lactococcus",
+            "ניאצינאמיד",
+            "אדנוזין"
+          ],
+          "hi": [
+            "लैक्टोकोकस फर्मेंट लाइसेट",
+            "नियासिनमाइड",
+            "एडेनोसिन"
+          ],
+          "ar": [
+            "محلل تخمر اللاكتوكوكوس",
+            "نياسيناميد",
+            "أدينوزين"
+          ]
+        }
+      },
+      {
+        "name": "Lactocell Nourishing Cream",
+        "img": "/img/suppliers/biomebiolabs/products/nourishing-cream.jpg",
+        "volume": "60 g",
+        "actives": [
+          "Lactococcus ferment lysate",
+          "Niacinamide",
+          "Adenosine",
+          "Macadamia seed oil",
+          "Shea butter"
+        ],
+        "activesI18n": {
+          "ru": [
+            "Лизат фермента Lactococcus",
+            "Ниацинамид",
+            "Аденозин",
+            "Масло ореха макадамии",
+            "Масло ши"
+          ],
+          "ko": [
+            "락토코커스 발효 여과물",
+            "나이아신아마이드",
+            "아데노신",
+            "마카다미아씨오일",
+            "시어버터"
+          ],
+          "zh": [
+            "乳球菌发酵裂解物",
+            "烟酰胺",
+            "腺苷",
+            "澳洲坚果籽油",
+            "乳木果油"
+          ],
+          "ja": [
+            "ラクトコッカス発酵溶解物",
+            "ナイアシンアミド",
+            "アデノシン",
+            "マカデミア種子油",
+            "シアバター"
+          ],
+          "it": [
+            "Lisato di fermento di Lactococcus",
+            "Niacinamide",
+            "Adenosina",
+            "Olio di semi di macadamia",
+            "Burro di karité"
+          ],
+          "de": [
+            "Lactococcus-Fermentlysat",
+            "Niacinamid",
+            "Adenosin",
+            "Macadamia-Samenöl",
+            "Sheabutter"
+          ],
+          "fr": [
+            "Lysat de ferment de Lactococcus",
+            "Niacinamide",
+            "Adénosine",
+            "Huile de graines de macadamia",
+            "Beurre de karité"
+          ],
+          "tr": [
+            "Lactococcus fermenti lizatı",
+            "Niasinamid",
+            "Adenozin",
+            "Makadamya tohumu yağı",
+            "Şea yağı"
+          ],
+          "es": [
+            "Lisado de fermento de Lactococcus",
+            "Niacinamida",
+            "Adenosina",
+            "Aceite de semilla de macadamia",
+            "Manteca de karité"
+          ],
+          "pt": [
+            "Lisado de fermento de Lactococcus",
+            "Niacinamida",
+            "Adenosina",
+            "Óleo de semente de macadâmia",
+            "Manteiga de karité"
+          ],
+          "he": [
+            "ליזט תסיסת Lactococcus",
+            "ניאצינאמיד",
+            "אדנוזין",
+            "שמן זרעי מקדמיה",
+            "חמאת שיאה"
+          ],
+          "hi": [
+            "लैक्टोकोकस फर्मेंट लाइसेट",
+            "नियासिनमाइड",
+            "एडेनोसिन",
+            "मैकाडामिया बीज तेल",
+            "शिया बटर"
+          ],
+          "ar": [
+            "محلل تخمر اللاكتوكوكوس",
+            "نياسيناميد",
+            "أدينوزين",
+            "زيت بذور المكاديميا",
+            "زبدة الشيا"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "line": "Dr.Lactocell — Scalp Care",
+    "lineI18n": {
+      "ru": "Dr.Lactocell — уход за кожей головы",
+      "ko": "Dr.Lactocell — 스칼프 케어",
+      "zh": "Dr.Lactocell — 头皮护理",
+      "ja": "Dr.Lactocell — スカルプケア",
+      "it": "Dr.Lactocell — Cura del cuoio capelluto",
+      "de": "Dr.Lactocell — Kopfhautpflege",
+      "fr": "Dr.Lactocell — Soin du cuir chevelu",
+      "tr": "Dr.Lactocell — Saç derisi bakımı",
+      "es": "Dr.Lactocell — Cuidado del cuero cabelludo",
+      "pt": "Dr.Lactocell — Cuidado do couro cabeludo",
+      "he": "Dr.Lactocell — טיפוח קרקפת",
+      "hi": "Dr.Lactocell — स्कैल्प केयर",
+      "ar": "Dr.Lactocell — العناية بفروة الرأس"
+    },
+    "items": [
+      {
+        "name": "Dr.Lactocell Scalp Tonic Serum (Gua Sha)",
+        "img": "/img/suppliers/biomebiolabs/products/scalp-tonic-serum-guasha.jpg",
+        "volume": "120 ml",
+        "actives": [
+          "PTC Lactobacillus complex",
+          "L-Menthol",
+          "Salicylic acid",
+          "Dexpanthenol"
+        ],
+        "activesI18n": {
+          "ru": [
+            "Комплекс PTC Lactobacillus",
+            "L-ментол",
+            "Салициловая кислота",
+            "Декспантенол"
+          ],
+          "ko": [
+            "PTC 락토바실러스 복합체",
+            "L-멘톨",
+            "살리실산",
+            "덱스판테놀"
+          ],
+          "zh": [
+            "PTC 乳杆菌复合物",
+            "L-薄荷醇",
+            "水杨酸",
+            "泛醇"
+          ],
+          "ja": [
+            "PTCラクトバチルス複合体",
+            "L-メントール",
+            "サリチル酸",
+            "デクスパンテノール"
+          ],
+          "it": [
+            "Complesso PTC Lactobacillus",
+            "L-mentolo",
+            "Acido salicilico",
+            "Dexpantenolo"
+          ],
+          "de": [
+            "PTC-Lactobacillus-Komplex",
+            "L-Menthol",
+            "Salicylsäure",
+            "Dexpanthenol"
+          ],
+          "fr": [
+            "Complexe PTC Lactobacillus",
+            "L-menthol",
+            "Acide salicylique",
+            "Dexpanthénol"
+          ],
+          "tr": [
+            "PTC Lactobacillus kompleksi",
+            "L-Mentol",
+            "Salisilik asit",
+            "Dekspantenol"
+          ],
+          "es": [
+            "Complejo PTC Lactobacillus",
+            "L-mentol",
+            "Ácido salicílico",
+            "Dexpantenol"
+          ],
+          "pt": [
+            "Complexo PTC Lactobacillus",
+            "L-mentol",
+            "Ácido salicílico",
+            "Dexpantenol"
+          ],
+          "he": [
+            "קומפלקס PTC Lactobacillus",
+            "L-מנטול",
+            "חומצה סליצילית",
+            "דקספנתנול"
+          ],
+          "hi": [
+            "PTC लैक्टोबैसिलस कॉम्प्लेक्स",
+            "एल-मेंथॉल",
+            "सैलिसिलिक एसिड",
+            "डेक्सपैंथेनॉल"
+          ],
+          "ar": [
+            "مركب PTC لاكتوباسيلوس",
+            "إل-مينثول",
+            "حمض الساليسيليك",
+            "ديكسبانثينول"
+          ]
+        }
+      },
+      {
+        "name": "Dr.Lactocell Scalp Tonic Spray",
+        "img": "/img/suppliers/biomebiolabs/products/scalp-tonic-spray.jpg",
+        "volume": "120 ml",
+        "actives": [
+          "PTC Lactobacillus complex",
+          "L-Menthol",
+          "Salicylic acid",
+          "Dexpanthenol"
+        ],
+        "activesI18n": {
+          "ru": [
+            "Комплекс PTC Lactobacillus",
+            "L-ментол",
+            "Салициловая кислота",
+            "Декспантенол"
+          ],
+          "ko": [
+            "PTC 락토바실러스 복합체",
+            "L-멘톨",
+            "살리실산",
+            "덱스판테놀"
+          ],
+          "zh": [
+            "PTC 乳杆菌复合物",
+            "L-薄荷醇",
+            "水杨酸",
+            "泛醇"
+          ],
+          "ja": [
+            "PTCラクトバチルス複合体",
+            "L-メントール",
+            "サリチル酸",
+            "デクスパンテノール"
+          ],
+          "it": [
+            "Complesso PTC Lactobacillus",
+            "L-mentolo",
+            "Acido salicilico",
+            "Dexpantenolo"
+          ],
+          "de": [
+            "PTC-Lactobacillus-Komplex",
+            "L-Menthol",
+            "Salicylsäure",
+            "Dexpanthenol"
+          ],
+          "fr": [
+            "Complexe PTC Lactobacillus",
+            "L-menthol",
+            "Acide salicylique",
+            "Dexpanthénol"
+          ],
+          "tr": [
+            "PTC Lactobacillus kompleksi",
+            "L-Mentol",
+            "Salisilik asit",
+            "Dekspantenol"
+          ],
+          "es": [
+            "Complejo PTC Lactobacillus",
+            "L-mentol",
+            "Ácido salicílico",
+            "Dexpantenol"
+          ],
+          "pt": [
+            "Complexo PTC Lactobacillus",
+            "L-mentol",
+            "Ácido salicílico",
+            "Dexpantenol"
+          ],
+          "he": [
+            "קומפלקס PTC Lactobacillus",
+            "L-מנטול",
+            "חומצה סליצילית",
+            "דקספנתנול"
+          ],
+          "hi": [
+            "PTC लैक्टोबैसिलस कॉम्प्लेक्स",
+            "एल-मेंथॉल",
+            "सैलिसिलिक एसिड",
+            "डेक्सपैंथेनॉल"
+          ],
+          "ar": [
+            "مركب PTC لاكتوباسيلوس",
+            "إل-مينثول",
+            "حمض الساليسيليك",
+            "ديكسبانثينول"
+          ]
+        }
+      },
+      {
+        "name": "Dr.Lactocell Scalp Tonic Roller",
+        "img": "/img/suppliers/biomebiolabs/products/scalp-tonic-roller.jpg",
+        "volume": "20 ml",
+        "actives": [
+          "PTC Lactobacillus complex",
+          "L-Menthol",
+          "Salicylic acid",
+          "Dexpanthenol"
+        ],
+        "activesI18n": {
+          "ru": [
+            "Комплекс PTC Lactobacillus",
+            "L-ментол",
+            "Салициловая кислота",
+            "Декспантенол"
+          ],
+          "ko": [
+            "PTC 락토바실러스 복합체",
+            "L-멘톨",
+            "살리실산",
+            "덱스판테놀"
+          ],
+          "zh": [
+            "PTC 乳杆菌复合物",
+            "L-薄荷醇",
+            "水杨酸",
+            "泛醇"
+          ],
+          "ja": [
+            "PTCラクトバチルス複合体",
+            "L-メントール",
+            "サリチル酸",
+            "デクスパンテノール"
+          ],
+          "it": [
+            "Complesso PTC Lactobacillus",
+            "L-mentolo",
+            "Acido salicilico",
+            "Dexpantenolo"
+          ],
+          "de": [
+            "PTC-Lactobacillus-Komplex",
+            "L-Menthol",
+            "Salicylsäure",
+            "Dexpanthenol"
+          ],
+          "fr": [
+            "Complexe PTC Lactobacillus",
+            "L-menthol",
+            "Acide salicylique",
+            "Dexpanthénol"
+          ],
+          "tr": [
+            "PTC Lactobacillus kompleksi",
+            "L-Mentol",
+            "Salisilik asit",
+            "Dekspantenol"
+          ],
+          "es": [
+            "Complejo PTC Lactobacillus",
+            "L-mentol",
+            "Ácido salicílico",
+            "Dexpantenol"
+          ],
+          "pt": [
+            "Complexo PTC Lactobacillus",
+            "L-mentol",
+            "Ácido salicílico",
+            "Dexpantenol"
+          ],
+          "he": [
+            "קומפלקס PTC Lactobacillus",
+            "L-מנטול",
+            "חומצה סליצילית",
+            "דקספנתנול"
+          ],
+          "hi": [
+            "PTC लैक्टोबैसिलस कॉम्प्लेक्स",
+            "एल-मेंथॉल",
+            "सैलिसिलिक एसिड",
+            "डेक्सपैंथेनॉल"
+          ],
+          "ar": [
+            "مركب PTC لاكتوباسيلوس",
+            "إل-مينثول",
+            "حمض الساليسيليك",
+            "ديكسبانثينول"
+          ]
+        }
+      }
+    ]
+  }
+]
