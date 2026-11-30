@@ -1,0 +1,46 @@
+{
+  "content": {
+    "tagline": "Body scrubs and scented body care",
+    "descriptor": "Korean body care brand",
+    "origin": "Korea",
+    "about": [
+      "We make body scrubs, washes and lotions under the PLU brand. This selection covers Original Body Scrub, Scrub Wash, Therapy Body Wash and Therapy Body Lotion from the materials we supplied to Teranova.",
+      "Our manufacturer is ZIVON COSMETIC CO., LTD. in Korea. The supplied ISO 22716:2007 certificate covers the production of skin, body and hair care products. A separate CGMP document concerns the manufacturing facility, rather than approval of individual products."
+    ],
+    "facts": ["Four body care lines", "Rinse-off products and lotions", "Made in Korea"],
+    "channels": [],
+    "lines": [
+      {"name": "Original Body Scrub", "note": "Foaming scrubs with walnut shell powder to remove surface dead skin cells. Apply to wet skin, massage gently and rinse thoroughly. Adjust the amount and frequency to your skin's condition."},
+      {"name": "Scrub Wash", "note": "Cleansing and exfoliation in one rinse-off product with walnut shell powder and botanical extracts. Gently massage into a lather on wet skin, then rinse with lukewarm water."},
+      {"name": "Therapy Body Wash", "note": "Foaming body washes with glycerin in three fragrance combinations. Lather on a shower cloth or sponge, massage over the body and rinse with lukewarm water."},
+      {"name": "Therapy Body Lotion", "note": "Lotions with peptides and botanical extracts to moisturise and soften skin. After showering, towel dry and gently massage the required amount over the body. Our product materials describe a light, non-sticky finish."}
+    ],
+    "tech": [
+      {"name": "Physical exfoliation", "note": "We use walnut shell powder in Original Body Scrub and Scrub Wash. Their foaming texture helps spread the product over wet skin."},
+      {"name": "After-shower care", "note": "Therapy lotions complement cleansing with leave-on moisture and softening care. Choose a fragrance separately from the product's purpose."}
+    ],
+    "formats": ["Original Body Scrub: 200 g", "Scrub Wash: 300 g", "Therapy Body Wash: 500 g", "Therapy Body Lotion: 200 ml"],
+    "exportNote": "Teranova coordinates assortment and document enquiries for the intended market. Availability of individual variants and current labelling are checked for each enquiry.",
+    "consentNote": "This profile and the official photographs use materials supplied by PLU, with publication consent dated 30 November 2026. Ingredients and cosmetic properties follow the brand's materials; descriptions list selected ingredients, rather than full INCI lists. The certificates concern the manufacturer. Teranova has not independently tested the products.",
+    "seoTitle": "PLU — Korean body scrubs, washes and lotions | Teranova",
+    "seoDesc": "PLU body care: Original Body Scrub, Scrub Wash, Therapy Body Wash and Therapy Body Lotion. Official photos, ingredients and directions. Enquire through Teranova.",
+    "catalog_notes": [
+      "Berry Mix: a foaming scrub with walnut shell powder and a berry fragrance. Removes surface dead skin cells for smoother-feeling skin. Massage gently over wet skin and rinse thoroughly.",
+      "Cotton Blossom: a walnut shell powder scrub with soapy and floral fragrance notes. Foams with water and helps leave skin feeling smoother. Apply to wet skin, massage gently and rinse.",
+      "Rosemary Herb: a scrub with walnut shell powder and a rosemary and herb fragrance. For cleansing and exfoliating body skin. Gently spread over wet skin and rinse thoroughly.",
+      "White Musk: a scrub with walnut shell powder and a rose and musk fragrance. Cleanses and removes surface dead skin cells. Gently massage wet skin without firm pressure, then rinse.",
+      "Lime Grape: a cleansing scrub with walnut shell powder and lime, grape, lemon balm and kiwi extracts. Combines cleansing and exfoliation. Lather gently over wet skin and rinse with lukewarm water.",
+      "Raspberry Mint: a cleansing scrub with walnut shell powder and raspberry, blueberry, strawberry and spearmint extracts. Cleanses and helps leave skin feeling smoother. Gently lather on wet skin, then rinse.",
+      "Grapefruit Peach: a cleansing scrub with walnut shell powder and grapefruit, orange, peach and pomegranate extracts. For cleansing and exfoliation. Gently massage wet skin and rinse with lukewarm water.",
+      "Basil Eucalyptus: a body wash with glycerin and basil, eucalyptus and lemongrass extracts. Cleanses skin with a herbal fragrance. Lather on a shower cloth or sponge, massage over the body and rinse.",
+      "Bergamot Lavender: a body wash with glycerin, lavender extract and bergamot leaf extract. Cleanses skin with a lavender and citrus fragrance. Lather on a shower cloth or sponge, massage over the body and rinse.",
+      "Lily Vanilla: a body wash with glycerin, vanilla fruit, Madonna lily flower and peppermint leaf extracts. Cleanses skin with a floral vanilla fragrance. Lather, massage over the body and rinse.",
+      "Basil Eucalyptus: a lotion with olive and grape seed oils, peptides, centella, lemongrass, basil and eucalyptus extracts. For moisturising and softening skin. Apply after showering to towel-dried skin and massage gently; leave on.",
+      "Bergamot Lavender: a lotion with peptides, bergamot leaf, centella, lavender and chamomile extracts. Moisturises and softens skin with a lavender and bergamot fragrance. Gently apply to towel-dried skin after showering; leave on.",
+      "Lily Vanilla: a lotion with peptides, centella, bergamot leaf, vanilla and Madonna lily extracts. Moisturises and softens skin with a floral vanilla fragrance. Apply to towel-dried skin after showering and massage gently; leave on."
+    ]
+  },
+  "ui": {
+    "profile_sup": "Brand profile", "about_h": "About PLU", "for_whom": "Sales channels", "lines_h": "Body care lines", "catalog_h": "Products", "tech_h": "Ingredients and care", "products_h": "Body care", "products_note": "13 variants across four lines. Photographs supplied by PLU. Properties and directions follow the brand's materials.", "formats_h": "Formats", "export_h": "Product enquiries", "cta_h": "Interested in PLU products?", "cta_d": "Teranova coordinates assortment and document enquiries for your market.", "cta_btn": "Contact through Teranova", "more": "View profile →", "verified_suppliers": "Suppliers", "certs_h": "Manufacturer documents", "certs_note": "PLU supplied ISO 22716:2007 certificate KR004479 for ZIVON COSMETIC CO., LTD., valid until 28 December 2027, and CGMP document 2026-A1-0732 dated 12 May 2026. These concern the manufacturing facility, rather than market approval of individual SKUs. Teranova has not checked the issuing bodies' registers.", "gallery_h": "Official photographs", "gallery_note": "From the materials PLU supplied for this profile."
+  }
+}
