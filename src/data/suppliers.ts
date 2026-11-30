@@ -541,6 +541,21 @@ import ceteraHe from './suppliers-i18n/cetera.he.json';
 import ceteraHi from './suppliers-i18n/cetera.hi.json';
 import ceteraAr from './suppliers-i18n/cetera.ar.json';
 import ceteraCatalog from './suppliers-i18n/cetera.catalog.json';
+import biomebiolabsRu from './suppliers-i18n/biomebiolabs.ru.json';
+import biomebiolabsEn from './suppliers-i18n/biomebiolabs.en.json';
+import biomebiolabsKo from './suppliers-i18n/biomebiolabs.ko.json';
+import biomebiolabsZh from './suppliers-i18n/biomebiolabs.zh.json';
+import biomebiolabsJa from './suppliers-i18n/biomebiolabs.ja.json';
+import biomebiolabsIt from './suppliers-i18n/biomebiolabs.it.json';
+import biomebiolabsDe from './suppliers-i18n/biomebiolabs.de.json';
+import biomebiolabsFr from './suppliers-i18n/biomebiolabs.fr.json';
+import biomebiolabsTr from './suppliers-i18n/biomebiolabs.tr.json';
+import biomebiolabsEs from './suppliers-i18n/biomebiolabs.es.json';
+import biomebiolabsPt from './suppliers-i18n/biomebiolabs.pt.json';
+import biomebiolabsHe from './suppliers-i18n/biomebiolabs.he.json';
+import biomebiolabsHi from './suppliers-i18n/biomebiolabs.hi.json';
+import biomebiolabsAr from './suppliers-i18n/biomebiolabs.ar.json';
+import biomebiolabsCatalog from './suppliers-i18n/biomebiolabs.catalog.json';
 import cellahealRu from './suppliers-i18n/cellaheal.ru.json';
 import cellahealEn from './suppliers-i18n/cellaheal.en.json';
 import cellahealKo from './suppliers-i18n/cellaheal.ko.json';
@@ -4127,6 +4142,31 @@ export const suppliers: SupplierProfile[] = [
     },
     i18n: {
       ru: mk(ceteraRu as any), en: mk(ceteraEn as any), ko: mk(ceteraKo as any), zh: mk(ceteraZh as any), ja: mk(ceteraJa as any), it: mk(ceteraIt as any), de: mk(ceteraDe as any), fr: mk(ceteraFr as any), tr: mk(ceteraTr as any), es: mk(ceteraEs as any), pt: mk(ceteraPt as any), he: mk(ceteraHe as any), hi: mk(ceteraHi as any), ar: mk(ceteraAr as any),
+    },
+  },
+  {
+    slug: 'biomebiolabs',
+    category: 'cosmetics',
+    country: 'kr',
+    name: 'BiomeBioLabs Inc.',
+    brand: 'BiomeBioLabs',
+    status: 'provided',
+    legalRole: 'manufacturer',
+    /* Профиль собран по согласию директора BiomeBioLabs (письмо 29.11.2026
+       19:05 KST, msg 1a226c63c967fce0, ящик Ирины): «귀사의 프로필에 게재함을
+       허락하고 소셜채널에 게재하는 것도 괜찮을듯합니다» — согласие на профиль
+       и на соцсети. Материалы — собственные каталоги Lactocell/Dr.Lactocell
+       и Company Introduction, присланные 29–30.11.2026. Собственное/контрактное
+       производство, страны экспорта и европейский CPNP не подтверждены
+       компанией — не публикуются как факт. Цены и MOQ не публикуются.
+       T-20261130-041 (из T-20261129-060). */
+    brandColors: { deep: '#15120d', sky: '#CBB68C', accent: '#AE8A4C', bg: '#F7F4ED' },
+    voice: 'clinical',
+    logoUrl: '/img/suppliers/biomebiolabs/logo.png',
+    catalog: biomebiolabsCatalog,
+    certs: [],
+    i18n: {
+      ru: mk(biomebiolabsRu as any), en: mk(biomebiolabsEn as any), ko: mk(biomebiolabsKo as any), zh: mk(biomebiolabsZh as any), ja: mk(biomebiolabsJa as any), it: mk(biomebiolabsIt as any), de: mk(biomebiolabsDe as any), fr: mk(biomebiolabsFr as any), tr: mk(biomebiolabsTr as any), es: mk(biomebiolabsEs as any), pt: mk(biomebiolabsPt as any), he: mk(biomebiolabsHe as any), hi: mk(biomebiolabsHi as any), ar: mk(biomebiolabsAr as any),
     },
   },
 ];
