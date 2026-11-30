@@ -1,0 +1,87 @@
+[
+  {
+    "line": "Original Body Scrub",
+    "items": [
+      {
+        "name": "PLU Original Body Scrub Berry Mix",
+        "img": "/img/suppliers/plu/products/original-body-scrub-berry-mix.webp",
+        "volume": "200 g"
+      },
+      {
+        "name": "PLU Original Body Scrub Cotton Blossom",
+        "img": "/img/suppliers/plu/products/original-body-scrub-cotton-blossom.webp",
+        "volume": "200 g"
+      },
+      {
+        "name": "PLU Original Body Scrub Rosemary Herb",
+        "img": "/img/suppliers/plu/products/original-body-scrub-rosemary-herb.webp",
+        "volume": "200 g"
+      },
+      {
+        "name": "PLU Original Body Scrub White Musk",
+        "img": "/img/suppliers/plu/products/original-body-scrub-white-musk.webp",
+        "volume": "200 g"
+      }
+    ]
+  },
+  {
+    "line": "Scrub Wash",
+    "items": [
+      {
+        "name": "PLU Scrub Wash Lime Grape",
+        "img": "/img/suppliers/plu/products/scrub-wash-lime-grape.webp",
+        "volume": "300 g"
+      },
+      {
+        "name": "PLU Scrub Wash Raspberry Mint",
+        "img": "/img/suppliers/plu/products/scrub-wash-raspberry-mint.webp",
+        "volume": "300 g"
+      },
+      {
+        "name": "PLU Scrub Wash Grapefruit Peach",
+        "img": "/img/suppliers/plu/products/scrub-wash-grapefruit-peach.webp",
+        "volume": "300 g"
+      }
+    ]
+  },
+  {
+    "line": "Therapy Body Wash",
+    "items": [
+      {
+        "name": "PLU Therapy Body Wash Basil Eucalyptus",
+        "img": "/img/suppliers/plu/products/therapy-body-wash-basil-eucalyptus.webp",
+        "volume": "500 g"
+      },
+      {
+        "name": "PLU Therapy Body Wash Bergamot Lavender",
+        "img": "/img/suppliers/plu/products/therapy-body-wash-bergamot-lavender.webp",
+        "volume": "500 g"
+      },
+      {
+        "name": "PLU Therapy Body Wash Lily Vanilla",
+        "img": "/img/suppliers/plu/products/therapy-body-wash-lily-vanilla.webp",
+        "volume": "500 g"
+      }
+    ]
+  },
+  {
+    "line": "Therapy Body Lotion",
+    "items": [
+      {
+        "name": "PLU Therapy Body Lotion Basil Eucalyptus",
+        "img": "/img/suppliers/plu/products/therapy-body-lotion-basil-eucalyptus.webp",
+        "volume": "200 ml"
+      },
+      {
+        "name": "PLU Therapy Body Lotion Bergamot Lavender",
+        "img": "/img/suppliers/plu/products/therapy-body-lotion-bergamot-lavender.webp",
+        "volume": "200 ml"
+      },
+      {
+        "name": "PLU Therapy Body Lotion Lily Vanilla",
+        "img": "/img/suppliers/plu/products/therapy-body-lotion-lily-vanilla.webp",
+        "volume": "200 ml"
+      }
+    ]
+  }
+]

@@ -1,3 +1,18 @@
+import pluRu from './suppliers-i18n/plu.ru.json';
+import pluEn from './suppliers-i18n/plu.en.json';
+import pluKo from './suppliers-i18n/plu.ko.json';
+import pluZh from './suppliers-i18n/plu.zh.json';
+import pluJa from './suppliers-i18n/plu.ja.json';
+import pluIt from './suppliers-i18n/plu.it.json';
+import pluDe from './suppliers-i18n/plu.de.json';
+import pluFr from './suppliers-i18n/plu.fr.json';
+import pluTr from './suppliers-i18n/plu.tr.json';
+import pluEs from './suppliers-i18n/plu.es.json';
+import pluPt from './suppliers-i18n/plu.pt.json';
+import pluHe from './suppliers-i18n/plu.he.json';
+import pluHi from './suppliers-i18n/plu.hi.json';
+import pluAr from './suppliers-i18n/plu.ar.json';
+import pluCatalog from './suppliers-i18n/plu.catalog.json';
 import drPapirubRu from './suppliers-i18n/dr-papirub.ru.json';
 import drPapirubEn from './suppliers-i18n/dr-papirub.en.json';
 import drPapirubKo from './suppliers-i18n/dr-papirub.ko.json';
@@ -4169,6 +4184,34 @@ export const suppliers: SupplierProfile[] = [
       ru: mk(biomebiolabsRu as any), en: mk(biomebiolabsEn as any), ko: mk(biomebiolabsKo as any), zh: mk(biomebiolabsZh as any), ja: mk(biomebiolabsJa as any), it: mk(biomebiolabsIt as any), de: mk(biomebiolabsDe as any), fr: mk(biomebiolabsFr as any), tr: mk(biomebiolabsTr as any), es: mk(biomebiolabsEs as any), pt: mk(biomebiolabsPt as any), he: mk(biomebiolabsHe as any), hi: mk(biomebiolabsHi as any), ar: mk(biomebiolabsAr as any),
     },
   },
+  {
+    slug: 'plu', category: 'cosmetics', country: 'kr',
+    name: 'ZIVON COSMETIC CO., LTD.', brand: 'PLU',
+    status: 'provided', legalRole: 'manufacturer',
+    // Publication consent: message 1a229f21d421d347, 30 November 2026.
+    // Official packshots and fact matrix: T-20261130-048. No commercial terms.
+    brandColors: { deep: '#30372e', sky: '#8c9a7d', accent: '#647550', bg: '#f7f7f2' },
+    voice: 'natural',
+    catalog: pluCatalog,
+    certs: ['ISO 22716:2007 · KR004479', 'CGMP · 2026-A1-0732'],
+    i18n: {
+      ru: mk(pluRu as any),
+      en: mk(pluEn as any),
+      ko: mk(pluKo as any),
+      zh: mk(pluZh as any),
+      ja: mk(pluJa as any),
+      it: mk(pluIt as any),
+      de: mk(pluDe as any),
+      fr: mk(pluFr as any),
+      tr: mk(pluTr as any),
+      es: mk(pluEs as any),
+      pt: mk(pluPt as any),
+      he: mk(pluHe as any),
+      hi: mk(pluHi as any),
+      ar: mk(pluAr as any)
+    },
+  },
+
 ];
 
 /* Каталог, витрины и счётчики показывают только видимые профили — скрытые

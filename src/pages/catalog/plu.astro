@@ -1,0 +1,17 @@
+---
+/* PLU brand profile — T-20261130-048. */
+import Base from '../../layouts/Base.astro';
+import SupplierProfile from '../../components/pages/SupplierProfile.astro';
+import { supplierBySlug, supplierContent } from '../../data/suppliers';
+import { supplierJsonLd } from '../../data/jsonld';
+import { isHiddenSupplier } from '../../data/site';
+
+const lang = 'ru' as const;
+const profile = supplierBySlug('plu')!;
+const c = supplierContent(profile, lang);
+const jsonLd = supplierJsonLd(lang, profile);
+---
+
+<Base lang={lang} path={`/catalog/${profile.slug}`} title={c.seoTitle} description={c.seoDesc} image={profile.catalog![0].items[0].img} jsonLd={jsonLd} noindex={isHiddenSupplier(profile.slug)}>
+  <SupplierProfile lang={lang} profile={profile} />
+</Base>
