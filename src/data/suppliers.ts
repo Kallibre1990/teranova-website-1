@@ -586,6 +586,21 @@ import naapHe from './suppliers-i18n/naap.he.json';
 import naapHi from './suppliers-i18n/naap.hi.json';
 import naapAr from './suppliers-i18n/naap.ar.json';
 import naapCatalog from './suppliers-i18n/naap.catalog.json';
+import dBraunersRu from './suppliers-i18n/d-brauners.ru.json';
+import dBraunersEn from './suppliers-i18n/d-brauners.en.json';
+import dBraunersKo from './suppliers-i18n/d-brauners.ko.json';
+import dBraunersZh from './suppliers-i18n/d-brauners.zh.json';
+import dBraunersJa from './suppliers-i18n/d-brauners.ja.json';
+import dBraunersIt from './suppliers-i18n/d-brauners.it.json';
+import dBraunersDe from './suppliers-i18n/d-brauners.de.json';
+import dBraunersFr from './suppliers-i18n/d-brauners.fr.json';
+import dBraunersTr from './suppliers-i18n/d-brauners.tr.json';
+import dBraunersEs from './suppliers-i18n/d-brauners.es.json';
+import dBraunersPt from './suppliers-i18n/d-brauners.pt.json';
+import dBraunersHe from './suppliers-i18n/d-brauners.he.json';
+import dBraunersHi from './suppliers-i18n/d-brauners.hi.json';
+import dBraunersAr from './suppliers-i18n/d-brauners.ar.json';
+import dBraunersCatalog from './suppliers-i18n/d-brauners.catalog.json';
 import cellahealRu from './suppliers-i18n/cellaheal.ru.json';
 import cellahealEn from './suppliers-i18n/cellaheal.en.json';
 import cellahealKo from './suppliers-i18n/cellaheal.ko.json';
@@ -4198,6 +4213,35 @@ export const suppliers: SupplierProfile[] = [
     certs: [],
     i18n: {
       ru: mk(naapRu as any), en: mk(naapEn as any), ko: mk(naapKo as any), zh: mk(naapZh as any), ja: mk(naapJa as any), it: mk(naapIt as any), de: mk(naapDe as any), fr: mk(naapFr as any), tr: mk(naapTr as any), es: mk(naapEs as any), pt: mk(naapPt as any), he: mk(naapHe as any), hi: mk(naapHi as any), ar: mk(naapAr as any),
+    },
+  },
+  {
+    slug: 'd-brauners',
+    category: 'cosmetics',
+    country: 'kr',
+    name: 'RUACH COSMETIC CO., LTD.',
+    brand: 'D.Brauners',
+    status: 'provided',
+    legalRole: 'owner',
+    /* Согласие на публикацию профиля и соцсетей — письмо Kayla Jiwon Kim
+       30.11.2026 15:49 KST (msg 1a22b37fcf490490, ящик Антона и Ирины):
+       «мы рады согласиться на оба пункта» (публикация профиля на сайте +
+       использование промоматериалов в соцсетях). Цены не публикуются
+       (решение HQ при разборе): прайс-лист содержит оптовые цены, которые
+       компания не называла в переписке как материал для публикации, только
+       минимальный объём партии (от 100 единиц за SKU). Год основания и тип
+       производства (собственное/контрактное) — не указаны: компания
+       сообщила, что передаст эти данные отдельно, профиль дополнится после
+       ответа. Регистрация FDA MoCRA подтверждена для всех трёх товаров и
+       экспорт в Тайвань — из письма компании от 21.10.2026 и 30.11.2026.
+       T-20261130-083 (из T-20261130-041). */
+    brandColors: { deep: '#1A1816', sky: '#EDEAE3', accent: '#9A8F7D', bg: '#FAF8F5' },
+    voice: 'clinical',
+    logoUrl: '/img/suppliers/d-brauners/logo.png',
+    catalog: dBraunersCatalog,
+    certs: ['MoCRA'],
+    i18n: {
+      ru: mk(dBraunersRu as any), en: mk(dBraunersEn as any), ko: mk(dBraunersKo as any), zh: mk(dBraunersZh as any), ja: mk(dBraunersJa as any), it: mk(dBraunersIt as any), de: mk(dBraunersDe as any), fr: mk(dBraunersFr as any), tr: mk(dBraunersTr as any), es: mk(dBraunersEs as any), pt: mk(dBraunersPt as any), he: mk(dBraunersHe as any), hi: mk(dBraunersHi as any), ar: mk(dBraunersAr as any),
     },
   },
   {

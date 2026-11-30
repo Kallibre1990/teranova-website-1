@@ -1,0 +1,49 @@
+[
+  {
+    "line": "EXO:GENIC",
+    "items": [
+      {
+        "name": "EXO:GENIC PDRN Hy Boosting Ampoule",
+        "img": "/img/suppliers/d-brauners/products/exogenic-pdrn-ampoule.jpg",
+        "volume": "50 ml",
+        "actives": [
+          "Madeca Exosome (100M)",
+          "PDRN",
+          "NMN"
+        ],
+        "certs": [
+          "MoCRA"
+        ]
+      },
+      {
+        "name": "EXO:GENIC PDRN Hy Repair Cream",
+        "img": "/img/suppliers/d-brauners/products/exogenic-pdrn-cream.jpg",
+        "volume": "50 ml",
+        "actives": [
+          "Madeca Exosome (100M)",
+          "Centella PDRN",
+          "8 Growth Factors"
+        ],
+        "certs": [
+          "MoCRA"
+        ]
+      }
+    ]
+  },
+  {
+    "line": "Zero-Step Cleanser",
+    "items": [
+      {
+        "name": "Zero-Step Gel to Foam Cleanser",
+        "img": "/img/suppliers/d-brauners/products/zero-step-cleanser.jpg",
+        "volume": "150 ml",
+        "actives": [
+          "Aqua Ceramide"
+        ],
+        "certs": [
+          "MoCRA"
+        ]
+      }
+    ]
+  }
+]
