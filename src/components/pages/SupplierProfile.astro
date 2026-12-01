@@ -1160,6 +1160,9 @@ function monogram(name: string): string {
     border: 1px solid color-mix(in srgb, var(--ds-sky) 22%, transparent);
   }
   .sp-line__shot img { width: 86%; height: 86%; object-fit: contain; mix-blend-mode: multiply; }
+  .sp[data-supplier="plu"] .sp-line { display: flex; flex-direction: column; align-items: flex-start; min-width: 0; }
+  .sp[data-supplier="plu"] .sp-line__shot { flex: none; overflow: hidden; box-sizing: border-box; }
+  .sp[data-supplier="plu"] .sp-line__shot img { display: block; width: 86%; height: 86%; max-width: 100%; max-height: 100%; min-height: 0; object-fit: contain; }
   .sp-line__ic { width: 40px; height: 40px; border-radius: 11px; display: grid; place-items: center; color: var(--ds-sky); background: color-mix(in srgb, var(--ds-sky) 12%, #fff); border: 1px solid color-mix(in srgb, var(--ds-sky) 26%, transparent); margin-bottom: 14px; }
   .sp-line__ic svg { width: 22px; height: 22px; }
   .sp-line__nm { font-size: 1.12rem; font-weight: 800; color: var(--ds-deep); letter-spacing: -0.01em; }
