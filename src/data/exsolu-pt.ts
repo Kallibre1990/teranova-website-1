@@ -8,7 +8,7 @@ export const portugueseCopy = {
   caution: 'Fornecemos a documentação cosmética padrão da linha profissional. A classificação dos produtos e as utilizações permitidas dependem do mercado de destino. Siga as instruções do produto; este catálogo não fornece protocolos de tratamento.',
   compositionNote: 'Apresentamos alguns dos ingredientes indicados na nossa documentação de produtos. Estas listas não substituem uma declaração INCI completa.',
   professional: 'A nossa linha profissional inclui 17 produtos, entre os quais formulações com biopolímeros, exossomas e ingredientes para os cuidados da pele e do couro cabeludo.',
-  daily: 'Os nossos cinco produtos para os cuidados da pele incluem uma máscara noturna e séruns para hidratação, firmeza e um aparência mais luminosa da pele.',
+  daily: 'Os nossos cinco produtos para os cuidados da pele incluem uma máscara noturna e séruns para hidratação, firmeza e uma aparência mais luminosa da pele.',
   notice: 'Siga as instruções do produto e os requisitos do mercado de destino.',
   nad: 'Instrução do fabricante: não injetar. Formato para nebulizador; siga as instruções do fabricante.',
 };
@@ -44,17 +44,17 @@ export const portugueseSkincare: Record<string, { name: string; description: str
   },
   S2: {
     name: 'EXSOLU Sérum iluminador de ginseng',
-    description: 'Sérum diário para um aparência mais luminosa da pele e fresca. A formulação contém PDRN de ginseng, niacinamida, ácido tranexâmico, glutationa e vitamina C. O ácido hialurônico, o polissacárido de Tremella fuciformis e um complexo de nove tipos de colágeno hidratam e ajudam a dar à pele uma aparência luminosa, lisa e hidratada.',
+    description: 'Sérum diário para uma aparência mais luminosa e fresca da pele. A formulação contém PDRN de ginseng, niacinamida, ácido tranexâmico, glutationa e vitamina C. O ácido hialurônico, o polissacárido de Tremella fuciformis e um complexo de nove tipos de colágeno hidratam e ajudam a dar à pele uma aparência luminosa, lisa e hidratada.',
     ingredients: 'PDRN de ginseng, niacinamida, ácido tranexâmico, glutationa, vitamina C, complexo de nove tipos de colágeno',
   },
   S3: {
     name: 'EXSOLU Sérum iluminador com vesículas · Cuidado intensivo',
-    description: 'Sérum para cuidados intensivos localizados, desde o região dos olhos e dos lábios até áreas delicadas, como as axilas e a linha do biquíni. O cuidado intensivo no formato de 10 mL responde a necessidades específicas da pele. Hidrata as áreas selecionadas e ajuda a dar à pele uma aparência lisa, luminosa e saudável.',
+    description: 'Sérum para cuidados intensivos localizados, desde a região dos olhos e dos lábios até áreas delicadas, como as axilas e a linha do biquíni. O cuidado intensivo no formato de 10 mL responde a necessidades específicas da pele. Hidrata as áreas selecionadas e ajuda a dar à pele uma aparência lisa, luminosa e saudável.',
     ingredients: 'Vesículas extracelulares de brócolis, vitamina B12, sistema de transporte Reprosome™',
   },
   S4: {
     name: 'EXSOLU Sérum iluminador com vesículas · Cuidado diário',
-    description: 'Sérum fácil de integrar na rotina diária de cuidados, desde o região dos olhos e dos lábios até áreas delicadas, como as axilas e a linha do biquíni. O cuidado diário no formato de 30 mL permite cuidar das áreas selecionadas de forma suave e regular; a apresentação também é adequada para áreas mais amplas. Utilize o cuidado diário todos os dias para hidratar a pele e manter a sua aparência saudável. Combine com o cuidado intensivo nas zonas que necessitem de uma atenção mais específica.',
+    description: 'Sérum fácil de integrar na rotina diária de cuidados, desde a região dos olhos e dos lábios até áreas delicadas, como as axilas e a linha do biquíni. O cuidado diário no formato de 30 mL permite cuidar das áreas selecionadas de forma suave e regular; a apresentação também é adequada para áreas mais amplas. Utilize o cuidado diário todos os dias para hidratar a pele e manter a sua aparência saudável. Combine com o cuidado intensivo nas zonas que necessitem de uma atenção mais específica.',
     ingredients: 'Vesículas extracelulares de brócolis, vitamina B12, sistema de transporte Reprosome™',
   },
 };
