@@ -26,7 +26,7 @@ try {
   });
   const page = await context.newPage();
   const runtime = [];
-  page.on('console', message => { if (message.type() === 'error') runtime.push({ type: 'console.error', text: message.text() }); });
+  page.on('console', message => { if (message.type() === 'error') runtime.push({ type: 'console.error', text: message.text(), url: message.location().url, analyticsBlocked: message.location().url === 'https://static.cloudflareinsights.com/beacon.min.js' }); });
   page.on('pageerror', error => runtime.push({ type: 'pageerror', text: error.message }));
   page.on('response', response => {
     if (response.url().startsWith(base + '/') && response.status() >= 400)
@@ -116,7 +116,7 @@ try {
     report.clicks.push({label, expected, actual: new URL(page.url()).pathname + new URL(page.url()).hash, h1: await page.locator('h1').innerText()});
   }
   report.status = report.pages.every(p => p.http === 200 && p.h1 && p.scrollWidth <= p.viewport &&
-    p.imageSizes.every(i => i.rendered[0] <= i.natural[0] + 1 && i.rendered[1] <= i.natural[1] + 1) && !p.overflow.length && !p.overlaps.length && !p.outsideCard.length && !p.brokenImages.length && !p.runtime.length)
+    p.imageSizes.every(i => i.rendered[0] <= i.natural[0] + 1 && i.rendered[1] <= i.natural[1] + 1) && !p.overflow.length && !p.overlaps.length && !p.outsideCard.length && !p.brokenImages.length && !p.runtime.filter(e => !e.analyticsBlocked).length)
     ? 'automated-pass-manual-review-required' : 'fail';
   // Screenshots, CTA/menu interactions and contrast still need a human/agent browser review.
 } catch (error) {
