@@ -98,6 +98,22 @@ async function main() {
   if (!extraFootnoteProblems.some((p) => p.includes('nothing to disclose'))) {
     throw new Error('negative control failed: unnecessary footnote was not caught');
   }
+  // T-20261201-080: content after the footnote, before the site footer,
+  // must fail; the same footnote immediately before <footer> must not.
+  const contentAfterNote = '<h1 class="sp-name">Brand</h1><p class="sp-brand-note">note</p><section>late content</section><footer>f</footer>';
+  const contentAfterNoteProblems = checkProfileDisclosure(contentAfterNote, {
+    brandField: 'Brand', companyName: 'Legal Entity Co', noteClass: 'sp-brand-note', legacyClasses: ['sp-legal'],
+  });
+  if (!contentAfterNoteProblems.some((p) => p.includes('follows the footnote'))) {
+    throw new Error('negative control failed: content after the footnote was not caught');
+  }
+  const noteLastProblems = checkProfileDisclosure(
+    '<h1 class="sp-name">Brand</h1><p class="sp-brand-note">note</p><footer>f</footer>',
+    { brandField: 'Brand', companyName: 'Legal Entity Co', noteClass: 'sp-brand-note', legacyClasses: ['sp-legal'] },
+  );
+  if (noteLastProblems.length) {
+    throw new Error(`negative control failed: footnote immediately before <footer> was wrongly flagged: ${noteLastProblems.join('; ')}`);
+  }
 
   // T-20261201-080: the test must catch a profile with no brand, and stay
   // quiet once the brand is set (fixture mirrors the real shape: h1 and
