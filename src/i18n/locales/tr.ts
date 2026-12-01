@@ -68,6 +68,9 @@ const tr: DeepPartial<UIDict> = {
     link: "Nasıl doğruluyoruz",
     role_owner: "Marka sahibi",
     role_manufacturer: "Üretici",
+    and: "ve",
+    brand_owner_note: "{brand} markası {company} şirketine aittir.",
+    brands_owner_note: "{brands} markaları {company} şirketine aittir.",
   },
 
   categories: {

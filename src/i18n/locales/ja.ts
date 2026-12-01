@@ -68,6 +68,9 @@ const ja: DeepPartial<UIDict> = {
     link: "検証の方法",
     role_owner: "ブランド保有企業",
     role_manufacturer: "製造元",
+    and: "と",
+    brand_owner_note: "{brand} ブランドは {company} が所有しています。",
+    brands_owner_note: "{brands} ブランドは {company} が所有しています。",
   },
 
   categories: {

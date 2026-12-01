@@ -70,6 +70,9 @@ const es: DeepPartial<UIDict> = {
     link: "Cómo verificamos",
     role_owner: "Propietario de la marca",
     role_manufacturer: "Fabricante",
+    and: "y",
+    brand_owner_note: "La marca {brand} pertenece a {company}.",
+    brands_owner_note: "Las marcas {brands} pertenecen a {company}.",
   },
 
   categories: {

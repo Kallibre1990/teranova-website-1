@@ -68,6 +68,9 @@ const zh: DeepPartial<UIDict> = {
     link: "我们如何核验",
     role_owner: "品牌所有方",
     role_manufacturer: "生产商",
+    and: "和",
+    brand_owner_note: "{brand} 品牌归 {company} 所有。",
+    brands_owner_note: "{brands} 品牌归 {company} 所有。",
   },
 
   categories: {
