@@ -132,7 +132,7 @@
   "inputs": [
     {
       "path": "src/data/suppliers-i18n/agafar.fr.json",
-      "sha256": "ce200644906ccdc8920480b4879fe661c80c90f82b194232b27d30d5a5a5a46d"
+      "sha256": "10b33788ee93d1a82b85aee5be5dfc4eaa93fd7f96184c26ea2a0eb19f29509b"
     },
     {
       "path": "src/data/suppliers-i18n/agafar.catalog.json",
@@ -144,7 +144,7 @@
     },
     {
       "path": "src/i18n/locale-policy.mjs",
-      "sha256": "ec1bc120ea64bd989e59f7998341be38ebc9fe716aa244886c84226c15efe163"
+      "sha256": "57392e5a15873ae9c9435507c269ee049f07be9e88890f27260aa9352c251bd1"
     },
     {
       "path": "scripts/gen-agafar-pdfs.py",

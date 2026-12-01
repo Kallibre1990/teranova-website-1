@@ -93,7 +93,7 @@ export const TEXTS = {
       { n: 'Проверено — личный визит', d: 'Мы были в офисе или на производстве, встречались с руководством и делали фотографии. На странице стоят дата и снимки. Встреча на выставке визитом не считается.' },
       { n: 'Информация предоставлена компанией', d: 'Статус по умолчанию. Всё на странице взято из материалов производителя, и страница говорит об этом прямо, а не мелким шрифтом внизу.' },
     ],
-    verify_note: 'Сертификаты и регистрации показываются так, как их заявила компания. Копии передаются покупателю на стадии сделки, а не публикуются на витрине.',
+    verify_note: 'Копии сертификатов и регистраций передаются покупателю на стадии сделки и не публикуются на витрине.',
 
     /* 8. Сделка */
     deal_lbl: 'Как это работает',
@@ -223,7 +223,7 @@ export const TEXTS = {
       { n: 'Verified — personal visit', d: 'We have been to the office or the plant, met management and taken photographs. The page carries the date and the photographs. A meeting at a trade show does not count as a visit.' },
       { n: 'Information provided by the company', d: 'The default. Everything on the page comes from the manufacturer\u2019s own materials, and the page says so plainly rather than in small print at the bottom.' },
     ],
-    verify_note: 'Certificates and registrations are shown as stated by the company. Copies go to a buyer at the deal stage; they are not published on the platform.',
+    verify_note: 'Copies of certificates and registrations go to a buyer at the deal stage; they are not published on the platform.',
 
     deal_lbl: 'How it works',
     deal_h: 'The path of a deal',
@@ -344,7 +344,7 @@ export const TEXTS = {
       { n: '확인함 — 직접 방문', d: '저희 직원이 사무실이나 공장을 직접 찾아가 경영진을 만나고 사진을 촬영했습니다. 페이지에 날짜와 사진이 함께 실립니다. 전시회에서의 만남은 방문으로 보지 않습니다.' },
       { n: '회사 제공 정보', d: '기본 표시입니다. 페이지의 모든 내용이 제조사 자료에서 나왔음을 작은 글씨가 아니라 분명하게 밝힙니다.' },
     ],
-    verify_note: '인증과 등록은 회사가 밝힌 내용으로 표시합니다. 사본은 플랫폼에 공개되지 않고 거래 단계에서 바이어에게 전달됩니다.',
+    verify_note: '인증서와 등록 서류의 사본은 플랫폼에 공개되지 않고 거래 단계에서 바이어에게 전달됩니다.',
 
     deal_lbl: '진행 방식',
     deal_h: '거래가 진행되는 과정',
