@@ -21,6 +21,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { spawn, spawnSync } from 'node:child_process';
 import { deckHTML } from './pres-deck.mjs';
+import { brandOwnerFootnote } from '../src/i18n/brand-owner-footnote.mjs';
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
@@ -759,7 +760,17 @@ const baseCSS = (C) => `
   .sub { color: #6b7583; font-size: 12px; margin: 0 0 20px; }
   .disc { color: #98a1ad; font-size: 10px; line-height: 1.55; margin-top: 16px; }
   .sign { color: #6b7583; font-size: 10px; font-weight: 700; margin-top: 8px; }
+  .brand-note { color: #98a1ad; font-size: 9px; line-height: 1.5; margin-top: 10px; }
 `;
+
+/* R-087 (T-20261201-078): the PDF cover shows only the brand (cfg.brand) —
+   which company owns it is one footnote, on the document's last page, right
+   above the signature line. `safe` is whichever escaping the caller already
+   uses (`esc` for plain Latin builders, `T`/`bidiSafe` where RTL is in play). */
+function brandNoteHTML(cfg, lang, safe) {
+  const note = brandOwnerFootnote(lang, cfg.brand, cfg.supplier);
+  return note ? `<div class="brand-note">${safe(note)}</div>` : '';
+}
 
 function termsHTML(cfg, lang) {
   const C = cfg.colors;
@@ -777,11 +788,12 @@ function termsHTML(cfg, lang) {
   </style></head><body>
     <div class="hd"><span class="b">TERANOVA GROUP</span><span class="r">${T(d.terms_h)}</span></div>
     <hr class="top">
-    <h1>${T(cfg.supplier)} · ${T(cfg.brand)}</h1>
+    <h1>${T(cfg.brand)}</h1>
     <div class="sub">${T(d.descriptor)}</div>
     ${rows}
     <div class="disc">${T(d.terms_disc)}</div>
     <div class="sign">${SIGN}</div>
+    ${brandNoteHTML(cfg, lang, T)}
   </body></html>`;
 }
 
@@ -811,10 +823,10 @@ function priceHTML(cfg, lang, priceLines) {
     td.pr { text-align: right; color: ${C.deep}; font-weight: 700; white-space: nowrap; }
     td.pr .req { font-weight: 600; font-size: 10px; color: #8a8a8a; font-style: italic; }
   </style></head><body>
-    <div class="hd"><span class="b">TERANOVA GROUP</span><span class="r">${T(cfg.supplier)} · ${T(cfg.brand)} · ${T(cfg.basis)}</span></div>
+    <div class="hd"><span class="b">TERANOVA GROUP</span><span class="r">${T(cfg.brand)} · ${T(cfg.basis)}</span></div>
     <hr class="top">
     <h1>${T(h.title)}</h1>
-    <div class="sub">${T(cfg.supplier)} · ${T(cfg.brand)}</div>
+    <div class="sub">${T(cfg.brand)}</div>
     <table>
       <!-- he: isolating ", USD" together (comma inside the bdi) pushes the comma to the
            far end instead of next to the Hebrew word — confirmed by rendering both forms
@@ -825,6 +837,7 @@ function priceHTML(cfg, lang, priceLines) {
     </table>
     <div class="disc">${T(disc)}</div>
     <div class="sign">${SIGN}</div>
+    ${brandNoteHTML(cfg, lang, T)}
   </body></html>`;
 }
 
@@ -843,9 +856,9 @@ function catalogHTML(cfg, lang, groups) {
     line: j.ui.lines_h || title,
     items: (j.content.lines || []).map((line) => ({ name: line.name, volume: line.note })),
   }];
-  const head = `<div class="hd"><span class="b">TERANOVA GROUP</span><span class="r">${esc(cfg.supplier)} · ${esc(cfg.brand)}</span></div>
-    <hr class="top"><h1>${esc(title)}</h1><div class="sub">${esc(cfg.supplier)} · ${esc(cfg.brand)}</div>`;
-  const foot = `<div class="disc">${esc(j.ui.terms_disc || '')}</div><div class="sign">${SIGN}</div>`;
+  const head = `<div class="hd"><span class="b">TERANOVA GROUP</span><span class="r">${esc(cfg.brand)}</span></div>
+    <hr class="top"><h1>${esc(title)}</h1><div class="sub">${esc(cfg.brand)}</div>`;
+  const foot = `<div class="disc">${esc(j.ui.terms_disc || '')}</div><div class="sign">${SIGN}</div>${brandNoteHTML(cfg, lang, esc)}`;
 
   if (cfg.catalogPhotos && catalogGroups.some((g) => g.items.some((it) => it.box || it.shelfLifeMonths || it.ean || it.abs))) {
     const boxH = BOX_H[lang] || BOX_H.en;
@@ -974,9 +987,9 @@ function presHTML(cfg, lang) {
     .td { font-size: 10.5px; color: #444d5a; line-height: 1.45; }
     .note { color: #98a1ad; font-size: 9.5px; line-height: 1.5; margin-top: 5px; }
   </style></head><body>
-    <div class="hd"><span class="b">TERANOVA GROUP</span><span class="r">${cfg.supplier} · ${cfg.brand}</span></div>
+    <div class="hd"><span class="b">TERANOVA GROUP</span><span class="r">${cfg.brand}</span></div>
     <hr class="top">
-    <h1>${cfg.supplier}</h1>
+    <h1>${cfg.brand}</h1>
     <div class="sub"><i>${esc(d.tagline)}</i> — ${esc(d.descriptor)}</div>
     <div>${tags(d.facts)}</div>
     <h2>${esc(d.ui.about_h)}</h2>
@@ -994,6 +1007,7 @@ function presHTML(cfg, lang) {
     <p>${esc(d.exportNote)}</p>
     <div class="disc">${esc(disc)}</div>
     <div class="sign">${SIGN}</div>
+    ${brandNoteHTML(cfg, lang, esc)}
   </body></html>`;
 }
 

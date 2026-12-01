@@ -5,19 +5,19 @@
    hub keeps the old /catalog/two-tigers/ URL alive without a 404 and
    without re-publishing either brand's catalog here — it only carries the
    company-level description and links onward (T-20261127-042). */
-import { ui, type Lang } from '../../i18n/ui';
+import type { Lang } from '../../i18n/ui';
 import { localizePath } from '../../i18n/utils';
 import { supplierBySlug, supplierContent } from '../../data/suppliers';
+import { brandOwnerFootnote } from '../../i18n/brand-owner-footnote.mjs';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 
 const hub = supplierBySlug('two-tigers')!;
 const hc = supplierContent(hub, lang);
-const t = ui[lang];
-/* Same brand-first rule as every other cosmetics profile (T-20261129-067):
-   the H1 is the consumer brand(s), the legal entity is disclosed below as
-   its own role line. */
-const legalRoleLabel = hub.legalRole === 'manufacturer' ? t.verify.role_manufacturer : t.verify.role_owner;
+/* Same brand-first rule as every other profile (T-20261129-067, R-087): the
+   H1 is the consumer brand(s); who owns them is disclosed once, at the very
+   end of the page, right before the site footer — never near the H1. */
+const brandFootnote = brandOwnerFootnote(lang, hub.brand, hub.name);
 
 const brands = (['wati-for-skin', 'dr-papirub'] as const).map((slug) => {
   const profile = supplierBySlug(slug)!;
@@ -35,7 +35,6 @@ const brands = (['wati-for-skin', 'dr-papirub'] as const).map((slug) => {
 <article class="tt">
   <header class="tt-hero wrap">
     <h1>{hub.brand}</h1>
-    <p class="tt-legal">{legalRoleLabel} — {hub.name}</p>
     <p class="tt-lead">{hc.descriptor}</p>
     <p class="tt-about">{hc.about[0]}</p>
   </header>
@@ -52,6 +51,8 @@ const brands = (['wati-for-skin', 'dr-papirub'] as const).map((slug) => {
       </a>
     ))}
   </section>
+
+  {brandFootnote && <p class="tt-brand-note wrap">{brandFootnote}</p>}
 </article>
 
 <style>
@@ -61,10 +62,10 @@ const brands = (['wati-for-skin', 'dr-papirub'] as const).map((slug) => {
   .tt a { color: inherit; text-decoration: none; }
   .tt-hero { padding-block: 64px 48px; max-width: 70ch; }
   .tt-hero h1 { font-size: clamp(2rem, 4vw, 3.2rem); line-height: 1.1; letter-spacing: -.03em; font-weight: 650; }
-  .tt-legal { margin-top: 12px; font-size: 0.92rem; font-weight: 600; color: var(--tt-muted); }
   .tt-lead { margin-top: 20px; font-size: 1.15rem; font-weight: 600; color: var(--tt-accent); }
   .tt-about { margin-top: 16px; color: var(--tt-muted); max-width: 62ch; }
   .tt-brands { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; padding-block: 0 72px; }
+  .tt-brand-note { font-size: 0.78rem; line-height: 1.6; color: var(--tt-muted); text-align: center; max-width: 70ch; margin: 0 auto 56px; }
   .tt-card { display: flex; flex-direction: column; background: white; border: 1px solid var(--tt-line); border-radius: 18px; overflow: hidden; transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease; }
   .tt-card:hover { transform: translateY(-3px); border-color: var(--tt-accent); box-shadow: 0 14px 30px oklch(24% .03 35 / 12%); }
   .tt-card__img { width: 100%; aspect-ratio: 1; object-fit: cover; display: block; background: var(--tt-paper); }

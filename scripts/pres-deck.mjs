@@ -9,6 +9,8 @@
    сами. Заглавные буквы к названиям брендов не применяем — турецкая локаль
    ломает на них i → İ (LICORNE → LİCORNE). */
 
+import { brandOwnerFootnote } from '../src/i18n/brand-owner-footnote.mjs';
+
 export const esc = (s) =>
   String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
@@ -38,6 +40,13 @@ function shade(hex, f) {
 
 export const chips = (arr, cls = 'chip') =>
   (arr || []).map((t) => `<span class="${cls}">${esc(t)}</span>`).join('');
+
+/* R-087 (T-20261201-078): who owns the brand is one small line on the deck's
+   last page, below the CTA — the cover (h1 below) stays brand-only. */
+function brandNote(cfg, lang) {
+  const note = brandOwnerFootnote(lang, cfg.brand, cfg.supplier);
+  return note ? `<div class="brand-note">${bidiSafe(note, lang)}</div>` : '';
+}
 
 /* Позиция каталога без фотографии — не пустая рамка, а плашка с монограммой,
    как на сайте (SupplierProfile.astro monogram()). Нужна там, где товар ещё
@@ -183,6 +192,7 @@ export function deckCSS(C, voice) {
   .cta .d { font-size: 9.5pt; color: #48525f; margin-top: 2mm; line-height: 1.55; }
   .foot { margin-top: auto; padding-top: 5mm; display: flex; justify-content: space-between;
           font-size: 7.5pt; color: #98a1ad; border-top: 1px solid ${line}; }
+  .brand-note { color: #98a1ad; font-size: 7.5pt; line-height: 1.5; margin-top: 3mm; }
 
   /* ── манера бренда: идёт последней, поэтому перекрывает базовые правила ── */
   .cover__art { position: absolute; inset: 0; width: 100%; height: 100%; }
@@ -375,7 +385,7 @@ export function deckHTML(cfg, lang, d, t, cat, hero, logo) {
         (last ? `<div class="disc">${esc(t.terms_disc)}</div>` : ''),
         last ? `<div class="cta"><div class="h">${esc(u.cta_h || 'Interested in this supplier?')}</div>
        <div class="d">${esc(u.cta_d || '')}</div>
-       <div class="d" style="font-weight:700">Teranova Group · info@teranovagroup.com · teranovagroup.com</div></div>` : ''));
+       <div class="d" style="font-weight:700">Teranova Group · info@teranovagroup.com · teranovagroup.com</div></div>${brandNote(cfg, lang)}` : ''));
     });
   }
 
