@@ -4,13 +4,13 @@
     "descriptor": "A THEMAQUEEN concentra-se em massageadores refrescantes, escovas de limpeza facial e escovas para o couro cabeludo",
     "origin": "Republic of Korea",
     "about": [
-      "A THEMAQUEEN é uma fabricante coreana de dispositivos de beleza fundada em 2014. O site oficial declara fornecimento OEM para marcas de cosméticos coreanas e internacionais, além de marca própria.",
-      "Os sites oficiais declaram produção na Coreia com moldes próprios e designs protegidos por patente. A Teranova verifica separadamente os documentos de produção, técnicos e de propriedade intelectual aplicáveis a cada projeto B2B."
+      "A THEMAQUEEN é uma fabricante coreana de dispositivos de beleza fundada em 2014. Fornece produtos OEM a marcas de cosméticos coreanas e internacionais e tem também marca própria.",
+      "A produção é feita na Coreia com moldes próprios e os designs são protegidos por patente. A Teranova verifica separadamente os documentos de produção, técnicos e de propriedade intelectual aplicáveis a cada projeto B2B."
     ],
     "facts": [
       "Fundada em 2014",
       "Categorias: massagem refrescante, escovas de limpeza e para o couro cabeludo",
-      "Atividade OEM declarada no site oficial",
+      "Atividade OEM",
       "Documentos e adequação verificados por projeto"
     ],
     "channels": [
@@ -35,7 +35,7 @@
     "tech": [
       {
         "name": "Project-specific verification",
-        "note": "A empresa descreve moldes próprios, design original e produção na Coreia. O âmbito do fornecimento, os direitos sobre o modelo, os testes e a rotulagem são confirmados separadamente antes de cada transação."
+        "note": "Moldes próprios, design original e produção na Coreia. O âmbito do fornecimento, os direitos sobre o modelo, os testes e a rotulagem são confirmados separadamente antes de cada transação."
       }
     ],
     "formats": [
@@ -43,7 +43,7 @@
       "Escovas de limpeza facial",
       "Escovas para o couro cabeludo"
     ],
-    "exportNote": "A THEMAQUEEN autorizou por escrito um perfil corporativo. Não são publicadas páginas individuais de produto, contactos diretos, listas de clientes, números de patente, certificados, preços ou condições confidenciais.",
+    "exportNote": "Não são publicadas páginas individuais de produto, contactos diretos, listas de clientes, números de patente, certificados, preços ou condições confidenciais.",
     "terms": [
       {
         "label": "Cooperação",
@@ -83,6 +83,6 @@
     "certs_h": "Certificações",
     "certs_note": "",
     "products_h": "Produtos",
-    "products_note": "As imagens oficiais da THEMAQUEEN mostram as principais categorias. Não são publicadas fichas individuais de produto."
+    "products_note": "As imagens da THEMAQUEEN mostram as principais categorias. Não são publicadas fichas individuais de produto."
   }
 }

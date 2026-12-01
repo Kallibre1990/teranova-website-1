@@ -11,9 +11,9 @@
     "facts": [
       "DOTS CORPORATION, Repubblica di Corea; fondata ad aprile 2020",
       "17 articoli a catalogo: tonico, mist, sieri, creme, protezione solare e maschere in tessuto",
-      "Prodotti sviluppati con 10 farmacisti in stabilimenti OEM/ODM coreani (dati aziendali)",
-      "La linea Vita3 è presentata con doppia funzione, illuminante e antirughe; test di irritazione su pelle sensibile completati (dati aziendali)",
-      "In vendita in Corea presso Olive Young, Coupang e duty free; in Giappone in oltre 1.000 negozi fisici (dati aziendali)",
+      "Prodotti sviluppati con 10 farmacisti in stabilimenti OEM/ODM coreani",
+      "La linea Vita3 ha doppia funzione, illuminante e antirughe; test di irritazione su pelle sensibile completati",
+      "In vendita in Corea presso Olive Young, Coupang e duty free; in Giappone in oltre 1.000 negozi fisici",
       "Priorità di espansione: Turchia e nuovi mercati"
     ],
     "channels": [
@@ -54,15 +54,15 @@
       "Tonici, mist, sieri, creme, protezione solare, maschere in tessuto",
       "Formati e set su richiesta"
     ],
-    "exportNote": "Le forniture verso Giappone, Vietnam e Cina non sono offerte tramite Teranova. Per i paesi CSI valgono restrizioni: la fornitura si valuta con l’azienda caso per caso. Formulazione, etichettatura, certificati e registrazioni si confermano per il mercato e il progetto specifici prima dell’accordo. Le condizioni commerciali si discutono individualmente.",
+    "exportNote": "Giappone, Vietnam e Cina sono mercati in cui il marchio è già attivo. Per i paesi CSI la fornitura si valuta con l’azienda caso per caso. Formulazione, etichettatura, certificati e registrazioni si confermano per il mercato e il progetto specifici prima dell’accordo. Le condizioni commerciali si discutono individualmente.",
     "terms": [
       {
         "label": "Collaborazione",
         "value": "Richieste B2B e trattative tramite Teranova."
       },
       {
-        "label": "Aree geografiche",
-        "value": "Esclusi Giappone, Vietnam e Cina; CSI solo previo accordo con l’azienda."
+        "label": "Territori",
+        "value": "Esclusi Giappone, Vietnam e Cina, dove il marchio è già attivo; CSI solo previo accordo con l’azienda."
       },
       {
         "label": "Campioni",
@@ -70,7 +70,7 @@
       },
       {
         "label": "Certificati e registrazioni",
-        "value": "L'azienda indica nel listino i prodotti con certificazione e registrazione completate; le copie dei documenti vengono fornite a trattativa confermata."
+        "value": "Nel listino sono indicati i prodotti con certificazione e registrazione completate; le copie dei documenti vengono fornite a trattativa confermata."
       },
       {
         "label": "Prezzo all'ingrosso e ordine minimo",
@@ -101,8 +101,8 @@
     "verified_suppliers": "Fornitori verificati",
     "certs_h": "Certificazioni",
     "products_h": "Prodotti",
-    "products_note": "La gamma è descritta in base ai materiali dell’azienda. Formati, formule e specifiche si confermano su richiesta.",
-    "gallery_h": "Materiali dell’azienda",
-    "gallery_note": "Le immagini sono tratte dalla presentazione del marchio fornita da DOTS CORPORATION a Teranova. Sono materiali dell’azienda, non una nostra visita allo stabilimento."
+    "products_note": "Formati, formule e specifiche si confermano su richiesta.",
+    "gallery_h": "Prodotti",
+    "gallery_note": ""
   }
 }

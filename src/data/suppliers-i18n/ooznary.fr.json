@@ -11,9 +11,9 @@
     "facts": [
       "DOTS CORPORATION, République de Corée ; fondée en avril 2020",
       "17 références au catalogue : toner, brume, sérums, crèmes, protection solaire et masques en tissu",
-      "Produits développés avec 10 pharmaciens dans des usines OEM/ODM coréennes (données de l'entreprise)",
-      "La ligne Vita3 est présentée comme double action, éclat et anti-rides ; tests d'irritation sur peau sensible réalisés (données de l'entreprise)",
-      "Vendue en Corée chez Olive Young, Coupang et en duty free ; au Japon dans plus de 1 000 magasins physiques (données de l'entreprise)",
+      "Produits développés avec 10 pharmaciens dans des usines OEM/ODM coréennes",
+      "La ligne Vita3 est à double action, éclat et anti-rides ; tests d'irritation sur peau sensible réalisés",
+      "Vendue en Corée chez Olive Young, Coupang et en duty free ; au Japon dans plus de 1 000 magasins physiques",
       "Priorité d'expansion : Turquie et nouveaux marchés"
     ],
     "channels": [
@@ -54,15 +54,15 @@
       "Lotions, brumes, sérums, crèmes, protection solaire, masques en tissu",
       "Contenances et coffrets sur demande"
     ],
-    "exportNote": "Les livraisons vers le Japon, le Vietnam et la Chine ne sont pas proposées via Teranova. Des restrictions s’appliquent aux pays de la CEI : toute livraison se discute au cas par cas avec l’entreprise. Formule, étiquetage, certificats et enregistrements sont confirmés pour le marché et le projet concernés avant l’accord. Les conditions commerciales sont discutées individuellement.",
+    "exportNote": "Le Japon, le Vietnam et la Chine sont des marchés où la marque est déjà présente. Pour les pays de la CEI, toute livraison se discute au cas par cas avec l’entreprise. Formule, étiquetage, certificats et enregistrements sont confirmés pour le marché et le projet concernés avant l’accord. Les conditions commerciales sont discutées individuellement.",
     "terms": [
       {
         "label": "Coopération",
         "value": "Demandes B2B et négociations via Teranova."
       },
       {
-        "label": "Zones",
-        "value": "Hors Japon, Vietnam et Chine ; CEI uniquement avec l’accord de l’entreprise."
+        "label": "Territoires",
+        "value": "Hors Japon, Vietnam et Chine, où la marque est déjà présente ; CEI uniquement avec l’accord de l’entreprise."
       },
       {
         "label": "Échantillons",
@@ -70,7 +70,7 @@
       },
       {
         "label": "Certificats et enregistrements",
-        "value": "L'entreprise signale dans sa liste de prix les produits dont la certification et l'enregistrement sont finalisés ; les copies des documents sont fournies une fois la transaction confirmée."
+        "value": "La liste de prix signale les produits dont la certification et l'enregistrement sont finalisés ; les copies des documents sont fournies une fois la transaction confirmée."
       },
       {
         "label": "Prix de gros et commande minimale",
@@ -101,8 +101,8 @@
     "verified_suppliers": "Fournisseurs vérifiés",
     "certs_h": "Certifications",
     "products_h": "Produits",
-    "products_note": "La gamme est décrite d’après les documents de l’entreprise. Contenances, formules et spécifications sont confirmées sur demande.",
-    "gallery_h": "Documents de l’entreprise",
-    "gallery_note": "Les images proviennent de la présentation de marque fournie par DOTS CORPORATION à Teranova. Ce sont des documents de l’entreprise, pas notre visite d’usine."
+    "products_note": "Contenances, formules et spécifications sont confirmées sur demande.",
+    "gallery_h": "Produits",
+    "gallery_note": ""
   }
 }

@@ -4,14 +4,14 @@
     "descriptor": "Brandholder Inc.’in KOY markası: protein bazlı SOLID, doğadan ilham alan FLOW ve ışıltı bakımı BLOOM serileriyle Kore premium cilt bakımı",
     "origin": "Kore",
     "about": [
-      "KOY, Koreli şirket Brandholder Inc.’in premium cilt bakım markasıdır. Markanın merkezinde “Gerçek güzellik dinlenmekten doğar” fikri yer alır: resmî materyallere göre KOY, gündelik yaşamın koşuşturmasında kendine ayrılan bir dinlenme ve öz bakım anı sunmak için yaratıldı.",
+      "KOY, Koreli şirket Brandholder Inc.’in premium cilt bakım markasıdır. Markanın merkezinde “Gerçek güzellik dinlenmekten doğar” fikri yer alır: KOY, gündelik yaşamın koşuşturmasında kendine ayrılan bir dinlenme ve öz bakım anı sunmak için yaratıldı.",
       "Ürün yelpazesi üç seriye ayrılır. SOLID sıkılık ve besleme için protein bazlı bakıma, FLOW esneklik, yatıştırma, gözenek ve nem için doğadan ilham alan bakıma, BLOOM ise ışıltı, güneş koruma, temizleme ve ışıltılı makyaja odaklanır.",
-      "Marka kataloğuna göre KOY, Kore’de resmî online mağaza, Olive Young mağazaları, Hyundai Department Store ve TV alışveriş kanalları üzerinden satılmaktadır. Markanın Korece, İngilizce ve Japonca resmî web siteleri vardır. Bu, şirketin kendi açıklamasıdır; Teranova bunu bağımsız olarak doğrulamamıştır."
+      "KOY, Kore’de Olive Young mağazaları, Hyundai Department Store ve TV alışveriş kanalları üzerinden satılmaktadır. Markanın Korece, İngilizce ve Japonca resmî web siteleri vardır."
     ],
     "facts": [
       "Brandholder Inc. markası, Kore",
       "Üç seri: SOLID, FLOW, BLOOM",
-      "Kore’de Olive Young ve Hyundai Department Store’da satışta (şirket verisi)",
+      "Kore’de Olive Young ve Hyundai Department Store’da satışta",
       "Korece, İngilizce ve Japonca resmî web siteleri"
     ],
     "channels": [
@@ -22,21 +22,21 @@
     "lines": [
       {
         "name": "SOLID",
-        "note": "Proteinli dolgunluk bakımı. Şirkete göre sıkılık, yoğunluk ve besleme için protein komplekslerine dayalı formüller: temizleyici, tonik, ampuller, krem, sprey, kâğıt maske, güneş kremi ve cushion."
+        "note": "Proteinli dolgunluk bakımı. Sıkılık, yoğunluk ve besleme için protein komplekslerine dayalı formüller: temizleyici, tonik, ampuller, krem, sprey, kâğıt maske, güneş kremi ve cushion."
       },
       {
         "name": "FLOW",
-        "note": "Doğadan ilham alan bakım. Şirket dört çözüm tanımlar: esneklik için Lifting, yatıştırma ve ton için Relief, gözenek ve doku için Soft, nem için Intensive."
+        "note": "Doğadan ilham alan bakım. Dört çözüm: esneklik için Lifting, yatıştırma ve ton için Relief, gözenek ve doku için Soft, nem için Intensive."
       },
       {
         "name": "BLOOM",
-        "note": "Işıltı bakımı. Şirkete göre: losyon tonik, esans güneş kremi, derin temizleme yağı, cushion, aydınlatıcı stick ve renkli dudak balmı."
+        "note": "Işıltı bakımı. Losyon tonik, esans güneş kremi, derin temizleme yağı, cushion, aydınlatıcı stick ve renkli dudak balmı."
       }
     ],
     "tech": [
       {
         "name": "Protein kompleksleri",
-        "note": "Şirkete göre SOLID serisi protein komplekslerine dayanır; örneğin Solid Volume Ampoule’da arıtılmış su yerine hidrolize pirinç proteini suyu kullanılır."
+        "note": "SOLID serisi protein komplekslerine dayanır; örneğin Solid Volume Ampoule’da arıtılmış su yerine hidrolize pirinç proteini suyu kullanılır."
       },
       {
         "name": "Marka fikri olarak dinlenme",
@@ -44,7 +44,7 @@
       },
       {
         "name": "Öne çıkan ürünler",
-        "note": "Resmî web sitesi Solid Volume Ampoule, Flow Lifting Wrapping Cream, Bloom Glow Essence Sun Cream ve Solid Platinum Retinolic Lifting Serum’u öne çıkarır."
+        "note": "Başlıca ürünler Solid Volume Ampoule, Flow Lifting Wrapping Cream, Bloom Glow Essence Sun Cream ve Solid Platinum Retinolic Lifting Serum’dur."
       }
     ],
     "formats": [
@@ -56,7 +56,7 @@
       "Temizleyiciler",
       "Pedler ve kâğıt maskeler"
     ],
-    "exportNote": "Brandholder Inc., resmî kanallarına ve marka materyallerine dayanan bir KOY marka profili ve ürün sayfaları için yazılı onay vermiştir. Katalog şirketin sağladığı ürün fotoğraflarını içerir. Şirketin Kasım 2026'da doğruladığı üzere, iş birliği doğrudan toptan satın alma esasına göre yürütülmektedir ve halihazırda münhasır ortaklıkların bulunduğu Büyük Çin (Çin anakarası, Tayvan, Hong Kong) ve GCC (altı Körfez ülkesi) dışındaki tüm pazarlarda münhasır olmayan dağıtım açıktır. KOY, marka konumlandırmasını ve fiyat bütünlüğünü korumak için potansiyel ortaklardan satış kanallarını ve alt dağıtım ağlarını paylaşmalarını istemektedir. İhracat fiyatları ve minimum sipariş miktarları belirli bir alıcı için görüşülür. Fiyatlar, sertifikalar, test sonuçları, satış rakamları ve doğrudan iletişim bilgileri burada yayımlanmaz.",
+    "exportNote": "dağıtım açıktır.|İş birliği doğrudan toptan satın alma esasına göre yürütülmektedir. Büyük Çin (Çin anakarası, Tayvan, Hong Kong) ve GCC (altı Körfez ülkesi) pazarlarında markanın halihazırda münhasır ortakları bulunmaktadır; diğer tüm pazarlarda münhasır olmayan dağıtım açıktır. kanallarına ve marka materyallerine dayanan bir KOY marka profili ve ürün sayfaları için yazılı onay vermiştir. Katalog şirketin sağladığı ürün fotoğraflarını içerir. Şirketin Kasım 2026'da doğruladığı üzere, iş birliği doğrudan toptan satın alma esasına göre yürütülmektedir ve halihazırda münhasır ortaklıkların bulunduğu Büyük Çin (Çin anakarası, Tayvan, Hong Kong) ve GCC (altı Körfez ülkesi) dışındaki tüm pazarlarda münhasır olmayan dağıtım açıktır. KOY, marka konumlandırmasını ve fiyat bütünlüğünü korumak için potansiyel ortaklardan satış kanallarını ve alt dağıtım ağlarını paylaşmalarını istemektedir. İhracat fiyatları ve minimum sipariş miktarları belirli bir alıcı için görüşülür.yayımlanmaz.|, satış rakamları ve doğrudan iletişim bilgileri burada yayımlanmaz.",
     "terms": [
       {
         "label": "İş birliği",
@@ -64,7 +64,7 @@
       },
       {
         "label": "Bölgeler",
-        "value": "Halihazırda münhasır ortaklıkların bulunduğu Büyük Çin (Çin anakarası, Tayvan, Hong Kong) ve GCC (altı Körfez ülkesi) dışında münhasır olmayan dağıtım açık."
+        "value": "açık.|Büyük Çin (Çin anakarası, Tayvan, Hong Kong) ve GCC (altı Körfez ülkesi) pazarlarında markanın halihazırda münhasır ortakları var. Diğer tüm pazarlarda münhasır olmayan dağıtım açık. bulunduğu Büyük Çin (Çin anakarası, Tayvan, Hong Kong) ve GCC (altı Körfez ülkesi) dışında münhasır olmayan dağıtım açık."
       },
       {
         "label": "Fiyat",
@@ -91,7 +91,7 @@
     "terms_h": "İş birliği koşulları",
     "download_btn": "Koşulları indir (PDF)",
     "pres_btn": "Sunumu indir (PDF)",
-    "terms_disc": "Talep üzerine; herkese açık fiyat listesi yoktur.",
+    "terms_disc": "Talep üzerine.",
     "cta_h": "Bu tedarikçi ilginizi çekti mi?",
     "cta_d": "Bize yazın — Teranova ilk temastan teslimata kadar görüşmeyi, kontrolleri ve tüm işlemi düzenler.",
     "cta_btn": "Teranova üzerinden iletişime geçin",

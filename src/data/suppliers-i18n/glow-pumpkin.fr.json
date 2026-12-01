@@ -13,9 +13,9 @@
       "Le versant grand public de FAU CO., LTD., Hanam-si",
       "Glow Pumpkin — la version maison du protocole à la courge de salon",
       "Protection solaire SPF 50+ PA++++ en trois formats",
-      "Cushions et BB à triple fonction annoncée",
-      "Le canal visé par l'entreprise est le retail et le online",
-      "Fabrication selon les cGMP de l'autorité coréenne et l'ISO 22716, déclaré par l'entreprise"
+      "Cushions et BB à triple fonction",
+      "Le canal principal est le retail et le online",
+      "Fabrication selon les cGMP de l'autorité coréenne et l'ISO 22716"
     ],
     "channels": [
       "Chaînes de distribution et parfumerie spécialisée",
@@ -27,7 +27,7 @@
     "lines": [
       {
         "name": "Glow Pumpkin",
-        "note": "Deux références, toutes deux bâties sur un peeling acide : un peeling en poudre à sept pour cent d'acide glycolique associé à l'AHA, au BHA et au PHA, et un sérum booster moussant. L'entreprise présente la gamme comme un protocole professionnel réécrit pour la maison."
+        "note": "Deux références, toutes deux bâties sur un peeling acide : un peeling en poudre à sept pour cent d'acide glycolique associé à l'AHA, au BHA et au PHA, et un sérum booster moussant. La gamme est un protocole professionnel réécrit pour la maison."
       },
       {
         "name": "Maquillage de teint",
@@ -45,19 +45,19 @@
     "tech": [
       {
         "name": "Le complexe acide 7.0",
-        "note": "Pour le peeling Glow Pumpkin, l'entreprise annonce de l'acide glycolique associé à l'AHA, au BHA et au PHA. La forme poudre signifie que les acides s'activent au moment de l'emploi."
+        "note": "Pour le peeling Glow Pumpkin, l'acide glycolique est associé à l'AHA, au BHA et au PHA. La forme poudre signifie que les acides s'activent au moment de l'emploi."
       },
       {
         "name": "Triple fonction",
-        "note": "Pour les cushions, le BB et la base tone-up, l'entreprise annonce un statut fonctionnel sur trois plans à la fois : éclaircissement, rides et protection UV. En Corée c'est une catégorie réglementée, et ce statut s'atteste par documents."
+        "note": "Pour les cushions, le BB et la base tone-up, le statut fonctionnel couvre trois plans à la fois : éclaircissement, rides et protection UV. En Corée c'est une catégorie réglementée, et ce statut s'atteste par documents."
       },
       {
         "name": "Niveaux de protection",
-        "note": "SPF 50+ PA++++ pour le groupe solaire et SPF 37 PA++ pour le maquillage de teint — tels que l'entreprise les indique sur l'emballage."
+        "note": "SPF 50+ PA++++ pour le groupe solaire et SPF 37 PA++ pour le maquillage de teint — tels qu'indiqués sur l'emballage."
       },
       {
         "name": "Fabrication commune avec la ligne professionnelle",
-        "note": "Les références grand public sortent du même fabricant que la gamme de salon : FAU CO., LTD., avec cGMP et ISO 22716 annoncés."
+        "note": "Les références grand public sortent du même fabricant que la gamme de salon : FAU CO., LTD., avec cGMP et ISO 22716."
       }
     ],
     "formats": [
@@ -66,15 +66,15 @@
       "Protection solaire en trois textures",
       "Lip plumper et sérum pour cils"
     ],
-    "exportNote": "L'entreprise annonce des exportations vers quarante-cinq pays. L'Amérique latine reste néanmoins presque inoccupée, et l'Amérique du Nord compte des partenaires sans couverture significative. L'entreprise a confirmé par écrit que nous pouvons présenter FAU aux acheteurs des deux Amériques.",
+    "exportNote": "La marque exporte vers quarante-cinq pays. Nous cherchons des partenaires en Amérique latine ; l'Amérique du Nord compte des partenaires, mais sans couverture significative. L'entreprise a confirmé par écrit que nous pouvons présenter FAU aux acheteurs des deux Amériques.",
     "terms": [
       {
         "label": "Formes de coopération",
         "value": "Fourniture en gros de produits finis. La société réserve cette ligne aux canaux grand public : distribution, places de marché et plateformes en ligne. Elle n'est pas destinée à la distribution professionnelle ; la société a confirmé le 9 septembre 2026 qu'elle peut être fournie aux partenaires qui exploitent également des canaux B2C."
       },
       {
-        "label": "Territoire",
-        "value": "L'Amérique latine est libre. L'Amérique du Nord compte des partenaires sans couverture significative."
+        "label": "Territoires",
+        "value": "Nous cherchons des partenaires en Amérique latine. L'Amérique du Nord compte des partenaires, mais sans couverture significative."
       },
       {
         "label": "Commande minimale",
@@ -82,7 +82,7 @@
       },
       {
         "label": "Prix",
-        "value": "Le tarif export n'est pas publié, par décision de l'entreprise. Les conditions passent par Teranova sur demande sérieuse."
+        "value": "Les conditions passent par Teranova sur demande sérieuse."
       },
       {
         "label": "Documents",
@@ -118,8 +118,8 @@
     "more": "Ouvrir le profil →",
     "verified_suppliers": "Fournisseurs vérifiés",
     "certs_h": "Allégations fonctionnelles",
-    "certs_note": "Les niveaux SPF et PA sont repris tels que l'entreprise les indique sur l'emballage. Le statut fonctionnel en Corée et les formulations admises sur un marché donné sont confirmés sur documents au stade de la transaction via Teranova.",
+    "certs_note": "Les niveaux SPF et PA sont repris tels qu'indiqués sur l'emballage. Le statut fonctionnel en Corée et les formulations admises sur un marché donné sont confirmés sur documents au stade de la transaction via Teranova.",
     "gallery_h": "Produits",
-    "gallery_note": "Visuels produits issus du catalogue 2026 et de la description des produits de l'entreprise, transmis par FAU le 4 septembre 2026 avec autorisation écrite d'utilisation."
+    "gallery_note": ""
   }
 }

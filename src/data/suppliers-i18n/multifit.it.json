@@ -51,7 +51,7 @@
       },
       {
         "name": "Rapporti di prova e certificati",
-        "note": "I materiali dell'azienda includono rapporti di prova e certificati; l'elenco preciso viene fornito su richiesta in fase di trattativa."
+        "note": "Rapporti di prova e certificati; l'elenco preciso viene fornito su richiesta in fase di trattativa."
       }
     ],
     "formats": [
@@ -61,7 +61,7 @@
       "Ricambi e materiali di consumo",
       "Unità dimostrative per prove"
     ],
-    "exportNote": "L'azienda esporta e fornisce quotazioni complete per ciascun modello. Consegna in EXW o FOB; logistica, dogana e accompagnamento dell'operazione sono coordinati da Teranova. L'unità dimostrativa per le prove si concorda a parte. Tra i materiali dell'azienda un progetto riporta cifre precise: un impianto in copertura da 300 kW a Tripoli, in Libano, servito dal robot MR-G2 — i numeri sono presi dalla didascalia del loro stesso video.",
+    "exportNote": "L'azienda esporta e fornisce quotazioni complete per ciascun modello. Consegna in EXW o FOB; logistica, dogana e accompagnamento dell'operazione sono coordinati da Teranova. L'unità dimostrativa per le prove si concorda a parte. Uno dei progetti è un impianto in copertura da 300 kW a Tripoli, in Libano, servito dal robot MR-G2.",
     "terms": [
       {
         "label": "Forme di collaborazione",
@@ -73,11 +73,11 @@
       },
       {
         "label": "Documenti",
-        "value": "Licenza d'impresa, brochure delle qualifiche, rapporti di prova — forniti dall'azienda"
+        "value": "Licenza d'impresa, brochure delle qualifiche, rapporti di prova"
       },
       {
         "label": "Materiali",
-        "value": "Cataloghi di robot e spazzole e quotazioni per modello ricevuti dal produttore in giugno 2026"
+        "value": "Cataloghi di robot e spazzole e quotazioni per modello — giugno 2026"
       }
     ],
     "consentNote": "Dati e materiali forniti da BeiJing Multifit Electrical Technology Co., Ltd. (MULTIFIT). I valori di efficienza sono riportati secondo i materiali dell'azienda. Prezzi e condizioni si confermano in fase di trattativa tramite Teranova.",
@@ -124,8 +124,8 @@
     "verified_suppliers": "Fornitori verificati",
     "certs_h": "Certificazioni e registrazioni",
     "gallery_h": "Le macchine al lavoro",
-    "gallery_note": "Le fotografie dei siti e delle attrezzature sono state fornite da MULTIFIT. Le prime quattro sono fotogrammi tratti dai suoi filmati di impianti in funzione, fra cui la centrale in copertura da 300 kW a Tripoli, in Libano. Non si tratta di una nostra visita in fabbrica: lo stato del fornitore è «Informazioni fornite dall'azienda».",
+    "gallery_note": "Le prime quattro fotografie sono fotogrammi tratti dai filmati di MULTIFIT di impianti in funzione, fra cui la centrale in copertura da 300 kW a Tripoli, in Libano.",
     "video_h": "Video dell'azienda",
-    "video_note": "Girati da MULTIFIT e pubblicati con il loro consenso. I sottotitoli nel video sono in inglese. Sotto i video di prodotto ci sono cinque casi di progetto da impianti in funzione: Libano, Malta, Malesia, Pakistan e Stati Uniti. Due sono stati ripresi in verticale e sono inseriti nel formato comune senza ritagli. Il caso statunitense è una sola ripresa continua di sette minuti e mezzo; la pagina ne mostra i primi 75 secondi."
+    "video_note": "Girati da MULTIFIT. I sottotitoli nel video sono in inglese. Sotto i video di prodotto ci sono cinque casi di progetto da impianti in funzione: Libano, Malta, Malesia, Pakistan e Stati Uniti. Due sono stati ripresi in verticale e sono inseriti nel formato comune senza ritagli. Il caso statunitense è una sola ripresa continua di sette minuti e mezzo; la pagina ne mostra i primi 75 secondi."
   }
 }

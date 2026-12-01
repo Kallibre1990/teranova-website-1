@@ -14,7 +14,7 @@
       "Fabricant de cosmétiques et vendeur responsable enregistré en Corée ; numéro d'enregistrement fabricant MFDS 1809",
       "Production selon la norme ISO 22716 (BPF cosmétiques), première certification en 2019 ; ISO 9001 et ISO 14001 dans l'historique de l'entreprise",
       "7 soins ARMING déclarés au MFDS comme cosmétiques fonctionnels (2025–2026) ; la crème solaire ARMING approuvée par le MFDS en août 2025",
-      "Contrats d'export ARMING à Singapour, aux Philippines, à Taïwan et en Malaisie (selon l'entreprise)",
+      "Contrats d'export ARMING à Singapour, aux Philippines, à Taïwan et en Malaisie",
       "OEM et ODM : soins des cheveux et du cuir chevelu, cosmétiques fonctionnels, colorations capillaires, soins de la peau et du corps"
     ],
     "channels": [
@@ -67,7 +67,7 @@
       "Booster pour le cuir chevelu",
       "Masque et essence capillaires"
     ],
-    "exportNote": "Ce profil a été préparé par Teranova à partir de documents fournis directement par Enveco Cosmetic : le catalogue de l'entreprise, la brochure des soins ARMING, les déclarations de cosmétiques fonctionnels auprès du MFDS et les fiches techniques des produits. Les prix, les quantités minimales de commande et les coordonnées directes de l'entreprise ne sont pas publiés ; les acheteurs les obtiennent sur demande auprès de Teranova.",
+    "exportNote": "Les prix et les quantités minimales de commande sont communiqués sur demande via Teranova.",
     "consentNote": "Enveco Cosmetic a donné son autorisation écrite pour ce profil le 14 septembre 2026 et a transmis les images et documents actuels le 30 septembre 2026.",
     "terms": [
       {
@@ -137,9 +137,9 @@
     "certs_h": "Cosmétiques fonctionnels MFDS et qualité",
     "certs_note": "Les sept soins de la peau ARMING sont déclarés auprès du ministère coréen de la Sécurité des aliments et des médicaments (MFDS) comme cosmétiques fonctionnels pour l'éclaircissement (niacinamide 2 %) et l'atténuation des rides (adénosine 0,04 %), avec des déclarations datées de septembre 2025 à avril 2026. La crème solaire protège en outre des rayons UV, SPF50+ PA++++ ; la crème solaire ARMING a été approuvée par le MFDS en août 2025, ce que Teranova a vérifié dans la base de données publique du MFDS. Teranova a examiné les déclarations et les fiches techniques ; des copies sont transmises aux acheteurs au stade de la transaction.",
     "products_h": "Produits",
-    "products_note": "Sept soins de la peau ARMING et cinq soins capillaires Cashmere. Images officielles fournies par Enveco Cosmetic.",
+    "products_note": "Sept soins de la peau ARMING et cinq soins capillaires Cashmere.",
     "gallery_h": "Soins de la peau ARMING",
-    "gallery_note": "Visuels officiels des produits ARMING fournis par Enveco Cosmetic.",
+    "gallery_note": "",
     "price_btn": "Catalogue produits (PDF)"
   }
 }

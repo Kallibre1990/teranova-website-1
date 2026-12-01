@@ -4,15 +4,15 @@
     "descriptor": "OAVO : soins coréens à l’ingrédient botanique KOREA Silktree (Stewartia koreana), un espace de marque à Séoul et une formation à la beauté coréenne",
     "origin": "Corée",
     "about": [
-      "OAVO est une marque de beauté coréenne représentée par Channel Swan Co., Ltd. Selon son site officiel, la marque s’inspire de l’Irwol-obongdo, la peinture traditionnelle coréenne du soleil, de la lune, des cinq pics et des vagues, et transpose l’esthétique coréenne dans des produits et des espaces contemporains.",
-      "La collection présentée sur le site comprend un Peel-off Mask, un Serum et un Sun Serum. KOREA Silktree est le nom qu’OAVO donne à l’histoire de son ingrédient botanique, la Stewartia koreana ; selon l’entreprise, la liste d’ingrédients du Peel-off Mask comprend de l’extrait de feuilles de Stewartia koreana.",
-      "Au-delà des produits, la marque gère l’OAVO Seoul Lounge à Hongdae, Séoul, et l’OAVO K Style Lab & Academy pour la colorimétrie, le style et la formation. Selon le site, OAVO est née de l’expérience de sa fondatrice dans la promotion d’entreprise, les salons et les expériences de marque. Cette description est celle de l’entreprise ; Teranova ne l’a pas vérifiée de manière indépendante."
+      "OAVO est une marque de beauté coréenne représentée par Channel Swan Co., Ltd. La marque s’inspire de l’Irwol-obongdo, la peinture traditionnelle coréenne du soleil, de la lune, des cinq pics et des vagues, et transpose l’esthétique coréenne dans des produits et des espaces contemporains.",
+      "La collection présentée sur le site comprend un Peel-off Mask, un Serum et un Sun Serum. KOREA Silktree est le nom qu’OAVO donne à l’histoire de son ingrédient botanique, la Stewartia koreana ; la liste d’ingrédients du Peel-off Mask comprend de l’extrait de feuilles de Stewartia koreana.",
+      "Au-delà des produits, la marque gère l’OAVO Seoul Lounge à Hongdae, Séoul, et l’OAVO K Style Lab & Academy pour la colorimétrie, le style et la formation. OAVO est née de l’expérience de sa fondatrice dans la promotion d’entreprise, les salons et les expériences de marque."
     ],
     "facts": [
       "Marque représentée par Channel Swan Co., Ltd.",
       "Collection : Peel-off Mask, Serum, Sun Serum",
       "Ingrédient botanique phare : Stewartia koreana (KOREA Silktree)",
-      "Espace de marque à Hongdae, Séoul (données de l’entreprise)"
+      "Espace de marque à Hongdae, Séoul"
     ],
     "channels": [
       "Importateurs et distributeurs de cosmétiques",
@@ -22,29 +22,29 @@
     "lines": [
       {
         "name": "Peel-off Mask",
-        "note": "Selon l’entreprise, un masque à appliquer puis à retirer en un seul film, à la texture Golden Fiber. La liste d’ingrédients comprend de l’extrait de feuilles de Stewartia koreana."
+        "note": "Un masque à appliquer puis à retirer en un seul film, à la texture Golden Fiber. La liste d’ingrédients comprend de l’extrait de feuilles de Stewartia koreana."
       },
       {
         "name": "Serum",
-        "note": "Selon l’entreprise, un sérum pour la routine de soin quotidienne."
+        "note": "Un sérum pour la routine de soin quotidienne."
       },
       {
         "name": "Sun Serum",
-        "note": "Un sérum solaire pour la routine de jour. L’entreprise précise que la disponibilité dépend du marché."
+        "note": "Un sérum solaire pour la routine de jour. La disponibilité dépend du marché."
       }
     ],
     "tech": [
       {
         "name": "KOREA Silktree",
-        "note": "Le nom qu’OAVO donne à l’histoire de la Stewartia koreana, que l’entreprise présente comme son ingrédient phare. Le détail des ingrédients est confirmé pour une demande précise."
+        "note": "Le nom qu’OAVO donne à l’histoire de la Stewartia koreana, son ingrédient phare. Le détail des ingrédients est confirmé pour une demande précise."
       },
       {
         "name": "OAVO Seoul Lounge",
-        "note": "Selon l’entreprise, un espace de marque à Hongdae, Séoul, qui réunit beauté, gastronomie et culture coréenne."
+        "note": "Un espace de marque à Hongdae, Séoul, qui réunit beauté, gastronomie et culture coréenne."
       },
       {
         "name": "OAVO K Style Lab & Academy",
-        "note": "Colorimétrie et expériences de style, formation à la beauté coréenne et ateliers avec des partenaires. Selon l’entreprise, programmes et dates se fixent au cas par cas."
+        "note": "Colorimétrie et expériences de style, formation à la beauté coréenne et ateliers avec des partenaires. Programmes et dates se fixent au cas par cas."
       }
     ],
     "formats": [
@@ -52,7 +52,7 @@
       "Sérum",
       "Sérum solaire"
     ],
-    "exportNote": "OAVO / Channel Swan Co., Ltd. a donné son accord écrit pour un profil de l’entreprise et de la marque fondé sur son site officiel et sur les documents officiels qu’elle fournira. Les prix, certifications, résultats de tests, marchés d’export, territoires de distribution, contacts directs et photos de produits ne sont pas publiés ici ; ils sont confirmés pour une demande précise.",
+    "exportNote": "Les marchés d’export et les territoires de distribution sont confirmés pour une demande précise via Teranova.",
     "terms": [
       {
         "label": "Coopération",
@@ -83,7 +83,7 @@
     "terms_h": "Conditions de coopération",
     "download_btn": "Télécharger les conditions (PDF)",
     "pres_btn": "Télécharger la présentation (PDF)",
-    "terms_disc": "Sur demande ; aucun tarif public.",
+    "terms_disc": "Sur demande.",
     "cta_h": "Ce fournisseur vous intéresse ?",
     "cta_d": "Écrivez-nous — Teranova organise la négociation, les vérifications et toute l'opération, du premier contact à la livraison.",
     "cta_btn": "Contacter via Teranova",

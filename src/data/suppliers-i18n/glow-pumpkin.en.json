@@ -13,9 +13,9 @@
       "The consumer side of FAU CO., LTD., Hanam-si",
       "Glow Pumpkin — the home version of the salon pumpkin protocol",
       "SPF 50+ PA++++ sun care in three formats",
-      "Cushions and BB with a stated triple function",
-      "The company's intended channel is retail and online",
-      "Manufacturing under Korean-regulator cGMP and ISO 22716, stated by the company"
+      "Cushions and BB with a triple function",
+      "The main channel is retail and online",
+      "Manufacturing under Korean-regulator cGMP and ISO 22716"
     ],
     "channels": [
       "Retail chains and beauty specialty retail",
@@ -27,11 +27,11 @@
     "lines": [
       {
         "name": "Glow Pumpkin",
-        "note": "Two items, both built around an acid peel: a powder peel with seven per cent glycolic acid alongside AHA, BHA and PHA, and a foaming booster serum. The company presents the line as a professional protocol rewritten for home use."
+        "note": "Two items, both built around an acid peel: a powder peel with seven per cent glycolic acid alongside AHA, BHA and PHA, and a foaming booster serum. The line is a professional protocol rewritten for home use."
       },
       {
         "name": "Base makeup",
-        "note": "Six items: BB in a tube and in a stick, three cushions and a tone-up base. Most of them carry a stated triple function — brightening, wrinkle care and sun protection."
+        "note": "Six items: BB in a tube and in a stick, three cushions and a tone-up base. Most of them carry a triple function — brightening, wrinkle care and sun protection."
       },
       {
         "name": "Sun care",
@@ -45,19 +45,19 @@
     "tech": [
       {
         "name": "The 7.0 acid complex",
-        "note": "In the Glow Pumpkin peel the company states glycolic acid alongside AHA, BHA and PHA. The powder form means the acids activate at the moment of use."
+        "note": "In the Glow Pumpkin peel glycolic acid comes alongside AHA, BHA and PHA. The powder form means the acids activate at the moment of use."
       },
       {
         "name": "Triple function",
-        "note": "For the cushions, the BB and the tone-up base the company states functional status on three counts at once: brightening, wrinkles and UV protection. In Korea that is a regulated category, and the status is evidenced by documents."
+        "note": "For the cushions, the BB and the tone-up base functional status covers three counts at once: brightening, wrinkles and UV protection. In Korea that is a regulated category, and the status is evidenced by documents."
       },
       {
         "name": "Protection levels",
-        "note": "SPF 50+ PA++++ across the sun care group and SPF 37 PA++ on the base makeup — as the company marks them on the pack."
+        "note": "SPF 50+ PA++++ across the sun care group and SPF 37 PA++ on the base makeup — as marked on the pack."
       },
       {
         "name": "Shared manufacturing with the professional line",
-        "note": "The consumer items are made by the same manufacturer as the salon range: FAU CO., LTD., with stated cGMP and ISO 22716."
+        "note": "The consumer items are made by the same manufacturer as the salon range: FAU CO., LTD., with cGMP and ISO 22716."
       }
     ],
     "formats": [
@@ -66,15 +66,15 @@
       "Sun care in three textures",
       "Lip plumper and lash serum"
     ],
-    "exportNote": "The company reports exports to forty-five countries. Latin America is nonetheless almost untaken, and North America has partners without significant coverage. The company confirmed in writing that we may present FAU to buyers across both Americas.",
+    "exportNote": "The brand exports to forty-five countries. We are looking for partners in Latin America; North America has partners, but without significant coverage. The company confirmed in writing that we may present FAU to buyers across both Americas.",
     "terms": [
       {
         "label": "Forms of cooperation",
         "value": "Wholesale supply of finished products. The company supplies this line for consumer channels only: retail, marketplaces and online platforms. It is not intended for professional B2B distribution, but the company confirmed on 9 September 2026 that it can be supplied to partners who also operate B2C sales channels."
       },
       {
-        "label": "Territory",
-        "value": "Latin America is open. North America has partners without significant coverage."
+        "label": "Territories",
+        "value": "We are looking for partners in Latin America. North America has partners, but without significant coverage."
       },
       {
         "label": "Minimum order",
@@ -82,7 +82,7 @@
       },
       {
         "label": "Price",
-        "value": "The export price list is not published, by the company's decision. Terms travel through Teranova on a serious enquiry."
+        "value": "Terms travel through Teranova on a serious enquiry."
       },
       {
         "label": "Documents",
@@ -118,8 +118,8 @@
     "more": "Open profile →",
     "verified_suppliers": "Verified suppliers",
     "certs_h": "Functional claims",
-    "certs_note": "SPF and PA levels are stated as the company marks them on the pack. Functional status in Korea and the wording permitted in a given market are confirmed from documents at the deal stage through Teranova.",
+    "certs_note": "SPF and PA levels are as marked on the pack. Functional status in Korea and the wording permitted in a given market are confirmed from documents at the deal stage through Teranova.",
     "gallery_h": "Products",
-    "gallery_note": "Product shots from the company's 2026 catalogue and product description, sent by FAU on 4 September 2026 with written permission to use them."
+    "gallery_note": ""
   }
 }

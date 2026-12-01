@@ -4,12 +4,12 @@
     "descriptor": "Jinan PLK Machinery: grúas araña, plataformas de brazo, plataformas de tijera y elevadores de vacío para construcción, acristalamiento, almacenes y mantenimiento industrial",
     "origin": "China",
     "about": [
-      "Según su sitio web oficial, Jinan PLK Machinery Co., Ltd. se fundó en 2003 en Jinan, provincia de Shandong, y se ha convertido en fabricante de plataformas de trabajo en altura, máquinas de elevación y montacargas. La empresa afirma que diseña y fabrica sus propias máquinas, con equipos propios de I+D, producción, control de calidad y ventas de exportación.",
-      "La empresa presenta las grúas araña, minigrúas compactas sobre orugas con control remoto, como su línea principal. También fabrica plataformas de brazo articulado y telescópico, plataformas de tijera y elevadores de vacío para vidrio, chapa metálica, losas de piedra y paneles de plástico.",
-      "PLK declara más de 500 empleados, incluido su propio equipo de ingeniería, y afirma que sus máquinas se usan en construcción, mantenimiento industrial, logística de almacén, instalación de vidrio y proyectos de infraestructura. Son datos de la empresa; Teranova no los ha verificado de forma independiente."
+      "Jinan PLK Machinery Co., Ltd. se fundó en 2003 en Jinan, provincia de Shandong, y se ha convertido en fabricante de plataformas de trabajo en altura, máquinas de elevación y montacargas. La empresa diseña y fabrica sus propias máquinas, con equipos propios de I+D, producción, control de calidad y ventas de exportación.",
+      "La línea principal de la empresa son las grúas araña, minigrúas compactas sobre orugas con control remoto. También fabrica plataformas de brazo articulado y telescópico, plataformas de tijera y elevadores de vacío para vidrio, chapa metálica, losas de piedra y paneles de plástico.",
+      "PLK cuenta con más de 500 empleados, incluido su propio equipo de ingeniería, y sus máquinas se usan en construcción, mantenimiento industrial, logística de almacén, instalación de vidrio y proyectos de infraestructura."
     ],
     "facts": [
-      "Fundada en 2003 en Jinan, Shandong (datos de la empresa)",
+      "Fundada en 2003 en Jinan, Shandong",
       "Línea principal: grúas araña de 1 a 8 t",
       "Plataformas de brazo con 14–52 m de altura de trabajo",
       "Versiones a medida (OEM/ODM); precio a consultar"
@@ -22,19 +22,19 @@
     "lines": [
       {
         "name": "Grúas araña",
-        "note": "Según la empresa, minigrúas compactas sobre orugas con control remoto y capacidad de 1 a 8 t. Pasan por puertas estándar y trabajan sobre suelos delicados."
+        "note": "Minigrúas compactas sobre orugas con control remoto y capacidad de 1 a 8 t. Pasan por puertas estándar y trabajan sobre suelos delicados."
       },
       {
         "name": "Plataformas de brazo",
-        "note": "Según la empresa, de brazo articulado y telescópico, con altura de trabajo de 14 a 52 m. El brazo articulado permite trabajar por encima de obstáculos."
+        "note": "De brazo articulado y telescópico, con altura de trabajo de 14 a 52 m. El brazo articulado permite trabajar por encima de obstáculos."
       },
       {
         "name": "Plataformas de tijera",
-        "note": "Según la empresa, móviles y autopropulsadas, con plataforma de hasta 2,5 × 1,5 m y extensión deslizante. Tracción eléctrica para trabajar en silencio en interiores."
+        "note": "Móviles y autopropulsadas, con plataforma de hasta 2,5 × 1,5 m y extensión deslizante. Tracción eléctrica para trabajar en silencio en interiores."
       },
       {
         "name": "Elevadores de vacío",
-        "note": "Para vidrio, chapa metálica, losas de piedra y paneles de plástico. Según la empresa, hasta 500 kg en equipos de un solo panel y 2.000 kg o más en sistemas modulares."
+        "note": "Para vidrio, chapa metálica, losas de piedra y paneles de plástico: hasta 500 kg en equipos de un solo panel y 2.000 kg o más en sistemas modulares."
       },
       {
         "name": "Otros equipos de elevación y manipulación",
@@ -48,11 +48,11 @@
       },
       {
         "name": "Diseño y control de calidad",
-        "note": "PLK describe modelado 3D y análisis por elementos finitos en la fase de diseño, y controles de calidad en cinco puntos, desde la recepción de materias primas hasta la prueba final de funcionamiento."
+        "note": "En la fase de diseño se emplean modelado 3D y análisis por elementos finitos, y la calidad se controla en cinco puntos, desde la recepción de materias primas hasta la prueba final de funcionamiento."
       },
       {
         "name": "Circuitos de vacío redundantes",
-        "note": "Según la empresa, sus sistemas de vacío tienen circuitos redundantes: si uno falla, el de reserva entra de inmediato y la carga no cae."
+        "note": "Los sistemas de vacío tienen circuitos redundantes: si uno falla, el de reserva entra de inmediato y la carga no cae."
       }
     ],
     "formats": [
@@ -68,7 +68,7 @@
       "Rampa de carga",
       "Salvaescaleras y elevador para sillas de ruedas"
     ],
-    "exportNote": "Jinan PLK Machinery autorizó por escrito el uso, la traducción y la publicación de los materiales sobre la empresa y sus productos que figuran en su sitio web oficial. El precio se indica bajo consulta. Certificaciones, territorios de distribución, precios, contactos directos y fotos de producto no se publican aquí; se confirman para una consulta concreta.",
+    "exportNote": "El precio se indica bajo consulta. Certificaciones, territorios de distribución, precios, contactos directos y fotos de producto no se publican aquí; se confirman para una consulta concreta.",
     "terms": [
       {
         "label": "Cooperación",

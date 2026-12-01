@@ -11,9 +11,9 @@
     "facts": [
       "DOTS CORPORATION, Kore Cumhuriyeti; Nisan 2020'de kuruldu",
       "Katalogda 17 ürün: tonik, mist, serumlar, kremler, güneş kremi ve kağıt maskeler",
-      "Ürünler, Kore'deki OEM/ODM tesislerinde 10 eczacının katılımıyla geliştirilir (şirket verileri)",
-      "Vita3 serisi aydınlatma ve kırışıklık bakımı olmak üzere çift işlevli olarak sunulur; hassas ciltte tahriş testleri tamamlandı (şirket verileri)",
-      "Kore'de Olive Young, Coupang ve duty free mağazalarında; Japonya'da 1.000'den fazla fiziksel mağazada satılır (şirket verileri)",
+      "Ürünler, Kore'deki OEM/ODM tesislerinde 10 eczacının katılımıyla geliştirilir",
+      "Vita3 serisi aydınlatma ve kırışıklık bakımı olmak üzere çift işlevlidir; hassas ciltte tahriş testleri tamamlandı",
+      "Kore'de Olive Young, Coupang ve duty free mağazalarında; Japonya'da 1.000'den fazla fiziksel mağazada satılır",
       "Genişleme önceliği: Türkiye ve yeni pazarlar"
     ],
     "channels": [
@@ -54,15 +54,15 @@
       "Tonik, mist, serum, krem, güneş koruma, kağıt maske",
       "Hacimler ve setler talep üzerine"
     ],
-    "exportNote": "Japonya, Vietnam ve Çin’e tedarik Teranova üzerinden sunulmaz. BDT ülkeleri için kısıtlamalar vardır: tedarik her talepte şirketle ayrıca görüşülür. Formül, etiketleme, sertifikalar ve tescil, anlaşmadan önce ilgili pazar ve proje için teyit edilir. Ticari koşullar ayrı olarak görüşülür.",
+    "exportNote": "Japonya, Vietnam ve Çin, markanın zaten faaliyet gösterdiği pazarlardır. BDT ülkeleri için tedarik her talepte şirketle ayrıca görüşülür. Formül, etiketleme, sertifikalar ve tescil, anlaşmadan önce ilgili pazar ve proje için teyit edilir. Ticari koşullar ayrı olarak görüşülür.",
     "terms": [
       {
         "label": "İş birliği",
         "value": "Teranova üzerinden B2B talepler ve görüşmeler."
       },
       {
-        "label": "Coğrafya",
-        "value": "Japonya, Vietnam ve Çin hariç; BDT yalnızca şirketin onayıyla."
+        "label": "Bölgeler",
+        "value": "Japonya, Vietnam ve Çin (marka bu pazarlarda zaten faaliyet gösteriyor) hariç; BDT yalnızca şirketin onayıyla."
       },
       {
         "label": "Numuneler",
@@ -70,7 +70,7 @@
       },
       {
         "label": "Sertifikalar ve kayıtlar",
-        "value": "Şirket, sertifikasyonu ve kaydı tamamlanan ürünleri fiyat listesinde belirtir; belgelerin kopyaları işlem onaylandığında sağlanır."
+        "value": "Sertifikasyonu ve kaydı tamamlanan ürünler fiyat listesinde belirtilir; belgelerin kopyaları işlem onaylandığında sağlanır."
       },
       {
         "label": "Toptan fiyat ve minimum sipariş",
@@ -101,8 +101,8 @@
     "verified_suppliers": "Doğrulanmış tedarikçiler",
     "certs_h": "Sertifikalar",
     "products_h": "Ürünler",
-    "products_note": "Ürün yelpazesi şirketin materyallerine göre anlatılmıştır. Hacimler, formüller ve özellikler talep üzerine teyit edilir.",
-    "gallery_h": "Şirket materyalleri",
-    "gallery_note": "Görseller, DOTS CORPORATION’ın Teranova’ya sağladığı marka sunumundan alınmıştır. Bunlar şirketin materyalleridir, bizim fabrika ziyaretimiz değildir."
+    "products_note": "Hacimler, formüller ve özellikler talep üzerine teyit edilir.",
+    "gallery_h": "Ürünler",
+    "gallery_note": ""
   }
 }

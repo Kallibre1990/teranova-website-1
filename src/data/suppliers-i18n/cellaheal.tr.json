@@ -11,8 +11,8 @@
     "facts": [
       "Kore, ESTC INTERNATIONAL şirketinin CELLAHEAL (셀라힐) markası",
       "İki seride 9 ürün: SPOTLESS ve PORELESS",
-      "Naver Shopping'de “akneye eğilimli cilt” kategorisinde satışta 1 numara (Haziran 2025, marka beyanına göre)",
-      "“Vücut şampuanı + vücut spreyi” setiyle Qoo10 Japan genel sıralamasında 1 numara (marka beyanına göre)",
+      "Naver Shopping'de “akneye eğilimli cilt” kategorisinde satışta 1 numara (Haziran 2025)",
+      "“Vücut şampuanı + vücut spreyi” setiyle Qoo10 Japan genel sıralamasında 1 numara",
       "Teranova markayı K-Beauty Expo 2026'daki standında tanıdı"
     ],
     "channels": [
@@ -55,7 +55,7 @@
       "Serum",
       "Krem"
     ],
-    "exportNote": "Profil, Teranova tarafından CELLAHEAL'in doğrudan ilettiği materyallere ve markanın resmî web sitesi cellaheal.com'a dayanarak hazırlanmıştır. Toptan fiyatlar ve minimum parti miktarları talep üzerine alıcıya iletilir.",
+    "exportNote": "Toptan fiyatlar ve minimum parti miktarları talep üzerine alıcıya iletilir.",
     "terms": [
       {
         "label": "Üretim",
@@ -109,7 +109,7 @@
     "catalog_h": "Ürün kataloğu",
     "tech_h": "Markaya özel kompleksler",
     "products_h": "Ürünler",
-    "products_note": "İki seride dokuz ürün: akneye eğilimli cilt için SPOTLESS ve genişlemiş gözenekler için PORELESS. Fotoğraflar markanın resmî web sitesi cellaheal.com'dan alınmıştır.",
+    "products_note": "İki seride dokuz ürün: akneye eğilimli cilt için SPOTLESS ve genişlemiş gözenekler için PORELESS.",
     "formats_h": "Ürün formatları",
     "export_h": "İhracat ve pazarlar",
     "terms_h": "İş birliği koşulları",
@@ -120,9 +120,9 @@
     "more": "Profili aç →",
     "verified_suppliers": "Doğrulanmış tedarikçiler",
     "certs_h": "Kayıtlar, testler ve patent",
-    "certs_note": "Şirket verilerine göre: tüm seri için AB CPNP, ürünlerin bir kısmı için FDA MoCRA (ürün kartlarına bakınız). Vücut şampuanının formülü KR 10-2991658 numaralı patentle korunmaktadır. Dermatolojik test ve hassas cilt testi, her biri 25 katılımcıyla yapılmıştır. Sorunlu cilt bakımına yönelik beyanlar Kore Gıda ve İlaç Güvenliği Bakanlığı'na (MFDS) sunulmuştur. Belgelerin kopyaları, anlaşma aşamasında Teranova aracılığıyla sağlanır.",
+    "certs_note": "Tüm seri için AB CPNP, ürünlerin bir kısmı için FDA MoCRA (ürün kartlarına bakınız). Vücut şampuanının formülü KR 10-2991658 numaralı patentle korunmaktadır. Dermatolojik test ve hassas cilt testi, her biri 25 katılımcıyla yapılmıştır. Sorunlu cilt bakımına yönelik beyanlar Kore Gıda ve İlaç Güvenliği Bakanlığı'na (MFDS) sunulmuştur. Belgelerin kopyaları, anlaşma aşamasında Teranova aracılığıyla sağlanır.",
     "gallery_h": "CELLAHEAL",
-    "gallery_note": "Görseller markanın resmî web sitesi cellaheal.com'dan alınmıştır.",
+    "gallery_note": "",
     "download_btn": "Koşulları indir (PDF)",
     "pres_btn": "Sunumu indir (PDF)"
   }

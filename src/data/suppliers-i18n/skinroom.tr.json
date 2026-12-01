@@ -12,10 +12,10 @@
     "facts": [
       "SkinRoom Co., Ltd., Seul, Gangdong ilçesi; 2020'de kuruldu",
       "Kurucu — kozmetik üretiminde 20 yılı aşkın deneyim",
-      "Sıfırdan 12 marka kuruldu — şirket beyanına göre",
+      "Sıfırdan 12 marka kuruldu",
       "10'dan fazla ihracat pazarı: Asya, Kuzey Amerika, Avrupa",
       "Asgari sipariş 3.000 adetten",
-      "Görüşmeden bitmiş ürüne yaklaşık 90 gün — şirket beyanına göre",
+      "Görüşmeden bitmiş ürüne yaklaşık 90 gün",
       "Seçenekler: vegan, hayvan deneysiz, dermatolojik test edilmiş",
       "Kendi markası MAOOM — şirketin amiral gemisi vakası"
     ],
@@ -29,11 +29,11 @@
     "lines": [
       {
         "name": "Marka ve kimlik",
-        "note": "Müşteri görüşmesi ve konumlandırma, isim ve marka hikâyesi, logo ve görsel dil, ambalaj seçimi ve tasarımı. Şirket bunun bir şablondan değil, müşterinin kim olduğundan ve kime sattığından kurulduğunu vurguluyor."
+        "note": "Müşteri görüşmesi ve konumlandırma, isim ve marka hikâyesi, logo ve görsel dil, ambalaj seçimi ve tasarımı. Bu, bir şablondan değil, müşterinin kim olduğundan ve kime sattığından yola çıkılarak kurulur."
       },
       {
         "name": "Ürün ve formül",
-        "note": "Bugün talep gören aktifler ve dokularla formül geliştirme, özel koku geliştirme, üretim takibi ve kalite kontrol. Aktifler arasında şirket eksozomları, NAD+ ve dondurularak kurutulmuş bileşenleri sayıyor. Vegan, hayvan deneysiz ve dermatolojik test edilmiş seçenekleri mevcut."
+        "note": "Bugün talep gören aktifler ve dokularla formül geliştirme, özel koku geliştirme, üretim takibi ve kalite kontrol. Aktifler arasında eksozomlar, NAD+ ve dondurularak kurutulmuş bileşenler yer alıyor. Vegan, hayvan deneysiz ve dermatolojik test edilmiş seçenekleri mevcut."
       },
       {
         "name": "Lansman ve büyüme",
@@ -118,7 +118,7 @@
       "Parfüm",
       "Dondurularak kurutulmuş formüller"
     ],
-    "exportNote": "Şirket Asya, Kuzey Amerika ve Avrupa'da ondan fazla pazara sevkiyat yaptığını belirtiyor; adı geçen varış noktaları arasında Japonya, Hong Kong ve Kamboçya var. İhracat paketi, sevkiyat belgelerinin hazırlanmasını ve müşterinin pazarına yerelleştirilmiş ürün sayfalarını içeriyor. Latin Amerika şirket tarafından henüz kapsanmıyor.",
+    "exportNote": "Asya, Kuzey Amerika ve Avrupa'da ondan fazla pazara sevkiyat yapılıyor; varış noktaları arasında Japonya, Hong Kong ve Kamboçya var. İhracat paketi, sevkiyat belgelerinin hazırlanmasını ve müşterinin pazarına yerelleştirilmiş ürün sayfalarını içeriyor. Latin Amerika henüz kapsanmıyor.",
     "terms": [
       {
         "label": "İş birliği biçimleri",
@@ -130,11 +130,11 @@
       },
       {
         "label": "Süre",
-        "value": "İlk görüşmeden bitmiş ürüne yaklaşık 90 gün — şirket beyanına göre."
+        "value": "İlk görüşmeden bitmiş ürüne yaklaşık 90 gün."
       },
       {
         "label": "Fiyatlar",
-        "value": "Fiyat talep üzerine. Hesap somut ürüne, hacme ve ambalaja göre yapılır; hizmetin doğası gereği bu iş kolunda fiyat listesi yoktur."
+        "value": "Fiyat talep üzerine. Hesap somut ürüne, hacme ve ambalaja göre yapılır."
       },
       {
         "label": "Neler dâhil",
@@ -156,22 +156,22 @@
     "lines_h": "İşe neler dâhil",
     "catalog_h": "Ürün kataloğu",
     "tech_h": "Kurdukları markalar",
-    "tech_note": "Vaka örnekleri, SKINROOM'un 4 Eylül 2026 tarihinde bize ilettiği OBM portföyüne dayanmaktadır ve şirketin yazılı onayıyla yayımlanmaktadır.",
+    "tech_note": "",
     "products_h": "Ürünler",
     "formats_h": "Çalıştıkları kategoriler",
     "export_h": "İhracat ve pazarlar",
     "terms_h": "İş birliği koşulları",
     "download_btn": "Koşulları indir (PDF)",
     "pres_btn": "Sunumu indir (PDF)",
-    "terms_disc": "Fiyatlar ve koşullar yaklaşıktır ve işlem aşamasında Teranova üzerinden teyit edilir. Üreticinin doğrudan iletişim bilgileri yayımlanmaz.",
+    "terms_disc": "Fiyatlar ve koşullar yaklaşıktır ve işlem aşamasında Teranova üzerinden teyit edilir.",
     "cta_h": "Kendi kozmetik markanız mı gerekiyor?",
     "cta_d": "Bize yazın. Teranova fikrinizi bir şartnameye dönüştürür, hesap ve asgari sipariş miktarını sorar ve projeyi ilk konuşmadan sevkiyata kadar yürütür.",
     "cta_btn": "Teranova üzerinden iletişime geçin",
     "more": "Profili aç →",
     "verified_suppliers": "Doğrulanmış tedarikçiler",
     "certs_h": "Sertifikalar ve kayıtlar",
-    "certs_note": "Şirketin beyanına göre. Destekleyici belgelerin kopyaları işlem aşamasında sağlanır.",
+    "certs_note": "Destekleyici belgelerin kopyaları işlem aşamasında sağlanır.",
     "gallery_h": "SkinRoom'un kurduğu markalar",
-    "gallery_note": "Şirketin 4 Eylül 2026'da ilettiği OBM portföyünden görseller."
+    "gallery_note": ""
   }
 }

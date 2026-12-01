@@ -4,8 +4,8 @@
     "descriptor": "Koreanische Profipflege für Kabinen; Rezepturen auf Wildsojawasser, Exosomen und PDRN",
     "origin": "Korea",
     "about": [
-      "DOOBOM Co., Ltd. ist eine koreanische Profipflegemarke, die aus dem Behandlungsraum kommt und nicht aus dem Marketing. Das Unternehmen sammelt Daten aus Partnersalons — womit Kundinnen tatsächlich kommen und was während der Behandlung sichtbar wirkt — und baut daraus seine Rezepturen. Es versteht sich als F&E-getriebene Marke, bei der Inhaltsstoffe, Transporttechnologie und belegtes Ergebnis an erster Stelle stehen.",
-      "Der Unterschied beginnt an der Basis der Rezeptur. Statt gereinigtem Wasser verwendet Doobom einen Extrakt aus koreanischer Wildsoja. Diese Basis trägt eigene Wirkstoffe, das Produkt startet also von einem nützlichen Fundament und nicht von einem bloßen Träger. Erklärtes Ziel ist keine kurzfristige Feuchtigkeit und keine momentane Straffung, sondern Arbeit an der Struktur der Haut — von der Barriere bis in tiefere Schichten.",
+      "DOOBOM Co., Ltd. ist eine koreanische Profipflegemarke, die aus dem Behandlungsraum kommt und nicht aus dem Marketing. Das Unternehmen sammelt Daten aus Partnersalons — womit Kundinnen tatsächlich kommen und was während der Behandlung sichtbar wirkt — und baut daraus seine Rezepturen. Sie ist eine F&E-getriebene Marke, bei der Inhaltsstoffe, Transporttechnologie und belegtes Ergebnis an erster Stelle stehen.",
+      "Der Unterschied beginnt an der Basis der Rezeptur. Statt gereinigtem Wasser verwendet Doobom einen Extrakt aus koreanischer Wildsoja. Diese Basis trägt eigene Wirkstoffe, das Produkt startet also von einem nützlichen Fundament und nicht von einem bloßen Träger. Ziel ist keine kurzfristige Feuchtigkeit und keine momentane Straffung, sondern Arbeit an der Struktur der Haut — von der Barriere bis in tiefere Schichten.",
       "Der Wirkstoffteil ruht auf vier Gruppen: aus Ginseng gewonnene Exosomen und PDRN für Regeneration und Ausstrahlung; patentierte, hochgereinigte natürliche Spikulae, deren feine Kanalstruktur Wirkstoffe tiefer trägt; ein schnell wirkendes Peptid für Kollagen, Elastin und weichere Mimikfalten; und ein aufhellender Komplex — Koffein, Vitamin K, Niacinamid, Vitamin C und Derivate, Arbutin, Hyaluronsäure. Die Produkte werden zu fertigen Kabinenprogrammen zusammengestellt, nicht als lose Tiegel verkauft."
     ],
     "facts": [
@@ -68,7 +68,7 @@
       "Fertige Kabinenprogramme",
       "Profigrößen für den Behandlungsraum"
     ],
-    "exportNote": "Die Marke ist auf den Profikanal ausgelegt: Institute, Kliniken und die Distributoren, die sie beliefern. Konditionen, Mengen und Preise werden in der Abschlussphase über Teranova bestätigt; die Unterlagen werden mit schriftlicher Zustimmung des Unternehmens veröffentlicht.",
+    "exportNote": "Die Marke ist auf den Profikanal ausgelegt: Institute, Kliniken und die Distributoren, die sie beliefern. Konditionen, Mengen und Preise werden in der Abschlussphase über Teranova bestätigt.",
     "terms": [
       {
         "label": "Lieferumfang",
@@ -85,10 +85,6 @@
       {
         "label": "Lieferbedingungen",
         "value": "Werden in der Abschlussphase bestätigt; Logistik und Zoll koordiniert Teranova"
-      },
-      {
-        "label": "Unterlagen",
-        "value": "Unternehmensprofil und Markenpräsentation im August 2026 vom Hersteller erhalten"
       }
     ],
     "consentNote": "Daten und Unterlagen von DOOBOM Co., Ltd. bereitgestellt und mit deren schriftlicher Zustimmung veröffentlicht. Eigenschaften der Inhaltsstoffe nach Angaben des Unternehmens; Preise und Konditionen werden in der Abschlussphase über Teranova bestätigt.",
@@ -98,7 +94,7 @@
       "PDRN-Ampulle im Set mit zehn Fläschchen: Hautregeneration, Barrierepflege und Festigkeit. Das Format ist auf eine Kabinenkur ausgelegt.",
       "Zellulose-Tuchmaske mit Exosomen, zur Beruhigung der Haut nach der Behandlung. Fünf Stück je Packung.",
       "Regenerationscreme in der 60-ml-Tube mit EGF und Exosomen: Barriere, Hautbild und Festigkeit.",
-      "Regenerationscreme im 100-ml-Tiegel. Nach Angaben des Unternehmens unterstützt sie Dichte und Elastizität der Haut und wirkt antioxidativ.",
+      "Regenerationscreme im 100-ml-Tiegel. Sie unterstützt Dichte und Elastizität der Haut und wirkt antioxidativ.",
       "Ampullen mit natürlichen Spikulen für Poren- und Texturpflege. Drei Fläschchen für einen Drei-Tage-Zyklus.",
       "Ampulle mit 15 % Niacinamid für einen gleichmäßigen Teint und die Pflege von Pigmentflecken.",
       "Booster für Ausstrahlung und Barrierepflege, formuliert mit Ginseng-Exosomen.",
@@ -126,7 +122,7 @@
     "download_btn": "Bedingungen herunterladen (PDF)",
     "price_btn": "Preisliste herunterladen (PDF)",
     "pres_btn": "Präsentation herunterladen (PDF)",
-    "terms_disc": "Preise und Bedingungen sind Richtwerte und werden in der Abschlussphase über Teranova präzisiert. Direkte Kontakte des Lieferanten werden nicht veröffentlicht. Die Registrierungsnachweise (EU CPNP, US MoCRA) sind nach Angaben des Unternehmens aufgeführt und stellen keine Zulassung der Behörde dar.",
+    "terms_disc": "Preise und Bedingungen sind Richtwerte und werden in der Abschlussphase über Teranova präzisiert. Direkte Kontakte des Lieferanten werden nicht veröffentlicht.",
     "cta_h": "Ist dieser Lieferant für Sie interessant?",
     "cta_d": "Kontaktieren Sie uns — Teranova organisiert Verhandlungen, Prüfung und Begleitung der Transaktion, vom ersten Kontakt bis zur Lieferung.",
     "cta_btn": "Über Teranova kontaktieren",

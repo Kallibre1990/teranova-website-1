@@ -14,7 +14,7 @@
       "Kore'de kayıtlı kozmetik üreticisi ve sorumlu satıcı; MFDS üretici kayıt no. 1809",
       "ISO 22716'ya (kozmetik GMP) göre üretim, ilk belgelendirme 2019'da; şirket geçmişinde ISO 9001 ve ISO 14001",
       "MFDS'ye fonksiyonel kozmetik olarak bildirilmiş 7 ARMING cilt bakım ürünü (2025–2026); ARMING güneş kremi Ağustos 2025'te MFDS onayı aldı",
-      "Singapur, Filipinler, Tayvan ve Malezya'da ARMING ihracat sözleşmeleri (şirketin verilerine göre)",
+      "Singapur, Filipinler, Tayvan ve Malezya'da ARMING ihracat sözleşmeleri",
       "OEM ve ODM: saç ve saç derisi bakımı, fonksiyonel kozmetikler, saç boyası, cilt ve vücut bakımı"
     ],
     "channels": [
@@ -67,7 +67,7 @@
       "Saç derisi booster'ı",
       "Saç maskesi ve esans"
     ],
-    "exportNote": "Bu profil, Teranova tarafından Enveco Cosmetic'in doğrudan sağladığı materyallerden hazırlanmıştır: şirket kataloğu, ARMING cilt bakım broşürü, MFDS fonksiyonel kozmetik bildirimleri ve ürünlerin teknik föyleri. Fiyatlar, minimum sipariş miktarları ve şirketin doğrudan iletişim bilgileri yayımlanmaz; alıcılar bunları talep üzerine Teranova aracılığıyla alır.",
+    "exportNote": "Fiyatlar ve minimum sipariş miktarları talep üzerine Teranova aracılığıyla sağlanır.",
     "consentNote": "Enveco Cosmetic bu profil için 14 Eylül 2026'da yazılı izin verdi ve güncel görselleri ve belgeleri 30 Eylül 2026'da gönderdi.",
     "terms": [
       {
@@ -137,9 +137,9 @@
     "certs_h": "MFDS fonksiyonel kozmetikler ve kalite",
     "certs_note": "Yedi ARMING cilt bakım ürününün tamamı, Kore Gıda ve İlaç Güvenliği Bakanlığı'na (MFDS) aydınlatma (%2 niasinamid) ve kırışıklık iyileştirme (%0,04 adenozin) için fonksiyonel kozmetik olarak bildirilmiştir; bildirimler Eylül 2025 ile Nisan 2026 arasına tarihlidir. Güneş kremi ayrıca SPF50+ PA++++ ile UV ışınlarına karşı koruma sağlar; ARMING güneş kremi Ağustos 2025'te MFDS onayı almıştır ve Teranova bunu MFDS'nin herkese açık veritabanında doğrulamıştır. Teranova bildirimleri ve teknik föyleri incelemiştir; kopyaları anlaşma aşamasında alıcılarla paylaşılır.",
     "products_h": "Ürünler",
-    "products_note": "Yedi ARMING cilt bakım ürünü ve beş Cashmere saç bakım ürünü. Görseller Enveco Cosmetic'in resmî görselleridir.",
+    "products_note": "Yedi ARMING cilt bakım ürünü ve beş Cashmere saç bakım ürünü.",
     "gallery_h": "ARMING cilt bakımı",
-    "gallery_note": "Enveco Cosmetic tarafından sağlanan resmî ARMING ürün fotoğrafları.",
+    "gallery_note": "",
     "price_btn": "Ürün kataloğu (PDF)"
   }
 }

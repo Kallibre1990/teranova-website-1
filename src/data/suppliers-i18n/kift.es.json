@@ -4,16 +4,16 @@
     "descriptor": "Marca coreana de cosmética all-in-one KIFT; producción a través de socios certificados",
     "origin": "Corea",
     "about": [
-      "KIFT COMPANY es propietaria y desarrolladora de la marca coreana de cosmética de alta eficacia en formato all-in-one bajo la marca KIFT. La idea de la marca es el cuidado «todo en uno»: un solo producto cubre varias necesidades de la piel y reduce la rutina de varios pasos —de 6 a 10 productos— a un único gesto. La empresa se posiciona como propietaria de la marca y desarrolladora de fórmulas, y no como planta de producción propia; el producto terminado se fabrica a través de socios de producción coreanos certificados.",
+      "KIFT COMPANY es propietaria y desarrolladora de la marca coreana de cosmética de alta eficacia en formato all-in-one bajo la marca KIFT. La idea de la marca es el cuidado «todo en uno»: un solo producto cubre varias necesidades de la piel y reduce la rutina de varios pasos —de 6 a 10 productos— a un único gesto. La empresa es propietaria de la marca y desarrolladora de fórmulas; el producto terminado se fabrica a través de socios de producción coreanos certificados.",
       "La línea se construye en torno a cuatro formatos all-in-one: sérum, crema, mascarilla de burbujas sin aclarado y barra limpiadora para rostro y cuerpo. Productos clave: Multi-Solution Face & Eye Serum, Multi-Solution Miracle Mask Cream, Multi-Solution Air Glow Cream, Super Bubble Mask All-In-One y Multi-Solution Face & Body Soap. Las fórmulas combinan varios activos cosméticos en un solo paso: savia de abedul, filtrados fermentados, complejos de ácidos hialurónicos, ceramidas y componentes vegetales.",
-      "KIFT es conocida por sus lanzamientos de crowdfunding en la plataforma coreana Wadiz y prepara su entrada en los mercados internacionales: en septiembre de 2026 la empresa participa en K-EXPO MEXICO en Ciudad de México. El formato principal de cooperación es el suministro mayorista de producto terminado de la marca en condiciones EXW Suwon. Los materiales clínicos y de marketing son datos de la empresa, se facilitan en la etapa de la operación y en el sitio no se reproducen como confirmados de forma independiente. Para los destinos abiertos, incluida América Latina, los materiales se publican a través de Teranova."
+      "KIFT es conocida por sus lanzamientos de crowdfunding en la plataforma coreana Wadiz y prepara su entrada en los mercados internacionales: en septiembre de 2026 la empresa participa en K-EXPO MEXICO en Ciudad de México. El formato principal de cooperación es el suministro mayorista de producto terminado de la marca en condiciones EXW Suwon. Los materiales clínicos y de marketing se facilitan en la etapa de la operación. Para los destinos abiertos, incluida América Latina, los materiales se publican a través de Teranova."
     ],
     "facts": [
       "Propietaria y desarrolladora de la marca coreana de cosmética all-in-one KIFT",
       "Concepto «todo en uno»: cuidado multifuncional — menos pasos, ahorro de tiempo",
       "Línea de 8 SKU: sérum, cremas, mascarilla de burbujas y barra limpiadora para rostro y cuerpo",
-      "Producción — a través de socios coreanos certificados (estándares CGMP/ISO según datos de la empresa)",
-      "Referencias de registro EU CPNP (parte de los SKU) / US MoCRA — según datos de la empresa"
+      "Producción — a través de socios coreanos certificados (estándares CGMP/ISO)",
+      "Referencias de registro EU CPNP (parte de los SKU) / US MoCRA"
     ],
     "channels": [
       "Importadores y distribuidores de cosmética",
@@ -42,15 +42,15 @@
     "tech": [
       {
         "name": "Especialización en el cuidado «todo en uno»",
-        "note": "Fórmulas multifuncionales en formato all-in-one, donde un solo producto cubre varias necesidades cosméticas. Los materiales clínicos y de marketing los facilita la empresa tras el contrato; en el sitio no se reproducen como confirmados de forma independiente, sin declaraciones médicas."
+        "note": "Fórmulas multifuncionales en formato all-in-one, donde un solo producto cubre varias necesidades cosméticas. Los materiales clínicos y de marketing los facilita la empresa tras el contrato."
       },
       {
         "name": "Producción a través de socios certificados",
-        "note": "El producto terminado se fabrica a través de socios de producción coreanos certificados; en el paquete de la empresa hay dos documentos de fabricantes con estándares CGMP/ISO (según datos de la empresa). No se declara como hecho la existencia de una planta propia."
+        "note": "El producto terminado se fabrica a través de socios de producción coreanos certificados; la empresa dispone de dos documentos de fabricantes con estándares CGMP/ISO."
       },
       {
         "name": "Registros y estándares",
-        "note": "Según datos de la empresa: parte de los SKU cuenta con notificación EU CPNP (en el paquete hay tres notificaciones CPNP; los documentos actualizados de posiciones concretas, incluidas Multi-Solution Air Glow Cream y el sérum reformulado, se esperan para mediados de agosto de 2026), así como listados US MoCRA. Se trata de datos de la empresa y referencias de registro, no de una aprobación del regulador; las copias de los documentos justificativos se facilitan en la etapa de la operación."
+        "note": "Parte de los SKU cuenta con notificación EU CPNP (tres notificaciones CPNP; los documentos actualizados de posiciones concretas, incluidas Multi-Solution Air Glow Cream y el sérum reformulado, se esperan para mediados de agosto de 2026), así como listados US MoCRA. Las copias de los documentos justificativos se facilitan en la etapa de la operación."
       }
     ],
     "formats": [
@@ -111,13 +111,13 @@
     "download_btn": "Descargar condiciones (PDF)",
     "price_btn": "Descargar lista de precios (PDF)",
     "pres_btn": "Descargar presentación (PDF)",
-    "terms_disc": "Los precios y las condiciones son indicativos y se concretan en la etapa de la operación a través de Teranova. Los contactos directos del proveedor no se publican. Las referencias de registro (EU CPNP, US MoCRA) se indican según datos de la empresa y no constituyen una aprobación del regulador.",
+    "terms_disc": "Los precios y las condiciones son indicativos y se concretan en la etapa de la operación a través de Teranova. Los contactos directos del proveedor no se publican.",
     "cta_h": "¿Le interesa este proveedor?",
     "cta_d": "Póngase en contacto — Teranova organiza las negociaciones, la verificación y el acompañamiento de la operación desde el primer contacto hasta la entrega.",
     "cta_btn": "Contactar a través de Teranova",
     "more": "Abrir perfil →",
     "verified_suppliers": "Proveedores verificados",
     "certs_h": "Certificaciones y registros",
-    "certs_note": "Declarado por la empresa. Parte de los SKU cuenta con notificación EU CPNP; US MoCRA — listados según datos de la empresa. Las copias de los documentos justificativos y los registros actualizados se facilitan en la etapa de la operación. Un registro o listado no constituye una aprobación del regulador."
+    "certs_note": "Parte de los SKU cuenta con notificación EU CPNP; US MoCRA — listados. Las copias de los documentos justificativos y los registros actualizados se facilitan en la etapa de la operación."
   }
 }

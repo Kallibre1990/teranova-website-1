@@ -13,9 +13,9 @@
       "FAU CO., LTD.'nin tüketici tarafı, Hanam-si",
       "Glow Pumpkin — salon balkabağı protokolünün ev sürümü",
       "Üç formatta SPF 50+ PA++++ güneş koruma",
-      "Üçlü işlev iddiasıyla kuşonlar ve BB",
-      "Şirketin öngördüğü ana kanal perakende ve online",
-      "Kore düzenleyicisinin cGMP'si ve ISO 22716 uyarınca üretim, şirket beyanı"
+      "Üçlü işlevli kuşonlar ve BB",
+      "Ana kanal perakende ve online",
+      "Kore düzenleyicisinin cGMP'si ve ISO 22716 uyarınca üretim"
     ],
     "channels": [
       "Perakende zincirleri ve kozmetik ihtisas perakendesi",
@@ -27,11 +27,11 @@
     "lines": [
       {
         "name": "Glow Pumpkin",
-        "note": "İki ürün; ikisi de asit peeling üzerine kurulu. Yüzde yedi glikolik asidin AHA, BHA ve PHA ile birlikte yer aldığı toz peeling ve köpüklü booster serum. Şirket seriyi, ev kullanımına uyarlanmış profesyonel protokol olarak sunuyor."
+        "note": "İki ürün; ikisi de asit peeling üzerine kurulu. Yüzde yedi glikolik asidin AHA, BHA ve PHA ile birlikte yer aldığı toz peeling ve köpüklü booster serum. Seri, ev kullanımına uyarlanmış profesyonel bir protokoldür."
       },
       {
         "name": "Fondöten grubu",
-        "note": "Altı ürün: tüp ve stick BB, üç kuşon ve ton eşitleyici baz. Çoğu aydınlatma, kırışıklık ve güneşten koruma olmak üzere üçlü işlev iddia ediyor."
+        "note": "Altı ürün: tüp ve stick BB, üç kuşon ve ton eşitleyici baz. Çoğunda aydınlatma, kırışıklık ve güneşten koruma olmak üzere üçlü işlev var."
       },
       {
         "name": "Güneş koruma",
@@ -45,19 +45,19 @@
     "tech": [
       {
         "name": "7.0 asit kompleksi",
-        "note": "Glow Pumpkin peelingi için şirket, glikolik asidi AHA, BHA ve PHA ile birlikte belirtiyor. Toz form, asitlerin kullanım anında etkinleştiği anlamına geliyor."
+        "note": "Glow Pumpkin peelingi glikolik asit AHA, BHA ve PHA ile birlikte yer alıyor. Toz form, asitlerin kullanım anında etkinleştiği anlamına geliyor."
       },
       {
         "name": "Üçlü işlev",
-        "note": "Kuşonlar, BB ve ton eşitleyici baz için şirket aynı anda üç işlevsel statü iddia ediyor: aydınlatma, kırışıklık ve UV koruma. Kore'de bu düzenlemeye tabi bir kategoridir ve statü belgelerle kanıtlanır."
+        "note": "Kuşonlar, BB ve ton eşitleyici baz işlevsel statü aynı anda üç alanı kapsıyor: aydınlatma, kırışıklık ve UV koruma. Kore'de bu düzenlemeye tabi bir kategoridir ve statü belgelerle kanıtlanır."
       },
       {
         "name": "Koruma değerleri",
-        "note": "Güneş grubunda SPF 50+ PA++++, fondöten grubunda SPF 37 PA++ — şirketin ambalajda belirttiği biçimde."
+        "note": "Güneş grubunda SPF 50+ PA++++, fondöten grubunda SPF 37 PA++ — ambalajda belirtildiği biçimde."
       },
       {
         "name": "Profesyonel seriyle ortak üretim",
-        "note": "Tüketici ürünleri, salon serisiyle aynı üreticide üretiliyor: cGMP ve ISO 22716 beyan eden FAU CO., LTD."
+        "note": "Tüketici ürünleri, salon serisiyle aynı üreticide üretiliyor: cGMP ve ISO 22716 uyarınca üretim yapan FAU CO., LTD."
       }
     ],
     "formats": [
@@ -66,15 +66,15 @@
       "Üç dokuda güneş koruma",
       "Dudak dolgunlaştırıcı ve kirpik serumu"
     ],
-    "exportNote": "Şirket kırk beş ülkeye ihracat belirtiyor. Yine de Latin Amerika neredeyse el değmemiş durumda ve Kuzey Amerika'da anlamlı kapsaması olmayan ortaklar var. Şirket, FAU'yu her iki Amerika'daki alıcılara tanıtabileceğimizi yazılı olarak teyit etti.",
+    "exportNote": "Marka kırk beş ülkeye ihracat yapıyor. Latin Amerika'da ortak arıyoruz; Kuzey Amerika'da ortaklar var, ancak anlamlı bir kapsama yok. Şirket, FAU'yu her iki Amerika'daki alıcılara tanıtabileceğimizi yazılı olarak teyit etti.",
     "terms": [
       {
         "label": "İşbirliği biçimleri",
         "value": "Bitmiş ürünün toptan tedariki. Şirket bu seriyi yalnızca tüketici kanallarına veriyor: perakende, pazar yerleri ve çevrimiçi platformlar. Profesyonel distribütörlük için öngörülmemiş; şirket 9 Eylül 2026'da kendi B2C satış kanallarını da işleten ortaklara tedarik edilebileceğini doğruladı."
       },
       {
-        "label": "Bölge",
-        "value": "Latin Amerika boş. Kuzey Amerika'da anlamlı kapsaması olmayan ortaklar var."
+        "label": "Bölgeler",
+        "value": "Latin Amerika'da ortak arıyoruz. Kuzey Amerika'da ortaklar var, ancak anlamlı bir kapsama yok."
       },
       {
         "label": "Asgari sipariş",
@@ -82,7 +82,7 @@
       },
       {
         "label": "Fiyat",
-        "value": "İhracat fiyat listesi, şirketin kararı gereği yayımlanmaz. Ciddi bir talepte koşullar Teranova üzerinden iletilir."
+        "value": "Ciddi bir talepte koşullar Teranova üzerinden iletilir."
       },
       {
         "label": "Belgeler",
@@ -118,8 +118,8 @@
     "more": "Profili aç →",
     "verified_suppliers": "Doğrulanmış tedarikçiler",
     "certs_h": "İşlevsel iddialar",
-    "certs_note": "SPF ve PA değerleri, şirketin ambalaj üzerinde belirttiği biçimde aktarılmıştır. Kore'deki işlevsel statü ve ilgili pazarda izin verilen ifadeler, işlem aşamasında Teranova aracılığıyla belgelerle teyit edilir.",
+    "certs_note": "SPF ve PA değerleri, ambalaj üzerinde belirtildiği biçimde aktarılmıştır. Kore'deki işlevsel statü ve ilgili pazarda izin verilen ifadeler, işlem aşamasında Teranova aracılığıyla belgelerle teyit edilir.",
     "gallery_h": "Ürünler",
-    "gallery_note": "Ürün görselleri şirketin 2026 kataloğundan ve ürün açıklamasından alınmıştır. FAU tarafından 4 Eylül 2026'da kullanım için yazılı izinle gönderilmiştir."
+    "gallery_note": ""
   }
 }

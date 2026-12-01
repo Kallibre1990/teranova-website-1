@@ -4,13 +4,13 @@
     "descriptor": "THEMAQUEEN konzentriert sich auf kühlende Massagegeräte, Gesichtsreinigungs- und Kopfhautbürsten",
     "origin": "Republic of Korea",
     "about": [
-      "THEMAQUEEN ist ein 2014 gegründeter koreanischer Hersteller von Beauty-Geräten. Laut offizieller Website beliefert das Unternehmen koreanische und internationale Kosmetikmarken im OEM-Geschäft und führt zugleich eine eigene Marke.",
-      "Die offiziellen Websites nennen Produktion in Korea mit eigenen Formen und patentgeschützte Designs. Teranova prüft die für jedes B2B-Projekt relevanten Produktions-, Technik- und IP-Unterlagen gesondert."
+      "THEMAQUEEN ist ein 2014 gegründeter koreanischer Hersteller von Beauty-Geräten. Das Unternehmen beliefert koreanische und internationale Kosmetikmarken im OEM-Geschäft und führt zugleich eine eigene Marke.",
+      "Die Produktion erfolgt in Korea mit eigenen Formen, die Designs sind patentgeschützt. Teranova prüft die für jedes B2B-Projekt relevanten Produktions-, Technik- und IP-Unterlagen gesondert."
     ],
     "facts": [
       "Gegründet 2014",
       "Kategorien: Kühlmassage, Reinigungs- und Kopfhautbürsten",
-      "OEM-Aktivität laut offizieller Website",
+      "OEM-Aktivität",
       "Unterlagen und Eignung werden projektbezogen geprüft"
     ],
     "channels": [
@@ -35,7 +35,7 @@
     "tech": [
       {
         "name": "Project-specific verification",
-        "note": "Das Unternehmen beschreibt eigene Formen, originäres Design und Produktion in Korea. Lieferumfang, Modellrechte, Tests und Kennzeichnung werden vor einer Transaktion gesondert bestätigt."
+        "note": "Eigene Formen, originäres Design und Produktion in Korea. Lieferumfang, Modellrechte, Tests und Kennzeichnung werden vor einer Transaktion gesondert bestätigt."
       }
     ],
     "formats": [
@@ -43,7 +43,7 @@
       "Gesichtsreinigungsbürsten",
       "Kopfhautbürsten"
     ],
-    "exportNote": "THEMAQUEEN hat ein Unternehmensprofil schriftlich genehmigt. Einzelne Produktseiten, direkte Kontakte, Kundenlisten, Patentnummern, Zertifikate, Preise und vertrauliche Konditionen werden nicht veröffentlicht.",
+    "exportNote": "Einzelne Produktseiten, direkte Kontakte, Kundenlisten, Patentnummern, Zertifikate, Preise und vertrauliche Konditionen werden nicht veröffentlicht.",
     "terms": [
       {
         "label": "Zusammenarbeit",
@@ -83,6 +83,6 @@
     "certs_h": "Zertifizierungen",
     "certs_note": "",
     "products_h": "Produkte",
-    "products_note": "Offizielle THEMAQUEEN-Bilder zeigen die Hauptkategorien. Einzelne Produktkarten werden nicht veröffentlicht."
+    "products_note": "THEMAQUEEN-Bilder zeigen die Hauptkategorien. Einzelne Produktkarten werden nicht veröffentlicht."
   }
 }

@@ -4,12 +4,12 @@
     "descriptor": "Jinan PLK Machinery: Raupenkrane, Teleskop- und Gelenkbühnen, Scherenbühnen und Vakuumheber für Bau, Glasmontage, Lager und Instandhaltung",
     "origin": "China",
     "about": [
-      "Laut seiner offiziellen Website wurde Jinan PLK Machinery Co., Ltd. 2003 in Jinan in der Provinz Shandong gegründet und hat sich zu einem Hersteller von Hubarbeitsbühnen, Hebemaschinen und Lastenaufzügen entwickelt. Das Unternehmen gibt an, seine Maschinen selbst zu entwickeln und zu bauen, mit eigener Entwicklung, Fertigung, Qualitätskontrolle und eigenem Exportvertrieb.",
-      "Als Kernlinie nennt das Unternehmen Mini-Raupenkrane (Spider-Krane): kompakte, ferngesteuerte Krane auf Raupenfahrwerk. Daneben baut es Gelenk- und Teleskopbühnen, Scherenbühnen sowie Vakuumheber für Glas, Blech, Steinplatten und Kunststoffpaneele.",
-      "PLK gibt an, mehr als 500 Mitarbeitende zu beschäftigen, darunter ein eigenes Ingenieurteam, und dass seine Maschinen im Bau, in der Instandhaltung, in der Lagerlogistik, bei der Glasmontage und in Infrastrukturprojekten eingesetzt werden. Das sind Angaben des Unternehmens; Teranova hat sie nicht unabhängig geprüft."
+      "Jinan PLK Machinery Co., Ltd. wurde 2003 in Jinan in der Provinz Shandong gegründet und hat sich zu einem Hersteller von Hubarbeitsbühnen, Hebemaschinen und Lastenaufzügen entwickelt. Das Unternehmen entwickelt und baut seine Maschinen selbst, mit eigener Entwicklung, Fertigung, Qualitätskontrolle und eigenem Exportvertrieb.",
+      "Die Kernlinie des Unternehmens sind Mini-Raupenkrane (Spider-Krane): kompakte, ferngesteuerte Krane auf Raupenfahrwerk. Daneben baut es Gelenk- und Teleskopbühnen, Scherenbühnen sowie Vakuumheber für Glas, Blech, Steinplatten und Kunststoffpaneele.",
+      "PLK beschäftigt mehr als 500 Mitarbeitende, darunter ein eigenes Ingenieurteam; die Maschinen werden im Bau, in der Instandhaltung, in der Lagerlogistik, bei der Glasmontage und in Infrastrukturprojekten eingesetzt."
     ],
     "facts": [
-      "Gegründet 2003 in Jinan, Shandong (Angaben des Unternehmens)",
+      "Gegründet 2003 in Jinan, Shandong",
       "Kernlinie: Mini-Raupenkrane, 1–8 t",
       "Arbeitsbühnen mit 14–52 m Arbeitshöhe",
       "Sonderausführungen (OEM/ODM); Preis auf Anfrage"
@@ -22,19 +22,19 @@
     "lines": [
       {
         "name": "Mini-Raupenkrane",
-        "note": "Laut Unternehmen kompakte, ferngesteuerte Krane auf Raupenfahrwerk mit 1 bis 8 t Tragfähigkeit. Sie passen durch Standardtüren und arbeiten auf empfindlichen Böden."
+        "note": "Kompakte, ferngesteuerte Krane auf Raupenfahrwerk mit 1 bis 8 t Tragfähigkeit. Sie passen durch Standardtüren und arbeiten auf empfindlichen Böden."
       },
       {
         "name": "Gelenk- und Teleskopbühnen",
-        "note": "Laut Unternehmen mit Arbeitshöhen von 14 bis 52 m. Der Gelenkausleger erreicht Arbeitsstellen über Hindernisse hinweg."
+        "note": "Mit Arbeitshöhen von 14 bis 52 m. Der Gelenkausleger erreicht Arbeitsstellen über Hindernisse hinweg."
       },
       {
         "name": "Scherenbühnen",
-        "note": "Laut Unternehmen fahrbar und selbstfahrend, mit Plattformen bis 2,5 × 1,5 m und ausziehbarer Verlängerung. Elektroantrieb für leises Arbeiten in Hallen."
+        "note": "Fahrbar und selbstfahrend, mit Plattformen bis 2,5 × 1,5 m und ausziehbarer Verlängerung. Elektroantrieb für leises Arbeiten in Hallen."
       },
       {
         "name": "Vakuumheber",
-        "note": "Für Glas, Blech, Steinplatten und Kunststoffpaneele. Laut Unternehmen bis 500 kg bei Einzelplattengeräten und ab 2.000 kg bei modularen Systemen."
+        "note": "Für Glas, Blech, Steinplatten und Kunststoffpaneele: bis 500 kg bei Einzelplattengeräten und ab 2.000 kg bei modularen Systemen."
       },
       {
         "name": "Weitere Hebe- und Fördertechnik",
@@ -48,11 +48,11 @@
       },
       {
         "name": "Konstruktion und Qualitätskontrolle",
-        "note": "PLK beschreibt 3D-Modellierung und Finite-Elemente-Analyse in der Konstruktion sowie Qualitätsprüfungen an fünf Stellen, vom Wareneingang der Rohstoffe bis zum abschließenden Funktionstest."
+        "note": "In der Konstruktion kommen 3D-Modellierung und Finite-Elemente-Analyse zum Einsatz; die Qualität wird an fünf Stellen geprüft, vom Wareneingang der Rohstoffe bis zum abschließenden Funktionstest."
       },
       {
         "name": "Redundante Vakuumkreise",
-        "note": "Laut Unternehmen haben seine Vakuumsysteme redundante Kreise: Fällt einer aus, übernimmt sofort der Reservekreis, und die Last fällt nicht herunter."
+        "note": "Die Vakuumsysteme haben redundante Kreise: Fällt einer aus, übernimmt sofort der Reservekreis, und die Last fällt nicht herunter."
       }
     ],
     "formats": [
@@ -68,7 +68,7 @@
       "Verladerampe",
       "Treppen- und Rollstuhllift"
     ],
-    "exportNote": "Jinan PLK Machinery hat schriftlich erlaubt, die Unternehmens- und Produktmaterialien von seiner offiziellen Website zu verwenden, zu übersetzen und zu veröffentlichen. Der Preis wird auf Anfrage genannt. Zertifikate, Vertriebsgebiete, Preise, direkte Kontakte und Produktfotos werden hier nicht veröffentlicht; sie werden für eine konkrete Anfrage bestätigt.",
+    "exportNote": "Der Preis wird auf Anfrage genannt. Zertifikate, Vertriebsgebiete, Preise, direkte Kontakte und Produktfotos werden hier nicht veröffentlicht; sie werden für eine konkrete Anfrage bestätigt.",
     "terms": [
       {
         "label": "Zusammenarbeit",

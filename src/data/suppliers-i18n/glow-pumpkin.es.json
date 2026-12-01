@@ -13,9 +13,9 @@
       "La cara de consumo de FAU CO., LTD., Hanam-si",
       "Glow Pumpkin — la versión doméstica del protocolo a la calabaza de salón",
       "Protección solar SPF 50+ PA++++ en tres formatos",
-      "Cushions y BB con triple función declarada",
-      "El canal previsto por la empresa es el retail y el online",
-      "Producción conforme a cGMP de la autoridad coreana e ISO 22716, declarado por la empresa"
+      "Cushions y BB con triple función",
+      "El canal principal es el retail y el online",
+      "Producción conforme a cGMP de la autoridad coreana e ISO 22716"
     ],
     "channels": [
       "Cadenas de retail y perfumería especializada",
@@ -27,11 +27,11 @@
     "lines": [
       {
         "name": "Glow Pumpkin",
-        "note": "Dos referencias, ambas construidas sobre un peeling ácido: un peeling en polvo con un siete por ciento de ácido glicólico junto a AHA, BHA y PHA, y un sérum booster en espuma. La empresa presenta la línea como un protocolo profesional reescrito para casa."
+        "note": "Dos referencias, ambas construidas sobre un peeling ácido: un peeling en polvo con un siete por ciento de ácido glicólico junto a AHA, BHA y PHA, y un sérum booster en espuma. La línea es un protocolo profesional reescrito para casa."
       },
       {
         "name": "Maquillaje de base",
-        "note": "Seis referencias: BB en tubo y en stick, tres cushions y una base tone-up. La mayoría declara triple función — aclarante, antiarrugas y protección solar."
+        "note": "Seis referencias: BB en tubo y en stick, tres cushions y una base tone-up. La mayoría tiene triple función — aclarante, antiarrugas y protección solar."
       },
       {
         "name": "Protección solar",
@@ -45,19 +45,19 @@
     "tech": [
       {
         "name": "El complejo ácido 7.0",
-        "note": "Para el peeling Glow Pumpkin la empresa declara ácido glicólico junto a AHA, BHA y PHA. La forma en polvo significa que los ácidos se activan en el momento de usarlos."
+        "note": "Para el peeling Glow Pumpkin lleva ácido glicólico junto a AHA, BHA y PHA. La forma en polvo significa que los ácidos se activan en el momento de usarlos."
       },
       {
         "name": "Triple función",
-        "note": "Para los cushions, el BB y la base tone-up la empresa declara estatus funcional en tres frentes a la vez: aclarante, arrugas y protección UV. En Corea es una categoría regulada y el estatus se acredita con documentos."
+        "note": "Para los cushions, el BB y la base tone-up el estatus funcional abarca tres frentes a la vez: aclarante, arrugas y protección UV. En Corea es una categoría regulada y el estatus se acredita con documentos."
       },
       {
         "name": "Niveles de protección",
-        "note": "SPF 50+ PA++++ en el grupo solar y SPF 37 PA++ en el maquillaje de base — tal como la empresa los marca en el envase."
+        "note": "SPF 50+ PA++++ en el grupo solar y SPF 37 PA++ en el maquillaje de base — tal como se indican en el envase."
       },
       {
         "name": "Misma producción que la línea profesional",
-        "note": "Las referencias de consumo salen del mismo fabricante que la gama de salón: FAU CO., LTD., con cGMP e ISO 22716 declarados."
+        "note": "Las referencias de consumo salen del mismo fabricante que la gama de salón: FAU CO., LTD., con cGMP e ISO 22716."
       }
     ],
     "formats": [
@@ -66,15 +66,15 @@
       "Protección solar en tres texturas",
       "Lip plumper y sérum de pestañas"
     ],
-    "exportNote": "La empresa declara exportaciones a cuarenta y cinco países. Aun así, América Latina sigue prácticamente sin ocupar, y en América del Norte hay socios sin cobertura significativa. La empresa confirmó por escrito que podemos presentar FAU a compradores de ambas Américas.",
+    "exportNote": "La marca exporta a cuarenta y cinco países. Buscamos socios en América Latina; en América del Norte hay socios, pero sin cobertura significativa. La empresa confirmó por escrito que podemos presentar FAU a compradores de ambas Américas.",
     "terms": [
       {
         "label": "Formas de cooperación",
         "value": "Suministro mayorista de producto terminado. La empresa destina esta línea únicamente a canales de consumo: retail, marketplaces y plataformas en línea. No está prevista para la distribución profesional; la empresa confirmó el 9 de septiembre de 2026 que puede suministrarse a socios que también operen canales B2C."
       },
       {
-        "label": "Territorio",
-        "value": "América Latina está libre. En América del Norte hay socios sin cobertura significativa."
+        "label": "Territorios",
+        "value": "Buscamos socios en América Latina. En América del Norte hay socios, pero sin cobertura significativa."
       },
       {
         "label": "Pedido mínimo",
@@ -82,7 +82,7 @@
       },
       {
         "label": "Precio",
-        "value": "La tarifa de exportación no se publica por decisión de la empresa. Las condiciones viajan a través de Teranova ante una consulta seria."
+        "value": "Las condiciones viajan a través de Teranova ante una consulta seria."
       },
       {
         "label": "Documentos",
@@ -118,8 +118,8 @@
     "more": "Abrir perfil →",
     "verified_suppliers": "Proveedores verificados",
     "certs_h": "Alegaciones funcionales",
-    "certs_note": "Los niveles SPF y PA se recogen tal como la empresa los marca en el envase. El estatus funcional en Corea y las formulaciones admitidas en un mercado dado se confirman con documentos en la fase de operación a través de Teranova.",
+    "certs_note": "Los niveles SPF y PA se recogen tal como se indican en el envase. El estatus funcional en Corea y las formulaciones admitidas en un mercado dado se confirman con documentos en la fase de operación a través de Teranova.",
     "gallery_h": "Productos",
-    "gallery_note": "Imágenes de producto del catálogo 2026 y de la descripción de productos de la empresa, enviados por FAU el 4 de septiembre de 2026 con autorización escrita de uso."
+    "gallery_note": ""
   }
 }

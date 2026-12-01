@@ -4,12 +4,12 @@
     "descriptor": "Jinan PLK Machinery: guindastes aranha, plataformas de lança, plataformas tesoura e levantadores a vácuo para construção, vidraçaria, armazéns e manutenção industrial",
     "origin": "China",
     "about": [
-      "Segundo o seu site oficial, a Jinan PLK Machinery Co., Ltd. foi fundada em 2003 em Jinan, na província de Shandong, e tornou-se fabricante de plataformas de trabalho aéreo, máquinas de elevação e monta-cargas. A empresa afirma que projeta e fabrica as próprias máquinas, com equipes próprias de P&D, produção, controle de qualidade e vendas de exportação.",
-      "A empresa apresenta os guindastes aranha, miniguindastes compactos sobre esteiras com controle remoto, como sua linha principal. Também fabrica plataformas de lança articulada e telescópica, plataformas tesoura e levantadores a vácuo para vidro, chapas metálicas, placas de pedra e painéis plásticos.",
-      "A PLK declara ter mais de 500 funcionários, incluindo uma equipe própria de engenharia, e afirma que suas máquinas são usadas na construção, manutenção industrial, logística de armazéns, instalação de vidro e projetos de infraestrutura. São números da própria empresa; a Teranova não os verificou de forma independente."
+      "A Jinan PLK Machinery Co., Ltd. foi fundada em 2003 em Jinan, na província de Shandong, e tornou-se fabricante de plataformas de trabalho aéreo, máquinas de elevação e monta-cargas. A empresa projeta e fabrica as próprias máquinas, com equipes próprias de P&D, produção, controle de qualidade e vendas de exportação.",
+      "A linha principal da empresa são os guindastes aranha, miniguindastes compactos sobre esteiras com controle remoto. Também fabrica plataformas de lança articulada e telescópica, plataformas tesoura e levantadores a vácuo para vidro, chapas metálicas, placas de pedra e painéis plásticos.",
+      "A PLK tem mais de 500 funcionários, incluindo uma equipe própria de engenharia, e suas máquinas são usadas na construção, manutenção industrial, logística de armazéns, instalação de vidro e projetos de infraestrutura."
     ],
     "facts": [
-      "Fundada em 2003 em Jinan, Shandong (dados da empresa)",
+      "Fundada em 2003 em Jinan, Shandong",
       "Linha principal: guindastes aranha de 1 a 8 t",
       "Plataformas de lança com 14–52 m de altura de trabalho",
       "Versões sob medida (OEM/ODM); preço sob consulta"
@@ -22,19 +22,19 @@
     "lines": [
       {
         "name": "Guindastes aranha",
-        "note": "Segundo a empresa, miniguindastes compactos sobre esteiras com controle remoto e capacidade de 1 a 8 t. Passam por portas comuns e trabalham sobre pisos delicados."
+        "note": "Miniguindastes compactos sobre esteiras com controle remoto e capacidade de 1 a 8 t. Passam por portas comuns e trabalham sobre pisos delicados."
       },
       {
         "name": "Plataformas de lança",
-        "note": "Segundo a empresa, de lança articulada e telescópica, com altura de trabalho de 14 a 52 m. A lança articulada permite trabalhar por cima de obstáculos."
+        "note": "De lança articulada e telescópica, com altura de trabalho de 14 a 52 m. A lança articulada permite trabalhar por cima de obstáculos."
       },
       {
         "name": "Plataformas tesoura",
-        "note": "Segundo a empresa, móveis e autopropelidas, com plataforma de até 2,5 × 1,5 m e extensão deslizante. Tração elétrica para trabalhar em silêncio em ambientes internos."
+        "note": "Móveis e autopropelidas, com plataforma de até 2,5 × 1,5 m e extensão deslizante. Tração elétrica para trabalhar em silêncio em ambientes internos."
       },
       {
         "name": "Levantadores a vácuo",
-        "note": "Para vidro, chapas metálicas, placas de pedra e painéis plásticos. Segundo a empresa, até 500 kg nos modelos de painel único e 2.000 kg ou mais nos sistemas modulares."
+        "note": "Para vidro, chapas metálicas, placas de pedra e painéis plásticos: até 500 kg nos modelos de painel único e 2.000 kg ou mais nos sistemas modulares."
       },
       {
         "name": "Outros equipamentos de elevação e movimentação",
@@ -48,11 +48,11 @@
       },
       {
         "name": "Projeto e controle de qualidade",
-        "note": "A PLK descreve modelagem 3D e análise por elementos finitos na fase de projeto e controles de qualidade em cinco pontos, do recebimento da matéria-prima ao teste final de funcionamento."
+        "note": "Na fase de projeto são usadas modelagem 3D e análise por elementos finitos, e a qualidade é controlada em cinco pontos, do recebimento da matéria-prima ao teste final de funcionamento."
       },
       {
         "name": "Circuitos de vácuo redundantes",
-        "note": "Segundo a empresa, seus sistemas a vácuo têm circuitos redundantes: se um falha, o reserva assume imediatamente e a carga não cai."
+        "note": "Os sistemas a vácuo têm circuitos redundantes: se um falha, o reserva assume imediatamente e a carga não cai."
       }
     ],
     "formats": [
@@ -68,7 +68,7 @@
       "Rampa de carga",
       "Elevador de escada e para cadeira de rodas"
     ],
-    "exportNote": "A Jinan PLK Machinery autorizou por escrito o uso, a tradução e a publicação dos materiais sobre a empresa e seus produtos que constam do seu site oficial. O preço é informado sob consulta. Certificações, territórios de distribuição, preços, contatos diretos e fotos de produtos não são publicados aqui; são confirmados para uma consulta concreta.",
+    "exportNote": "O preço é informado sob consulta. Certificações, territórios de distribuição, preços, contatos diretos e fotos de produtos não são publicados aqui; são confirmados para uma consulta concreta.",
     "terms": [
       {
         "label": "Cooperação",
