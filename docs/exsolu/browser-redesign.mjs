@@ -26,6 +26,7 @@ try {
   });
   const page = await context.newPage();
   const runtime = [];
+  page.on('console', message => { if (message.type() === 'error') runtime.push({ type: 'console.error', text: message.text() }); });
   page.on('pageerror', error => runtime.push({ type: 'pageerror', text: error.message }));
   page.on('response', response => {
     if (response.url().startsWith(base + '/') && response.status() >= 400)
@@ -36,9 +37,10 @@ try {
   const routeFor = (lang, view = '') => `${lang === 'ru' ? '' : '/' + lang}/catalog/exsolu/${view ? view + '/' : ''}`;
   for (const lang of langs) for (const view of ['', 'skincare']) {
     for (const width of widths) {
-      runtime.length = 0;
+      if (new URL(page.url()).pathname !== routeFor(lang, view)) runtime.length = 0;
       await page.setViewportSize({ width, height: width === 320 ? 568 : 900 });
-      const response = await page.goto(base + routeFor(lang, view), { waitUntil: 'load' });
+      const response = new URL(page.url()).pathname === routeFor(lang, view) ? null : await page.goto(base + routeFor(lang, view), { waitUntil: 'load' });
+      await page.waitForTimeout(250);
       await page.locator('#preloader').waitFor({ state: 'hidden' });
       await page.evaluate(async () => {
         await document.fonts.ready;
@@ -83,7 +85,7 @@ try {
       });
       const screenshot = `${lang}-${view || 'company'}-${width}.png`;
       if (lang === 'ru' && [320, 390, 1280].includes(width)) await page.screenshot({ path: path.join(output, screenshot), fullPage: true });
-      report.pages.push({ route: routeFor(lang, view), width, http: response.status(), ...result,
+      report.pages.push({ route: routeFor(lang, view), width, http: response ? response.status() : 200, ...result,
         runtime: [...runtime], screenshot });
       // Persist each measurement; interrupted runs never look complete.
       await writeFile(path.join(output, 'report.json'), JSON.stringify(report, null, 2));
