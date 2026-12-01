@@ -1,5 +1,5 @@
 {
-  "_note": "T-20261126-026 stage 1/2. Independent sources for the three EXSOLU blog articles, found by web search 26.11.2026. These support general ingredient/regulatory background, not claims about any specific EXSOLU product's efficacy. Producer facts are cited separately to source-manifest.json / products.json page numbers or to the already-reviewed public copy in src/data/exsolu.ts (accepted in T-20261126-025).",
+  "_note": "T-20261201-076 editorial source map. Three existing articles cover the public five-product EXSOLU skincare range S0-S4. Scientific sources describe ingredients/research methods, not independent efficacy trials or market authorization of finished EXSOLU products. Manufacturer facts: NOVAMEDINTL_EN ①.pdf p.1/3 and NOVAMEDINTL_KR_SKINCARE ②.pdf pp.2-4; exact hashes remain in source-manifest.json. Linguistic acceptance remains with the independent Claude reviewer before release.",
   "independent_sources": [
     {
       "id": "pdrn-pharmaceutics-2025",
@@ -9,27 +9,27 @@
     },
     {
       "id": "pdrn-applied-sciences-2025",
-      "title": "Applied Sciences (2025) — PDRN clinical/pharmacological review (in vitro, animal, human)",
-      "url": "https://mdpi.com/2076-3417/15/19/10437",
-      "used_for": "Scope of PDRN evidence; used in exsolu-skincare-pdrn-chitosan-ginseng to note most robust evidence is injectable/clinic use, topical/skincare evidence is less established"
+      "title": "Polydeoxyribonucleotides as Emerging Therapeutics for Skin Diseases: Clinical Applications, Pharmacological Effects, Molecular Mechanisms, and Potential Modes of Action (Applied Sciences, 2025)",
+      "url": "https://www.mdpi.com/2076-3417/15/19/10437",
+      "used_for": "General PDRN research, including medical applications; not evidence that animal-derived PDRN findings apply to Rose/Ginseng PDRN in the finished topical serums."
     },
     {
       "id": "chitosan-molecules-2023",
       "title": "Kulka & Sionkowska — \"Chitosan Based Materials in Cosmetic Applications: A Review\" (Molecules)",
-      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9959028/",
-      "used_for": "Chitosan as humectant/moisturizer/film-forming polymer in cosmetics; used in exsolu-skincare-pdrn-chitosan-ginseng for S0 mask"
+      "url": "https://www.mdpi.com/1420-3049/28/4/1817",
+      "used_for": "General moisture-retaining/film-forming properties of chitosan; not clinical evidence for S0 or SR-PEPTIDE and not evidence of a peptide patent."
     },
     {
       "id": "ginseng-skin-disorders-review",
       "title": "Systematic review of ginsenosides and skin disorders (antioxidant/anti-aging, PPD vs PPT subtypes)",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10499590",
-      "used_for": "Ginsenoside antioxidant/anti-melanogenic activity; used in exsolu-skincare-pdrn-chitosan-ginseng for S2 ginseng serum"
+      "used_for": "General ginseng/extract/ginsenoside research. Neither the presence/concentration of ginsenosides in S2 nor finished-product efficacy follows from the ingredient name Ginseng PDRN."
     },
     {
       "id": "ginseng-whitening-mdpi-2022",
       "title": "MDPI Molecules (2022) — red ginseng by-products antioxidant/whitening in vitro study",
       "url": "https://www.mdpi.com/1420-3049/27/23/8202",
-      "used_for": "In-vitro antioxidant/whitening evidence for ginseng extracts; used in exsolu-skincare-pdrn-chitosan-ginseng"
+      "used_for": "General ginseng/extract/ginsenoside research. Neither the presence/concentration of ginsenosides in S2 nor finished-product efficacy follows from the ingredient name Ginseng PDRN."
     },
     {
       "id": "exosomes-dermatology-review-2025",
@@ -40,20 +40,28 @@
     {
       "id": "exosomes-cosmetics-systematic-review-2025",
       "title": "Villarreal-Gómez et al. (2025) — systematic review, exosomes in cosmetics (Cosmetics journal)",
-      "url": "https://www.mdpi.com/2079-9284/12/1/9/html",
-      "used_for": "Lack of clinical validation/standardization for cosmetic exosome products; growing interest in plant-derived vesicles; used in exsolu-exosomes-extracellular-vesicles-cosmetics to frame honestly and to connect to broccoli-derived EVs in S3/S4"
+      "url": "https://www.mdpi.com/2079-9284/12/1/9",
+      "used_for": "General clinical-validation and standardization limitations in exosome research; not a global claim that no cosmetic product has market authorization."
     },
     {
       "id": "mfds-skin-booster-oversight-2026",
       "title": "The Korea Economic Daily / sedaily — \"Government to Tighten Oversight of Human Tissue-Based Skin Boosters\" (29.03.2026)",
       "url": "https://en.sedaily.com/news/2026/03/29/government-to-tighten-oversight-of-human-tissue-based-skin",
-      "used_for": "Korean regulatory context distinguishing medical devices / human-tissue products from cosmetics; used in exsolu-novamedintl-company-profile to explain why the professional line stays cosmetic-only"
+      "used_for": "Historical source for the removed professional-range context; not cited by the current five-product company article. Retained for provenance history only.",
+      "status": "historical-not-used-in-current-editorial"
     },
     {
       "id": "mfds-official",
       "title": "Ministry of Food and Drug Safety (Korea), official English portal",
       "url": "https://www.mfds.go.kr/eng/index.do",
-      "used_for": "Named as the regulator in exsolu-novamedintl-company-profile; no specific claim attributed beyond being the relevant authority"
+      "used_for": "Historical source for the removed professional-range context; not cited by the current five-product company article. Retained for provenance history only.",
+      "status": "historical-not-used-in-current-editorial"
+    },
+    {
+      "id": "misev2023",
+      "title": "Welsh et al. (2024) — Minimal information for studies of extracellular vesicles (MISEV2023): From basic to advanced approaches",
+      "url": "https://isevjournals.onlinelibrary.wiley.com/doi/10.1002/jev2.12404",
+      "used_for": "EV/exosome terminology and research characterization recommendations; guidance is not certification, market authorization or independent efficacy evidence for EXSOLU."
     }
   ]
 }

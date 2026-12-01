@@ -14,10 +14,7 @@ const ranges = [
 ];
 const company = view === 'company';
 const products = c.skincareProducts;
-// Blog articles aren't translated into every ExsoluLocale yet (he/hi are
-// staged for the blog in locale-policy.mjs, unlike the catalog profile) —
-// link only to the ones that exist for this language, same gate as the
-// blog route itself, instead of asserting every post is translated.
+// Link to actual translations only; all three existing articles cover 14 locales.
 const translatedPosts = exsoluPosts.filter(post => post.i18n[lang]);
 ---
 
