@@ -1994,6 +1994,20 @@ export const suppliers: SupplierProfile[] = [
     brandColors: { deep: '#0e5a37', sky: '#2fa363', accent: '#e0574e', bg: '#f0f7f2' },
     voice: 'natural',
     catalog: artfaceCatalog as { line: string; items: { name: string; img: string }[] }[],
+    /* The fuzzy line→photo matcher in SupplierProfile keys off shared English
+       words between the line name and the catalog group/item names. These
+       three TENZERO lines are named only in Russian ("Очищение", "Маски,
+       патчи и точечный уход", "Тело, руки и волосы") with no English word in
+       common with their catalog groups ("Cleansing", "Pads, Patches &
+       Targeted Care" + "Masks", "Body, Hand & Foot" + "Hair & Scalp"), so the
+       matcher found nothing and the cards fell back to a drawn monogram
+       (T-20261201-059). Pointing them at one real product photo each fixes
+       the fallback without touching the shared matching logic. */
+    lineShots: {
+      'TENZERO — Очищение': '/img/suppliers/artface/products/gold-snail-perfect-whip-foam-cleanser.jpg',
+      'TENZERO — Маски, патчи и точечный уход': '/img/suppliers/artface/products/rose-peptide-collagen-mask-pack.jpg',
+      'TENZERO — Тело, руки и волосы': '/img/suppliers/artface/products/premium-shampoo.jpg',
+    },
     i18n: {
       ru: mk(artfaceRu),
       en: mk(artfaceEn),
