@@ -9,6 +9,8 @@
    сами. Заглавные буквы к названиям брендов не применяем — турецкая локаль
    ломает на них i → İ (LICORNE → LİCORNE). */
 
+import { brandOwnerFootnote } from '../src/i18n/brand-owner-footnote.mjs';
+
 export const esc = (s) =>
   String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
@@ -38,6 +40,13 @@ function shade(hex, f) {
 
 export const chips = (arr, cls = 'chip') =>
   (arr || []).map((t) => `<span class="${cls}">${esc(t)}</span>`).join('');
+
+/* R-087 (T-20261201-078): who owns the brand is one small line on the deck's
+   last page, below the CTA — the cover (h1 below) stays brand-only. */
+function brandNote(cfg, lang) {
+  const note = brandOwnerFootnote(lang, cfg.brand, cfg.supplier);
+  return note ? `<div class="brand-note">${bidiSafe(note, lang)}</div>` : '';
+}
 
 /* Позиция каталога без фотографии — не пустая рамка, а плашка с монограммой,
    как на сайте (SupplierProfile.astro monogram()). Нужна там, где товар ещё
@@ -183,6 +192,7 @@ export function deckCSS(C, voice) {
   .cta .d { font-size: 9.5pt; color: #48525f; margin-top: 2mm; line-height: 1.55; }
   .foot { margin-top: auto; padding-top: 5mm; display: flex; justify-content: space-between;
           font-size: 7.5pt; color: #98a1ad; border-top: 1px solid ${line}; }
+  .brand-note { color: #98a1ad; font-size: 7.5pt; line-height: 1.5; margin-top: 3mm; }
 
   /* ── манера бренда: идёт последней, поэтому перекрывает базовые правила ── */
   .cover__art { position: absolute; inset: 0; width: 100%; height: 100%; }
@@ -219,7 +229,7 @@ const page = (cfg, lbl, title, body, extra = '') => `
     <div class="rule"></div>
     ${body}
     ${extra}
-    <div class="foot"><span>${esc(cfg.supplier)} · ${esc(cfg.brand)}</span><span>Teranova Group</span></div>
+    <div class="foot"><span>${esc(cfg.brand)}</span><span>Teranova Group</span></div>
   </div></div>`;
 
 /**
@@ -277,7 +287,7 @@ export function deckHTML(cfg, lang, d, t, cat, hero, logo) {
      без совпадения .abs просто нет, и карточка остаётся текстовой, как раньше. */
   if ((d.lines || []).length) {
     const groups = chunkBy(d.lines, 1150, 7, (l) => (l.name || '').length + (l.note || '').length);
-    groups.forEach((g, i) => P.push(page(cfg, cfg.supplier,
+    groups.forEach((g, i) => P.push(page(cfg, cfg.brand,
       (u.lines_h || 'Product lines') + (groups.length > 1 ? ` (${i + 1}/${groups.length})` : ''),
       `<div class="cards">${g.map((l) => `<div class="card">${l.abs ? `<div class="card__ph"><img src="file://${l.abs}"></div>` : ''}<div class="n">${T(l.name)}</div><div class="d">${T(l.note)}</div></div>`).join('')}</div>`)));
   }
@@ -286,7 +296,7 @@ export function deckHTML(cfg, lang, d, t, cat, hero, logo) {
      когда раздел уже ушёл на страницу «О компании» (cfg.compactTech). */
   if (!cfg.compactTech && (d.tech || []).length) {
     const groups = chunkBy(d.tech, 1250, 5, (x) => (x.name || '').length + (x.note || '').length);
-    groups.forEach((g, i) => P.push(page(cfg, cfg.supplier,
+    groups.forEach((g, i) => P.push(page(cfg, cfg.brand,
       (u.tech_h || 'Approach and manufacturing') + (groups.length > 1 ? ` (${i + 1}/${groups.length})` : ''),
       `<div class="rows">${g.map((x) => `<div class="row"><div class="n">${esc(x.name)}</div><div class="d">${esc(x.note)}</div></div>`).join('')}</div>`)));
   }
@@ -321,7 +331,7 @@ export function deckHTML(cfg, lang, d, t, cat, hero, logo) {
        each product large, with its catalogue note, instead of a stretched row. */
     if (flat.length <= 3 && pages.length === 1) {
       const notes = d.catalogNotes || [];
-      P.push(page(cfg, cfg.supplier, u.catalog_h || u.products_h || 'Product catalog',
+      P.push(page(cfg, cfg.brand, u.catalog_h || u.products_h || 'Product catalog',
         (u.products_note ? `<p>${esc(u.products_note)}</p>` : '') +
         `<div class="grid grid--few">${flat.map((it, k) => `
           <div class="prod">
@@ -334,7 +344,7 @@ export function deckHTML(cfg, lang, d, t, cat, hero, logo) {
     pages.forEach((items, i) => {
       const rows = Math.ceil(items.length / 3);
       const gridStyle = rows < fullRows ? ' style="flex:1;align-content:space-evenly"' : '';
-      P.push(page(cfg, cfg.supplier,
+      P.push(page(cfg, cfg.brand,
         (u.catalog_h || u.products_h || 'Product catalog') + (pages.length > 1 ? ` (${i + 1}/${pages.length})` : ''),
         (i === 0 && u.products_note ? `<p>${esc(u.products_note)}</p>` : '') +
         `<div class="grid"${gridStyle}>${items.map((it) => `
@@ -358,7 +368,7 @@ export function deckHTML(cfg, lang, d, t, cat, hero, logo) {
     ? `<div class="lbl" style="margin-top:7mm">${esc(u.formats_h || 'Product formats')}</div>
        <div class="chips">${chips(d.formats)}</div>` : '';
   const exportBlock = `<p>${esc(d.exportNote)}</p>${certsBlock}${formatsBlock}`;
-  if (!cfg.compactExport) P.push(page(cfg, cfg.supplier, u.export_h || 'Export and markets', exportBlock));
+  if (!cfg.compactExport) P.push(page(cfg, cfg.brand, u.export_h || 'Export and markets', exportBlock));
 
   /* 7. Условия и контакт */
   {
@@ -367,7 +377,7 @@ export function deckHTML(cfg, lang, d, t, cat, hero, logo) {
     groups.forEach((g, i) => {
       const first = i === 0;
       const last = i === groups.length - 1;
-      P.push(page(cfg, cfg.supplier,
+      P.push(page(cfg, cfg.brand,
         cfg.compactExport ? (u.export_h || 'Export and markets') : ((t.terms_h || 'Terms of cooperation') + (groups.length > 1 ? ` (${i + 1}/${groups.length})` : '')),
         (cfg.compactExport && first ? exportBlock : '') +
         (cfg.compactExport ? `<div class="lbl" style="margin-top:7mm">${esc(t.terms_h || 'Terms of cooperation')}</div>` : '') +
@@ -375,7 +385,7 @@ export function deckHTML(cfg, lang, d, t, cat, hero, logo) {
         (last ? `<div class="disc">${esc(t.terms_disc)}</div>` : ''),
         last ? `<div class="cta"><div class="h">${esc(u.cta_h || 'Interested in this supplier?')}</div>
        <div class="d">${esc(u.cta_d || '')}</div>
-       <div class="d" style="font-weight:700">Teranova Group · info@teranovagroup.com · teranovagroup.com</div></div>` : ''));
+       <div class="d" style="font-weight:700">Teranova Group · info@teranovagroup.com · teranovagroup.com</div></div>${brandNote(cfg, lang)}` : ''));
     });
   }
 

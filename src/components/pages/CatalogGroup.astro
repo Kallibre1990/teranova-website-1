@@ -290,9 +290,6 @@ const statusInfo = {
             <a class="scard scard--real" href={localizePath(`/catalog/${s.slug}`, lang)}>
               <span class={`badge ${statusInfo[s.status].cls}`}><span class="dot" />{statusInfo[s.status].label}</span>
               <h3 class="scard__nm">{s.brand}</h3>
-              {s.legalRole && s.name !== s.brand && (
-                <p class="scard__role">{s.legalRole === 'manufacturer' ? t.verify.role_manufacturer : t.verify.role_owner} — {s.name}</p>
-              )}
               <p class="scard__role">{sc.descriptor}</p>
               {shots[s.slug]!.length > 0 ? (
                 <span class="scard__shots">

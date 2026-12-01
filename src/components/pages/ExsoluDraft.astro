@@ -4,9 +4,13 @@ import { exsoluContent, type ExsoluLocale, type ExsoluView } from '../../data/ex
 import { exsoluPosts } from '../../data/blog-exsolu';
 import { localizePath } from '../../i18n/utils';
 import { storefront, rejectedProductImages } from '../../data/exsolu-storefront';
+import { brandOwnerFootnote } from '../../i18n/brand-owner-footnote.mjs';
 interface Props { lang: ExsoluLocale; view: ExsoluView }
 const { lang, view } = Astro.props;
 const c = exsoluContent(lang);
+/* R-087: only the brand up top; who owns it is one footnote at the very end
+   of the company page, right before the site footer (T-20261201-078). */
+const brandFootnote = brandOwnerFootnote(lang, 'EXSOLU', 'NOVAMEDINTL');
 const ui = storefront[lang];
 const link = (slug: string) => localizePath('/catalog/exsolu/' + slug, lang);
 const ranges = [
@@ -21,7 +25,7 @@ const translatedPosts = exsoluPosts.filter(post => post.i18n[lang]);
 <article class="exsolu">
   <header class="exsolu-hero">
     <div>
-      <p class="brand">EXSOLU · NOVAMEDINTL</p>
+      <p class="brand">EXSOLU</p>
       <h1>{company ? 'EXSOLU' : c.skincare}</h1>
       {company && <p class="hero-subtitle">{c.skincare}</p>}
       <p class="intro">{company ? c.about : c.daily}</p>
@@ -67,6 +71,7 @@ const translatedPosts = exsoluPosts.filter(post => post.i18n[lang]);
     </div>
   </>}
   <aside><p>{c.notice}</p></aside>
+  {company && brandFootnote && <p class="brand-note">{brandFootnote}</p>}
 </article>
 
 <style>
@@ -118,6 +123,7 @@ const translatedPosts = exsoluPosts.filter(post => post.i18n[lang]);
   .product img { max-height: 140px; }
   dt { font-weight: 650; margin-top: 16px; } dd { margin: 4px 0 0; }
   .note { font-size: .95rem; }
+  .brand-note { font-size: .78rem; line-height: 1.6; color: #8a8378; margin-top: 24px; }
   .photo-pending { border: 1px solid var(--rule); text-align: center; }
   .articles { margin-top: 72px; padding-top: 32px; border-top: 1px solid var(--rule); }
   .article-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; }
