@@ -4229,10 +4229,10 @@ export const suppliers: SupplierProfile[] = [
        использование промоматериалов в соцсетях). Цены не публикуются
        (решение HQ при разборе): прайс-лист содержит оптовые цены, которые
        компания не называла в переписке как материал для публикации, только
-       минимальный объём партии (от 100 единиц за SKU). Год основания и тип
-       производства (собственное/контрактное) — не указаны: компания
-       сообщила, что передаст эти данные отдельно, профиль дополнится после
-       ответа. Регистрация FDA MoCRA подтверждена для всех трёх товаров и
+       минимальный объём партии (от 100 единиц за SKU). Год основания компании
+       и бренда — 2025, производство контрактное (OEM): ответ компании от
+       01.12.2026 («회사 및 브랜드 설립 연도: 2025년. 제품 생산 방식: 위탁 생산
+       (OEM)»). Регистрация FDA MoCRA подтверждена для всех трёх товаров и
        экспорт в Тайвань — из письма компании от 21.10.2026 и 30.11.2026.
        T-20261130-083 (из T-20261130-041). */
     brandColors: { deep: '#1A1816', sky: '#EDEAE3', accent: '#9A8F7D', bg: '#FAF8F5' },
@@ -4256,15 +4256,17 @@ export const suppliers: SupplierProfile[] = [
        19:05 KST, msg 1a226c63c967fce0, ящик Ирины): «귀사의 프로필에 게재함을
        허락하고 소셜채널에 게재하는 것도 괜찮을듯합니다» — согласие на профиль
        и на соцсети. Материалы — собственные каталоги Lactocell/Dr.Lactocell
-       и Company Introduction, присланные 29–30.11.2026. Собственное/контрактное
-       производство, страны экспорта и европейский CPNP не подтверждены
-       компанией — не публикуются как факт. Цены и MOQ не публикуются.
+       и Company Introduction, присланные 29–30.11.2026. Регистрации — письмо
+       компании от 22.10.2026: «미국 FDA 인증 / 일본 후생성 인증 / 유럽 CPNP
+       인증들을 보유하고 있습니다»; номеров нет, «одобрено» не пишем. Адрес
+       собственного интернет-магазина марки не публикуется (обращения идут
+       через Teranova). Цены и MOQ не публикуются.
        T-20261130-041 (из T-20261129-060). */
     brandColors: { deep: '#15120d', sky: '#CBB68C', accent: '#AE8A4C', bg: '#F7F4ED' },
     voice: 'clinical',
     logoUrl: '/img/suppliers/biomebiolabs/logo.png',
     catalog: biomebiolabsCatalog,
-    certs: [],
+    certs: ['US FDA', 'Japan MHLW', 'EU CPNP'],
     i18n: {
       ru: mk(biomebiolabsRu as any), en: mk(biomebiolabsEn as any), ko: mk(biomebiolabsKo as any), zh: mk(biomebiolabsZh as any), ja: mk(biomebiolabsJa as any), it: mk(biomebiolabsIt as any), de: mk(biomebiolabsDe as any), fr: mk(biomebiolabsFr as any), tr: mk(biomebiolabsTr as any), es: mk(biomebiolabsEs as any), pt: mk(biomebiolabsPt as any), he: mk(biomebiolabsHe as any), hi: mk(biomebiolabsHi as any), ar: mk(biomebiolabsAr as any),
     },

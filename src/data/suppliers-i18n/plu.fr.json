@@ -4,7 +4,7 @@
     "descriptor": "Marque coréenne de soins pour le corps",
     "origin": "Corée",
     "about": [
-      "Nous fabriquons des gommages, des gels douche et des laits pour le corps sous la marque PLU. Cette sélection comprend Original Body Scrub, Scrub Wash, Therapy Body Wash et Therapy Body Lotion, présentés dans les documents que nous avons transmis à Teranova.",
+      "Nous fabriquons des gommages, des gels douche et des laits pour le corps sous la marque PLU. Cette sélection comprend Original Body Scrub, Scrub Wash, Therapy Body Wash et Therapy Body Lotion.",
       "Notre fabricant est ZIVON COSMETIC CO., LTD., en Corée. Le certificat ISO 22716:2007 fourni couvre la fabrication de soins pour la peau, le corps et les cheveux."
     ],
     "facts": ["Quatre gammes de soins pour le corps", "Produits à rincer et laits corporels", "Fabriqué en Corée"],
@@ -13,7 +13,7 @@
       {"name": "Original Body Scrub", "note": "Gommages moussants à la poudre de coque de noix pour éliminer les cellules mortes en surface. Appliquez sur peau humide, massez délicatement et rincez soigneusement. Adaptez la quantité et la fréquence à l'état de votre peau."},
       {"name": "Scrub Wash", "note": "Nettoyage et exfoliation dans un même produit à rincer, à la poudre de coque de noix et aux extraits végétaux. Faites mousser par un massage doux sur peau humide, puis rincez à l'eau tiède."},
       {"name": "Therapy Body Wash", "note": "Gels douche moussants à la glycérine, déclinés en trois associations parfumées. Faites mousser sur un gant de toilette ou une éponge, répartissez sur le corps et rincez à l'eau tiède."},
-      {"name": "Therapy Body Lotion", "note": "Laits aux peptides et aux extraits végétaux pour hydrater et assouplir la peau. Après la douche, séchez la peau avec une serviette et appliquez la quantité nécessaire en massant doucement. Nos documents produit décrivent un fini léger et non collant."}
+      {"name": "Therapy Body Lotion", "note": "Laits aux peptides et aux extraits végétaux pour hydrater et assouplir la peau. Après la douche, séchez la peau avec une serviette et appliquez la quantité nécessaire en massant doucement. Nos laits ont un fini léger et non collant."}
     ],
     "tech": [
       {"name": "Exfoliation mécanique", "note": "Nous utilisons de la poudre de coque de noix dans Original Body Scrub et Scrub Wash. Leur texture moussante facilite l'application sur peau humide."},
@@ -21,7 +21,7 @@
     ],
     "formats": ["Original Body Scrub : 200 g", "Scrub Wash : 300 g", "Therapy Body Wash : 500 g", "Therapy Body Lotion : 200 ml"],
     "exportNote": "Teranova coordonne les demandes concernant l'assortiment et les documents destinés au marché visé. La disponibilité de chaque variante et l'étiquetage actuel sont vérifiés pour chaque demande.",
-    "consentNote": "Ce profil et les photos officielles reposent sur les éléments fournis par PLU, avec un accord de publication daté du 30 novembre 2026. Les ingrédients et les propriétés cosmétiques sont décrits d'après les documents de la marque. Les descriptions mentionnent une sélection d'ingrédients, et non les listes INCI complètes. Les certificats concernent le fabricant. Teranova n'a pas testé les produits de manière indépendante.",
+    "consentNote": "Ce profil et les photos officielles reposent sur les éléments fournis par PLU, avec un accord de publication daté du 30 novembre 2026. Les descriptions mentionnent une sélection d'ingrédients, et non les listes INCI complètes. Les certificats concernent le fabricant.",
     "seoTitle": "PLU : gommages, gels douche et laits coréens | Teranova",
     "seoDesc": "Soins PLU : Original Body Scrub, Scrub Wash, Therapy Body Wash et Therapy Body Lotion. Photos officielles, ingrédients et conseils d'utilisation. Demandes via Teranova.",
     "catalog_notes": [
@@ -41,6 +41,6 @@
     ]
   },
   "ui": {
-    "profile_sup": "Profil de marque", "about_h": "À propos de PLU", "for_whom": "Canaux de distribution", "lines_h": "Gammes de soins pour le corps", "catalog_h": "Produits", "tech_h": "Ingrédients et soins", "products_h": "Soins pour le corps", "products_note": "13 variantes réparties en quatre gammes. Photos fournies par PLU. Les propriétés et les conseils d'utilisation suivent les documents de la marque.", "formats_h": "Formats", "export_h": "Demandes sur les produits", "cta_h": "Les produits PLU vous intéressent ?", "cta_d": "Teranova coordonne les demandes concernant l'assortiment et les documents pour votre marché.", "cta_btn": "Contacter via Teranova", "more": "Voir le profil →", "verified_suppliers": "Fournisseurs", "certs_h": "Documents du fabricant", "certs_note": "PLU a fourni le certificat ISO 22716:2007 KR004479 de ZIVON COSMETIC CO., LTD., valable jusqu'au 28 décembre 2027, ainsi que le document CGMP 2026-A1-0732 daté du 12 mai 2026. Ils concernent le site de fabrication et ne constituent pas une autorisation de mise sur le marché de chaque référence. Teranova n'a pas vérifié les registres des organismes émetteurs.", "gallery_h": "Photos officielles", "gallery_note": "Issues des éléments fournis par PLU pour ce profil."
+    "profile_sup": "Profil de marque", "about_h": "À propos de PLU", "for_whom": "Canaux de distribution", "lines_h": "Gammes de soins pour le corps", "catalog_h": "Produits", "tech_h": "Ingrédients et soins", "products_h": "Soins pour le corps", "products_note": "13 variantes réparties en quatre gammes. Photos fournies par PLU.", "formats_h": "Formats", "export_h": "Demandes sur les produits", "cta_h": "Les produits PLU vous intéressent ?", "cta_d": "Teranova coordonne les demandes concernant l'assortiment et les documents pour votre marché.", "cta_btn": "Contacter via Teranova", "more": "Voir le profil →", "verified_suppliers": "Fournisseurs", "certs_h": "Documents du fabricant", "certs_note": "PLU a fourni le certificat ISO 22716:2007 KR004479 de ZIVON COSMETIC CO., LTD., valable jusqu'au 28 décembre 2027, ainsi que le document CGMP 2026-A1-0732 daté du 12 mai 2026. Ils concernent le site de fabrication et ne constituent pas une autorisation de mise sur le marché de chaque référence.", "gallery_h": "Photos officielles", "gallery_note": "Issues des éléments fournis par PLU pour ce profil."
   }
 }

@@ -950,6 +950,23 @@ function monogram(name: string): string {
      and the eyebrow take the brand red instead so they stay readable. */
   .sp[data-supplier='cellaheal'] .sp-tagline,
   .sp[data-supplier='cellaheal'] .sp-eyebrow { color: var(--ds-accent); }
+  /* D.Brauners' sky (#EDEAE3) is a fill tone too (1.14:1 on its #FAF8F5
+     ground) and its accent (#9A8F7D) is only ~3:1, so every place where sky
+     is used as text or icon ink takes a darkened brand taupe instead. */
+  .sp[data-supplier='d-brauners'] { --ds-ink: color-mix(in srgb, var(--ds-accent) 55%, var(--ds-deep)); }
+  .sp[data-supplier='d-brauners'] .sp-tagline,
+  .sp[data-supplier='d-brauners'] .sp-eyebrow,
+  .sp[data-supplier='d-brauners'] .sp-lvl,
+  .sp[data-supplier='d-brauners'] .sp-crumbs a:hover,
+  .sp[data-supplier='d-brauners'] .sp-spot__cta,
+  .sp[data-supplier='d-brauners'] .sp-catgrp__lnk:hover,
+  .sp[data-supplier='d-brauners'] .sp-prod__price,
+  .sp[data-supplier='d-brauners'] .sp-article__more,
+  .sp[data-supplier='d-brauners'] .sp-faq__item summary svg,
+  .sp[data-supplier='d-brauners'] .sp-line__more,
+  .sp[data-supplier='d-brauners'] .sp-line__ic,
+  .sp[data-supplier='d-brauners'] .sp-sel__sup { color: var(--ds-ink); }
+  .sp[data-supplier='d-brauners'] .sp-terms__dl:not(.sp-terms__dl--alt):hover { background: var(--ds-ink); }
   .sp-body { font-size: 1.02rem; line-height: 1.75; color: #364357; }
   .sp-body + .sp-body { margin-top: 14px; }
 
