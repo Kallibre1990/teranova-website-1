@@ -73,6 +73,9 @@ export const en: UIDict = {
     link: 'How we verify',
     role_owner: 'Brand owner',
     role_manufacturer: 'Manufacturer',
+    and: 'and',
+    brand_owner_note: 'The brand {brand} belongs to {company}.',
+    brands_owner_note: 'The brands {brands} belong to {company}.',
   },
 
   countries: {

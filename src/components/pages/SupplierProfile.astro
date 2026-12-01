@@ -10,6 +10,7 @@ import { ui, type Lang } from '../../i18n/ui';
 import { catalogText, catalogList } from '../../i18n/strict-content';
 import { effectNotStated } from '../../data/sku-effect-labels';
 import { supplierContent, linePages, type SupplierProfile } from '../../data/suppliers';
+import { brandOwnerNote } from '../../data/brandSort';
 import { postsBySupplier, postContent } from '../../data/blog';
 import { hairScalp } from '../../data/hair-scalp';
 import BrandField from '../visual/BrandField.astro';
@@ -185,14 +186,14 @@ const ruLines = supplierContent(profile, 'ru').lines ?? [];
 /* Cosmetics profiles always head with the consumer brand, not the legal
    entity behind it — buyers recognise "Dr.Papirub", not "Two Tigers Corp"
    (T-20261129-067, replacing the earlier per-slug exception that showed the
-   legal entity whenever a logo was present). Where the entity differs from
-   the brand, its relationship to it (owner vs manufacturer) is disclosed as
-   its own line right under the H1 — see legalRoleLabel below — instead of
-   only inside c.facts[0]. Other categories keep the legal entity as H1. */
+   legal entity whenever a logo was present). Other categories keep the
+   legal entity as H1.
+   R-087 (Антон, 01.12.2026): чья это компания — не рядом с заголовком, а
+   один раз мелкой сноской в самом конце страницы (brandFooterNote below). */
 const h1Name = profile.category === 'cosmetics' ? profile.brand : profile.name;
-const legalRoleLabel = profile.category === 'cosmetics' && profile.legalRole && profile.name !== profile.brand
-  ? (profile.legalRole === 'manufacturer' ? t.verify.role_manufacturer : t.verify.role_owner)
-  : undefined;
+const brandFooterNote = profile.category === 'cosmetics'
+  ? brandOwnerNote(t, profile.brand, profile.name)
+  : null;
 
 const brandStyle = `--ds-deep:${profile.brandColors.deep};--ds-sky:${profile.brandColors.sky};--ds-accent:${profile.brandColors.accent};--ds-bg:${profile.brandColors.bg};`;
 /* The brand's own manner on top of our layout — motif, shapes, serif headings. */
@@ -289,7 +290,6 @@ function monogram(name: string): string {
             {!logo && profile.logoUrl && <img src={profile.logoUrl} alt={profile.logoAlt ?? profile.brand} loading="eager" decoding="async" />}
           </figure>
           <h1 class="sp-name">{h1Name}</h1>
-          {legalRoleLabel && <p class="sp-legal">{legalRoleLabel} — {profile.name}</p>}
           <p class="sp-tagline">«{c.tagline}»</p>
           <p class="sp-descriptor">{c.descriptor}</p>
           <div class="sp-meta">
@@ -751,6 +751,9 @@ function monogram(name: string): string {
     </div>
   </section>
 
+  {/* R-087: сноска «чей бренд» — последняя в контенте, перед подвалом сайта. */}
+  {brandFooterNote && <p class="sp-brand-note wrap">{brandFooterNote}</p>}
+
   <div class="sp-lb" id="spLb" hidden>
     <button class="sp-lb__x" type="button" aria-label="×">×</button>
     <figure class="sp-lb__fig">
@@ -868,7 +871,7 @@ function monogram(name: string): string {
   .sp-logo { margin: 0 0 20px; }
   .sp-logo :global(img) { width: auto; height: clamp(52px, 7vw, 74px); }
   .sp-name { font-family: var(--ds-head); font-size: clamp(1.9rem, 4.4vw, 3rem); font-weight: 800; letter-spacing: var(--ds-track); line-height: 1.05; color: var(--ds-deep); word-break: keep-all; overflow-wrap: anywhere; }
-  .sp-legal { font-size: 0.92rem; font-weight: 600; color: #5b6b80; margin-top: 8px; }
+  .sp-brand-note { font-size: 0.82rem; color: #8b97a8; margin-top: 28px; padding-top: 20px; border-top: 1px solid rgba(11, 27, 53, 0.08); }
   .sp-tagline { font-size: clamp(1.05rem, 2vw, 1.28rem); font-weight: 600; font-style: italic; color: var(--ds-sky); margin-top: 12px; }
   .sp-descriptor { font-size: 1.02rem; color: #45576f; margin-top: 8px; }
 

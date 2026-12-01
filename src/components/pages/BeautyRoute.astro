@@ -118,10 +118,8 @@ const countryFlag: Record<string, string> = { kr: '🇰🇷', cn: '🇨🇳', in
             <span class={`badge ${statusInfo[s.status].cls}`}><span class="dot" />{statusInfo[s.status].label}</span>
             <span class="br-story__geo">{countryFlag[s.country ?? 'kr']}</span>
           </span>
+          {/* R-087: в карточках списка — только бренд, без подписи о компании. */}
           <span class="br-story__nm">{s.brand}</span>
-          {s.legalRole && s.name !== s.brand && (
-            <span class="br-story__role">{s.legalRole === 'manufacturer' ? t.verify.role_manufacturer : t.verify.role_owner} — {s.name}</span>
-          )}
           <span class="br-story__desc">{c.descriptor}</span>
           {imgs.length > 0 && (
             <span class="br-story__shots">

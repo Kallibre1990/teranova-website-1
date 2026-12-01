@@ -65,6 +65,9 @@ export const ko: UIDict = {
     link: '검증 방식 보기',
     role_owner: '브랜드 소유사',
     role_manufacturer: '제조사',
+    and: '및',
+    brand_owner_note: '{brand} 브랜드는 {company}의 소유입니다.',
+    brands_owner_note: '{brands} 브랜드는 {company}의 소유입니다.',
   },
 
   countries: {

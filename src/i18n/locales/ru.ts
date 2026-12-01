@@ -78,6 +78,9 @@ export const ru = {
     link: 'Как мы проверяем',
     role_owner: 'Владелец бренда',
     role_manufacturer: 'Производитель',
+    and: 'и',
+    brand_owner_note: 'Бренд {brand} принадлежит компании {company}.',
+    brands_owner_note: 'Бренды {brands} принадлежат компании {company}.',
   },
 
   /* Каталог делится сначала по странам производства, потом по категориям:

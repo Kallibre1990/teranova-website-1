@@ -73,6 +73,9 @@ export const ar: UIDict = {
     link: "كيف نتحقق",
     role_owner: "مالكة العلامة",
     role_manufacturer: "الشركة المصنّعة",
+    and: "و",
+    brand_owner_note: "العلامة التجارية {brand} مملوكة لشركة {company}.",
+    brands_owner_note: "العلامات التجارية {brands} مملوكة لشركة {company}.",
   },
 
   countries: {

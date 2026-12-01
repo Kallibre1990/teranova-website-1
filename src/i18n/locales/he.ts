@@ -73,6 +73,9 @@ export const he: UIDict = {
     link: 'כיצד אנחנו בודקים',
     role_owner: 'בעלת המותג',
     role_manufacturer: 'היצרן',
+    and: 'ו',
+    brand_owner_note: 'המותג {brand} שייך לחברת {company}.',
+    brands_owner_note: 'המותגים {brands} שייכים לחברת {company}.',
   },
 
   countries: {

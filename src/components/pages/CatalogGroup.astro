@@ -11,6 +11,7 @@ import { demoSuppliers } from '../../data/demoSuppliers';
 import { donggukContent } from '../../data/dongguk';
 import { exsoluContent, exsoluDraftLocales, type ExsoluLocale } from '../../data/exsolu';
 import { visibleSuppliers as realSuppliers, beautySuppliers, supplierContent, showcaseImages, showcaseFacts } from '../../data/suppliers';
+import { compareByBrand } from '../../data/brandSort';
 interface Props {
   lang: Lang;
   groupKey: CategoryKey;
@@ -30,9 +31,9 @@ const headSub = isCosmetics ? t.pages.cosmetics.intro_body : group.blurb;
 
 /* Beauty собирается из рубрики плюс упаковка и сырьё — см. beautySuppliers.
    Остальные группы берут свою рубрику как есть. */
-/* Порядок относится к языку страницы: Intl.Collator корректно сравнивает
-   названия и при добавлении локализованного отображаемого имени не привязывает
-   каталог к исходному порядку массива. slug даёт стабильный порядок равных имён. */
+/* Демо-плейсхолдеры (ниже) не имеют бренда — они сортируются по названию на
+   языке страницы, как раньше. Настоящие поставщики — по главному бренду,
+   одинаково на всех языках (см. brandSort.ts, R-085). */
 const compareDisplayedName = new Intl.Collator(lang, { sensitivity: 'base', numeric: true });
 const byDisplayedName = <T extends { name: string; slug?: string }>(a: T, b: T) =>
   compareDisplayedName.compare(a.name, b.name) || (a.slug ?? '').localeCompare(b.slug ?? '');
@@ -45,15 +46,15 @@ const CROSS_CATEGORY_SLUGS: Partial<Record<CategoryKey, string[]>> = {
 };
 const realForCat = (groupKey === 'cosmetics' ? beautySuppliers : realSuppliers.filter((s) => s.category === groupKey || CROSS_CATEGORY_SLUGS[groupKey]?.includes(s.slug)))
   .slice()
-  .sort(byDisplayedName);
+  .sort(compareByBrand);
 // EXSOLU has a dedicated profile renderer, rather than SupplierProfile data.
 // Include it in the same alphabetical list only where its translation exists.
 const exsolu = isCosmetics && exsoluDraftLocales.includes(lang as ExsoluLocale)
   ? exsoluContent(lang as ExsoluLocale) : null;
 const beautyEntries = [
-  ...realForCat.map(supplier => ({ name: supplier.name, supplier })),
-  ...(exsolu ? [{ name: 'EXSOLU', supplier: null }] : []),
-].sort(byDisplayedName);
+  ...realForCat.map(supplier => ({ name: supplier.name, brand: supplier.brand, slug: supplier.slug, supplier })),
+  ...(exsolu ? [{ name: 'EXSOLU', brand: 'EXSOLU', slug: 'exsolu', supplier: null }] : []),
+].sort(compareByBrand);
 /* Решение Антона 20.08.2026: демонстрационные карточки живут в группе только
    пока она пустая. Как только в направлении набирается три настоящих
    поставщика, выдуманные компании рядом с ними уже не заполняют витрину, а
@@ -289,10 +290,10 @@ const statusInfo = {
           return (
             <a class="scard scard--real" href={localizePath(`/catalog/${s.slug}`, lang)}>
               <span class={`badge ${statusInfo[s.status].cls}`}><span class="dot" />{statusInfo[s.status].label}</span>
+              {/* R-087 (Антон, 01.12.2026): в списках покупатель видит только
+                  бренд — чья это компания, написано один раз в самом конце
+                  страницы профиля, не здесь. */}
               <h3 class="scard__nm">{s.brand}</h3>
-              {s.legalRole && s.name !== s.brand && (
-                <p class="scard__role">{s.legalRole === 'manufacturer' ? t.verify.role_manufacturer : t.verify.role_owner} — {s.name}</p>
-              )}
               <p class="scard__role">{sc.descriptor}</p>
               {shots[s.slug]!.length > 0 ? (
                 <span class="scard__shots">
