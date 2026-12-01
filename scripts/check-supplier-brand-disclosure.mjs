@@ -21,7 +21,10 @@ export function catalogDistPath(locale, slug) {
    below; everything else keeps the pre-existing h1/footnote structural check
    so the build stays green while the remaining slugs are migrated. Grows
    only as a slug's content is actually fixed and verified — never shrinks. */
-export const MIGRATED_SLUGS = new Set(['abelty', 'kift', 'plu', 'oanic', 'doobom']);
+export const MIGRATED_SLUGS = new Set([
+  'abelty', 'kift', 'plu', 'oanic', 'doobom',
+  'skinroom', 'hanscos', 'missmore', 'aberede', 'aoi', 'loobee', 'dongdonggurimoo', 'chaewun',
+]);
 
 function escapeRe(s) { return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); }
 
