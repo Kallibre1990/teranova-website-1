@@ -11,7 +11,7 @@ const NOTE = {
   ru: 'Страница подготовлена по материалам компании и с её согласия.',
   en: 'This page was prepared from the company’s materials and with its consent.',
   ko: '이 페이지는 해당 기업의 자료를 바탕으로 기업의 동의를 받아 작성되었습니다.',
-  zh: '本页面依据企业提供的资料并经其同意编写。',
+  zh: '本页面以该企业的资料为依据，经其同意编写。',
   ja: 'このページは、企業の資料をもとに、企業の同意を得て作成しています。',
   it: 'Questa pagina è stata preparata sulla base dei materiali dell’azienda e con il suo consenso.',
   de: 'Diese Seite wurde auf Grundlage der Unterlagen des Unternehmens und mit dessen Zustimmung erstellt.',
