@@ -204,8 +204,9 @@ const artGroups = hairArticleGroups
                 <span class="hs-b__geo">{countryFlag[s.country ?? 'kr']} {countryName(s.country ?? 'kr')}</span>
               </div>
 
-              <h2 class="hs-b__nm">{s.name}</h2>
-              <p class="hs-b__br">{s.brand}</p>
+              {/* R-087: покупатель видит только бренд; чья это компания —
+                  один раз в сноске на странице самого профиля, не здесь. */}
+              <h2 class="hs-b__nm">{s.brand}</h2>
               <p class="hs-b__note">{notes[s.slug]}</p>
 
               {e.routine ? (
