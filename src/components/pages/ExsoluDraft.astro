@@ -22,7 +22,7 @@ const translatedPosts = exsoluPosts.filter(post => post.i18n[lang]);
 ---
 
 <article class="exsolu">
-  <header class="hero">
+  <header class="exsolu-hero">
     <div>
       <p class="brand">EXSOLU · NOVAMEDINTL</p>
       <h1>{company ? 'EXSOLU' : c.skincare}</h1>
@@ -75,7 +75,7 @@ const translatedPosts = exsoluPosts.filter(post => post.i18n[lang]);
 <style>
   .exsolu, .exsolu * { box-sizing: border-box; }
   .exsolu { --ink: oklch(30% .035 20); --accent: oklch(43% .10 20); --paper: oklch(98% .008 60); --rule: oklch(88% .015 55); max-width: 1200px; margin: auto; padding: 48px 32px 80px; color: var(--ink); overflow-wrap: anywhere; }
-  .hero { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); align-items: center; gap: 56px; padding: 48px 0 64px; border-bottom: 1px solid var(--rule); }
+  .exsolu-hero { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); align-items: center; gap: 56px; padding: 48px 0 64px; border-bottom: 1px solid var(--rule); }
   .brand { font-size: .8rem; letter-spacing: .08em; font-weight: 650; color: var(--accent); }
   h1 { font-size: clamp(2.5rem, 6vw, 5rem); line-height: 1.08; letter-spacing: -.035em; margin: 20px 0 24px; }
   .hero-subtitle { font-size: clamp(1.3rem, 2.5vw, 1.8rem); line-height: 1.35; margin: 0 0 24px; }
@@ -90,11 +90,14 @@ const translatedPosts = exsoluPosts.filter(post => post.i18n[lang]);
   .range-links span, .count { font-weight: 650; color: var(--accent); }
   figure { margin: 0; display: flex; align-items: center; justify-content: center; min-width: 0; background: white; }
   img { display: block; max-width: 100%; width: auto; height: auto; object-fit: contain; }
-  .hero-collection { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px 12px; align-items: end; padding: 40px 16px; background: var(--paper); border-radius: 16px; }
-  .specimen { display: flex; flex-direction: column; align-items: center; justify-content: end; gap: 16px; text-decoration: none; min-width: 0; }
-  .specimen:nth-child(4) { grid-column: 1 / 2; margin-inline-start: 50%; }
-  .specimen:nth-child(5) { grid-column: 2 / 4; justify-self: center; width: 50%; }
+  .hero-collection { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 24px 12px; align-items: end; padding: 40px 16px; background: var(--paper); border-radius: 16px; }
+  .specimen { grid-column: span 2; display: flex; flex-direction: column; align-items: center; justify-content: end; gap: 16px; text-decoration: none; min-width: 0; }
+  .specimen:nth-child(4) { grid-column: 2 / 4; }
+  .specimen:nth-child(5) { grid-column: 4 / 6; }
   .specimen img { max-height: 140px; }
+  /* The official S3 photograph has wide white margins. Crop that whitespace
+     in its display frame so the 10 mL bottle remains legible in the collection. */
+  .specimen img[src='/images/exsolu/s3.png'] { width: 70px; height: 140px; object-fit: cover; }
   .specimen span, .product-code { font-size: .8rem; letter-spacing: .06em; color: var(--accent); font-weight: 650; }
   .company-story { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); gap: 40px; padding-block: 48px; }
   .company-story h2 { margin: 0; }
@@ -123,14 +126,14 @@ const translatedPosts = exsoluPosts.filter(post => post.i18n[lang]);
   .article-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; }
   .article-card { text-decoration: none; min-width: 0; }
   .article-card figure { height: 160px; overflow: hidden; border-radius: 12px; }
-  .article-card img { width: 100%; height: 100%; object-fit: cover; }
+  .article-card img { max-width: min(100%, 315px); max-height: 140px; width: auto; height: auto; object-fit: contain; }
   aside { border-top: 1px solid var(--rule); margin-top: 56px; padding-top: 24px; font-size: .9rem; }
   .caution { font-weight: 650; }
-  @media (max-width: 900px) { .hero, .range { gap: 28px; } .previews { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 900px) { .exsolu-hero, .range { gap: 28px; } .previews { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
   @media (max-width: 640px) {
     .exsolu { padding: 24px 20px 48px; }
-    .hero, .range, .company-story { grid-template-columns: minmax(0, 1fr); }
-    .hero { padding: 16px 0 40px; }
+    .exsolu-hero, .range, .company-story { grid-template-columns: minmax(0, 1fr); }
+    .exsolu-hero { padding: 16px 0 40px; }
     .hero-collection { padding: 28px 12px; gap: 20px 8px; }
     .products, .article-grid { grid-template-columns: minmax(0, 1fr); }
     .previews { grid-template-columns: minmax(0, 1fr); gap: 32px; }

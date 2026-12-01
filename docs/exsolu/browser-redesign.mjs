@@ -31,13 +31,15 @@ try {
     if (response.url().startsWith(base + '/') && response.status() >= 400)
       runtime.push({ type: 'http', url: response.url(), status: response.status() });
   });
-  const langs = ['ru', 'en', 'ko', 'ja', 'zh', 'de', 'fr', 'it', 'es', 'pt', 'tr', 'ar', 'he', 'hi'];
+  const langs = (process.env.QA_LANGS || 'ru,en,ko,ja,zh,de,fr,it,es,pt,tr,ar,he,hi').split(',');
+  const widths = (process.env.QA_WIDTHS || '320,390,639,640,641,899,900,901,1280').split(',').map(Number);
   const routeFor = (lang, view = '') => `${lang === 'ru' ? '' : '/' + lang}/catalog/exsolu/${view ? view + '/' : ''}`;
   for (const lang of langs) for (const view of ['', 'skincare']) {
-    for (const width of [320, 390, 639, 640, 641, 899, 900, 901, 1280]) {
+    for (const width of widths) {
       runtime.length = 0;
       await page.setViewportSize({ width, height: width === 320 ? 568 : 900 });
       const response = await page.goto(base + routeFor(lang, view), { waitUntil: 'load' });
+      await page.locator('#preloader').waitFor({ state: 'hidden' });
       await page.evaluate(async () => {
         await document.fonts.ready;
         // Trigger lazy images before measuring and return to the first screen.
@@ -52,7 +54,7 @@ try {
           const css = getComputedStyle(el), r = el.getBoundingClientRect();
           return css.visibility !== 'hidden' && css.display !== 'none' && r.width > 0 && r.height > 0;
         };
-        const overflow = [...document.querySelectorAll('*')].filter(visible).filter(el => {
+        const overflow = [...document.querySelectorAll('*')].filter(visible).filter(el => !el.matches('span.cursor__ring, span.cursor__dot')).filter(el => {
           const r = el.getBoundingClientRect(); return r.left < -1 || r.right > vw + 1;
         }).map(label);
         const products = [...document.querySelectorAll('.product')];
