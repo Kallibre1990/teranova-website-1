@@ -5,7 +5,7 @@
     "origin": "한국",
     "about": [
       "저희는 PLU 브랜드로 바디 스크럽, 바디워시와 바디로션을 만듭니다. 이번 소개 제품은 다음과 같습니다: 오리지널 바디스크럽, 스크럽 워시, 테라피 바디워시, 테라피 바디로션.",
-      "제조사는 한국의 ZIVON COSMETIC CO., LTD.입니다. 제공한 ISO 22716:2007 인증서의 범위는 스킨케어, 바디케어와 헤어케어 제품의 생산입니다."
+      "제조사는 한국의 ZIVON COSMETIC CO., LTD.입니다. ISO 22716:2007 인증서의 범위는 스킨케어, 바디케어와 헤어케어 제품의 생산입니다."
     ],
     "facts": ["네 가지 바디케어 라인", "씻어내는 제품과 바디로션", "한국 제조"],
     "channels": [],
@@ -41,6 +41,6 @@
     ]
   },
   "ui": {
-    "profile_sup": "브랜드 프로필", "about_h": "PLU 소개", "for_whom": "판매 채널", "lines_h": "바디케어 라인", "catalog_h": "제품", "tech_h": "성분과 관리", "products_h": "바디케어", "products_note": "네 가지 라인의 13개 제품입니다.", "formats_h": "제품 용량", "export_h": "제품 문의", "cta_h": "PLU 제품에 관심이 있으신가요?", "cta_d": "Teranova가 대상 시장에 맞춰 제품 구성과 서류 관련 문의를 조율합니다.", "cta_btn": "Teranova를 통해 문의", "more": "프로필 보기 →", "verified_suppliers": "공급업체", "certs_h": "제조사 서류", "certs_note": "PLU는 ZIVON COSMETIC CO., LTD.의 ISO 22716:2007 인증서 KR004479와 2026년 5월 12일 발급된 CGMP 문서 2026-A1-0732를 제공했습니다. ISO 인증서에 기재된 만료일은 2027년 12월 28일입니다.", "gallery_h": "공식 제품 사진", "gallery_note": ""
+    "profile_sup": "브랜드 프로필", "about_h": "PLU 소개", "for_whom": "판매 채널", "lines_h": "바디케어 라인", "catalog_h": "제품", "tech_h": "성분과 관리", "products_h": "바디케어", "products_note": "네 가지 라인의 13개 제품입니다.", "formats_h": "제품 용량", "export_h": "제품 문의", "cta_h": "PLU 제품에 관심이 있으신가요?", "cta_d": "Teranova가 대상 시장에 맞춰 제품 구성과 서류 관련 문의를 조율합니다.", "cta_btn": "Teranova를 통해 문의", "more": "프로필 보기 →", "verified_suppliers": "공급업체", "certs_h": "제조사 서류", "certs_note": "ZIVON COSMETIC CO., LTD.의 ISO 22716:2007 인증서 KR004479(만료일 2027년 12월 28일)와 2026년 5월 12일 발급된 CGMP 문서 2026-A1-0732.", "gallery_h": "공식 제품 사진", "gallery_note": ""
   }
 }
