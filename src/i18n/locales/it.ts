@@ -411,6 +411,7 @@ const it: DeepPartial<UIDict> = {
         { q: "Con quali direzioni lavorate?", a: "Forniture navali; cosmetica e cura (OEM/ODM); medicale ed estetica; attrezzature industriali; veicoli commerciali e speciali; settori affini; chimica e materiali. Le auto per privati sono fuori ambito." },
         { q: "Da dove vengono i vostri acquirenti?", a: "Seguiamo acquirenti da CSI, Europa, Türkiye, USA, America Latina e Asia. Sul posto siamo in Corea, Giappone, Cina e Türkiye; altre regioni su richiesta." },
         { q: "Pubblicate i contatti dei fornitori?", a: "No. Non pubblichiamo i contatti personali dei fornitori — ogni comunicazione passa attraverso Teranova. Un fornitore può, se lo desidera, acconsentire alla pubblicazione." },
+        { q: "Che cosa significano le registrazioni MoCRA, CPNP e SCPN nei profili dei marchi?", a: "Sono procedure di notifica: l’azienda che immette un prodotto sul mercato lo notifica all’autorità — negli Stati Uniti (MoCRA), nell’Unione europea (CPNP) o nel Regno Unito (SCPN). La registrazione non è un’autorizzazione né un’approvazione dell’autorità; della composizione e della sicurezza del prodotto risponde l’azienda stessa. Nei profili indichiamo la registrazione e il relativo numero, se presente." },
       ],
     },
     contacts: {
