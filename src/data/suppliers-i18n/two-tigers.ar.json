@@ -1,7 +1,7 @@
 {
   "content": {
     "tagline": "علامتان كوريتان للعناية بالبشرة، وكتالوج واحد مؤكَّد من 140 منتجًا.",
-    "descriptor": "كوريا: علامة Wati for Skin للعناية بتقنية Micro Spicule وPDRN، وعلامة Dr.Papirub للعناية بـ PDRN-Exosome.",
+    "descriptor": "علامة Wati for Skin للعناية بتقنية Micro Spicule وPDRN، وعلامة Dr.Papirub للعناية بـ PDRN-Exosome.",
     "origin": "كوريا",
     "about": [
       "هناك شركة كورية تقف خلف علامتين للعناية بالبشرة، هما Wati for Skin وDr.Papirub. وقد قابل فريق Teranova موظفي مبيعات الشركة في معرض K-Beauty Expo 2026، واستلم كتالوج المنتجات الرسمي للعلامتين مباشرة من الشركة.",
@@ -65,10 +65,16 @@
       "العناية بالجسم والشعر",
       "عطور"
     ],
-    "exportNote": "أكّد فريق مبيعات Two Tigers Corp اهتمامه بإدراج العلامتين على منصة Teranova في مراسلات استمرت من 16 سبتمبر إلى 23 نوفمبر 2026، وأكّدت إيرينا توتوفا النشر في 23 نوفمبر 2026. الأسعار والحد الأدنى للطلب ومواعيد التسليم وبيانات التواصل الخاصة بالشركة غير منشورة هنا — يطلبها المشتري عبر Teranova.",
+    "exportNote": "تُشارك الأسعار والحد الأدنى لكميات الطلب ومدد التسليم مع المشترين عند الطلب عبر Teranova.",
     "consentNote": "هذا الملف مبني على كتالوج المنتجات الرسمي لعلامتي Wati for Skin وDr.Papirub، الذي أرسلته Two Tigers Corp مباشرة بعد لقاء في معرض K-Beauty Expo 2026. وأكّدت الشركة وإيرينا توتوفا النشر على منصة Teranova في 23 نوفمبر 2026.",
     "seoTitle": "Two Tigers Corp — عناية كورية بالبشرة من Wati for Skin وDr.Papirub · Teranova",
-    "seoDesc": "ملف Two Tigers Corp: عناية Wati for Skin بتقنية Micro Spicule وPDRN وعناية Dr.Papirub بـ PDRN-Exosome، 140 منتجًا مؤكَّدًا في الكتالوج. توريد B2B عبر Teranova."
+    "seoDesc": "ملف Two Tigers Corp: عناية Wati for Skin بتقنية Micro Spicule وPDRN وعناية Dr.Papirub بـ PDRN-Exosome، 140 منتجًا مؤكَّدًا في الكتالوج. توريد B2B عبر Teranova.",
+    "terms": [
+      {
+        "label": "المناطق",
+        "value": "للعلامة التجارية شركاء حصريون بالفعل في اليونان والعراق وأذربيجان والبرازيل."
+      }
+    ]
   },
   "ui": {
     "profile_sup": "ملف المورد",

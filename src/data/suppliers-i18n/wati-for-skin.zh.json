@@ -61,7 +61,13 @@
     "exportNote": "询价提供；无公开价目表。",
     "consentNote": "产品特性信息由公司提供。",
     "seoTitle": "Wati for Skin — 韩国护肤 (Two Tigers Corp) · Teranova",
-    "seoDesc": "Two Tigers Corp档案：Two Tigers Corp（韩国）：Wati for Skin主打微针与PDRN护肤。 已确认目录产品132款. 通过Teranova进行B2B采购。"
+    "seoDesc": "Two Tigers Corp档案：Two Tigers Corp（韩国）：Wati for Skin主打微针与PDRN护肤。 已确认目录产品132款. 通过Teranova进行B2B采购。",
+    "terms": [
+      {
+        "label": "地区",
+        "value": "该品牌在希腊、伊拉克、阿塞拜疆和巴西已有独家合作伙伴。"
+      }
+    ]
   },
   "ui": {
     "profile_sup": "供应商档案",

@@ -1,7 +1,7 @@
 {
   "content": {
     "tagline": "Duas marcas coreanas de skincare, um catálogo confirmado de 140 itens.",
-    "descriptor": "Coreia: Wati for Skin com cuidado em micro-spicule e PDRN, e Dr.Papirub com cuidado PDRN-exossomo.",
+    "descriptor": "Wati for Skin com cuidado em micro-spicule e PDRN, e Dr.Papirub com cuidado PDRN-exossomo.",
     "origin": "Coreia",
     "about": [
       "Uma empresa coreana está por trás de duas marcas de skincare, Wati for Skin e Dr.Papirub. A equipe da Teranova encontrou a equipe comercial da empresa na K-Beauty Expo 2026 e recebeu o dossiê oficial de produtos das marcas diretamente da empresa.",
@@ -65,10 +65,16 @@
       "Cuidado corporal e capilar",
       "Fragrância"
     ],
-    "exportNote": "A equipe comercial da Two Tigers Corp confirmou interesse em listar as duas marcas na plataforma Teranova em correspondência de 16 de setembro a 23 de novembro de 2026, e Irina Tutova confirmou a inclusão em 23 de novembro de 2026. Preços, quantidades mínimas de pedido, prazos de entrega e os contatos privados da empresa não são publicados aqui — o comprador os solicita pela Teranova.",
+    "exportNote": "Os preços, as quantidades mínimas de pedido e os prazos são compartilhados com compradores sob solicitação, via Teranova.",
     "consentNote": "Este perfil é construído a partir do catálogo oficial de produtos Wati for Skin e Dr.Papirub, enviado diretamente pela Two Tigers Corp após um encontro na K-Beauty Expo 2026. A inclusão na plataforma Teranova foi confirmada pela empresa e por Irina Tutova em 23 de novembro de 2026.",
     "seoTitle": "Two Tigers Corp — Skincare coreano Wati for Skin e Dr.Papirub · Teranova",
-    "seoDesc": "Perfil Two Tigers Corp: cuidado micro-spicule/PDRN da Wati for Skin e cuidado PDRN-exossomo da Dr.Papirub, 140 itens confirmados em catálogo. Sourcing B2B via Teranova."
+    "seoDesc": "Perfil Two Tigers Corp: cuidado micro-spicule/PDRN da Wati for Skin e cuidado PDRN-exossomo da Dr.Papirub, 140 itens confirmados em catálogo. Sourcing B2B via Teranova.",
+    "terms": [
+      {
+        "label": "Territórios",
+        "value": "A marca já conta com parceiros exclusivos na Grécia, no Iraque, no Azerbaijão e no Brasil."
+      }
+    ]
   },
   "ui": {
     "profile_sup": "Perfil do fornecedor",

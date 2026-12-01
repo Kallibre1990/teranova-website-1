@@ -1,7 +1,7 @@
 {
   "content": {
     "tagline": "Deux marques coréennes de soin de la peau, un catalogue confirmé de 140 références.",
-    "descriptor": "Corée : Wati for Skin, soin micro-spicule et PDRN, et Dr.Papirub, soin PDRN-exosome.",
+    "descriptor": "Wati for Skin, soin micro-spicule et PDRN, et Dr.Papirub, soin PDRN-exosome.",
     "origin": "Corée",
     "about": [
       "Une entreprise coréenne est derrière deux marques de soin de la peau, Wati for Skin et Dr.Papirub. L'équipe Teranova a rencontré l'équipe commerciale de l'entreprise au K-Beauty Expo 2026 et a reçu le dossier produits officiel des marques directement de l'entreprise.",
@@ -65,10 +65,16 @@
       "Soin du corps et des cheveux",
       "Parfum"
     ],
-    "exportNote": "L'équipe commerciale de Two Tigers Corp a confirmé son intérêt à référencer les deux marques sur la plateforme Teranova dans une correspondance du 16 septembre au 23 novembre 2026, et Irina Tutova a confirmé le référencement le 23 novembre 2026. Prix, quantités minimales de commande, délais et coordonnées privées de l'entreprise ne sont pas publiés ici — un acheteur les demande via Teranova.",
+    "exportNote": "Les prix, les quantités minimales de commande et les délais sont communiqués aux acheteurs sur demande via Teranova.",
     "consentNote": "Ce profil est construit à partir du catalogue produits officiel Wati for Skin et Dr.Papirub, envoyé directement par Two Tigers Corp après une rencontre au K-Beauty Expo 2026. Le référencement sur la plateforme Teranova a été confirmé par l'entreprise et par Irina Tutova le 23 novembre 2026.",
     "seoTitle": "Two Tigers Corp — Soin coréen Wati for Skin et Dr.Papirub · Teranova",
-    "seoDesc": "Profil Two Tigers Corp : soin micro-spicule/PDRN Wati for Skin et soin PDRN-exosome Dr.Papirub, 140 références confirmées. Sourcing B2B via Teranova."
+    "seoDesc": "Profil Two Tigers Corp : soin micro-spicule/PDRN Wati for Skin et soin PDRN-exosome Dr.Papirub, 140 références confirmées. Sourcing B2B via Teranova.",
+    "terms": [
+      {
+        "label": "Territoires",
+        "value": "La marque a déjà des partenaires exclusifs en Grèce, en Irak, en Azerbaïdjan et au Brésil."
+      }
+    ]
   },
   "ui": {
     "profile_sup": "Profil du fournisseur",

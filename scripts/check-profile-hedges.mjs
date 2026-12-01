@@ -66,7 +66,7 @@ const P = [
   ['hedge', String.raw`\b(?:has|have|had|did)\s+not\s+(?:provided|supplied|submitted|confirmed|reviewed|verified|shared)\b`],
   ['hedge', String.raw`\b(?:supplied|provided|shared|given|passed|submitted)\s+to\s+Teranova\b`],
   ['hedge', String.raw`\battributed\s+to\b`],
-  ['hedge', String.raw`\bclaim(?:s|ed)\b`],
+  ['hedge', String.raw`\bclaimed\s+by\b`],
   ['hedge', String.raw`we\s+do\s+not\s+(?:list|show|publish|reproduce)\s+them\s+here|will\s+be\s+updated\s+(?:when|once)`],
   ['hedge', String.raw`(?:profile|page|text)\s+(?:is\s+|was\s+)?(?:based\s+on|prepared\s+from)\s+(?:the\s+)?(?:company|brand)['’]?s?\s+(?:own\s+)?(?:materials|presentation|website|information)`],
   ['hedge', String.raw`photos?\s+(?:are\s+)?from\s+(?:the\s+)?(?:company|brand)['’]?s?\s+materials`],
@@ -138,12 +138,12 @@ const P = [
   ['hedge', String.raw`שנמסר\p{L}*\s+ל-?\s*Teranova`],
   // hi
   ['hedge', String.raw`(?:कंपनी|ब्रांड|निर्माता)\s+(?:के|की)\s+(?:अनुसार|कथन|दावे|बयान)`],
-  ['hedge', String.raw`के\s+अनुसार`],
+  ['hedge', String.raw`(?:कंपनी|ब्रांड|निर्माता|उनके|उसके)\s+(?:के|की)\s+(?:\S+\s+){0,2}(?:के\s+)?अनुसार`],
   ['hedge', String.raw`दावा\s+(?:है|करती|करता|किया)`],
   ['hedge', String.raw`(?:प्रमाणित|सत्यापित|पुष्टि)\s+नहीं`],
   ['hedge', String.raw`Teranova\s+को\s+(?:दी|दिए|प्रदान)`],
   // ar
-  ['hedge', String.raw`وفق(?:اً|ًا|ا)?\s+ل|بحسب|حسب\s+(?:الشركة|العلامة|المصنع|ما\s+(?:ذكرت|أفادت|تقول))`],
+  ['hedge', String.raw`(?:وفق(?:اً|ًا|ا)?\s+ل|بحسب|حسب)\s*(?:ال)?(?:شركة|علامة|مصنع|بيانات\s+الشركة|مواد\s+الشركة|ما\s+(?:ذكرت|أفادت|تقول|تذكر))`],
   ['hedge', String.raw`على\s+حد\s+(?:قول|تعبير)|كما\s+(?:ذكرت|أفادت|صرحت|صرّحت|تصف|وصفت|أعلنت)`],
   ['hedge', String.raw`(?:تقول|تؤكد|تفيد|تذكر|تزعم)\s+(?:الشركة|العلامة)`],
   ['hedge', String.raw`غير\s+(?:معتمد|موثق|مؤكد|مُتحقق)|لم\s+يتم\s+التحقق`],
@@ -177,7 +177,7 @@ const P = [
 // Ссылка на источник по имени марки («по данным DREAMCOS», «selon NAAP») —
 // с учётом регистра: имя марки начинается с заглавной.
 P.push(
-  ['hedge', String.raw`(?<![\p{L}\p{N}])(?:[Пп]о\s+(?:данным|словам|заявлени\p{L}*|описани\p{L}*|сведениям|информации)|[Ss]elon|[Dd]['’]après|[Ss]egún|[Ss]egundo|[Ss]econdo|[Ll]aut|[Aa]ccording\s+to)\s+[«"]?\p{Lu}[\p{L}\d.&'’-]*`, 'cs'],
+  ['hedge', String.raw`(?<![\p{L}\p{N}])(?:[Пп]о\s+(?:данным|словам|заявлени\p{L}*|описани\p{L}*|сведениям|информации)|[Ss]elon|[Dd]['’]après|[Ss]egún|[Ss]egundo|[Ss]econdo|[Ll]aut|[Aa]ccording\s+to)\s+(?!(?:ISO|GMP|CGMP|HACCP|EN|COSMOS|ECOCERT|KFDA|MFDS|FDA|EWG|INCI|IFRA|CPNP|MoCRA|SCPN)\b)[«"]?\p{Lu}[\p{L}\d.&'’-]*`, 'cs'],
 );
 const PATTERNS = P.map(([cat, src, mode]) => ({ cat, src, re: new RegExp(src, mode === 'cs' ? 'gu' : 'giu') }));
 
@@ -249,7 +249,7 @@ const postSlug = (x) => x.supplier || (x.related || [])[0] || 'blog';
 const TS_MODULES = [['src/data/suppliers.ts', 'suppliers', (x) => x.slug]];
 for (const f of readdirSync(resolve(root, 'src/data')).sort()) {
   if (/^blog-[\w-]+\.ts$/.test(f)) TS_MODULES.push([`src/data/${f}`, '*posts', postSlug]);
-  else if (/^(?:agafar|dongguk|exsolu|hair-scalp|solar-care)[\w-]*\.ts$/.test(f)) TS_MODULES.push([`src/data/${f}`, null, null]);
+  else if (/^(?:agafar|dongguk|exsolu|hair-scalp|tonever)[\w-]*\.ts$/.test(f)) TS_MODULES.push([`src/data/${f}`, null, null]);
 }
 async function loadModule(rel) {
   const bundle = await build({

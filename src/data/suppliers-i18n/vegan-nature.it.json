@@ -4,13 +4,12 @@
     "descriptor": "Vegan Nature è un marchio coreano di shampoo solidi e treatment bar per forniture B2B",
     "origin": "Corea del Sud",
     "about": [
-      "Vegan Nature sviluppa formati solidi per la cura dei capelli. I materiali ufficiali collegano la gamma allo stile di vita vegano, agli ingredienti di origine naturale e alla riduzione degli imballaggi in plastica.",
-      "L’ambito autorizzato comprende gli shampoo bar Citrus e Fruity Floral e il treatment bar Yellow Rose. Formula, etichettatura, documenti e claim per mercato sono verificati per ogni progetto."
+      "Vegan Nature sviluppa formati solidi per la cura dei capelli. La gamma è collegata allo stile di vita vegano, agli ingredienti di origine naturale e alla riduzione degli imballaggi in plastica.",
+      "La gamma comprende gli shampoo bar Citrus e Fruity Floral e il treatment bar Yellow Rose."
     ],
     "facts": [
-      "Tre prodotti confermati",
+      "Tre prodotti",
       "Due shampoo bar e un treatment bar",
-      "Nessun claim medico pubblicato",
       "Documenti verificati per mercato e progetto"
     ],
     "channels": [
@@ -35,7 +34,7 @@
     "tech": [
       {
         "name": "Verifica per progetto",
-        "note": "Formula, etichettatura, stato vegan/cruelty-free, test e documenti sono verificati prima dell’operazione; certificati e claim anticaduta/crescita non sono pubblicati."
+        "note": "Formula, etichettatura, test e documenti sono verificati prima dell’operazione."
       }
     ],
     "formats": [
@@ -43,7 +42,7 @@
       "Shampoo solido · Fruity Floral",
       "Treatment bar · Yellow Rose"
     ],
-    "exportNote": "Profilo solo per promozione B2B tramite Teranova. Non sono pubblicati prezzi, condizioni USA, contatti diretti, certificati non verificati o claim anticaduta/crescita.",
+    "exportNote": "Profilo solo per promozione B2B tramite Teranova.",
     "terms": [
       {
         "label": "Collaborazione",
@@ -51,11 +50,11 @@
       },
       {
         "label": "Gamma",
-        "value": "Tre prodotti pubblicati; disponibilità da confermare."
+        "value": "Tre prodotti; disponibilità da confermare."
       },
       {
         "label": "Prezzo",
-        "value": "Su richiesta; nessun listino pubblico."
+        "value": "Su richiesta."
       }
     ],
     "consentNote": "Profilo e pagine prodotto basati su sito ufficiale e materiali approvati, con permesso scritto del 15 settembre 2026. Nessun trasferimento di diritti o esclusiva.",
@@ -74,7 +73,7 @@
     "terms_h": "Condizioni di collaborazione",
     "download_btn": "Scarica le condizioni (PDF)",
     "pres_btn": "Scarica la presentazione (PDF)",
-    "terms_disc": "Su richiesta; nessun listino pubblico.",
+    "terms_disc": "Su richiesta.",
     "cta_h": "Le interessa questo fornitore?",
     "cta_d": "Ci scriva — Teranova organizza la trattativa, le verifiche e l'intera operazione dal primo contatto alla consegna.",
     "cta_btn": "Contattare tramite Teranova",
@@ -83,6 +82,6 @@
     "certs_h": "Certificazioni",
     "certs_note": "",
     "products_h": "Prodotti",
-    "products_note": "Tre prodotti mostrati con immagini ufficiali Vegan Nature. Prezzi e condizioni riservate su richiesta."
+    "products_note": "Prezzi e condizioni su richiesta."
   }
 }

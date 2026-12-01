@@ -61,7 +61,13 @@
     "exportNote": "문의 제공; 공개 가격표 없음.",
     "consentNote": "제품 특성은 회사가 제공한 정보입니다.",
     "seoTitle": "Wati for Skin — 한국 스킨케어 (Two Tigers Corp) · Teranova",
-    "seoDesc": "투타이거즈 프로필: 투타이거즈(한국): 마이크로 스피큘·PDRN 기반의 Wati for Skin. 확인된 카탈로그 132개 품목. Teranova를 통한 B2B 소싱."
+    "seoDesc": "투타이거즈 프로필: 투타이거즈(한국): 마이크로 스피큘·PDRN 기반의 Wati for Skin. 확인된 카탈로그 132개 품목. Teranova를 통한 B2B 소싱.",
+    "terms": [
+      {
+        "label": "지역",
+        "value": "이 브랜드는 그리스, 이라크, 아제르바이잔, 브라질에 이미 독점 파트너를 두고 있습니다."
+      }
+    ]
   },
   "ui": {
     "profile_sup": "공급업체 프로필",

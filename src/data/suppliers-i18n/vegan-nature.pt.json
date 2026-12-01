@@ -4,13 +4,12 @@
     "descriptor": "Vegan Nature é uma marca coreana de shampoos e barras de tratamento sólidos para B2B",
     "origin": "Coreia do Sul",
     "about": [
-      "Vegan Nature desenvolve formatos sólidos para cuidados capilares. Os materiais oficiais associam a linha ao estilo de vida vegano, ingredientes de origem natural e redução de embalagens plásticas.",
-      "O escopo autorizado inclui os shampoos sólidos Citrus e Fruity Floral e a barra de tratamento Yellow Rose. Fórmula, rotulagem, documentos e alegações por mercado são verificados por projeto."
+      "Vegan Nature desenvolve formatos sólidos para cuidados capilares. A linha está associada ao estilo de vida vegano, a ingredientes de origem natural e à redução de embalagens plásticas.",
+      "A linha inclui os shampoos sólidos Citrus e Fruity Floral e a barra de tratamento Yellow Rose."
     ],
     "facts": [
-      "Três produtos confirmados",
+      "Três produtos",
       "Dois shampoos sólidos e uma barra de tratamento",
-      "Sem alegações médicas publicadas",
       "Documentos verificados por mercado e projeto"
     ],
     "channels": [
@@ -35,7 +34,7 @@
     "tech": [
       {
         "name": "Verificação por projeto",
-        "note": "Fórmula, rotulagem, condição vegan/cruelty-free, testes e documentos são confirmados antes da operação; certificados e alegações antiqueda/crescimento não são publicados."
+        "note": "Fórmula, rotulagem, testes e documentos são confirmados antes da operação."
       }
     ],
     "formats": [
@@ -43,7 +42,7 @@
       "Shampoo sólido · Fruity Floral",
       "Barra de tratamento · Yellow Rose"
     ],
-    "exportNote": "Perfil apenas para promoção B2B via Teranova. Não são publicados preços, condições dos EUA, contatos diretos, certificados não verificados ou alegações antiqueda/crescimento.",
+    "exportNote": "Perfil apenas para promoção B2B via Teranova.",
     "terms": [
       {
         "label": "Cooperação",
@@ -51,11 +50,11 @@
       },
       {
         "label": "Linha",
-        "value": "Três produtos publicados; disponibilidade sob consulta."
+        "value": "Três produtos; disponibilidade sob consulta."
       },
       {
         "label": "Preço",
-        "value": "Sob consulta; sem tabela pública."
+        "value": "Sob consulta."
       }
     ],
     "consentNote": "Perfil e páginas baseados no site oficial e materiais aprovados, com permissão escrita de 15 de setembro de 2026. Não transfere direitos nem concede exclusividade.",
@@ -74,7 +73,7 @@
     "terms_h": "Condições de cooperação",
     "download_btn": "Baixar condições (PDF)",
     "pres_btn": "Baixar apresentação (PDF)",
-    "terms_disc": "Sob consulta; sem lista pública de preços.",
+    "terms_disc": "Sob consulta.",
     "cta_h": "Ficou interessado neste fornecedor?",
     "cta_d": "Fale conosco — a Teranova organiza a negociação, as verificações e toda a operação, do primeiro contato à entrega.",
     "cta_btn": "Falar através da Teranova",
@@ -83,6 +82,6 @@
     "certs_h": "Certificações",
     "certs_note": "",
     "products_h": "Produtos",
-    "products_note": "Três produtos com imagens oficiais da Vegan Nature. Preços e condições confidenciais sob consulta."
+    "products_note": "Preços e condições sob consulta."
   }
 }
