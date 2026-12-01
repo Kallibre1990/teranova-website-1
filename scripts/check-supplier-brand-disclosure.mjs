@@ -24,6 +24,8 @@ export function catalogDistPath(locale, slug) {
 export const MIGRATED_SLUGS = new Set([
   'abelty', 'kift', 'plu', 'oanic', 'doobom',
   'skinroom', 'hanscos', 'missmore', 'aberede', 'aoi', 'loobee', 'dongdonggurimoo', 'chaewun',
+  'ck-regeon', 'rnh-bio', 'slow-lounge', 'fau', 'cubecap', 'cayclly',
+  'dreamcos', 'sante', 'desert-free', 'dr-papirub', 'wati-for-skin', 'cheon365',
 ]);
 
 function escapeRe(s) { return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); }
