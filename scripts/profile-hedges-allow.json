@@ -1,0 +1,47 @@
+[
+  {
+    "context": "(?:त्वचा|बालों|बाल|स्कैल्प|खोपड़ी|ज़रूरत|जरूरत|आवश्यकता|प्रकार|स्थिति|उम्र|मौसम|निर्देश|मात्रा|उपयोग)[^।]{0,30}के\\s+अनुसार",
+    "reason": "hi: «के अनुसार» о состоянии кожи/волос, потребности, инструкции — не ссылка на источник"
+  },
+  {
+    "context": "(?:بحسب|حسب|وفق(?:اً|ًا|ا)?\\s+ل)\\s*(?:ال)?(?:حالة|نوع|احتياج|حاجة|الحاجة|بشرت|البشرة|الشعر|شعر|العمر|الطلب|طلب|الكمية|الموسم|التعليمات|المعيار|معيار|ISO|الاستخدام|الغرض)",
+    "reason": "ar: «по состоянию кожи / по потребности / по стандарту» — не ссылка на источник"
+  },
+  {
+    "context": "according\\s+to\\s+(?:ISO|EN\\s|the\\s+(?:ISO|standard|regulation|law|instructions|label|skin|hair|INCI)|skin|hair|your|their\\s+(?:skin|hair|needs)|need|individual|the\\s+customer|customer|buyer)",
+    "reason": "en: стандарт, закон, тип кожи, потребность покупателя — не оговорка"
+  },
+  {
+    "context": "no\\s+territory\\s+is\\s+closed|ни\\s+один\\s+регион\\s+не\\s+закрыт",
+    "reason": "положительная формулировка: территории открыты"
+  },
+  {
+    "context": "name@company\\.com|example\\.com",
+    "reason": "плейсхолдер поля формы, не контакт марки"
+  },
+  {
+    "file": "src/data/dongguk-locales.ts",
+    "pathRe": "\\.source$",
+    "reason": "поле source Dongguk на странице не выводится: его заменил общий ярлычок profileSourceNote (01.12.2026)"
+  },
+  {
+    "context": "(?:según|selon|secondo|segundo|nach|לפי|根据|حسب|بحسب)\\s+(?:la\\s+|le\\s+|il\\s+|a\\s+|o\\s+|der\\s+)?(?:marca|marque|marchio|Marke|מותג|品牌|العلامة)\\s+(?:y|et|e|und|ו|与|و|del\\s+cliente|du\\s+client|של\\s+הלקוח)",
+    "reason": "«по марке и позиции / по марке клиента» — условие заказа, не ссылка на источник"
+  },
+  {
+    "context": "ग्राहक\\s+के\\s+ब्रांड\\s+के\\s+अनुसार",
+    "reason": "hi: «по бренду клиента» (OEM) — не ссылка на источник"
+  },
+  {
+    "context": "לפי\\s+נתוני\\s+(?:הפיילוט|הסלונים|המעבדה)",
+    "reason": "he: «по данным пилота/салонов/лаборатории» — источник измерений, не дистанцирование от марки"
+  },
+  {
+    "context": "according\\s+to\\s+(?:research|studies|the\\s+literature|clinical\\s+(?:studies|research)|published)|по\\s+данным\\s+(?:исследований|литературы|клинических)",
+    "reason": "ссылка на научные исследования, не на марку"
+  },
+  {
+    "context": "(?:selon|según)\\s+(?:la\\s+|le\\s+|el\\s+)?(?:quantité|cantidad|besoin|necesidad|type|tipo|volume|volumen)",
+    "reason": "«в зависимости от количества/потребности/типа» — не ссылка на источник"
+  }
+]

@@ -6,7 +6,7 @@
     "about": [
       "Nous sommes Feelody, une marque coréenne de soins de la peau fondée par une docteure en médecine coréenne, mère de deux enfants. L'idée est née des préoccupations cutanées de ses propres enfants, ce qui a façonné notre objectif initial : des soins assez doux pour un adolescent et assez efficaces pour être utilisés chaque jour, à tout âge.",
       "Notre gamme réunit cinq produits en deux lignes. La ligne Feelody Teen couvre une routine quotidienne en trois étapes : Day Supreme Multi Essence Sunscreen, Night Flex Calming Ampoule et Acne Wonder Bubble Foam Cleansing. La ligne Feelody Derma ajoute deux produits de soin à domicile pour une routine plus avancée : Vital Surge Skin Booster et All Day Shield Barrier Cream. Chaque produit est formulé comme une formule tout-en-un, afin qu'une routine courte couvre quand même plusieurs préoccupations cutanées à la fois.",
-      "Notre ligne Teen est fabriquée selon les standards internationaux (CGMP, ISO 9001, ISO 14001, ISO 22716) ; la ligne Derma selon la pratique ISO 22716. Selon nos documents d'essais cliniques, les cinq produits ont réussi un test d'irritation ou de stimulation primaire sur peau humaine avec un taux de réponse moyen de 0,00 %."
+      "Notre ligne Teen est fabriquée selon les standards internationaux (CGMP, ISO 9001, ISO 14001, ISO 22716) ; la ligne Derma selon la pratique ISO 22716. Les cinq produits ont réussi un test d'irritation ou de stimulation primaire sur peau humaine avec un taux de réponse moyen de 0,00 %."
     ],
     "facts": [
       "Fondée par une docteure en médecine coréenne",
@@ -22,23 +22,23 @@
     "lines": [
       {
         "name": "Day Supreme Multi Essence Sunscreen",
-        "note": "Une essence solaire SPF50+ PA++++ de la ligne Teen qui fait aussi office d'étape éclaircissante et hydratante. La texture d'essence étalable ne laisse aucun film blanc. Selon les essais cliniques de l'entreprise, le produit a réussi un test d'irritation primaire sur peau humaine et un test d'aptitude pour peau sensible avec un taux de réponse moyen de 0,00 %. Ingrédients clés : acide hyaluronique, niacinamide, huile de jojoba, extraits d'aloe barbadensis et de melia azadirachta."
+        "note": "Une essence solaire SPF50+ PA++++ de la ligne Teen qui fait aussi office d'étape éclaircissante et hydratante. La texture d'essence étalable ne laisse aucun film blanc. Le produit a réussi un test d'irritation primaire sur peau humaine et un test d'aptitude pour peau sensible avec un taux de réponse moyen de 0,00 %. Ingrédients clés : acide hyaluronique, niacinamide, huile de jojoba, extraits d'aloe barbadensis et de melia azadirachta."
       },
       {
         "name": "Night Flex Calming Ampoule",
-        "note": "Une ampoule cinq-en-un de la ligne Teen pour hydrater, apaiser, éclaircir, soigner les pores et soutenir la barrière cutanée en une seule étape du soir. Selon les essais cliniques de l'entreprise, elle a réussi un test d'irritation primaire sur peau humaine et un test d'aptitude pour peau sensible avec un taux de réponse moyen de 0,00 %. Ingrédients clés : acide hyaluronique, niacinamide, panthénol, complexe de centella asiatica et bétaïne."
+        "note": "Une ampoule cinq-en-un de la ligne Teen pour hydrater, apaiser, éclaircir, soigner les pores et soutenir la barrière cutanée en une seule étape du soir. Elle a réussi un test d'irritation primaire sur peau humaine et un test d'aptitude pour peau sensible avec un taux de réponse moyen de 0,00 %. Ingrédients clés : acide hyaluronique, niacinamide, panthénol, complexe de centella asiatica et bétaïne."
       },
       {
         "name": "Acne Wonder Bubble Foam Cleansing",
-        "note": "Un nettoyant mousse dense de la ligne Teen à base d'un complexe AHA, BHA et PHA pour le soin des pores et des peaux à tendance acnéique, équilibré à un pH légèrement acide de 4,5. Selon les essais cliniques de l'entreprise, il a réussi un test de stimulation primaire sur peau humaine avec un taux de réponse moyen de 0,00 %. Ingrédients clés : complexe de centella asiatica, vitamine C et vitamines B12/E."
+        "note": "Un nettoyant mousse dense de la ligne Teen à base d'un complexe AHA, BHA et PHA pour le soin des pores et des peaux à tendance acnéique, équilibré à un pH légèrement acide de 4,5. Il a réussi un test de stimulation primaire sur peau humaine avec un taux de réponse moyen de 0,00 %. Ingrédients clés : complexe de centella asiatica, vitamine C et vitamines B12/E."
       },
       {
         "name": "Vital Surge Skin Booster",
-        "note": "Un booster première essence de la ligne Derma à base d'eau de feuille d'aloès, d'un complexe de sept acides hyaluroniques, d'ingrédients PDRN et d'exosomes. Selon les documents d'essais cliniques de l'entreprise, une seule utilisation a montré une amélioration de 8,2 % de la force de la barrière cutanée, une amélioration de 159 % de l'hydratation et une diminution de 37 % des cellules mortes visibles de la peau."
+        "note": "Un booster première essence de la ligne Derma à base d'eau de feuille d'aloès, d'un complexe de sept acides hyaluroniques, d'ingrédients PDRN et d'exosomes. Une seule utilisation a montré une amélioration de 8,2 % de la force de la barrière cutanée, une amélioration de 159 % de l'hydratation et une diminution de 37 % des cellules mortes visibles de la peau."
       },
       {
         "name": "All Day Shield Barrier Cream",
-        "note": "Une crème de finition de la ligne Derma, partageant la base du Skin Booster — eau de feuille d'aloès, acide hyaluronique, PDRN et exosomes — avec l'ajout d'huile de noix du Queensland. Selon les documents d'essais cliniques de l'entreprise, une seule utilisation a montré une amélioration de 9,7 % de la force de la barrière cutanée, une amélioration de 128 % de l'hydratation et une diminution de 45 % des cellules mortes visibles de la peau."
+        "note": "Une crème de finition de la ligne Derma, partageant la base du Skin Booster — eau de feuille d'aloès, acide hyaluronique, PDRN et exosomes — avec l'ajout d'huile de noix du Queensland. Une seule utilisation a montré une amélioration de 9,7 % de la force de la barrière cutanée, une amélioration de 128 % de l'hydratation et une diminution de 45 % des cellules mortes visibles de la peau."
       }
     ],
     "tech": [
@@ -67,7 +67,7 @@
       },
       {
         "label": "Prix et commande minimale",
-        "value": "Sur demande — non publiés sans le consentement écrit de l'entreprise."
+        "value": "Sur demande."
       },
       {
         "label": "Comment ça marche",
@@ -102,11 +102,11 @@
     "more": "Ouvrir le profil →",
     "verified_suppliers": "Fournisseurs vérifiés",
     "certs_h": "Enregistrements et normes par marché",
-    "certs_note": "Les certificats et enregistrements sont indiqués séparément pour chaque produit. Selon l'entreprise, l'enregistrement au titre de la MoCRA concerne Night Flex Calming Ampoule, Acne Wonder Bubble Foam Cleansing, Vital Surge Skin Booster et All Day Shield Barrier Cream. Un enregistrement ou une inscription au titre de la MoCRA ne constitue ni un certificat ni une approbation de la FDA. Des copies des documents justificatifs sont fournies au stade de la transaction.",
-    "terms_disc": "Les prix et la commande minimale sont confidentiels à la demande de l'entreprise et ne sont communiqués que sur demande, via Teranova. Les coordonnées directes du fabricant ne sont pas publiées. Les résultats des essais cliniques sont rapportés par l'entreprise à partir de ses propres documents et ne sont pas vérifiés de manière indépendante par Teranova.",
+    "certs_note": "Les certificats et enregistrements sont indiqués séparément pour chaque produit. L'enregistrement au titre de la MoCRA concerne Night Flex Calming Ampoule, Acne Wonder Bubble Foam Cleansing, Vital Surge Skin Booster et All Day Shield Barrier Cream. Des copies des documents justificatifs sont fournies au stade de la transaction.",
+    "terms_disc": "Les prix et la commande minimale ne sont communiqués que sur demande, via Teranova. Les coordonnées directes du fabricant ne sont pas publiées.",
     "gallery_h": "Produits et photographie de marque",
-    "gallery_note": "Photographies fournies par Feelody. Nous ne publions ni les images du stand de salon ni les portraits : les droits sur l'image des personnes ne sont pas confirmés par écrit. Statut du fournisseur : « Informations fournies par l'entreprise ».",
+    "gallery_note": "",
     "video_h": "Vidéo de marque",
-    "video_note": "Vidéo fournie par Feelody."
+    "video_note": ""
   }
 }

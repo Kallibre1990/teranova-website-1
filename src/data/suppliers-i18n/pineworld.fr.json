@@ -13,7 +13,7 @@
       "Focus : pigmentation · éclaircissement du teint · fermeté · hydratation · pores",
       "Concept propre de vectorisation des actifs SILK (Skin-Ingredient Link Key)",
       "OEM/ODM — via des partenaires de production coréens certifiés",
-      "Références d'enregistrement EU CPNP / US MoCRA — selon les données de l'entreprise"
+      "Références d'enregistrement EU CPNP / US MoCRA"
     ],
     "channels": [
       "Importateurs et distributeurs de cosmétiques",
@@ -46,15 +46,15 @@
     "tech": [
       {
         "name": "Spécialisation dans les soins de la peau",
-        "note": "Des gammes ciblées pour des besoins précis — pigmentation, fermeté, hydratation, pores — reposant sur le concept exclusif de vectorisation des actifs SILK. Les documents cliniques et marketing sont fournis par l'entreprise après contrat ; ils ne sont pas reproduits sur le site comme confirmés de manière indépendante."
+        "note": "Des gammes ciblées pour des besoins précis — pigmentation, fermeté, hydratation, pores — reposant sur le concept exclusif de vectorisation des actifs SILK. Les documents cliniques et marketing sont fournis par l'entreprise après contrat ."
       },
       {
         "name": "OEM/ODM via des partenaires",
-        "note": "OEM/ODM direct — développement et fabrication sous la marque du client via des partenaires de production coréens certifiés. La possession d'une usine en propre n'est pas déclarée comme un fait."
+        "note": "OEM/ODM direct — développement et fabrication sous la marque du client via des partenaires de production coréens certifiés."
       },
       {
         "name": "Enregistrements et normes",
-        "note": "Selon les données de l'entreprise — références d'enregistrement EU CPNP et US MoCRA, fabrication sur des sites conformes à la norme cGMP, ainsi que des déclarations vegan et EWG. Il s'agit de données de l'entreprise et de références d'enregistrement, et non d'une approbation du régulateur ; les copies des justificatifs sont fournies à l'étape de la transaction."
+        "note": "Références d'enregistrement EU CPNP et US MoCRA, fabrication sur des sites conformes à la norme cGMP, ainsi que des mentions vegan et EWG. Les copies des justificatifs sont fournies à l'étape de la transaction."
       }
     ],
     "formats": [
@@ -65,7 +65,7 @@
       "Crèmes ciblées (spot)",
       "Coffrets"
     ],
-    "exportNote": "Les produits de la marque RAVIEL sont présents dans la distribution coréenne (notamment Olive Young), dans le canal pharmaceutique et le duty-free, ainsi que sur les places de marché internationales en ligne ; selon les données de l'entreprise, l'exportation couvre les marchés d'Asie, d'Amérique du Nord et d'Europe. Pour les directions ouvertes, y compris l'Amérique latine et l'Amérique du Nord, les informations sont publiées via Teranova.",
+    "exportNote": "Les produits de la marque RAVIEL sont présents dans la distribution coréenne (notamment Olive Young), dans le canal pharmaceutique et le duty-free, ainsi que sur les places de marché internationales en ligne ; l'exportation couvre les marchés d'Asie, d'Amérique du Nord et d'Europe. Pour les directions ouvertes, y compris l'Amérique latine et l'Amérique du Nord, les informations sont publiées via Teranova.",
     "terms": [
       {
         "label": "Formes de coopération",
@@ -119,13 +119,13 @@
     "download_btn": "Télécharger les conditions (PDF)",
     "price_btn": "Télécharger la liste de prix (PDF)",
     "pres_btn": "Télécharger la présentation (PDF)",
-    "terms_disc": "Les prix et conditions sont indicatifs et sont précisés à l'étape de la transaction via Teranova. Les coordonnées directes du fournisseur ne sont pas publiées. Les références d'enregistrement (EU CPNP, US MoCRA) sont indiquées selon les données de l'entreprise et ne constituent pas une approbation du régulateur.",
+    "terms_disc": "Les prix et conditions sont indicatifs et sont précisés à l'étape de la transaction via Teranova. Les coordonnées directes du fournisseur ne sont pas publiées.",
     "cta_h": "Ce fournisseur vous intéresse ?",
     "cta_d": "Contactez-nous — Teranova organise les négociations, la vérification et l'accompagnement de la transaction, du premier contact jusqu'à la livraison.",
     "cta_btn": "Contacter via Teranova",
     "more": "Ouvrir le profil →",
     "verified_suppliers": "Fournisseurs vérifiés",
     "certs_h": "Certifications et enregistrements",
-    "certs_note": "Déclaré par l'entreprise. Les copies des justificatifs et des enregistrements sont fournies à l'étape de la transaction. Un enregistrement ou un référencement ne constitue pas une approbation du régulateur."
+    "certs_note": "Les copies des justificatifs et des enregistrements sont fournies à l'étape de la transaction."
   }
 }

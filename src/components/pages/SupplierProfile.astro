@@ -11,6 +11,8 @@ import { catalogText, catalogList } from '../../i18n/strict-content';
 import { effectNotStated } from '../../data/sku-effect-labels';
 import { supplierContent, linePages, type SupplierProfile } from '../../data/suppliers';
 import { brandOwnerFootnote } from '../../i18n/brand-owner-footnote.mjs';
+import { profileSourceNote } from '../../i18n/profile-source-note.mjs';
+import { brandInk } from '../../lib/brand-ink.mjs';
 import { postsBySupplier, postContent } from '../../data/blog';
 import { hairScalp } from '../../data/hair-scalp';
 import BrandField from '../visual/BrandField.astro';
@@ -192,7 +194,9 @@ const ruLines = supplierContent(profile, 'ru').lines ?? [];
 const h1Name = profile.brand;
 const brandFootnote = brandOwnerFootnote(lang, profile.brand, profile.name);
 
-const brandStyle = `--ds-deep:${profile.brandColors.deep};--ds-sky:${profile.brandColors.sky};--ds-accent:${profile.brandColors.accent};--ds-bg:${profile.brandColors.bg};`;
+/* --ds-ink-auto: читаемый на белом и на фоне марки оттенок sky (T-20261201-132);
+   совпадает с sky, если тот и так читается. Цвет текста везде берётся из --ds-ink. */
+const brandStyle = `--ds-deep:${profile.brandColors.deep};--ds-sky:${profile.brandColors.sky};--ds-accent:${profile.brandColors.accent};--ds-bg:${profile.brandColors.bg};--ds-ink-auto:${brandInk(profile.brandColors)};`;
 /* The brand's own manner on top of our layout — motif, shapes, serif headings. */
 const voice = profile.voice ?? 'clinical';
 /* Up to four of the brand's own products for the hero shelf — cut-outs when we
@@ -450,8 +454,9 @@ function monogram(name: string): string {
             {c.company.advisors.map((person) => <div class="sp-terms__row"><dt>{person.name}</dt><dd>{person.role}</dd></div>)}
           </dl></>
         )}
-        <p class="sp-body"><strong>{c.ui.contact_h ?? 'Contact'}:</strong> <a href={`mailto:${c.company.contactEmail}`}>{c.company.contactLabel}</a></p>
-        <p class="sp-visit__note">{c.company.sourceNote}</p>
+        {/* Прямые каналы марки на странице не публикуются (Антон 01.12.2026): строка контакта — только если поле заполнено. */}
+        {c.company.contactEmail && <p class="sp-body"><strong>{c.ui.contact_h ?? 'Contact'}:</strong> <a href={`mailto:${c.company.contactEmail}`}>{c.company.contactLabel}</a></p>}
+        {c.company.sourceNote && <p class="sp-visit__note">{c.company.sourceNote}</p>}
       </div>
     </section>
   )}
@@ -744,7 +749,8 @@ function monogram(name: string): string {
         <p class="sp-cta__d">{c.ui.cta_d}</p>
         <a class="btn btn--primary btn--lg" href={anchorHref('ondemand', lang)}>{c.ui.cta_btn}</a>
       </div>
-      <p class="sp-consent">{c.consentNote}</p>
+      {/* Один общий ярлычок вместо сноски из данных профиля (Антон, 01.12.2026). */}
+      <p class="sp-consent sp-source-note">{profileSourceNote(lang)}</p>
     </div>
   </section>
 
@@ -837,7 +843,7 @@ function monogram(name: string): string {
      One layout, seven registers. Each supplier's page borrows the shape
      language of its own brand: rounder or squarer cards, serif or grotesque
      headings, a quieter or louder accent. Values, not new components. */
-  .sp { --ds-r: 14px; --ds-head: inherit; --ds-track: -0.03em; }
+  .sp { --ds-r: 14px; --ds-head: inherit; --ds-track: -0.03em; --ds-ink: var(--ds-ink-auto, var(--ds-sky)); }
   .sp--natural { --ds-r: 22px; }
   .sp--soft { --ds-r: 26px; }
   .sp--playful { --ds-r: 24px; }
@@ -855,7 +861,7 @@ function monogram(name: string): string {
   .sp-hero > .wrap { position: relative; z-index: 1; }
   .sp-crumbs { display: flex; align-items: center; gap: 9px; font-size: 0.84rem; font-weight: 600; color: #5a6a80; margin-bottom: clamp(20px, 3vw, 34px); }
   .sp-crumbs a { color: var(--ds-deep); }
-  .sp-crumbs a:hover { color: var(--ds-sky); }
+  .sp-crumbs a:hover { color: var(--ds-ink); }
   .sp-crumbs span { opacity: 0.5; }
 
   /* minmax(0, 1fr), не 1fr: иначе неразрывное имя поставщика (DONGDONGGURIMOO)
@@ -864,13 +870,13 @@ function monogram(name: string): string {
   .sp-hero__main { min-width: 0; }
   .sp-eyebrow {
     display: inline-flex; align-items: center; gap: 9px; font-size: 0.72rem; font-weight: 800;
-    letter-spacing: 0.16em; text-transform: uppercase; color: var(--ds-sky); margin-bottom: 18px;
+    letter-spacing: 0.16em; text-transform: uppercase; color: var(--ds-ink); margin-bottom: 18px;
   }
   .sp-eyebrow::before { content: ''; width: 24px; height: 2px; background: currentColor; border-radius: 2px; }
   .sp-logo { margin: 0 0 20px; }
   .sp-logo :global(img) { width: auto; height: clamp(52px, 7vw, 74px); }
   .sp-name { font-family: var(--ds-head); font-size: clamp(1.9rem, 4.4vw, 3rem); font-weight: 800; letter-spacing: var(--ds-track); line-height: 1.05; color: var(--ds-deep); word-break: keep-all; overflow-wrap: anywhere; }
-  .sp-tagline { font-size: clamp(1.05rem, 2vw, 1.28rem); font-weight: 600; font-style: italic; color: var(--ds-sky); margin-top: 12px; }
+  .sp-tagline { font-size: clamp(1.05rem, 2vw, 1.28rem); font-weight: 600; font-style: italic; color: var(--ds-ink); margin-top: 12px; }
   .sp-descriptor { font-size: 1.02rem; color: #45576f; margin-top: 8px; }
 
   .sp-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px; margin-top: 22px; }
@@ -926,7 +932,7 @@ function monogram(name: string): string {
   .sp-sec { padding: clamp(40px, 6vw, 72px) 0; }
   .sp-sec--tint { background: var(--ds-bg); border-block: 1px solid color-mix(in srgb, var(--ds-sky) 16%, #e2e8f0); }
   .sp-narrow { max-width: 760px; }
-  .sp-lvl { display: block; font-size: 0.74rem; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ds-sky); margin-bottom: 16px; }
+  .sp-lvl { display: block; font-size: 0.74rem; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ds-ink); margin-bottom: 16px; }
   /* These six supplied profiles use deliberately pale sky tones. On white they
      do not meet AA for the small section label or article link, so those two
      reading cues use the established deep brand ink instead. */
@@ -1011,7 +1017,7 @@ function monogram(name: string): string {
   .sp-spot__lbl::before { content: ''; width: 7px; height: 7px; border-radius: 50%; background: currentColor; }
   .sp-spot__h { font-family: var(--ds-head); font-size: clamp(1.14rem, 2.2vw, 1.5rem); font-weight: 800; letter-spacing: var(--ds-track); line-height: 1.25; color: var(--ds-deep); margin-top: 10px; }
   .sp-spot__p { font-size: 0.98rem; line-height: 1.7; color: #45576f; margin-top: 10px; max-width: 76ch; }
-  .sp-spot__cta { display: inline-block; margin-top: 14px; font-size: 0.88rem; font-weight: 700; color: var(--ds-sky); }
+  .sp-spot__cta { display: inline-block; margin-top: 14px; font-size: 0.88rem; font-weight: 700; color: var(--ds-ink); }
   .sp-spot__card:hover .sp-spot__cta { color: var(--ds-deep); }
 
   .sp-facts { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 22px; }
@@ -1029,7 +1035,7 @@ function monogram(name: string): string {
   .sp-catgrp__nm { font-size: 1.05rem; font-weight: 800; color: var(--ds-deep); margin: 0; display: flex; align-items: center; gap: 10px; }
   .sp-catgrp__nm::before { content: ''; width: 18px; height: 2px; background: var(--ds-sky); border-radius: 2px; }
   .sp-catgrp__lnk { color: inherit; text-decoration: none; border-bottom: 1px solid color-mix(in srgb, var(--ds-sky) 45%, transparent); transition: color .2s, border-color .2s; }
-  .sp-catgrp__lnk:hover { color: var(--ds-sky); border-color: var(--ds-sky); }
+  .sp-catgrp__lnk:hover { color: var(--ds-ink); border-color: var(--ds-ink); }
   .sp-catnav { display: flex; gap: 8px; flex: none; }
   .sp-catnav[hidden] { display: none; }
   .sp-catnav__b { width: 34px; height: 34px; border-radius: 50%; border: 1px solid color-mix(in srgb, var(--ds-sky) 30%, #d4dde9); background: #fff; color: var(--ds-deep); font-size: 1.25rem; line-height: 1; cursor: pointer; display: grid; place-items: center; transition: background .2s, transform .1s; }
@@ -1064,7 +1070,7 @@ function monogram(name: string): string {
   .sp-prod__certs span { font-size: 0.62rem; font-weight: 700; color: var(--ds-deep); background: color-mix(in srgb, var(--ds-sky) 12%, #fff); border: 1px solid color-mix(in srgb, var(--ds-sky) 26%, transparent); border-radius: 5px; padding: 2px 6px; }
   .sp-prod__act { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 6px; }
   .sp-prod__act span { font-size: 0.62rem; font-weight: 700; letter-spacing: 0.02em; color: color-mix(in srgb, var(--ds-deep) 78%, #000); background: color-mix(in srgb, var(--ds-deep) 7%, #fff); border: 1px solid color-mix(in srgb, var(--ds-deep) 18%, transparent); border-radius: 999px; padding: 2px 8px; }
-  .sp-prod__price { margin-top: 10px; font-size: 0.82rem; font-weight: 800; color: var(--ds-sky); }
+  .sp-prod__price { margin-top: 10px; font-size: 0.82rem; font-weight: 800; color: var(--ds-ink); }
   .sp-prod__sep { color: #b6c2d2; font-weight: 600; }
   .sp-prod__moq { color: #55637a; font-weight: 700; }
 
@@ -1121,7 +1127,7 @@ function monogram(name: string): string {
   .sp-article__txt { display: flex; flex-direction: column; padding: 18px 20px 20px; flex: 1; }
   .sp-article__cat { align-self: flex-start; font-size: 0.64rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: var(--ds-deep); background: color-mix(in srgb, var(--ds-sky) 12%, #fff); border: 1px solid color-mix(in srgb, var(--ds-sky) 26%, transparent); border-radius: 5px; padding: 3px 8px; margin-bottom: 10px; }
   .sp-article__title { font-size: 1.04rem; font-weight: 800; color: var(--ds-deep); line-height: 1.28; letter-spacing: -0.01em; flex: 1; }
-  .sp-article__more { margin-top: 12px; font-weight: 700; color: var(--ds-sky); font-size: 0.88rem; }
+  .sp-article__more { margin-top: 12px; font-weight: 700; color: var(--ds-ink); font-size: 0.88rem; }
   @media (max-width: 720px) { .sp-articles { grid-template-columns: 1fr; } }
 
   /* lightbox */
@@ -1146,7 +1152,7 @@ function monogram(name: string): string {
   .sp-terms__row dd { color: #364357; font-size: 0.96rem; line-height: 1.6; }
   .sp-terms__dls { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
   .sp-terms__dl { display: inline-flex; align-items: center; gap: 9px; padding: 12px 22px; border-radius: 10px; font-weight: 700; font-size: 0.92rem; color: #fff; background: var(--ds-deep); transition: background .2s, transform .2s; }
-  .sp-terms__dl:hover { background: var(--ds-sky); transform: translateY(-2px); }
+  .sp-terms__dl:hover { background: var(--ds-ink); transform: translateY(-2px); }
   /* The alternate document action uses the supplier's light brand colour.
      Keep its label dark: Ooznary's pale green otherwise gives white text
      insufficient contrast on a phone. */
@@ -1160,7 +1166,7 @@ function monogram(name: string): string {
   .sp-faq__item { border: 1px solid color-mix(in srgb, var(--ds-sky) 24%, #e2e8f0); border-radius: 14px; background: var(--ds-bg); padding: 0 20px; }
   .sp-faq__item summary { display: flex; align-items: center; justify-content: space-between; gap: 16px; cursor: pointer; list-style: none; padding: 18px 0; font-size: 0.98rem; font-weight: 700; color: var(--ds-deep); }
   .sp-faq__item summary::-webkit-details-marker { display: none; }
-  .sp-faq__item summary svg { flex: none; color: var(--ds-sky); transition: transform .25s var(--ease); }
+  .sp-faq__item summary svg { flex: none; color: var(--ds-ink); transition: transform .25s var(--ease); }
   .sp-faq__item[open] summary svg { transform: rotate(180deg); }
   .sp-faq__item p { font-size: 0.92rem; color: #45576f; line-height: 1.65; padding: 0 0 18px; max-width: 70ch; }
 
@@ -1170,7 +1176,7 @@ function monogram(name: string): string {
   .sp-line:hover { transform: translateY(-3px); box-shadow: 0 14px 34px color-mix(in srgb, var(--ds-deep) 12%, transparent); }
   .sp-line--link { cursor: pointer; }
   .sp-line--link:hover { border-color: color-mix(in srgb, var(--ds-sky) 55%, transparent); }
-  .sp-line__more { margin-top: 12px; font-size: 0.82rem; font-weight: 700; color: var(--ds-sky); }
+  .sp-line__more { margin-top: 12px; font-size: 0.82rem; font-weight: 700; color: var(--ds-ink); }
   .sp-line__shot {
     display: grid; place-items: center; width: 84px; height: 84px; margin-bottom: 14px;
     border-radius: calc(var(--ds-r) * 0.8);
@@ -1181,7 +1187,7 @@ function monogram(name: string): string {
   .sp[data-supplier="plu"] .sp-line { display: flex; flex-direction: column; align-items: flex-start; min-width: 0; }
   .sp[data-supplier="plu"] .sp-line__shot { flex: none; overflow: hidden; box-sizing: border-box; }
   .sp[data-supplier="plu"] .sp-line__shot img { display: block; width: 86%; height: 86%; max-width: 100%; max-height: 100%; min-height: 0; object-fit: contain; }
-  .sp-line__ic { width: 40px; height: 40px; border-radius: 11px; display: grid; place-items: center; color: var(--ds-sky); background: color-mix(in srgb, var(--ds-sky) 12%, #fff); border: 1px solid color-mix(in srgb, var(--ds-sky) 26%, transparent); margin-bottom: 14px; }
+  .sp-line__ic { width: 40px; height: 40px; border-radius: 11px; display: grid; place-items: center; color: var(--ds-ink); background: color-mix(in srgb, var(--ds-sky) 12%, #fff); border: 1px solid color-mix(in srgb, var(--ds-sky) 26%, transparent); margin-bottom: 14px; }
   .sp-line__ic svg { width: 22px; height: 22px; }
   .sp-line__nm { font-size: 1.12rem; font-weight: 800; color: var(--ds-deep); letter-spacing: -0.01em; }
   .sp-line__note { font-size: 0.92rem; line-height: 1.6; color: #45576f; margin-top: 8px; }
@@ -1225,7 +1231,7 @@ function monogram(name: string): string {
             transition: border-color .25s var(--ease), transform .25s var(--ease); }
   .sp-sel:hover { border-color: color-mix(in srgb, var(--ds-deep) 42%, transparent); transform: translateY(-2px); }
   .sp-sel__txt { display: block; min-width: 0; }
-  .sp-sel__sup { display: block; font-size: 0.68rem; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ds-sky); }
+  .sp-sel__sup { display: block; font-size: 0.68rem; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ds-ink); }
   .sp-sel__t { display: block; font-size: 1.12rem; font-weight: 800; color: var(--ds-deep); margin-top: 6px; }
   .sp-sel__d { display: block; font-size: 0.9rem; line-height: 1.6; color: color-mix(in srgb, var(--ds-deep) 74%, transparent); margin-top: 7px; max-width: 66ch; }
   .sp-sel__ar { flex: none; color: var(--ds-deep); }

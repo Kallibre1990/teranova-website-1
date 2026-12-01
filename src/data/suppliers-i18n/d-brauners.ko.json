@@ -5,7 +5,7 @@
     "origin": "대한민국",
     "about": [
       "D.Brauners는 서울 강남의 브라운성형외과&피부과(Braun Plastic Surgery & Dermatology)의 의학·피부과학적 노하우를 바탕으로 개발되고, 한국 기업 RUACH COSMETIC CO., LTD.가 운영하는 클리닉 더마 코스메틱 브랜드입니다. 브랜드의 Skin Architecture Solution은 피부를 하나의 구조적 체계로 보고, 장벽 보호·탄력 리프트·결 재생이라는 세 단계로 접근합니다.",
-      "현재 라인업은 3단계 클리닉 루틴으로 구성됩니다. Zero-Step Gel to Foam Cleanser로 시작해 EXO:GENIC PDRN Hy Boosting Ampoule, EXO:GENIC PDRN Hy Repair Cream으로 이어집니다. 앰플과 크림은 브랜드의 특허 복합물 Madeca Exosome(병당 식물세포 배양 엑소좀 1억 개, Madecassoside와 결합)을 기반으로 하며, 여기에 PDRN, NMN, Centella PDRN, 8종 성장인자, 10겹 히알루론산, 동결건조 콜라겐, 17종 아미노산을 함께 담았습니다.",
+      "현재 라인업은 3단계 클리닉 루틴으로 구성됩니다. Zero-Step Gel to Foam Cleanser로 시작해 EXO:GENIC PDRN Hy Boosting Ampoule, EXO:GENIC PDRN Hy Repair Cream으로 이어집니다. 앰플과 크림은 특허 복합물 Madeca Exosome(병당 식물세포 배양 엑소좀 1억 개, Madecassoside와 결합)을 기반으로 하며, 여기에 PDRN, NMN, Centella PDRN, 8종 성장인자, 10겹 히알루론산, 동결건조 콜라겐, 17종 아미노산을 함께 담았습니다.",
       "세 제품 모두 MoCRA에 따른 미국 FDA 화장품 등록 절차를 완료했으며, D.Brauners는 현재 대만으로 수출하고 있습니다."
     ],
     "facts": [
@@ -18,13 +18,12 @@
       "현재 수출 시장: 대만"
     ],
     "channels": [
-      "K-Beauty Expo Korea 2026 — Teranova가 부스에서 브랜드를 만남",
       "국제 B2B 공급 — Teranova를 통해"
     ],
     "lines": [
       {
         "name": "EXO:GENIC",
-        "note": "브랜드의 핵심 듀오로, 50ml 앰플과 50ml 크림 모두 브랜드의 Madeca Exosome 복합물(병당 엑소좀 1억 개), PDRN, NMN, Centella PDRN, 8종 성장인자, 10겹 히알루론산, 동결건조 콜라겐, 17종 아미노산을 기반으로 합니다."
+        "note": "브랜드의 핵심 듀오로, 50ml 앰플과 50ml 크림 모두 Madeca Exosome 복합물(병당 엑소좀 1억 개), PDRN, NMN, Centella PDRN, 8종 성장인자, 10겹 히알루론산, 동결건조 콜라겐, 17종 아미노산을 기반으로 합니다."
       },
       {
         "name": "Zero-Step Cleanser",
@@ -54,7 +53,7 @@
       },
       {
         "label": "최소 주문량",
-        "value": "SKU당 100개부터."
+        "value": "Teranova를 통해 요청 시 안내됩니다."
       },
       {
         "label": "시장",
@@ -86,14 +85,14 @@
     "catalog_h": "제품 카탈로그",
     "tech_h": "역량 및 생산",
     "products_h": "제품",
-    "products_note": "D.Brauners 제품 3종: EXO:GENIC PDRN 앰플·크림, Zero-Step Gel to Foam Cleanser. 사진은 RUACH COSMETIC이 직접 제공한 자료입니다.",
+    "products_note": "D.Brauners 제품 3종: EXO:GENIC PDRN 앰플·크림, Zero-Step Gel to Foam Cleanser.",
     "formats_h": "제품 포맷",
     "export_h": "수출 및 시장",
     "terms_h": "협력 조건",
     "download_btn": "조건 다운로드 (PDF)",
     "price_btn": "프라이스 리스트 다운로드 (PDF)",
     "pres_btn": "프레젠테이션 다운로드 (PDF)",
-    "terms_disc": "가격과 조건은 참고용이며 Teranova를 통한 거래 단계에서 확정됩니다. 공급업체의 직접 연락처는 공개되지 않습니다. 등록 참조(EU CPNP, US MoCRA)는 규제 당국의 승인이 아닙니다.",
+    "terms_disc": "가격과 조건은 참고용이며 Teranova를 통한 거래 단계에서 확정됩니다. 공급업체의 직접 연락처는 공개되지 않습니다.",
     "cta_h": "이 공급업체가 관심 있으신가요?",
     "cta_d": "문의해 주세요 — Teranova가 첫 접촉부터 납품까지 협상, 실사, 거래 지원을 진행합니다.",
     "cta_btn": "Teranova를 통해 문의",

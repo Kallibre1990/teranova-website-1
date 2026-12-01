@@ -4,12 +4,12 @@
     "descriptor": "Jinan PLK Machinery : grues araignées, nacelles à bras, plateformes ciseaux et palonniers à ventouses pour le BTP, la vitrerie, les entrepôts et la maintenance industrielle",
     "origin": "Chine",
     "about": [
-      "D’après son site officiel, Jinan PLK Machinery Co., Ltd. a été fondée en 2003 à Jinan, dans la province du Shandong, et est devenue un fabricant de plateformes élévatrices de personnel, de machines de levage et de monte-charges. L’entreprise indique concevoir et fabriquer elle-même ses machines, avec ses propres équipes de R&D, de production, de contrôle qualité et de vente à l’export.",
-      "L’entreprise présente les grues araignées, des mini-grues compactes sur chenilles radiocommandées, comme sa gamme phare. Elle fabrique aussi des nacelles à bras articulé et télescopique, des plateformes ciseaux et des palonniers à ventouses pour le verre, la tôle, les dalles de pierre et les panneaux plastiques.",
-      "PLK déclare employer plus de 500 personnes, dont sa propre équipe d’ingénieurs, et indique que ses machines servent dans la construction, la maintenance industrielle, la logistique d’entrepôt, la pose de vitrages et les projets d’infrastructure. Ce sont les chiffres de l’entreprise ; Teranova ne les a pas vérifiés de manière indépendante."
+      "Jinan PLK Machinery Co., Ltd. a été fondée en 2003 à Jinan, dans la province du Shandong, et est devenue un fabricant de plateformes élévatrices de personnel, de machines de levage et de monte-charges. L’entreprise conçoit et fabrique elle-même ses machines, avec ses propres équipes de R&D, de production, de contrôle qualité et de vente à l’export.",
+      "La gamme phare de l’entreprise est celle des grues araignées, des mini-grues compactes sur chenilles radiocommandées. Elle fabrique aussi des nacelles à bras articulé et télescopique, des plateformes ciseaux et des palonniers à ventouses pour le verre, la tôle, les dalles de pierre et les panneaux plastiques.",
+      "PLK emploie plus de 500 personnes, dont sa propre équipe d’ingénieurs, et ses machines servent dans la construction, la maintenance industrielle, la logistique d’entrepôt, la pose de vitrages et les projets d’infrastructure."
     ],
     "facts": [
-      "Fondée en 2003 à Jinan, Shandong (données de l’entreprise)",
+      "Fondée en 2003 à Jinan, Shandong",
       "Gamme phare : grues araignées de 1 à 8 t",
       "Nacelles à bras de 14 à 52 m de hauteur de travail",
       "Versions sur mesure (OEM/ODM) ; prix sur demande"
@@ -22,19 +22,19 @@
     "lines": [
       {
         "name": "Grues araignées",
-        "note": "Selon l’entreprise, mini-grues compactes sur chenilles, radiocommandées, d’une capacité de 1 à 8 t. Elles passent par une porte standard et travaillent sur des sols fragiles."
+        "note": "Mini-grues compactes sur chenilles, radiocommandées, d’une capacité de 1 à 8 t. Elles passent par une porte standard et travaillent sur des sols fragiles."
       },
       {
         "name": "Nacelles à bras",
-        "note": "Selon l’entreprise, à bras articulé et télescopique, avec une hauteur de travail de 14 à 52 m. Le bras articulé permet de travailler par-dessus les obstacles."
+        "note": "À bras articulé et télescopique, avec une hauteur de travail de 14 à 52 m. Le bras articulé permet de travailler par-dessus les obstacles."
       },
       {
         "name": "Plateformes ciseaux",
-        "note": "Selon l’entreprise, mobiles et automotrices, avec un plateau jusqu’à 2,5 × 1,5 m et une extension coulissante. Motorisation électrique pour un travail silencieux en intérieur."
+        "note": "Mobiles et automotrices, avec un plateau jusqu’à 2,5 × 1,5 m et une extension coulissante. Motorisation électrique pour un travail silencieux en intérieur."
       },
       {
         "name": "Palonniers à ventouses",
-        "note": "Pour le verre, la tôle, les dalles de pierre et les panneaux plastiques. Selon l’entreprise, jusqu’à 500 kg pour les modèles mono-panneau et 2 000 kg et plus pour les systèmes modulaires."
+        "note": "Pour le verre, la tôle, les dalles de pierre et les panneaux plastiques : jusqu’à 500 kg pour les modèles mono-panneau et 2 000 kg et plus pour les systèmes modulaires."
       },
       {
         "name": "Autres équipements de levage et de manutention",
@@ -48,11 +48,11 @@
       },
       {
         "name": "Conception et contrôle qualité",
-        "note": "PLK décrit une modélisation 3D et une analyse par éléments finis au stade de la conception, ainsi que des contrôles qualité en cinq points, de la réception des matières premières à l’essai de fonctionnement final."
+        "note": "La conception fait appel à la modélisation 3D et à l’analyse par éléments finis, et la qualité est contrôlée en cinq points, de la réception des matières premières à l’essai de fonctionnement final."
       },
       {
         "name": "Circuits de vide redondants",
-        "note": "Selon l’entreprise, ses systèmes à vide ont des circuits redondants : si l’un lâche, le circuit de secours prend aussitôt le relais et la charge ne tombe pas."
+        "note": "Les systèmes à vide ont des circuits redondants : si l’un lâche, le circuit de secours prend aussitôt le relais et la charge ne tombe pas."
       }
     ],
     "formats": [
@@ -68,7 +68,7 @@
       "Quai de chargement",
       "Monte-escalier et élévateur pour fauteuil roulant"
     ],
-    "exportNote": "Jinan PLK Machinery a autorisé par écrit l’utilisation, la traduction et la publication des documents sur l’entreprise et ses produits figurant sur son site officiel. Le prix est communiqué sur demande. Certifications, territoires de distribution, prix, contacts directs et photos des produits ne sont pas publiés ici ; ils sont confirmés pour une demande précise.",
+    "exportNote": "Le prix est communiqué sur demande. Certifications, territoires de distribution, prix, contacts directs et photos des produits ne sont pas publiés ici ; ils sont confirmés pour une demande précise.",
     "terms": [
       {
         "label": "Coopération",

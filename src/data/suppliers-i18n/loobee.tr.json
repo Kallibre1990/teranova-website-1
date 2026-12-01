@@ -5,15 +5,15 @@
     "origin": "Kore",
     "about": [
       "SEUNGGUN COSMETICS CO., LTD., kendi markası LOOBEE ile cilt bakımı çıkaran ve aynı zamanda üretici olarak çalışan bir Kore şirketidir: formül geliştirme, üretim, ihracat ve OEM, ODM ile özel marka hizmetleri. Alıcı hazır bir markayı alabilir ya da kendi markasıyla gelebilir.",
-      "Şirket LOOBEE'nin konumlandırmasını hassas ciltler için yumuşak formüller üzerine kuruyor. Vegan sertifikası ürünlerin bir bölümünü kapsıyor: 1 Eylül 2026'da şirket, sertifikanın serinin tamamına uzanmadığını ayrıca belirtti. Markanın materyalleri tek bir düşünce etrafında toplanıyor: bakım cilde sakin, içerikte dürüst olmalı.",
+      "Şirket LOOBEE'nin konumlandırmasını hassas ciltler için yumuşak formüller üzerine kuruyor. Vegan sertifikası ürünlerin bir bölümünü kapsıyor: Sertifika serinin tamamına uzanmıyor. Markanın materyalleri tek bir düşünce etrafında toplanıyor: bakım cilde sakin, içerikte dürüst olmalı.",
       "Ürün grubu farklı görevleri olan iki seriye ayrılıyor. Panthenolca Repair bariyer ve kuruluk üzerinde çalışıyor: pantenol, TECA, PDRN ve seramid NP. Signal Light günlük akışı kapatıyor: temizlik, güneş koruma ve her biri kendi ihtiyacına göre ayrılmış maskeler.",
-      "Şirkete göre bugün ihracat ağırlıkla Çin ve ABD'ye gidiyor ve satışlar büyük ölçüde çevrimiçi yürüyor: Çin'de Taobao ve Pinduoduo, ABD'de TikTok Shop. Şirket başka pazarlara da açık ve özellikle Latin Amerika ile Kuzey Amerika'yı belirtiyor; oralarda ithalatçı, distribütör ve perakende zincirleri arıyor."
+      "Bugün ihracat ağırlıkla Çin ve ABD'ye gidiyor ve satışlar büyük ölçüde çevrimiçi yürüyor: Çin'de Taobao ve Pinduoduo, ABD'de TikTok Shop. Şirket başka pazarlara da açık ve özellikle Latin Amerika ile Kuzey Amerika'yı belirtiyor; oralarda ithalatçı, distribütör ve perakende zincirleri arıyor."
     ],
     "facts": [
       "Kendi markası LOOBEE ile birlikte geliştirme, üretim ve ihracat",
       "Alıcı markası için OEM, ODM ve özel marka",
       "Vegan sertifikası serinin tamamını değil, ürünlerin bir bölümünü kapsıyor",
-      "Dermatolojik test ve Dermatest® EXCELLENT değerlendirmesi — şirketin beyanı",
+      "Dermatolojik test ve Dermatest® EXCELLENT değerlendirmesi",
       "Çin ve ABD'ye ihracat; Taobao, Pinduoduo ve TikTok Shop üzerinden çevrimiçi satış",
       "Öncelikli pazarlar olarak Latin Amerika ve Kuzey Amerika"
     ],
@@ -27,11 +27,11 @@
     "lines": [
       {
         "name": "Panthenolca Repair",
-        "note": "Hassas cilt ve zedelenmiş bariyer için seri. Formülün temeli pantenol, TECA, PDRN ve seramid NP. Beş ürün bütün akışı kapsıyor: bir ile üç dakika bekletilip durulanan maske-temizleyici; yıkamadan sonra bakım öncesi kullanılan köpük serum; makyaj üzerine de uygulanabilen krem mist; aydınlık ve kırışıklık için niasinamit içeren yoğun PDRN krem; ve bambu kumaşlı maske. Şirkete göre ürünler dermatolojik testleri ve hassas cilt testlerini geçti."
+        "note": "Hassas cilt ve zedelenmiş bariyer için seri. Formülün temeli pantenol, TECA, PDRN ve seramid NP. Beş ürün bütün akışı kapsıyor: bir ile üç dakika bekletilip durulanan maske-temizleyici; yıkamadan sonra bakım öncesi kullanılan köpük serum; makyaj üzerine de uygulanabilen krem mist; aydınlık ve kırışıklık için niasinamit içeren yoğun PDRN krem; ve bambu kumaşlı maske. Ürünler dermatolojik testleri ve hassas cilt testlerini geçti."
       },
       {
         "name": "Signal Light",
-        "note": "Altı üründen oluşan günlük seri. Temizlik iki adımda: %50 ayçiçek yağı içeren vegan temizleme yağı ve ektoin, pantenol ile centella temelli hafif asidik köpük. Güneş koruma, mineral filtreli esans tipi SPF 50+ PA++++; beyaz iz bırakmadan ton eşitliyor. Bir de ihtiyaca göre ayrılmış üç maske: RED nem ve yatıştırma, YELLOW donuk cilt ve aydınlık, GREEN hidrolize kolajenle sıkılık; sonuncusu şirkete göre çıkışa hazırlanıyor."
+        "note": "Altı üründen oluşan günlük seri. Temizlik iki adımda: %50 ayçiçek yağı içeren vegan temizleme yağı ve ektoin, pantenol ile centella temelli hafif asidik köpük. Güneş koruma, mineral filtreli esans tipi SPF 50+ PA++++; beyaz iz bırakmadan ton eşitliyor. Bir de ihtiyaca göre ayrılmış üç maske: RED nem ve yatıştırma, YELLOW donuk cilt ve aydınlık, GREEN hidrolize kolajenle sıkılık; sonuncusu çıkışa hazırlanıyor."
       }
     ],
     "tech": [
@@ -41,15 +41,15 @@
       },
       {
         "name": "PDRN",
-        "note": "Panthenolca Repair serisinin maske-temizleyicisinde, köpük serumunda ve kreminde bulunuyor. Şirket bunu kabin ürünü olarak değil, günlük yumuşak bakımın parçası olarak sunuyor."
+        "note": "Panthenolca Repair serisinin maske-temizleyicisinde, köpük serumunda ve kreminde bulunuyor. Kabin ürünü değil, günlük yumuşak bakımın parçasıdır."
       },
       {
         "name": "Vegan sertifikası",
-        "note": "Vegan işareti yalnızca sertifikayı almış ürünler için geçerlidir. 1 Eylül 2026'da şirket, Signal Light Red Mask'in vegan bir ürün olmadığını yazılı olarak teyit etti ve bu bilginin ürün kartında yer almamasını istedi. Sertifikanın bir kopyası bizde; kapsanan ürünlerin tam listesi şirketle netleştiriliyor."
+        "note": "Vegan işareti yalnızca sertifikayı almış ürünler için geçerlidir. Signal Light Red Mask vegan bir ürün değildir."
       },
       {
         "name": "Testler",
-        "note": "Marka materyallerinde dermatolojik test, Dermatest® EXCELLENT değerlendirmesi ve hassas cilt testi işaretleri var. Bunlar şirketin beyanıdır; rapor kopyaları işlem aşamasında istenir."
+        "note": "Dermatolojik test, Dermatest® EXCELLENT değerlendirmesi ve hassas cilt testi. Rapor kopyaları işlem aşamasında istenir."
       },
       {
         "name": "Başka marka için üretim",
@@ -66,7 +66,7 @@
       "Kumaş maskeler",
       "Bakım setleri"
     ],
-    "exportNote": "Şirkete göre ihracat bugün ağırlıkla Çin ve ABD'ye gidiyor, satışlar büyük ölçüde çevrimiçi: Çin'de Taobao ve Pinduoduo, ABD'de TikTok Shop. Şirket başka pazarlarda iş birliğine açık ve özellikle Latin Amerika ile Kuzey Amerika'yı belirtiyor; oralarda ithalatçı, distribütör, perakende zinciri ve diğer profesyonel kanalları arıyor. Teranova üzerinden bu pazarlarda uzun vadeli ortaklıkları görüşmeye hazır.",
+    "exportNote": "İhracat bugün ağırlıkla Çin ve ABD'ye gidiyor, satışlar büyük ölçüde çevrimiçi: Çin'de Taobao ve Pinduoduo, ABD'de TikTok Shop. Şirket başka pazarlarda iş birliğine açık ve özellikle Latin Amerika ile Kuzey Amerika'yı belirtiyor; oralarda ithalatçı, distribütör, perakende zinciri ve diğer profesyonel kanalları arıyor. Teranova üzerinden bu pazarlarda uzun vadeli ortaklıkları görüşmeye hazır.",
     "terms": [
       {
         "label": "İş birliği biçimleri",
@@ -74,11 +74,11 @@
       },
       {
         "label": "Bölge",
-        "value": "Şirketin önceliği Latin Amerika ve Kuzey Amerika. Yayın izni münhasır değildir: Teranova onun acentesi ya da distribütörü değildir."
+        "value": "Şirketin önceliği Latin Amerika ve Kuzey Amerika."
       },
       {
         "label": "Fiyatlar",
-        "value": "Fiyat talep üzerine. Şirketin ihracat fiyat listesi gizlidir ve yayımlanmaz: güncel fiyatlar alıcıya işlem aşamasında Teranova üzerinden, bizim hizmet bedelimizden ayrı olarak iletilir."
+        "value": "Fiyat talep üzerine. Güncel fiyatlar alıcıya işlem aşamasında Teranova üzerinden, bizim hizmet bedelimizden ayrı olarak iletilir."
       },
       {
         "label": "Asgari sipariş",
@@ -103,7 +103,7 @@
       "Signal Light Tone-up Sun Cream: mineral filtreli esans tipi SPF 50+ PA++++ güneş koruyucu. Niasinamit, adenozin ve tokoferol. Beyaz iz bırakmayan ton eşitleme.",
       "Signal Light RED Mask: kızarıklık ve kuruluk anları için nemlendirici maske. Gliserin, trehaloz, hyalüronik asit, alantoin ve beta-glukan.",
       "Signal Light YELLOW Mask: donuk cilt için maske. Pantenol, niasinamit, hyalüronik asit, tokoferol ve deniz topalağı meyve özütü.",
-      "Signal Light Green Mask: hidrolize kolajene trehaloz ve hyaluronik asit eklenmiş kolajen maske. Ad ve hacim şirketten geldi; GREEN COLLAGEN sürümünün çıkış tarihini şirket ayrıca bildirecek."
+      "Signal Light Green Mask: hidrolize kolajene trehaloz ve hyaluronik asit eklenmiş kolajen maske. GREEN COLLAGEN sürümünün çıkış tarihini şirket ayrıca bildirecek."
     ]
   },
   "ui": {
@@ -127,6 +127,6 @@
     "more": "Profili aç →",
     "verified_suppliers": "Doğrulanmış tedarikçiler",
     "certs_h": "Sertifikalar ve tesciller",
-    "certs_note": "İşaretler şirketin kendi materyallerinden alınmıştır: vegan formül, dermatolojik test ve Dermatest® EXCELLENT değerlendirmesi, hassas cilt testi. Bunlar üreticinin beyanıdır; rapor ve sertifika kopyaları işlem aşamasında Teranova üzerinden istenir. Vegan işareti Signal Light Red Mask için geçerli değildir: şirket bunu 1 Eylül 2026’da ayrıca belirtti."
+    "certs_note": "Vegan formül, dermatolojik test ve Dermatest® EXCELLENT değerlendirmesi, hassas cilt testi. Rapor ve sertifika kopyaları işlem aşamasında Teranova üzerinden istenir. Vegan işareti Signal Light Red Mask için geçerli değildir."
   }
 }

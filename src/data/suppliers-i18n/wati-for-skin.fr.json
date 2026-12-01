@@ -61,7 +61,13 @@
     "exportNote": "Sur demande ; aucun tarif public.",
     "consentNote": "Les propriétés sont déclarées par l’entreprise.",
     "seoTitle": "Wati for Skin — soin coréen (Two Tigers Corp) · Teranova",
-    "seoDesc": "Profil Two Tigers Corp : Wati for Skin, soin micro-spicule et PDRN. 132 références confirmées au catalogue. Sourcing B2B via Teranova."
+    "seoDesc": "Profil Two Tigers Corp : Wati for Skin, soin micro-spicule et PDRN. 132 références confirmées au catalogue. Sourcing B2B via Teranova.",
+    "terms": [
+      {
+        "label": "Territoires",
+        "value": "La marque a déjà des partenaires exclusifs en Grèce, en Irak, en Azerbaïdjan et au Brésil."
+      }
+    ]
   },
   "ui": {
     "profile_sup": "Profil du fournisseur",

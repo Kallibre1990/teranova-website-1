@@ -51,7 +51,7 @@
       },
       {
         "name": "Informes de ensayo y certificados",
-        "note": "Los materiales de la empresa incluyen informes de ensayo y certificados; el listado exacto se entrega a petición en la fase de negociación."
+        "note": "Informes de ensayo y certificados; el listado exacto se entrega a petición en la fase de negociación."
       }
     ],
     "formats": [
@@ -61,7 +61,7 @@
       "Repuestos y consumibles",
       "Unidades de demostración para pruebas"
     ],
-    "exportNote": "La empresa exporta y entrega cotizaciones completas por modelo. Entrega en condiciones EXW o FOB; logística, aduana y acompañamiento de la operación los coordina Teranova. La unidad de demostración para pruebas se acuerda aparte. Entre los materiales de la empresa hay un proyecto con cifras exactas: una planta en cubierta de 300 kW en Trípoli, Líbano, atendida por el robot MR-G2; las cifras están tomadas del rótulo de su propio vídeo.",
+    "exportNote": "La empresa exporta y entrega cotizaciones completas por modelo. Entrega en condiciones EXW o FOB; logística, aduana y acompañamiento de la operación los coordina Teranova. La unidad de demostración para pruebas se acuerda aparte. Uno de los proyectos es una planta en cubierta de 300 kW en Trípoli, Líbano, atendida por el robot MR-G2.",
     "terms": [
       {
         "label": "Formas de trabajo",
@@ -73,11 +73,11 @@
       },
       {
         "label": "Documentos",
-        "value": "Licencia de actividad, folleto de cualificaciones, informes de ensayo — facilitados por la empresa"
+        "value": "Licencia de actividad, folleto de cualificaciones, informes de ensayo"
       },
       {
         "label": "Materiales",
-        "value": "Catálogos de robots y cepillos y cotizaciones por modelo recibidos del fabricante en junio de 2026"
+        "value": "Catálogos de robots y cepillos y cotizaciones por modelo — junio de 2026"
       }
     ],
     "consentNote": "Datos y materiales facilitados por BeiJing Multifit Electrical Technology Co., Ltd. (MULTIFIT). Las cifras de eficiencia se recogen según los materiales de la empresa. Precios y condiciones se confirman en la fase de negociación a través de Teranova.",
@@ -124,8 +124,8 @@
     "verified_suppliers": "Proveedores verificados",
     "certs_h": "Certificaciones y registros",
     "gallery_h": "Los equipos en funcionamiento",
-    "gallery_note": "Las fotografías de las instalaciones y los equipos las facilitó MULTIFIT. Las cuatro primeras son fotogramas de sus propios vídeos de instalaciones en servicio, entre ellas la planta en cubierta de 300 kW de Trípoli, Líbano. No se trata de una visita nuestra a la fábrica: el estado del proveedor es «Información facilitada por la empresa».",
+    "gallery_note": "Las cuatro primeras fotografías son fotogramas de los propios vídeos de MULTIFIT de instalaciones en servicio, entre ellas la planta en cubierta de 300 kW de Trípoli, Líbano.",
     "video_h": "Vídeos de la empresa",
-    "video_note": "Grabados por MULTIFIT y publicados con su autorización. Los subtítulos en pantalla están en inglés. Debajo de los vídeos de producto hay cinco casos de proyecto en instalaciones en servicio: Líbano, Malta, Malasia, Pakistán y Estados Unidos. Dos se grabaron en vertical y están encajados en el formato común sin recortes. El caso estadounidense es una sola toma continua de siete minutos y medio; la página muestra sus primeros 75 segundos."
+    "video_note": "Grabados por MULTIFIT. Los subtítulos en pantalla están en inglés. Debajo de los vídeos de producto hay cinco casos de proyecto en instalaciones en servicio: Líbano, Malta, Malasia, Pakistán y Estados Unidos. Dos se grabaron en vertical y están encajados en el formato común sin recortes. El caso estadounidense es una sola toma continua de siete minutos y medio; la página muestra sus primeros 75 segundos."
   }
 }

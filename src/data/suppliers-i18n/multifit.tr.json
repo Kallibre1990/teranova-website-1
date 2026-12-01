@@ -51,7 +51,7 @@
       },
       {
         "name": "Test raporları ve sertifikalar",
-        "note": "Şirketin materyallerinde test raporları ve sertifikalar bulunur; kesin liste anlaşma aşamasında talep üzerine verilir."
+        "note": "Test raporları ve sertifikalar mevcuttur; kesin liste anlaşma aşamasında talep üzerine verilir."
       }
     ],
     "formats": [
@@ -61,7 +61,7 @@
       "Yedek parça ve sarf malzemeleri",
       "Test için demo cihazlar"
     ],
-    "exportNote": "Şirket ihracat yapar ve her model için ayrıntılı teklif verir. Teslim şekli EXW veya FOB; lojistik, gümrük ve işlemin takibi Teranova tarafından koordine edilir. Test için demo cihaz ayrıca görüşülür. Şirketin materyalleri arasında kesin rakamları olan bir proje var: Lübnan'ın Trablus kentinde 300 kW çatı santrali, MR-G2 robotuyla temizleniyor — rakamlar kendi videolarındaki altyazıdan alınmıştır.",
+    "exportNote": "Şirket ihracat yapar ve her model için ayrıntılı teklif verir. Teslim şekli EXW veya FOB; lojistik, gümrük ve işlemin takibi Teranova tarafından koordine edilir. Test için demo cihaz ayrıca görüşülür. Projelerden biri, Lübnan'ın Trablus kentindeki 300 kW'lık çatı santralidir; MR-G2 robotuyla temizleniyor.",
     "terms": [
       {
         "label": "Çalışma biçimleri",
@@ -73,11 +73,11 @@
       },
       {
         "label": "Belgeler",
-        "value": "Faaliyet belgesi, yeterlilik broşürü, test raporları — şirket tarafından sağlandı"
+        "value": "Faaliyet belgesi, yeterlilik broşürü, test raporları"
       },
       {
         "label": "Materyaller",
-        "value": "Robot ve fırça katalogları ile model bazında teklifler Haziran 2026'da üreticiden alındı"
+        "value": "Robot ve fırça katalogları ile model bazında teklifler — Haziran 2026"
       }
     ],
     "consentNote": "Veriler ve materyaller BeiJing Multifit Electrical Technology Co., Ltd. (MULTIFIT) tarafından sağlanmıştır. Verim rakamları şirketin materyallerine göre aktarılmıştır. Fiyat ve koşullar Teranova üzerinden anlaşma aşamasında teyit edilir.",
@@ -124,8 +124,8 @@
     "verified_suppliers": "Doğrulanmış tedarikçiler",
     "certs_h": "Sertifikalar ve kayıtlar",
     "gallery_h": "Sahada ekipman",
-    "gallery_note": "Saha ve ekipman fotoğrafları MULTIFIT tarafından sağlanmıştır. İlk dördü, çalışan tesislerde çekilmiş kendi videolarından alınan karelerdir; bunların arasında Lübnan'ın Trablus kentindeki 300 kW çatı santrali de var. Bu bizim fabrika ziyaretimiz değildir: tedarikçinin durumu «Şirket tarafından sağlanan bilgi».",
+    "gallery_note": "İlk dört fotoğraf, MULTIFIT'in çalışan tesislerde çekilmiş kendi videolarından alınan karelerdir; bunların arasında Lübnan'ın Trablus kentindeki 300 kW çatı santrali de var.",
     "video_h": "Üreticinin videoları",
-    "video_note": "MULTIFIT tarafından çekilmiş ve izinleriyle yayımlanmıştır. Görüntüdeki altyazılar İngilizcedir. Ürün videolarının altında, çalışan sahalarda çekilmiş beş proje örneği var: Lübnan, Malta, Malezya, Pakistan ve ABD. Bunlardan ikisi dikey çekilmiş ve kırpılmadan ortak kadraja yerleştirilmiştir. ABD örneği yedi buçuk dakikalık tek bir kesintisiz çekimdir; sayfada ilk 75 saniyesi gösteriliyor."
+    "video_note": "MULTIFIT tarafından çekilmiştir. Görüntüdeki altyazılar İngilizcedir. Ürün videolarının altında, çalışan sahalarda çekilmiş beş proje örneği var: Lübnan, Malta, Malezya, Pakistan ve ABD. Bunlardan ikisi dikey çekilmiş ve kırpılmadan ortak kadraja yerleştirilmiştir. ABD örneği yedi buçuk dakikalık tek bir kesintisiz çekimdir; sayfada ilk 75 saniyesi gösteriliyor."
   }
 }

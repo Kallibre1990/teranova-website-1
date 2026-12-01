@@ -1,0 +1,101 @@
+{
+  "content": {
+    "tagline": "Fresh seasonal organic skincare from Korea",
+    "descriptor": "SIORIS by Zenkos Cosmetics: organic skincare on seasonal Korean ingredients",
+    "origin": "Korea",
+    "about": [
+      "SIORIS is a Korean organic skincare brand owned by Zenkos Cosmetics Co., Ltd. The name comes from the words “simple” and “original”: we draw the natural energy of simple, fresh ingredients in their original state.",
+      "We use Korean plants harvested at the peak of the season on organic farms and pair them with time-tested actives, so that skincare is effective yet gentle enough even for sensitive skin. Skin-friendly pH and mild ingredients such as calendula and oats make the range suitable for the whole family."
+    ],
+    "facts": [
+      "Zenkos Cosmetics Co., Ltd., Seoul, Korea: owner of the SIORIS brand",
+      "COSMOS ORGANIC certified since 2026",
+      "The Vegan Society registered: no animal-derived ingredients, no animal testing",
+      "Member of 1% For The Planet: 1% of revenue donated to environmental organizations every year",
+      "Registrations: CPNP, SCPN, MoCRA",
+      "Ingredients bought from organic farms since 2017",
+      "Over 20% organic ingredients and over 95% naturally derived raw materials"
+    ],
+    "channels": [
+      "Importers and distributors",
+      "Retail chains and stores",
+      "Marketplaces and e-commerce"
+    ],
+    "lines": [
+      {
+        "name": "Cleansing",
+        "note": "Cleanse Me Softly milk cleanser Signature (200 ml), Fresh Moment plum cleansing oil (200 ml), Day By Day low-pH cleansing gel (150 ml), Let Me Refresh oat foam cleanser (120 ml) and My Soft Grain oat scrub (45 g)."
+      },
+      {
+        "name": "Essences and mist",
+        "note": "Two all-in-one essence-toners (“essener”, 100 ml each): My First with organic green tea and mugwort, and Light It Up with balloon flower and broccoli extracts; plus Time Is Running Out, a bi-phase mist with seasonal yuzu water (100 ml)."
+      },
+      {
+        "name": "Creams",
+        "note": "Enriched By Nature brightening cream and Calm Me Down cream with omija berry extract (50 ml each), and Back To My Memories hand cream with Namwon chamomile water and perilla oil (50 ml)."
+      },
+      {
+        "name": "Lips and body",
+        "note": "More Than Lip Balm (4 g) and Lipsafer Color Balm Reddish (4.5 g), Have A Fresh Day low-pH body wash and All Your Love body cream (300 ml each)."
+      }
+    ],
+    "tech": [
+      {
+        "name": "Low-temperature decompression",
+        "note": "Harvested organic fruit is cleaned and crushed, then its nutrients are extracted over 12 hours at a low temperature under reduced pressure."
+      },
+      {
+        "name": "In-Season Water",
+        "note": "The base of the formulas follows the harvest: Gwangyang green plum, Goheung yuja, Mungyeong omija, Boseong green tea, Buan oats, Namwon doraji and chamomile, Uljin perilla. The formula may vary with the production date."
+      },
+      {
+        "name": "Sustainable packaging",
+        "note": "Soy-ink printing, unit boxes made of 100% sugar-cane by-product and recyclable packaging."
+      }
+    ],
+    "formats": [
+      "Cleansers: milk, oil, gel, foam and scrub",
+      "Essences (essener) and bi-phase mist",
+      "Face creams and hand cream",
+      "Lip balms",
+      "Body wash and body cream"
+    ],
+    "exportNote": "Main export regions: the Middle East, Europe, the USA, Mongolia, Mexico and Japan. SIORIS is supplied as a finished product; conditions are agreed through Teranova.",
+    "terms": [
+      {
+        "label": "Cooperation",
+        "value": "Overseas B2B inquiries and negotiations go through Teranova."
+      },
+      {
+        "label": "Price and minimum order",
+        "value": "On request; not published."
+      }
+    ],
+    "consentNote": "Zenkos Cosmetics Co., Ltd. allowed the publication of the SIORIS profile on the Teranova website on 1 December 2026.",
+    "seoTitle": "SIORIS — organic skincare from Korea (Zenkos Cosmetics) · Teranova",
+    "seoDesc": "SIORIS by Zenkos Cosmetics: organic skincare on seasonal Korean ingredients. COSMOS ORGANIC, The Vegan Society, 1% For The Planet. Terms on request via Teranova."
+  },
+  "ui": {
+    "profile_sup": "Supplier profile",
+    "about_h": "About the company",
+    "for_whom": "Who it's for:",
+    "lines_h": "Product line",
+    "catalog_h": "Product catalog",
+    "tech_h": "Technology",
+    "formats_h": "Product formats",
+    "export_h": "Export and terms",
+    "terms_h": "Terms of cooperation",
+    "download_btn": "Download terms (PDF)",
+    "pres_btn": "Download presentation (PDF)",
+    "terms_disc": "On request; no public price list.",
+    "cta_h": "Interested in this supplier?",
+    "cta_d": "Get in touch — Teranova arranges negotiations, due diligence and deal support from first contact to delivery.",
+    "cta_btn": "Contact via Teranova",
+    "more": "Open profile →",
+    "verified_suppliers": "Verified suppliers",
+    "certs_h": "Certifications",
+    "certs_note": "",
+    "products_h": "Products",
+    "products_note": ""
+  }
+}

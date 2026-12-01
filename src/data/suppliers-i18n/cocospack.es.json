@@ -4,7 +4,7 @@
     "descriptor": "Fabricante coreano de envases cosméticos de ciclo completo: moldes, inyección, soplado, impresión y montaje bajo un mismo techo",
     "origin": "Corea",
     "about": [
-      "COCOSPACK Co., Ltd. fabrica envases para cosmética y farmacia desde 2010. La empresa no se define como proveedora de recipientes sino como socia de la marca: la filosofía «CO-» significa que el desarrollo avanza junto al cliente, desde el primer boceto hasta el lote listo para embarcar. Hoy son más de 160 empleados y tres sedes: la planta principal en Hwaseong, una segunda planta en Ujeong y un centro comercial con I+D propia en Gwacheon.",
+      "COCOSPACK Co., Ltd. fabrica envases para cosmética y farmacia desde 2010. La empresa no es una proveedora de recipientes sino una socia de la marca: la filosofía «CO-» significa que el desarrollo avanza junto al cliente, desde el primer boceto hasta el lote listo para embarcar. Hoy son más de 160 empleados y tres sedes: la planta principal en Hwaseong, una segunda planta en Ujeong y un centro comercial con I+D propia en Gwacheon.",
       "La diferencia está en que todo el ciclo queda dentro de la empresa. Planificación, diseño estructural, fabricación de moldes, inyección, soplado, impresión, montaje y control de calidad se hacen con equipos propios. Por eso el camino del boceto al lote vendible lleva dos o tres meses en lugar de los cinco o seis habituales del sector, y del coste desaparecen la subcontratación y la logística entre talleres.",
       "El parque de máquinas: 47 inyectoras de 110 a 380 toneladas, 22 sopladoras, 30 sistemas de impresión, 16 líneas de etiquetado, 47 robots de extracción y 16 zonas de montaje, incluidas ocho líneas de cinta. La empresa posee patentes de envase funcional — pulverizadores de bruma fina, tarros de doble cámara para mezcla, aplicadores vibratorios, stick líquido — y trabaja con plástico reciclado PCR, bioplástico PLA y monomateriales reciclables."
     ],
@@ -12,7 +12,7 @@
       "En activo desde 2010: más de 160 empleados y tres sedes en Corea",
       "Ciclo completo interno: moldes, inyección, soplado, impresión, montaje, control de calidad",
       "Del proyecto al lote vendible en dos o tres meses, frente a cinco o seis del sector",
-      "Más de 220 marcas clientes; entre las que la empresa menciona están TIRTIR y APR",
+      "Más de 220 marcas clientes; entre ellas, TIRTIR y APR",
       "Patentes de envase funcional: pulverizadores de bruma fina, tarros de doble cámara, aplicadores vibratorios"
     ],
     "channels": [
@@ -81,10 +81,6 @@
       {
         "label": "Certificaciones",
         "value": "ISO 9001, ISO 14001, ISO 22716, ISO 15378"
-      },
-      {
-        "label": "Materiales",
-        "value": "Perfil de empresa y catálogo de productos recibidos del fabricante en julio de 2026"
       }
     ],
     "consentNote": "Los datos y materiales fueron facilitados por COCOSPACK Co., Ltd. y se publican con el consentimiento escrito de la empresa del 13 de julio de 2026. Las características técnicas siguen los materiales de la empresa; precios, volúmenes y plazos se confirman en la fase de negociación a través de Teranova.",
@@ -137,7 +133,7 @@
     "download_btn": "Descargar condiciones (PDF)",
     "price_btn": "Descargar lista de precios (PDF)",
     "pres_btn": "Descargar presentación (PDF)",
-    "terms_disc": "Los precios y las condiciones son indicativos y se concretan en la etapa de la operación a través de Teranova. Los contactos directos del proveedor no se publican. Las referencias de registro (EU CPNP, US MoCRA) se indican según datos de la empresa y no constituyen una aprobación del regulador.",
+    "terms_disc": "Los precios y las condiciones son indicativos y se concretan en la etapa de la operación a través de Teranova. Los contactos directos del proveedor no se publican.",
     "cta_h": "¿Le interesa este proveedor?",
     "cta_d": "Póngase en contacto — Teranova organiza las negociaciones, la verificación y el acompañamiento de la operación desde el primer contacto hasta la entrega.",
     "cta_btn": "Contactar a través de Teranova",

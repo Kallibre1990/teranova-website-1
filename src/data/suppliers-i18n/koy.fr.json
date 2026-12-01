@@ -4,14 +4,14 @@
     "descriptor": "KOY de Brandholder Inc. : soins coréens premium avec la ligne protéinée SOLID, la ligne FLOW inspirée de la nature et la ligne éclat BLOOM",
     "origin": "Corée",
     "about": [
-      "KOY est une marque de soins de la peau premium de Brandholder Inc., entreprise coréenne. La marque repose sur l’idée « La vraie beauté naît du repos » : selon ses documents officiels, KOY a été créée pour offrir un moment de soin de soi et de repos au cœur du quotidien.",
+      "KOY est une marque de soins de la peau premium de Brandholder Inc., entreprise coréenne. La marque repose sur l’idée « La vraie beauté naît du repos » : KOY a été créée pour offrir un moment de soin de soi et de repos au cœur du quotidien.",
       "La gamme se divise en trois lignes. SOLID mise sur des soins à base de protéines pour la fermeté et la nutrition, FLOW sur des soins inspirés de la nature pour l’élasticité, l’apaisement, les pores et l’hydratation, BLOOM sur l’éclat, la protection solaire, le démaquillage et le maquillage effet glow.",
-      "Selon le catalogue de la marque, KOY est vendue en Corée via sa boutique en ligne officielle, les magasins Olive Young, les grands magasins Hyundai et le téléachat. La marque gère des sites officiels en coréen, en anglais et en japonais. Il s’agit de la description de l’entreprise elle-même ; Teranova ne l’a pas vérifiée de façon indépendante."
+      "KOY est vendue en Corée via les magasins Olive Young, les grands magasins Hyundai et le téléachat. La marque gère des sites officiels en coréen, en anglais et en japonais."
     ],
     "facts": [
       "Marque de Brandholder Inc., Corée",
       "Trois lignes : SOLID, FLOW, BLOOM",
-      "Vendue chez Olive Young et dans les grands magasins Hyundai en Corée (données de l’entreprise)",
+      "Vendue chez Olive Young et dans les grands magasins Hyundai en Corée",
       "Sites officiels en coréen, anglais et japonais"
     ],
     "channels": [
@@ -22,21 +22,21 @@
     "lines": [
       {
         "name": "SOLID",
-        "note": "Soins volume aux protéines. Selon l’entreprise, des formules à base de complexes protéiques pour la fermeté, la densité et la nutrition : nettoyant, lotion tonique, ampoules, crème, brume, masque en tissu, crème solaire et cushion."
+        "note": "Soins volume aux protéines. Des formules à base de complexes protéiques pour la fermeté, la densité et la nutrition : nettoyant, lotion tonique, ampoules, crème, brume, masque en tissu, crème solaire et cushion."
       },
       {
         "name": "FLOW",
-        "note": "Soins inspirés de la nature. L’entreprise décrit quatre solutions : Lifting pour l’élasticité, Relief pour apaiser et unifier le teint, Soft pour les pores et le grain de peau, Intensive pour l’hydratation."
+        "note": "Soins inspirés de la nature. Quatre solutions : Lifting pour l’élasticité, Relief pour apaiser et unifier le teint, Soft pour les pores et le grain de peau, Intensive pour l’hydratation."
       },
       {
         "name": "BLOOM",
-        "note": "Soins éclat. Selon l’entreprise : lotion tonique, crème solaire essence, huile démaquillante, cushion, stick illuminateur et baume à lèvres teinté."
+        "note": "Soins éclat. Lotion tonique, crème solaire essence, huile démaquillante, cushion, stick illuminateur et baume à lèvres teinté."
       }
     ],
     "tech": [
       {
         "name": "Complexes protéiques",
-        "note": "Selon l’entreprise, la ligne SOLID repose sur des complexes protéiques ; dans la Solid Volume Ampoule, par exemple, une eau de protéines de riz hydrolysées remplace l’eau purifiée."
+        "note": "La ligne SOLID repose sur des complexes protéiques ; dans la Solid Volume Ampoule, par exemple, une eau de protéines de riz hydrolysées remplace l’eau purifiée."
       },
       {
         "name": "Le repos comme idée de marque",
@@ -44,7 +44,7 @@
       },
       {
         "name": "Produits phares",
-        "note": "Le site officiel met en avant Solid Volume Ampoule, Flow Lifting Wrapping Cream, Bloom Glow Essence Sun Cream et Solid Platinum Retinolic Lifting Serum."
+        "note": "Les produits phares sont Solid Volume Ampoule, Flow Lifting Wrapping Cream, Bloom Glow Essence Sun Cream et Solid Platinum Retinolic Lifting Serum."
       }
     ],
     "formats": [
@@ -56,7 +56,7 @@
       "Nettoyants",
       "Disques et masques en tissu"
     ],
-    "exportNote": "Brandholder Inc. a donné son accord écrit pour un profil de la marque KOY et des pages produits fondés sur ses canaux officiels et ses documents de marque. Le catalogue contient des photos de produits fournies par l’entreprise. Comme l’a confirmé l’entreprise en novembre 2026, la coopération repose sur un achat direct en gros, et la distribution non exclusive est ouverte sur tous les marchés hors Grande Chine (Chine continentale, Taïwan, Hong Kong) et CCG (les six États du Golfe), où des partenariats exclusifs sont déjà en place. KOY demande aux partenaires potentiels de communiquer leurs canaux de vente et leur réseau de distribution en aval afin de protéger le positionnement de la marque et l’intégrité des prix. Les prix à l’export et les quantités minimales de commande se discutent pour un acheteur précis. Prix, certifications, résultats de tests, chiffres de vente et contacts directs ne sont pas publiés ici.",
+    "exportNote": "La coopération repose sur un achat direct en gros. En Grande Chine (Chine continentale, Taïwan, Hong Kong) et au CCG (les six États du Golfe), la marque a déjà des partenaires exclusifs ; la distribution non exclusive est ouverte sur tous les autres marchés. KOY demande aux partenaires potentiels de communiquer leurs canaux de vente et leur réseau de distribution en aval afin de protéger le positionnement de la marque et l’intégrité des prix. Les prix à l’export et les quantités minimales de commande se discutent pour un acheteur précis.",
     "terms": [
       {
         "label": "Coopération",
@@ -64,7 +64,7 @@
       },
       {
         "label": "Territoires",
-        "value": "Distribution non exclusive ouverte hors Grande Chine (Chine continentale, Taïwan, Hong Kong) et CCG (six États du Golfe), où des partenariats exclusifs sont déjà en place."
+        "value": "En Grande Chine (Chine continentale, Taïwan, Hong Kong) et au CCG (six États du Golfe), la marque a déjà des partenaires exclusifs. Sur tous les autres marchés, la distribution non exclusive est ouverte."
       },
       {
         "label": "Prix",
@@ -91,7 +91,7 @@
     "terms_h": "Conditions de coopération",
     "download_btn": "Télécharger les conditions (PDF)",
     "pres_btn": "Télécharger la présentation (PDF)",
-    "terms_disc": "Sur demande ; aucun tarif public.",
+    "terms_disc": "Sur demande.",
     "cta_h": "Ce fournisseur vous intéresse ?",
     "cta_d": "Écrivez-nous — Teranova organise la négociation, les vérifications et toute l'opération, du premier contact à la livraison.",
     "cta_btn": "Contacter via Teranova",

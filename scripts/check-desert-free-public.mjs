@@ -20,7 +20,8 @@ for(const lang of langs){
   if(c.lines[i].note!==c.catalog_notes[i]||p.seoDesc!==c.lines[i].note||p.about[0]!==c.lines[i].note||p.itemNotes[0]!==c.lines[i].note)fail.push(`${lang}/${i}: copy mismatch`);
   if(i===0&&/CPNP|MoCRA/.test(JSON.stringify(p)))fail.push(`${lang}: sunscreen registration`);
  }
- if(!c.exportNote.includes('CPNP')||!c.exportNote.includes('MoCRA')||!c.exportNote.includes('BEAUTYBLVD'))fail.push(`${lang}: registration attribution`);
+ // Регистрации названы прямым утверждением, без «по данным BEAUTYBLVD» (Антон 01.12.2026, профили без оговорок).
+ if(!c.exportNote.includes('CPNP')||!c.exportNote.includes('MoCRA'))fail.push(`${lang}: registration facts absent`);
 }
 for(const name of ['desert-free.catalog.json','desert-free.lines.json']){
  const text=fs.readFileSync(path.join(data,name),'utf8');

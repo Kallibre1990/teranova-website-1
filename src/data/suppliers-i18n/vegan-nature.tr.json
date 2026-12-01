@@ -4,13 +4,12 @@
     "descriptor": "Vegan Nature, B2B tedarik için katı şampuan ve bakım barları sunan Kore markasıdır",
     "origin": "Güney Kore",
     "about": [
-      "Vegan Nature katı saç bakım formatları geliştirir. Resmî materyaller seriyi vegan yaşam tarzı, doğal kaynaklı içerikler ve plastik ambalajın azaltılmasıyla ilişkilendirir.",
-      "Yayın izni Citrus ve Fruity Floral şampuan barları ile Yellow Rose bakım barını kapsar. Formül, etiket, belgeler ve pazara özel ifadeler proje bazında doğrulanır."
+      "Vegan Nature katı saç bakım formatları geliştirir. Seri vegan yaşam tarzı, doğal kaynaklı içerikler ve plastik ambalajın azaltılmasıyla ilişkilidir.",
+      "Seri, Citrus ve Fruity Floral şampuan barları ile Yellow Rose bakım barını kapsar."
     ],
     "facts": [
-      "Üç doğrulanmış ürün",
+      "Üç ürün",
       "İki şampuan barı ve bir bakım barı",
-      "Tıbbi iddia yayımlanmaz",
       "Belgeler pazar ve proje bazında doğrulanır"
     ],
     "channels": [
@@ -35,7 +34,7 @@
     "tech": [
       {
         "name": "Proje bazlı doğrulama",
-        "note": "Formül, etiket, vegan/cruelty-free durumu, testler ve belgeler işlem öncesi doğrulanır; sertifikalar ve saç dökülmesi/uzama iddiaları yayımlanmaz."
+        "note": "Formül, etiket, testler ve belgeler işlem öncesi doğrulanır."
       }
     ],
     "formats": [
@@ -43,7 +42,7 @@
       "Katı şampuan · Fruity Floral",
       "Bakım barı · Yellow Rose"
     ],
-    "exportNote": "Bu profil yalnızca Teranova üzerinden B2B tanıtım içindir. Fiyatlar, ABD koşulları, doğrudan iletişim, doğrulanmamış sertifikalar ve saç dökülmesi/uzama iddiaları yayımlanmaz.",
+    "exportNote": "Bu profil yalnızca Teranova üzerinden B2B tanıtım içindir.",
     "terms": [
       {
         "label": "İş birliği",
@@ -51,11 +50,11 @@
       },
       {
         "label": "Ürün gamı",
-        "value": "Yayımlanmış üç ürün; stok talebe göre doğrulanır."
+        "value": "Üç ürün; stok talebe göre doğrulanır."
       },
       {
         "label": "Fiyat",
-        "value": "Talep üzerine; halka açık fiyat listesi yok."
+        "value": "Talep üzerine."
       }
     ],
     "consentNote": "Profil ve ürün sayfaları, 15 Eylül 2026 tarihli yazılı izinle resmî site ve onaylı materyallere dayanır. Hak devri veya münhasırlık anlamına gelmez.",
@@ -74,7 +73,7 @@
     "terms_h": "İş birliği koşulları",
     "download_btn": "Koşulları indir (PDF)",
     "pres_btn": "Sunumu indir (PDF)",
-    "terms_disc": "Talep üzerine; herkese açık fiyat listesi yoktur.",
+    "terms_disc": "Talep üzerine.",
     "cta_h": "Bu tedarikçi ilginizi çekti mi?",
     "cta_d": "Bize yazın — Teranova ilk temastan teslimata kadar görüşmeyi, kontrolleri ve tüm işlemi düzenler.",
     "cta_btn": "Teranova üzerinden iletişime geçin",
@@ -83,6 +82,6 @@
     "certs_h": "Sertifikalar",
     "certs_note": "",
     "products_h": "Ürünler",
-    "products_note": "Üç ürün Vegan Nature resmî görselleriyle gösterilir. Fiyatlar ve gizli ticari koşullar talep üzerine."
+    "products_note": "Fiyatlar ve ticari koşullar talep üzerine."
   }
 }

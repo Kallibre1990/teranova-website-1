@@ -29,29 +29,29 @@
     "lines": [
       {
         "name": "Drop Series",
-        "note": "Her biri kendi sorununa yönelik üç yoğun ampul. Lumi Drop ton ve lekelerle, Regen Drop cilt bariyeri ve yenilenmeyle, Hydra Drop yatıştırma ve nem tutmayla ilgileniyor. Zorunlu bir rutin olarak satılmıyorlar: alıcı kendi sorununa karşılık gelen bir tanesini alıyor, gerektikçe diğerlerini ekliyor. Üçünde de yapay parfüm bulunmadığı belirtiliyor."
+        "note": "Her biri kendi sorununa yönelik üç yoğun ampul. Lumi Drop ton ve lekelerle, Regen Drop cilt bariyeri ve yenilenmeyle, Hydra Drop yatıştırma ve nem tutmayla ilgileniyor. Zorunlu bir rutin olarak satılmıyorlar: alıcı kendi sorununa karşılık gelen bir tanesini alıyor, gerektikçe diğerlerini ekliyor. Üçünde de yapay parfüm yoktur."
       }
     ],
     "tech": [
       {
         "name": "Niasinamid %5 ve pirinç kepeği suyu",
-        "note": "Lumi Drop için şirket niasinamid %5 (50.000 ppm), pirinç kepeği suyu %41 (411.600 ppm) ve pirinç ferment filtratı Riferm-NPG %10 (100.000 ppm) belirtiyor. Bildirilen etki ton ve lekeler üzerinedir."
+        "note": "Lumi Drop niasinamid %5 (50.000 ppm), pirinç kepeği suyu %41 (411.600 ppm) ve pirinç ferment filtratı Riferm-NPG %10 (100.000 ppm) içerir. Etkisi ton ve lekeler üzerinedir."
       },
       {
         "name": "PDRN ve ginseng kökü suyu",
-        "note": "Regen Drop için şirket Sodium DNA %1,5 (15.000 ppm) ve ginseng kökü suyu %42 (421.400 ppm) ile birlikte molokhia yaprağı, havuç, hodan ve mate özlerinden oluşan kendi NB-P kompleksini %1 (10.000 ppm) belirtiyor. Bildirilen etki bariyer desteği ve yenilenmedir."
+        "note": "Regen Drop Sodium DNA %1,5 (15.000 ppm) ve ginseng kökü suyu %42 (421.400 ppm) ile birlikte molokhia yaprağı, havuç, hodan ve mate özlerinden oluşan kendi NB-P kompleksini %1 (10.000 ppm) içerir. Etkisi bariyer desteği ve yenilenmedir."
       },
       {
         "name": "Hyaluronik asit ve camellia sinensis suyu",
-        "note": "Hydra Drop için şirket sodyum hyaluronat %0,5 (5.008 ppm) ve camellia sinensis suyu %45 (451.200 ppm) ile yeşil çay yaprağı, elma nanesi ve kekikten oluşan Calmgreen kompleksini %2 (20.000 ppm) belirtiyor. Bildirilen etki yatıştırma ve nem tutmadır."
+        "note": "Hydra Drop sodyum hyaluronat %0,5 (5.008 ppm) ve camellia sinensis suyu %45 (451.200 ppm) ile yeşil çay yaprağı, elma nanesi ve kekikten oluşan Calmgreen kompleksini %2 (20.000 ppm) içerir. Etkisi yatıştırma ve nem tutmadır."
       },
       {
         "name": "Cilt tahriş testi",
-        "note": "Drop serisindeki üç ürün için şirket, Kore Dermatoloji Bilimleri Enstitüsü'nün sonuçlarını sundu: yirmi dört saatlik kapalı yama testi, Kasım 2025, her üründe tahriş indeksi 0,00."
+        "note": "Drop serisindeki üç ürün için Kore Dermatoloji Bilimleri Enstitüsü'nün sonuçları mevcuttur: yirmi dört saatlik kapalı yama testi, Kasım 2025, her üründe tahriş indeksi 0,00."
       },
       {
         "name": "Kore hammaddesi ve kendi geliştirmesi",
-        "note": "Şirket yalnızca hammaddenin kendisine değil, nerede ve nasıl yetiştiğine de baktığını belirtiyor ve yerel çiftliklerle bağ kuruyor. Cheorwon'daki tarım kuruluşuyla yapılan mutabakat tarladan bitmiş ürüne kadar olan zinciri kapsıyor; formüller fason üretici yerine kendi biriminde geliştiriliyor."
+        "note": "Şirket yalnızca hammaddenin kendisine değil, nerede ve nasıl yetiştiğine de bakıyor ve yerel çiftliklerle bağ kuruyor. Cheorwon'daki tarım kuruluşuyla yapılan mutabakat tarladan bitmiş ürüne kadar olan zinciri kapsıyor; formüller fason üretici yerine kendi biriminde geliştiriliyor."
       }
     ],
     "formats": [
@@ -68,11 +68,11 @@
       },
       {
         "label": "Coğrafya",
-        "value": "Marka Kore dışına açılmaya hazırlanıyor ve öncelikli ülke kısıtı bildirmedi. Yayın izni münhasır değildir: Teranova onun acentesi veya distribütörü değildir."
+        "value": "Marka Kore dışına açılmaya hazırlanıyor. Teranova markanın acentesi veya distribütörü değildir."
       },
       {
         "label": "Fiyatlar",
-        "value": "Fiyat talep üzerine. İhracat fiyat listesinin yayımlanıp yayımlanmayacağı şirketle görüşülüyor; bu karar verilene kadar sayfada fiyat gösterilmiyor. Güncel koşullar alıcıya işlem aşamasında Teranova üzerinden, hizmet bedelimizden ayrı olarak iletilir."
+        "value": "Fiyat talep üzerine. Güncel koşullar alıcıya işlem aşamasında Teranova üzerinden, hizmet bedelimizden ayrı olarak iletilir."
       },
       {
         "label": "Asgari sipariş",
@@ -80,7 +80,7 @@
       },
       {
         "label": "Belgeler",
-        "value": "Üç Drop ürünü için tahriş indeksi 0,00 olan test sonuçları mevcuttur. Şirket ayrıca kendi sertifikalı geliştirme birimini ve Avustralya, Avrupa ile ABD'deki marka başvurularını belirtiyor. Kopyalar alıcının talebi üzerine sağlanır."
+        "value": "Üç Drop ürünü için tahriş indeksi 0,00 olan test sonuçları mevcuttur. Şirketin ayrıca kendi sertifikalı geliştirme birimi vardır ve Avustralya, Avrupa ile ABD'de marka başvurusu yapmıştır. Kopyalar alıcının talebi üzerine sağlanır."
       },
       {
         "label": "Süreç nasıl işler",
@@ -91,9 +91,9 @@
     "seoTitle": "aoi — oranları açıkça yazılan Kore cilt bakımı · Teranova",
     "seoDesc": "aoi: niasinamid, PDRN ve hyaluronik asit içeren Kore ampulleri. Kore hammaddesi, kendi geliştirmesi, tahriş indeksi 0,00.",
     "catalog_notes": [
-      "Niacinamide Lumi Drop — pirinç kepeği suyu %41 ve pirinç ferment filtratı Riferm-NPG %10 üzerine niasinamid %5 (50.000 ppm) içeren ampul. Şirket ton ve lekeler üzerinde etki bildiriyor. Testte tahriş indeksi: 0,00.",
-      "PDRN Regen Drop — ginseng kökü suyu %42 ve kendi NB-P kompleksi %1 üzerine Sodium DNA %1,5 (15.000 ppm) içeren ampul. Şirket bariyer desteği ve yenilenme bildiriyor. Tahriş indeksi: 0,00.",
-      "Hyaluronic Hydra Drop — camellia sinensis suyu %45 ve Calmgreen kompleksi %2 üzerine sodyum hyaluronat %0,5 (5.008 ppm) içeren ampul. Şirket yatıştırma ve nem tutma bildiriyor. Tahriş indeksi: 0,00."
+      "Niacinamide Lumi Drop — pirinç kepeği suyu %41 ve pirinç ferment filtratı Riferm-NPG %10 üzerine niasinamid %5 (50.000 ppm) içeren ampul. Ton ve lekeler üzerinde etkilidir. Testte tahriş indeksi: 0,00.",
+      "PDRN Regen Drop — ginseng kökü suyu %42 ve kendi NB-P kompleksi %1 üzerine Sodium DNA %1,5 (15.000 ppm) içeren ampul. Bariyeri destekler ve yenilenmeyi sağlar. Tahriş indeksi: 0,00.",
+      "Hyaluronic Hydra Drop — camellia sinensis suyu %45 ve Calmgreen kompleksi %2 üzerine sodyum hyaluronat %0,5 (5.008 ppm) içeren ampul. Yatıştırır ve nemi tutar. Tahriş indeksi: 0,00."
     ]
   },
   "ui": {
@@ -117,8 +117,8 @@
     "more": "Profili aç →",
     "verified_suppliers": "Doğrulanmış tedarikçiler",
     "certs_h": "Testler",
-    "certs_note": "0,00 değeri, Kore Dermatoloji Bilimleri Enstitüsü'nün üç Drop ürünü üzerinde yaptığı yirmi dört saatlik kapalı yama testinden gelen cilt tahriş indeksidir (Kasım 2025). Geri kalanı şirketin bildirdiği bilgilerdir; belgeler alıcıya talep üzerine sağlanır.",
+    "certs_note": "0,00 değeri, Kore Dermatoloji Bilimleri Enstitüsü'nün üç Drop ürünü üzerinde yaptığı yirmi dört saatlik kapalı yama testinden gelen cilt tahriş indeksidir (Kasım 2025). Belgeler alıcıya talep üzerine sağlanır.",
     "gallery_h": "Ürünler ve marka fotoğrafları",
-    "gallery_note": "Fotoğraflar Red Purple Blue tarafından sağlanmıştır. Fuar standı görüntülerini ve portre çekimlerini yayımlamıyoruz: kişilerin görüntü hakları yazılı olarak teyit edilmemiştir. Tedarikçi durumu: «Şirket tarafından sağlanan bilgi»."
+    "gallery_note": ""
   }
 }

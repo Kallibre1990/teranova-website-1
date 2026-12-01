@@ -476,6 +476,7 @@ export const en: UIDict = {
         { q: 'Which directions do you cover?', a: 'Marine supply; cosmetics & care (OEM/ODM); medical & aesthetics; industrial equipment; commercial & special vehicles; adjacent sectors; chemicals & materials. Consumer cars are out of scope.' },
         { q: 'Where are your buyers from?', a: 'We support buyers from the CIS, Europe, Türkiye, the USA, Latin America and Asia. On the ground we are in Korea, Japan, China and Türkiye; other regions on request.' },
         { q: 'Do you publish suppliers’ contacts?', a: 'No. We do not publish suppliers’ personal contacts — all communication goes through Teranova. A supplier may agree to publication if they wish.' },
+        { q: 'What do MoCRA, CPNP and SCPN registrations in brand profiles mean?', a: 'These are notification procedures: the company placing a product on the market notifies the regulator — in the USA (MoCRA), the European Union (CPNP) or the United Kingdom (SCPN). A registration is not a permit or an approval by the regulator; the company itself is responsible for the product’s composition and safety. In the profiles we state the registration and, where available, its number.' },
       ],
     },
     contacts: {

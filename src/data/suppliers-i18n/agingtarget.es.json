@@ -4,14 +4,14 @@
     "descriptor": "Empresa coreana que desarrolla candidatos de molécula pequeña para la aterosclerosis y la enfermedad de Alzheimer.",
     "origin": "Corea",
     "about": [
-      "AgingTarget Inc. es una empresa coreana que desarrolla candidatos farmacológicos de molécula pequeña. Según la empresa, a 5 de octubre de 2026, sus dos programas de I+D abordan el «Desarrollo de nuevos fármacos antiateroscleróticos dirigidos a la senescencia vascular» y el «Desarrollo de fármacos antialzheimer multidiana».",
-      "Ambos candidatos se encuentran actualmente en las primeras fases de los ensayos preclínicos. Esta es una declaración de la empresa, no una evaluación de Teranova; el perfil no contiene afirmaciones de eficacia ni comparaciones con medicamentos aprobados."
+      "AgingTarget Inc. es una empresa coreana que desarrolla candidatos farmacológicos de molécula pequeña. A 5 de octubre de 2026, sus dos programas de I+D abordan el «Desarrollo de nuevos fármacos antiateroscleróticos dirigidos a la senescencia vascular» y el «Desarrollo de fármacos antialzheimer multidiana».",
+      "Ambos candidatos se encuentran actualmente en las primeras fases de los ensayos preclínicos."
     ],
     "facts": [
       "Dos programas de I+D: aterosclerosis y enfermedad de Alzheimer",
       "Candidatos de molécula pequeña",
-      "Ensayo preclínico, según la empresa a 5 de octubre de 2026",
-      "Licensing-out tras el ensayo preclínico o la Fase 1 clínica, según la empresa"
+      "Ensayo preclínico, a 5 de octubre de 2026",
+      "Licensing-out tras el ensayo preclínico o la Fase 1 clínica"
     ],
     "channels": [
       "Empresas farmacéuticas para licensing-in",
@@ -22,17 +22,17 @@
     "lines": [
       {
         "name": "Aterosclerosis",
-        "note": "Candidato de investigación de molécula pequeña que la empresa asocia con el envejecimiento vascular."
+        "note": "Candidato de investigación de molécula pequeña asociado con el envejecimiento vascular."
       },
       {
         "name": "Enfermedad de Alzheimer",
-        "note": "Candidato de investigación de molécula pequeña que la empresa sitúa en las primeras fases de los ensayos preclínicos."
+        "note": "Candidato de investigación de molécula pequeña en las primeras fases de los ensayos preclínicos."
       }
     ],
     "tech": [
       {
         "name": "Etapa e información",
-        "note": "La etapa, los programas y el modelo de colaboración se basan en materiales de la empresa fechados el 5 de octubre de 2026. Teranova no hace ninguna afirmación sobre la eficacia de los candidatos."
+        "note": "Etapa, programas y modelo de colaboración a 5 de octubre de 2026."
       }
     ],
     "formats": [
@@ -40,7 +40,7 @@
     ],
     "exportNote": "La empresa busca inversión, investigación colaborativa, transferencia tecnológica y socios de entrada al mercado. Las condiciones se discuten a través de Teranova para cada consulta concreta.",
     "company": {
-      "history": "La presentación corporativa del 5 de octubre de 2026 describe la dirección, el equipo de síntesis de nuevos fármacos y los asesores científicos; el material reducido no incluye una historia anterior.",
+      "history": "La empresa cuenta con una dirección, un equipo de síntesis de nuevos fármacos y asesores científicos (a 5 de octubre de 2026).",
       "leadership": [
         {
           "name": "Dr. Kim",
@@ -69,13 +69,13 @@
           "role": "asesor científico; síntesis orgánica y modelado molecular"
         }
       ],
-      "contactLabel": "office@agingtarget.com",
-      "contactEmail": "office@agingtarget.com",
-      "sourceNote": "Los nombres y cargos constan en la presentación corporativa del 5 de octubre de 2026."
+      "contactLabel": "",
+      "contactEmail": "",
+      "sourceNote": ""
     },
     "consentNote": "La empresa dio su consentimiento por escrito para este perfil. El perfil utiliza los materiales reducidos proporcionados por la empresa y excluye la información que la empresa se reservó.",
     "seoTitle": "AgingTarget — programas de investigación para licencia · Teranova",
-    "seoDesc": "AgingTarget Inc.: candidatos de investigación de molécula pequeña para la aterosclerosis y la enfermedad de Alzheimer, en las primeras fases de los ensayos preclínicos según la empresa a 5 de octubre de 2026."
+    "seoDesc": "AgingTarget Inc.: candidatos de investigación de molécula pequeña para la aterosclerosis y la enfermedad de Alzheimer, en las primeras fases de los ensayos preclínicos a 5 de octubre de 2026."
   },
   "ui": {
     "profile_sup": "Perfil de la empresa",
@@ -85,7 +85,7 @@
     "catalog_h": "Programas",
     "tech_h": "Enfoque de investigación",
     "products_h": "Programas",
-    "products_note": "Candidatos de investigación descritos por la empresa.",
+    "products_note": "Candidatos de investigación.",
     "formats_h": "Formato del programa",
     "export_h": "Alianza",
     "cta_h": "¿Interesado en esta empresa?",

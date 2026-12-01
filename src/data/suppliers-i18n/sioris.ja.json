@@ -1,0 +1,101 @@
+{
+  "content": {
+    "tagline": "韓国発、新鮮な旬の素材を生かしたオーガニックスキンケア",
+    "descriptor": "Zenkos CosmeticsのSIORIS：韓国の旬の素材で作るオーガニックスキンケア",
+    "origin": "韓国",
+    "about": [
+      "SIORISは、Zenkos Cosmetics Co., Ltd.が所有する韓国のオーガニックスキンケアブランドです。名前は「simple」と「original」に由来し、シンプルで新鮮な素材がありのままの状態で持つ自然の力を引き出します。",
+      "有機農場で旬の盛りに収穫した韓国産の植物に、長年使われてきた実績のある有用成分を組み合わせ、効果がありながら敏感肌にもやさしいスキンケアに仕上げています。肌にやさしいpHと、カレンデュラやオーツなどの穏やかな成分で、家族みんなで使えるシリーズです。"
+    ],
+    "facts": [
+      "Zenkos Cosmetics Co., Ltd.（韓国・ソウル）：SIORISブランドの所有者",
+      "2026年からCOSMOS ORGANIC認証を受けています",
+      "The Vegan Society登録：動物由来成分なし、動物実験なし",
+      "1% For The Planet会員：毎年売上の1%を環境団体に寄付",
+      "登録：CPNP、SCPN、MoCRA",
+      "2017年からオーガニック農場より原料を調達",
+      "オーガニック成分は20%超、天然由来原料は95%超"
+    ],
+    "channels": [
+      "輸入業者・ディストリビューター",
+      "小売チェーン・店舗",
+      "マーケットプレイス・EC"
+    ],
+    "lines": [
+      {
+        "name": "クレンジング",
+        "note": "Cleanse Me Softly ミルククレンザー シグネチャー（200 ml）、Fresh Moment プラムクレンジングオイル（200 ml）、Day By Day 低pHクレンジングジェル（150 ml）、Let Me Refresh オーツフォームクレンザー（120 ml）、My Soft Grain オーツスクラブ（45 g）。"
+      },
+      {
+        "name": "エッセンスとミスト",
+        "note": "エッセンスとトナーが一つになった「エッセナー」2種（各100 ml）：オーガニック緑茶とヨモギの My First、キキョウとブロッコリーのエキスを配合した Light It Up。旬のユズ水を使った二層ミスト Time Is Running Out（100 ml）。"
+      },
+      {
+        "name": "クリーム",
+        "note": "ブライトニングクリーム Enriched By Nature、オミジャ果実エキス配合の Calm Me Down クリーム（各50 ml）、南原産カモミール水とエゴマ油を使ったハンドクリーム Back To My Memories（50 ml）。"
+      },
+      {
+        "name": "リップ＆ボディ",
+        "note": "More Than Lip Balm（4 g）、Lipsafer Color Balm Reddish（4.5 g）、低pHボディウォッシュ Have A Fresh Day、ボディクリーム All Your Love（各300 ml）。"
+      }
+    ],
+    "tech": [
+      {
+        "name": "低温減圧抽出",
+        "note": "収穫したオーガニックフルーツを洗浄・粉砕し、減圧下で低温のまま12時間かけて栄養成分を抽出します。"
+      },
+      {
+        "name": "In-Season Water",
+        "note": "処方のベースは収穫の時期に合わせて変わります：光陽のウメ、高興のユズ、聞慶のオミジャ、宝城の緑茶、扶安のオーツ、南原のトラジとカモミール、蔚珍のエゴマ。処方は製造日により異なる場合があります。"
+      },
+      {
+        "name": "サステナブルなパッケージ",
+        "note": "大豆インク印刷、サトウキビ副産物100%の外箱、リサイクル可能な包装。"
+      }
+    ],
+    "formats": [
+      "クレンザー：ミルク、オイル、ジェル、フォーム、スクラブ",
+      "エッセンス（エッセナー）と二層ミスト",
+      "フェイスクリームとハンドクリーム",
+      "リップバーム",
+      "ボディウォッシュとボディクリーム"
+    ],
+    "exportNote": "主な輸出先は中東、ヨーロッパ、米国、モンゴル、メキシコ、日本です。SIORISは完成品として供給し、取引条件はTeranovaを通じて協議のうえ決定します。",
+    "terms": [
+      {
+        "label": "協力形態",
+        "value": "海外の B2B のお問い合わせと交渉は Teranova を通じて行います。"
+      },
+      {
+        "label": "価格・最小発注量",
+        "value": "お問い合わせください（非公開）。"
+      }
+    ],
+    "consentNote": "Zenkos Cosmetics Co., Ltd.は、2026年12月1日にTeranovaのウェブサイトでSIORISのプロフィールを掲載することに同意しました。",
+    "seoTitle": "SIORIS — 韓国のオーガニックスキンケア（Zenkos Cosmetics）· Teranova",
+    "seoDesc": "Zenkos CosmeticsのSIORIS：韓国の旬の素材で作るオーガニックスキンケア。COSMOS ORGANIC、The Vegan Society、1% For The Planet。条件はTeranovaを通じてお問い合わせください。"
+  },
+  "ui": {
+    "profile_sup": "サプライヤープロフィール",
+    "about_h": "会社について",
+    "for_whom": "こんな方に:",
+    "lines_h": "製品ライン",
+    "catalog_h": "製品カタログ",
+    "tech_h": "技術",
+    "formats_h": "製品フォーマット",
+    "export_h": "輸出と条件",
+    "terms_h": "協業条件",
+    "download_btn": "協業条件をダウンロード (PDF)",
+    "pres_btn": "ブランド資料をダウンロード (PDF)",
+    "terms_disc": "お問い合わせに応じて。公開価格表はありません。",
+    "cta_h": "このサプライヤーにご関心がありますか？",
+    "cta_d": "ご連絡ください — Teranova が初回の接触から納品まで、交渉と確認、取引全体を進めます。",
+    "cta_btn": "Teranova を通じて問い合わせる",
+    "more": "プロフィールを開く →",
+    "verified_suppliers": "確認済みサプライヤー",
+    "certs_h": "認証",
+    "certs_note": "",
+    "products_h": "製品",
+    "products_note": ""
+  }
+}

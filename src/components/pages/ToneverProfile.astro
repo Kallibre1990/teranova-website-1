@@ -22,7 +22,7 @@ const copy = tonever2026[lang];
           </figure>
         ))}
       </div>
-      <p class="tn-editorial__credit">{copy.credit}</p>
+      {copy.credit && <p class="tn-editorial__credit">{copy.credit}</p>}
     </div>
   </section>
 </SupplierProfile>

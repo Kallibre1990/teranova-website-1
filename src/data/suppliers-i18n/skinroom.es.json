@@ -12,10 +12,10 @@
     "facts": [
       "SkinRoom Co., Ltd., Seúl, distrito de Gangdong; fundada en 2020",
       "Fundador con más de 20 años en fabricación cosmética",
-      "12 marcas creadas desde cero — según la empresa",
+      "12 marcas creadas desde cero",
       "Más de 10 mercados de exportación: Asia, América del Norte, Europa",
       "Pedido mínimo desde 3.000 unidades",
-      "Unos 90 días desde la entrevista hasta el producto terminado — según la empresa",
+      "Unos 90 días desde la entrevista hasta el producto terminado",
       "Opciones: vegano, cruelty-free, testado dermatológicamente",
       "Marca propia MAOOM — el caso insignia de la empresa"
     ],
@@ -29,11 +29,11 @@
     "lines": [
       {
         "name": "Marca e identidad",
-        "note": "Entrevista con el cliente y posicionamiento, naming e historia de marca, logotipo y lenguaje visual, elección de envase y diseño de packaging. La empresa subraya que esto se construye a partir de quién es el cliente y a quién vende, no a partir de una plantilla."
+        "note": "Entrevista con el cliente y posicionamiento, naming e historia de marca, logotipo y lenguaje visual, elección de envase y diseño de packaging. Esto se construye a partir de quién es el cliente y a quién vende, no a partir de una plantilla."
       },
       {
         "name": "Producto y fórmula",
-        "note": "Desarrollo de la fórmula con activos y texturas de demanda actual, desarrollo de fragancia a medida, gestión de la producción y control de calidad. Entre los activos la empresa menciona exosomas, NAD+ y componentes liofilizados. Hay opciones vegano, cruelty-free y testado dermatológicamente."
+        "note": "Desarrollo de la fórmula con activos y texturas de demanda actual, desarrollo de fragancia a medida, gestión de la producción y control de calidad. Entre los activos figuran exosomas, NAD+ y componentes liofilizados. Hay opciones vegano, cruelty-free y testado dermatológicamente."
       },
       {
         "name": "Lanzamiento y crecimiento",
@@ -118,7 +118,7 @@
       "Perfumería",
       "Fórmulas liofilizadas"
     ],
-    "exportNote": "La empresa declara envíos a más de diez mercados de Asia, América del Norte y Europa, y entre los destinos nombrados están Japón, Hong Kong y Camboya. El paquete de exportación incluye la preparación de documentos de embarque y fichas de producto localizadas para el mercado del cliente. América Latina todavía no está cubierta por la empresa.",
+    "exportNote": "Los envíos llegan a más de diez mercados de Asia, América del Norte y Europa, y entre los destinos están Japón, Hong Kong y Camboya. El paquete de exportación incluye la preparación de documentos de embarque y fichas de producto localizadas para el mercado del cliente. América Latina todavía no está cubierta.",
     "terms": [
       {
         "label": "Formas de cooperación",
@@ -130,11 +130,11 @@
       },
       {
         "label": "Plazo",
-        "value": "Unos 90 días desde la primera entrevista hasta el producto terminado — según la empresa."
+        "value": "Unos 90 días desde la primera entrevista hasta el producto terminado."
       },
       {
         "label": "Precios",
-        "value": "Precio a consultar. El cálculo se hace para el producto, el volumen y el envase concretos; por la naturaleza del servicio no existe lista de precios para esta actividad."
+        "value": "Precio a consultar. El cálculo se hace para el producto, el volumen y el envase concretos."
       },
       {
         "label": "Qué incluye",
@@ -156,22 +156,22 @@
     "lines_h": "Qué incluye el trabajo",
     "catalog_h": "Catálogo de productos",
     "tech_h": "Marcas que han creado",
-    "tech_note": "Los casos proceden del portafolio OBM que SKINROOM nos entregó el 4 de septiembre de 2026 y se publican con el consentimiento escrito de la empresa.",
+    "tech_note": "",
     "products_h": "Productos",
     "formats_h": "Categorías en las que trabajan",
     "export_h": "Exportación y mercados",
     "terms_h": "Condiciones de cooperación",
     "download_btn": "Descargar condiciones (PDF)",
     "pres_btn": "Descargar presentación (PDF)",
-    "terms_disc": "Los precios y las condiciones son orientativos y se confirman en la fase de operación a través de Teranova. Los contactos directos del fabricante no se publican.",
+    "terms_disc": "Los precios y las condiciones son orientativos y se confirman en la fase de operación a través de Teranova.",
     "cta_h": "¿Necesita una marca de cosmética propia?",
     "cta_d": "Escríbanos. Teranova convertirá su idea en un pliego, solicitará el cálculo y el pedido mínimo y llevará el proyecto desde la primera conversación hasta el embarque.",
     "cta_btn": "Contactar a través de Teranova",
     "more": "Abrir perfil →",
     "verified_suppliers": "Proveedores verificados",
     "certs_h": "Certificados y registros",
-    "certs_note": "Según declara la empresa. Las copias de los documentos justificativos se facilitan en la fase de operación.",
+    "certs_note": "Las copias de los documentos justificativos se facilitan en la fase de operación.",
     "gallery_h": "Marcas creadas por SkinRoom",
-    "gallery_note": "Imágenes del portafolio OBM entregado por la empresa el 4 de septiembre de 2026."
+    "gallery_note": ""
   }
 }

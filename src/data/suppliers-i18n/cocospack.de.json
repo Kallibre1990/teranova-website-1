@@ -4,7 +4,7 @@
     "descriptor": "Koreanischer Hersteller von Kosmetikverpackungen mit voller Fertigungstiefe: Werkzeugbau, Spritzguss, Blasformen, Druck und Montage unter einem Dach",
     "origin": "Korea",
     "about": [
-      "COCOSPACK Co., Ltd. fertigt seit 2010 Verpackungen für Kosmetik und Pharmazie. Das Unternehmen versteht sich nicht als Behälterlieferant, sondern als Partner der Marke: Die «CO-»-Philosophie bedeutet, dass die Entwicklung gemeinsam mit dem Kunden läuft, von der ersten Skizze bis zur versandfertigen Charge. Heute sind das über 160 Mitarbeitende und drei Standorte: das Hauptwerk in Hwaseong, ein weiteres Werk in Ujeong und ein Vertriebszentrum mit eigener Entwicklung in Gwacheon.",
+      "COCOSPACK Co., Ltd. fertigt seit 2010 Verpackungen für Kosmetik und Pharmazie. Das Unternehmen ist kein Behälterlieferant, sondern Partner der Marke: Die «CO-»-Philosophie bedeutet, dass die Entwicklung gemeinsam mit dem Kunden läuft, von der ersten Skizze bis zur versandfertigen Charge. Heute sind das über 160 Mitarbeitende und drei Standorte: das Hauptwerk in Hwaseong, ein weiteres Werk in Ujeong und ein Vertriebszentrum mit eigener Entwicklung in Gwacheon.",
       "Der Unterschied liegt darin, dass der gesamte Zyklus im Haus bleibt. Planung, Konstruktion, Werkzeugbau, Spritzguss, Blasformen, Druck, Montage und Qualitätsprüfung laufen auf eigenen Anlagen. Deshalb dauert der Weg von der Skizze zur verkaufsfähigen Charge zwei bis drei Monate statt der branchenüblichen fünf bis sechs, und Fremdvergabe sowie Transport zwischen den Werken fallen aus den Kosten heraus.",
       "Der Maschinenpark: 47 Spritzgussmaschinen von 110 bis 380 Tonnen, 22 Blasformmaschinen, 30 Drucksysteme, 16 Etikettierlinien, 47 Entnahmeroboter und 16 Montagezonen einschließlich acht Förderlinien. Das Unternehmen hält Patente auf funktionale Verpackung — Feinnebelsprüher, Zweikammer-Mischtiegel, vibrierende Applikatoren, Flüssigstift — und arbeitet mit PCR-Rezyklat, PLA-Biokunststoff und recyclingfähigen Monomaterialien."
     ],
@@ -12,7 +12,7 @@
       "Seit 2010 tätig: über 160 Mitarbeitende und drei Standorte in Korea",
       "Volle Fertigungstiefe im Haus: Werkzeugbau, Spritzguss, Blasformen, Druck, Montage, Qualitätsprüfung",
       "Vom Projekt zur verkaufsfähigen Charge zwei bis drei Monate statt fünf bis sechs",
-      "Über 220 Kundenmarken; vom Unternehmen genannt werden unter anderem TIRTIR und APR",
+      "Über 220 Kundenmarken; darunter TIRTIR und APR",
       "Patente auf funktionale Verpackung: Feinnebelsprüher, Zweikammer-Mischtiegel, vibrierende Applikatoren"
     ],
     "channels": [
@@ -81,10 +81,6 @@
       {
         "label": "Zertifizierungen",
         "value": "ISO 9001, ISO 14001, ISO 22716, ISO 15378"
-      },
-      {
-        "label": "Materialien",
-        "value": "Firmenprofil und Produktkatalog im Juli 2026 vom Hersteller erhalten"
       }
     ],
     "consentNote": "Daten und Materialien wurden von COCOSPACK Co., Ltd. bereitgestellt und werden mit der schriftlichen Zustimmung des Unternehmens vom 13. Juli 2026 veröffentlicht. Technische Angaben folgen den Unterlagen des Unternehmens; Preise, Mengen und Termine werden in der Abschlussphase über Teranova bestätigt.",
@@ -137,7 +133,7 @@
     "download_btn": "Bedingungen herunterladen (PDF)",
     "price_btn": "Preisliste herunterladen (PDF)",
     "pres_btn": "Präsentation herunterladen (PDF)",
-    "terms_disc": "Preise und Bedingungen sind Richtwerte und werden in der Abschlussphase über Teranova präzisiert. Direkte Kontakte des Lieferanten werden nicht veröffentlicht. Die Registrierungsnachweise (EU CPNP, US MoCRA) sind nach Angaben des Unternehmens aufgeführt und stellen keine Zulassung der Behörde dar.",
+    "terms_disc": "Preise und Bedingungen sind Richtwerte und werden in der Abschlussphase über Teranova präzisiert. Direkte Kontakte des Lieferanten werden nicht veröffentlicht.",
     "cta_h": "Ist dieser Lieferant für Sie interessant?",
     "cta_d": "Kontaktieren Sie uns — Teranova organisiert Verhandlungen, Prüfung und Begleitung der Transaktion, vom ersten Kontakt bis zur Lieferung.",
     "cta_btn": "Über Teranova kontaktieren",

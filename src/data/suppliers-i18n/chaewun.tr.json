@@ -4,12 +4,12 @@
     "descriptor": "CHAEWUN, Twelve Global Inc. bünyesindeki Pudding Mist Ampoule odaklı Koreli bir cilt bakım markasıdır",
     "origin": "Kore Cumhuriyeti",
     "about": [
-      "CHAEWUN adı Korece “doldurmak” fiiliyle bağlantılıdır. Resmî marka hikâyesi bunu cildin ihtiyaç duyduklarını tamamlamak ve günlük rutine küçük bir rahatlık eklemek olarak açıklar.",
-      "Resmî mağazada dört adet 100 g Pudding Mist Ampoule listelenir: Collagen PDRN, Cica Cabbage, Vitamin ve Hyaluron. Formül, etiket, belgeler ve pazara özgü ifadeler her proje için ayrıca doğrulanır."
+      "CHAEWUN adı Korece “doldurmak” fiiliyle bağlantılıdır. Marka fikri, cildin ihtiyaç duyduklarını tamamlamak ve günlük rutine küçük bir rahatlık eklemektir.",
+      "Gamda dört adet 100 g Pudding Mist Ampoule bulunur: Collagen PDRN, Cica Cabbage, Vitamin ve Hyaluron. Formül, etiket, belgeler ve pazara özgü ifadeler her proje için ayrıca doğrulanır."
     ],
     "facts": [
       "Tüzel kişi: Twelve Global Inc.",
-      "Dört doğrulanmış ürün",
+      "Dört ürün",
       "Format: mist ampul, 100 g",
       "Belgeler pazar ve proje bazında kontrol edilir"
     ],
@@ -25,7 +25,7 @@
       },
       {
         "name": "Cica Cabbage Pudding Mist Ampoule",
-        "note": "100 g mist ampul; ürün adı etki kanıtı sayılmaz."
+        "note": "100 g mist ampul."
       },
       {
         "name": "Vitamin Pudding Mist Ampoule",
@@ -39,7 +39,7 @@
     "tech": [
       {
         "name": "Proje bazında doğrulama",
-        "note": "Formül, INCI, testler, sertifikalar, üretici, etiketleme ve pazara özgü iddialar işlem öncesinde doğrulanır. Tıbbi vaatler veya doğrulanmamış etkiler yayımlanmaz."
+        "note": "Formül, INCI, testler, sertifikalar, üretici, etiketleme ve pazara özgü iddialar işlem öncesinde doğrulanır."
       }
     ],
     "formats": [
@@ -47,7 +47,7 @@
       "Dört ürün varyantı",
       "Teranova üzerinden B2B tedarik"
     ],
-    "exportNote": "Bu profil Teranova üzerinden B2B tanıtım içindir. Perakende fiyatları, doğrudan tedarikçi iletişimleri, doğrulanmamış sertifikalar, üretim bilgileri ve gizli ticari şartlar yayımlanmaz.",
+    "exportNote": "Bu profil Teranova üzerinden B2B tanıtım içindir. Perakende fiyatları, doğrudan tedarikçi iletişimleri, üretim bilgileri ve gizli ticari şartlar yayımlanmaz.",
     "terms": [
       {
         "label": "İş birliği",
@@ -87,6 +87,6 @@
     "certs_h": "Sertifikalar",
     "certs_note": "",
     "products_h": "Ürünler",
-    "products_note": "Dört ürün resmî CHAEWUN görselleriyle sunulur. Fiyatlar ve gizli şartlar talep üzerine."
+    "products_note": "Dört ürün. Fiyatlar ve gizli şartlar talep üzerine."
   }
 }

@@ -65,6 +65,10 @@ export const hiddenSupplierSlugs = [
   // brand-family hub at its old URL, out of catalog grids/counters.
   'two-tigers',
 ] as const;
+/* Hidden from catalog grids/counters but still a real, indexable page (not a
+   redirect stub): the Two Tigers brand-family hub. Kept in the sitemap so its
+   hreflang set is complete (npm run check:i18n-dist). */
+export const indexableHiddenSupplierSlugs = ['two-tigers'] as const;
 export const isHiddenSupplier = (slug: string): boolean =>
   (hiddenSupplierSlugs as readonly string[]).includes(slug);
 

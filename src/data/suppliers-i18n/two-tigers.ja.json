@@ -1,11 +1,11 @@
 {
   "content": {
     "tagline": "2つの韓国スキンケアブランド、確認済み140品目のカタログ。",
-    "descriptor": "韓国：マイクロスピキュールとPDRNのWati for Skin、PDRNとエクソソームのDr.Papirub。",
+    "descriptor": "マイクロスピキュールとPDRNのWati for Skin、PDRNとエクソソームのDr.Papirub。",
     "origin": "韓国",
     "about": [
       "Wati for SkinとDr.Papirubという2つのスキンケアブランドを展開する韓国企業があります。Teranovaのチームは2026年のK-Beauty Expoで同社の営業担当者と直接面会し、ブランドの公式製品資料を同社から直接受け取りました。",
-      "Wati for Skinのラインは、マイクロスピキュールとPDRNエクソソームという独自の浸透フォーマットを軸に構成されています。エッセンス、クリーム、アンプル、マスクなど20を超える製品ファミリーがあり、シグネチャーのMicro Spicule 100エッセンスラインからアイケア、リップケア、ヘア・ボディケアまで展開します。Dr.Papirubはコンパクトなドレッド PDRNスキンケアラインと香水を1点加えています。"
+      "Wati for Skinのラインは、マイクロスピキュールとPDRNエクソソームという独自の浸透フォーマットを軸に構成されています。エッセンス、クリーム、アンプル、マスクなど20を超える製品ファミリーがあり、シグネチャーのMicro Spicule 100エッセンスラインからアイケア、リップケア、ヘア・ボディケアまで展開します。Dr.PapirubはコンパクトなPDRNスキンケアラインと香水を1点加えています。"
     ],
     "facts": [
       "2ブランド：Wati for SkinとDr.Papirub（Two Tigers Corp、韓国）",
@@ -65,10 +65,16 @@
       "ボディ・ヘアケア",
       "香水"
     ],
-    "exportNote": "Two Tigers Corpの営業チームは2026年9月16日から11月23日までのやり取りで両ブランドのTeranovaプラットフォーム掲載への関心を確認し、Irina Tutovaが2026年11月23日に掲載を確定しました。価格、最小発注数量、納期、会社の個人連絡先はここには掲載されません。購入者はTeranova経由で問い合わせます。",
+    "exportNote": "価格、最小発注数量、納期は、Teranova経由で購入希望者の要望に応じて共有されます。",
     "consentNote": "本プロフィールは、2026年K-Beauty Expoでの面会後にTwo Tigers Corpが直接送付したWati for SkinおよびDr.Papirubの公式製品カタログに基づいて作成されています。Teranovaプラットフォームへの掲載は、2026年11月23日に会社とIrina Tutovaが確認しました。",
     "seoTitle": "Two Tigers Corp — Wati for SkinとDr.Papirubの韓国スキンケア · Teranova",
-    "seoDesc": "Two Tigers Corpのプロフィール：マイクロスピキュール/PDRNのWati for SkinとPDRN-エクソソームのDr.Papirub、確認済み140品目。Teranova経由のB2B調達。"
+    "seoDesc": "Two Tigers Corpのプロフィール：マイクロスピキュール/PDRNのWati for SkinとPDRN-エクソソームのDr.Papirub、確認済み140品目。Teranova経由のB2B調達。",
+    "terms": [
+      {
+        "label": "対象地域",
+        "value": "このブランドには、ギリシャ、イラク、アゼルバイジャン、ブラジルにすでに独占パートナーがいます。"
+      }
+    ]
   },
   "ui": {
     "profile_sup": "サプライヤープロフィール",

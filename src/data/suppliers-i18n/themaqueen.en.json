@@ -4,13 +4,13 @@
     "descriptor": "THEMAQUEEN focuses on cooling massagers, facial cleansing brushes and scalp-care brushes",
     "origin": "Republic of Korea",
     "about": [
-      "THEMAQUEEN is a Korean beauty-device manufacturer founded in 2014. Its official website states that it supplies OEM products to Korean and overseas cosmetics brands and also operates its own brand.",
-      "The company’s official websites state that products are made in Korea using company-owned moulds and that its designs are patent-protected. Teranova verifies the applicable manufacturing, technical and IP documents separately for each B2B project."
+      "THEMAQUEEN is a Korean beauty-device manufacturer founded in 2014. It supplies OEM products to Korean and overseas cosmetics brands and also operates its own brand.",
+      "Products are made in Korea using company-owned moulds, and the designs are patent-protected. Teranova verifies the applicable manufacturing, technical and IP documents separately for each B2B project."
     ],
     "facts": [
       "Founded in 2014",
       "Categories: cooling massage, cleansing and scalp brushes",
-      "OEM activity stated on the official website",
+      "OEM activity",
       "Documents and suitability verified per project"
     ],
     "channels": [
@@ -35,7 +35,7 @@
     "tech": [
       {
         "name": "Project-specific verification",
-        "note": "The company describes company-owned moulds, original design and production in Korea. Supply scope, rights to a specific model, tests and labelling are confirmed separately before a transaction."
+        "note": "Company-owned moulds, original design and production in Korea. Supply scope, rights to a specific model, tests and labelling are confirmed separately before a transaction."
       }
     ],
     "formats": [
@@ -43,7 +43,7 @@
       "Facial cleansing brushes",
       "Scalp brushes"
     ],
-    "exportNote": "THEMAQUEEN gave written permission for a corporate profile. Individual product pages, direct contacts, client lists, patent numbers, certificates, prices and confidential terms are not published here.",
+    "exportNote": "Individual product pages, direct contacts, client lists, patent numbers, certificates, prices and confidential terms are not published here.",
     "terms": [
       {
         "label": "Cooperation",
@@ -83,6 +83,6 @@
     "certs_h": "Certifications",
     "certs_note": "",
     "products_h": "Products",
-    "products_note": "Official THEMAQUEEN images show the main categories. No individual product cards are published."
+    "products_note": "THEMAQUEEN images show the main categories. No individual product cards are published."
   }
 }

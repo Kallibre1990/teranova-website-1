@@ -4,12 +4,12 @@
     "descriptor": "Jinan PLK Machinery: inşaat, cam montajı, depolar ve endüstriyel bakım için örümcek vinçler, bomlu platformlar, makaslı platformlar ve vakumlu kaldırıcılar",
     "origin": "Çin",
     "about": [
-      "Resmî web sitesine göre Jinan PLK Machinery Co., Ltd. 2003 yılında Shandong eyaletinin Jinan kentinde kuruldu ve yüksekte çalışma platformları, kaldırma makineleri ve yük asansörleri üreten bir şirkete dönüştü. Şirket, makinelerini kendi Ar-Ge, üretim, kalite kontrol ve ihracat satış ekipleriyle kendisinin tasarlayıp ürettiğini belirtiyor.",
-      "Şirket, uzaktan kumandalı, kompakt, paletli mini vinçler olan örümcek vinçleri başlıca ürün grubu olarak tanıtıyor. Bunların yanında eklemli ve teleskopik bomlu platformlar, makaslı platformlar ile cam, sac, taş plaka ve plastik paneller için vakumlu kaldırıcılar üretiyor.",
-      "PLK, kendi mühendis ekibi dahil 500’den fazla çalışanı olduğunu ve makinelerinin inşaat, endüstriyel bakım, depo lojistiği, cam montajı ve altyapı projelerinde kullanıldığını belirtiyor. Bunlar şirketin kendi rakamlarıdır; Teranova bunları bağımsız olarak doğrulamadı."
+      "Jinan PLK Machinery Co., Ltd. 2003 yılında Shandong eyaletinin Jinan kentinde kuruldu ve yüksekte çalışma platformları, kaldırma makineleri ve yük asansörleri üreten bir şirkete dönüştü. Şirket, makinelerini kendi Ar-Ge, üretim, kalite kontrol ve ihracat satış ekipleriyle kendisi tasarlayıp üretiyor.",
+      "Şirketin başlıca ürün grubu, uzaktan kumandalı, kompakt, paletli mini vinçler olan örümcek vinçlerdir. Bunların yanında eklemli ve teleskopik bomlu platformlar, makaslı platformlar ile cam, sac, taş plaka ve plastik paneller için vakumlu kaldırıcılar üretiyor.",
+      "PLK’nin kendi mühendis ekibi dahil 500’den fazla çalışanı var; makineleri inşaat, endüstriyel bakım, depo lojistiği, cam montajı ve altyapı projelerinde kullanılıyor."
     ],
     "facts": [
-      "2003’te Jinan, Shandong’da kuruldu (şirket verisi)",
+      "2003’te Jinan, Shandong’da kuruldu",
       "Başlıca ürün grubu: 1–8 t örümcek vinçler",
       "14–52 m çalışma yüksekliğinde bomlu platformlar",
       "Özel üretim (OEM/ODM); fiyat talep üzerine"
@@ -22,19 +22,19 @@
     "lines": [
       {
         "name": "Örümcek vinçler",
-        "note": "Şirkete göre uzaktan kumandalı, kompakt, paletli mini vinçler; kaldırma kapasitesi 1–8 t. Standart kapılardan geçebilir ve hassas zeminlerde çalışabilir."
+        "note": "Uzaktan kumandalı, kompakt, paletli mini vinçler; kaldırma kapasitesi 1–8 t. Standart kapılardan geçebilir ve hassas zeminlerde çalışabilir."
       },
       {
         "name": "Bomlu platformlar",
-        "note": "Şirkete göre eklemli ve teleskopik modeller, çalışma yüksekliği 14–52 m. Eklemli bom engellerin üzerinden çalışmaya imkân verir."
+        "note": "Eklemli ve teleskopik modeller, çalışma yüksekliği 14–52 m. Eklemli bom engellerin üzerinden çalışmaya imkân verir."
       },
       {
         "name": "Makaslı platformlar",
-        "note": "Şirkete göre mobil ve kendinden yürür modeller; platform 2,5 × 1,5 m’ye kadar, uzatma tablalı. Kapalı alanda sessiz çalışma için elektrikli tahrik."
+        "note": "Mobil ve kendinden yürür modeller; platform 2,5 × 1,5 m’ye kadar, uzatma tablalı. Kapalı alanda sessiz çalışma için elektrikli tahrik."
       },
       {
         "name": "Vakumlu kaldırıcılar",
-        "note": "Cam, sac, taş plaka ve plastik paneller için. Şirkete göre tek panelli modeller 500 kg’a kadar, modüler sistemler 2.000 kg ve üzeri."
+        "note": "Cam, sac, taş plaka ve plastik paneller için. Tek panelli modeller 500 kg’a kadar, modüler sistemler 2.000 kg ve üzeri."
       },
       {
         "name": "Diğer kaldırma ve taşıma ekipmanları",
@@ -48,11 +48,11 @@
       },
       {
         "name": "Tasarım ve kalite kontrol",
-        "note": "PLK, tasarım aşamasında 3B modelleme ve sonlu elemanlar analizi kullandığını, hammadde girişinden son çalışma testine kadar beş noktada kalite kontrolü yaptığını anlatıyor."
+        "note": "Tasarım aşamasında 3B modelleme ve sonlu elemanlar analizi kullanılır; kalite, hammadde girişinden son çalışma testine kadar beş noktada kontrol edilir."
       },
       {
         "name": "Yedekli vakum devreleri",
-        "note": "Şirkete göre vakum sistemlerinde devreler yedeklidir: biri arızalanırsa yedek devre hemen devreye girer ve yük düşmez."
+        "note": "Vakum sistemlerinde devreler yedeklidir: biri arızalanırsa yedek devre hemen devreye girer ve yük düşmez."
       }
     ],
     "formats": [
@@ -68,7 +68,7 @@
       "Yükleme rampası",
       "Merdiven ve tekerlekli sandalye asansörü"
     ],
-    "exportNote": "Jinan PLK Machinery, resmî web sitesindeki şirket ve ürün materyallerinin kullanılmasına, çevrilmesine ve yayımlanmasına yazılı olarak izin verdi. Fiyat talep üzerine bildirilir. Sertifikalar, dağıtım bölgeleri, fiyatlar, doğrudan iletişim bilgileri ve ürün fotoğrafları burada yayımlanmaz; somut bir talep için teyit edilir.",
+    "exportNote": "Fiyat talep üzerine bildirilir. Sertifikalar, dağıtım bölgeleri, fiyatlar, doğrudan iletişim bilgileri ve ürün fotoğrafları burada yayımlanmaz; somut bir talep için teyit edilir.",
     "terms": [
       {
         "label": "İş birliği",

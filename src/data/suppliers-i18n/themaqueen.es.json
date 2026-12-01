@@ -4,13 +4,13 @@
     "descriptor": "THEMAQUEEN se especializa en masajeadores refrescantes, cepillos faciales de limpieza y cepillos para el cuero cabelludo",
     "origin": "Republic of Korea",
     "about": [
-      "THEMAQUEEN es un fabricante coreano de dispositivos de belleza fundado en 2014. Su sitio oficial declara suministro OEM a marcas cosméticas coreanas e internacionales, además de una marca propia.",
-      "Los sitios oficiales declaran producción en Corea con moldes propios y diseños protegidos por patente. Teranova verifica por separado los documentos de fabricación, técnicos y de propiedad intelectual aplicables a cada proyecto B2B."
+      "THEMAQUEEN es un fabricante coreano de dispositivos de belleza fundado en 2014. Suministra productos OEM a marcas cosméticas coreanas e internacionales y cuenta además con una marca propia.",
+      "La producción se realiza en Corea con moldes propios y los diseños están protegidos por patente. Teranova verifica por separado los documentos de fabricación, técnicos y de propiedad intelectual aplicables a cada proyecto B2B."
     ],
     "facts": [
       "Fundada en 2014",
       "Categorías: masaje refrescante, cepillos de limpieza y para el cuero cabelludo",
-      "Actividad OEM declarada en el sitio oficial",
+      "Actividad OEM",
       "Documentos e idoneidad verificados por proyecto"
     ],
     "channels": [
@@ -35,7 +35,7 @@
     "tech": [
       {
         "name": "Project-specific verification",
-        "note": "La empresa describe moldes propios, diseño original y producción en Corea. El alcance del suministro, los derechos sobre el modelo, las pruebas y el etiquetado se confirman por separado antes de cada operación."
+        "note": "Moldes propios, diseño original y producción en Corea. El alcance del suministro, los derechos sobre el modelo, las pruebas y el etiquetado se confirman por separado antes de cada operación."
       }
     ],
     "formats": [
@@ -43,7 +43,7 @@
       "Cepillos de limpieza facial",
       "Cepillos para el cuero cabelludo"
     ],
-    "exportNote": "THEMAQUEEN autorizó por escrito un perfil corporativo. No se publican páginas individuales de producto, contactos directos, listas de clientes, números de patente, certificados, precios ni condiciones confidenciales.",
+    "exportNote": "No se publican páginas individuales de producto, contactos directos, listas de clientes, números de patente, certificados, precios ni condiciones confidenciales.",
     "terms": [
       {
         "label": "Cooperación",
@@ -83,6 +83,6 @@
     "certs_h": "Certificaciones",
     "certs_note": "",
     "products_h": "Productos",
-    "products_note": "Las imágenes oficiales de THEMAQUEEN muestran las categorías principales. No se publican fichas individuales de producto."
+    "products_note": "Las imágenes de THEMAQUEEN muestran las categorías principales. No se publican fichas individuales de producto."
   }
 }

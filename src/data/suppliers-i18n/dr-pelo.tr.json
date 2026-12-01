@@ -48,7 +48,7 @@
       "Durulanmayan saç derisi toniği",
       "Durulama gerektirmeyen saç ve saç derisi mendilleri"
     ],
-    "exportNote": "Bu profil Teranova tarafından, Dr.Pelo'nun doğrudan sağladığı materyaller (ürün teknik föyleri, klinik çalışma raporları, marka kataloğu ve resmî görseller) ile MFDS'nin herkese açık veri tabanı esas alınarak hazırlanmıştır. Fiyatlar ve minimum sipariş miktarları alıcılara talep üzerine Teranova aracılığıyla iletilir.",
+    "exportNote": "Fiyatlar ve minimum sipariş miktarları alıcılara talep üzerine Teranova aracılığıyla iletilir.",
     "consentNote": "JRM Holdings, Dr.Pelo profilini 14 Eylül 2026'da onayladı; güncel görselleri ve belgeleri 22 ve 30 Eylül 2026'da gönderdi.",
     "terms": [
       {
@@ -109,11 +109,11 @@
     "certs_h": "MFDS kaydı ve klinik çalışmalar",
     "certs_note": "Dr.Pelo Scalp Shampoo (bildirim no. 2018005699) ve Scalp Tonic (no. 2018005723), Kore Gıda ve İlaç Güvenliği Bakanlığı'na (MFDS, eski adıyla KFDA) saç dökülmesi belirtilerinin hafifletilmesine yardımcı olan fonksiyonel kozmetikler olarak kayıtlıdır; Teranova her iki kaydı da MFDS'nin herkese açık veri tabanında doğrulamıştır. Formül, Korea University Ansan Hospital ve P&K Skin Research Center'da 24 hafta süren çift kör, plasebo kontrollü çalışmalarda incelenmiştir. Raporların kopyaları anlaşma aşamasında alıcılarla paylaşılır.",
     "products_h": "Ürünler",
-    "products_note": "Üç Dr.Pelo ürünü: Scalp Shampoo, Scalp Tonic ve Hair & Scalp Wipes. Görseller Dr.Pelo'nun resmî görselleridir.",
+    "products_note": "Üç Dr.Pelo ürünü: Scalp Shampoo, Scalp Tonic ve Hair & Scalp Wipes.",
     "gallery_h": "Dr.Pelo",
-    "gallery_note": "Dr.Pelo'nun resmî ürün ve marka fotoğrafları.",
+    "gallery_note": "",
     "video_h": "Dr.Pelo saç derisi bakımı",
-    "video_note": "Dr.Pelo marka görüntüleri.",
+    "video_note": "",
     "price_btn": "Ürün kataloğu (PDF)"
   }
 }

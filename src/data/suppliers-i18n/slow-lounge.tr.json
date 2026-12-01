@@ -13,9 +13,9 @@
       "Marka Ocak 2026'da çıktı, işleten şirket Seul merkezli TeamPass",
       "Üç temel formül: patentli B-Circadin™ ile Stressfree, İtalyan termal suyu ve seramitlerle Waterdrop, Yeni Zelanda manuka balı ve SPF ile Sun Off",
       "Anahtarlık biçimi: kilit ve zincirle çantaya, telefona ya da termosa takılır",
-      "Şirkete göre Stressfree serisi yedi parametrede klinik testleri tamamladı",
-      "Şirkete göre Stressfree ve Waterdrop serilerinin tahriş indeksi 0,00",
-      "Şirket vegan formül ve Waterdrop serisi için EWG Green derecesi bildiriyor"
+      "Stressfree serisi yedi parametrede klinik testleri tamamladı",
+      "Stressfree ve Waterdrop serilerinin tahriş indeksi 0,00",
+      "Vegan formül ve Waterdrop serisi için EWG Green derecesi"
     ],
     "channels": [
       "Kozmetik ithalatçıları ve distribütörleri",
@@ -27,37 +27,37 @@
     "lines": [
       {
         "name": "Stressfree",
-        "note": "Markanın ana serisi. İçinde patentli bileşen B-Circadin™, yani çalı yoncası özütü, yüzde 3 oranında bulunuyor; yanına NAD+, NMN, adenozin ve niasinamid ekleniyor. Şirket stres altındaki cildin bakımını, mavi ışığa karşı korumayı ve cildin günlük ritmine desteği anlatıyor. Seride el balmı, vücut balmı ve duş jeli var; vücut kokusu aromatik odunsu olarak tanımlanıyor."
+        "note": "Markanın ana serisi. İçinde patentli bileşen B-Circadin™, yani çalı yoncası özütü, yüzde 3 oranında bulunuyor; yanına NAD+, NMN, adenozin ve niasinamid ekleniyor. Seri stres altındaki cildin bakımına, mavi ışığa karşı korumaya ve cildin günlük ritmine destek olmaya yönelik. Seride el balmı, vücut balmı ve duş jeli var; vücut kokusu aromatik odunsu."
       },
       {
         "name": "Waterdrop",
-        "note": "İtalyan termal suyu, beş seramitli kompleks ve nem kapsülleri üzerine kurulu nemlendirici seri. Doku, sürüldüğünde suya dönüşen bir jöle olarak anlatılıyor. Şirket aktifleri kararlı tutmanın yolu olarak mikroakışkan kapsülleme gösteriyor. Seride el balmı, vücut balmı ve duş jeli var; vücut kokusu suda müge."
+        "note": "İtalyan termal suyu, beş seramitli kompleks ve nem kapsülleri üzerine kurulu nemlendirici seri. Doku, sürüldüğünde suya dönüşen bir jöle. Aktifler mikroakışkan kapsülleme ile kararlı tutuluyor. Seride el balmı, vücut balmı ve duş jeli var; vücut kokusu suda müge."
       },
       {
         "name": "Sun Off",
-        "note": "Günlük güneş koruması serisi: eller için SPF 15 PA++, dudaklar için SPF 10 PA++. İçinde UMF 20+ Yeni Zelanda manuka balı ve aynı B-Circadin™ var. Şirket yüz saatlik bir süreci anlatıyor: elli saat fermantasyon ve elli saat düşük sıcaklıkta dinlendirme."
+        "note": "Günlük güneş koruması serisi: eller için SPF 15 PA++, dudaklar için SPF 10 PA++. İçinde UMF 20+ Yeni Zelanda manuka balı ve aynı B-Circadin™ var. Yüz saatlik bir süreç uygulanıyor: elli saat fermantasyon ve elli saat düşük sıcaklıkta dinlendirme."
       },
       {
         "name": "Nude",
-        "note": "Kare kavanozda renkli dudak balmı. Doğal bir renk veriyor ve şirketin anlatımına göre dudak tonunu eşitlemeye çalışıyor. Markanın telefon tutucusuyla birlikte sunduğu biçim tam olarak budur."
+        "note": "Kare kavanozda renkli dudak balmı. Doğal bir renk veriyor ve dudak tonunu eşitlemeye yardımcı oluyor. Markanın telefon tutucusuyla birlikte sunduğu biçim tam olarak budur."
       }
     ],
     "tech": [
       {
         "name": "Patentli bileşen B-Circadin™",
-        "note": "Şirketin Stressfree ve Sun Off serilerinde yüzde 3 oranında kullandığı çalı yoncası özütü. Şirket verilerine göre stres altındaki cildin bakımına, mavi ışığa karşı korumaya ve cildin günlük ritmine destek olmaya çalışıyor."
+        "note": "Şirketin Stressfree ve Sun Off serilerinde yüzde 3 oranında kullandığı çalı yoncası özütü. Stres altındaki cildin bakımına, mavi ışığa karşı korumaya ve cildin günlük ritmine destek olmaya çalışıyor."
       },
       {
         "name": "İtalyan termal suyu ve beş seramit",
-        "note": "Waterdrop serisinin temeli. Şirket mineralce zengin termal suyu, beş seramitli kompleksi, doğal nemlendirici faktörleri ve kendi verilerine göre kendi ağırlığının altı bin katına kadar su tutan hyaluronik asidi gösteriyor."
+        "note": "Waterdrop serisinin temeli. Mineralce zengin termal su, beş seramitli kompleks, doğal nemlendirici faktörler ve kendi ağırlığının altı bin katına kadar su tutan hyaluronik asit."
       },
       {
         "name": "Mikroakışkan kapsüller",
-        "note": "Şirketin Waterdrop serisinde belirttiği iletim yöntemi. Kapsüller sürüldüğünde açılıyor ve doku jöleden suya geçiyor."
+        "note": "Waterdrop serisindeki iletim yöntemi. Kapsüller sürüldüğünde açılıyor ve doku jöleden suya geçiyor."
       },
       {
         "name": "UMF 20+ manuka balı",
-        "note": "Sun Off serisinin bileşeni. Şirket üretimin yüzde birinden azından seçilmiş Yeni Zelanda balını ve yüz saatlik süreci belirtiyor: maya ve probiyotiklerle elli saat fermantasyon, ardından düşük sıcaklıkta elli saat dinlendirme."
+        "note": "Sun Off serisinin bileşeni. Üretimin yüzde birinden azından seçilmiş Yeni Zelanda balı ve yüz saatlik süreç: maya ve probiyotiklerle elli saat fermantasyon, ardından düşük sıcaklıkta elli saat dinlendirme."
       },
       {
         "name": "Ambalaj ürünün parçası",
@@ -74,7 +74,7 @@
       "Balmın aksesuarı olarak telefon tutucusu",
       "Hediye setleri ve mevsimlik teşhir düzenleri"
     ],
-    "exportNote": "Şirket yurt dışı dağıtımını genişletiyor ve 26 Ağustos 2026 tarihli mektubunda Güney Amerika'ya ilgisini doğrudan belirtti. Mevcut ihracat pazarları netleştiriliyor. Teranova Latin Amerika ve Kuzey Amerika'da çalışıyor ve marka için anahtarlık biçiminin uzun açıklama olmadan hemen anlaşıldığı ülkeleri ve kanalları arıyor.",
+    "exportNote": "Şirket yurt dışı dağıtımını genişletiyor ve özellikle Güney Amerika'ya ilgi duyuyor. Mevcut ihracat pazarları netleştiriliyor. Teranova Latin Amerika ve Kuzey Amerika'da çalışıyor ve marka için anahtarlık biçiminin uzun açıklama olmadan hemen anlaşıldığı ülkeleri ve kanalları arıyor.",
     "terms": [
       {
         "label": "İş birliği biçimleri",
@@ -82,11 +82,11 @@
       },
       {
         "label": "Coğrafya",
-        "value": "Şirketin önceliği yeni dış pazarlara girmek ve Güney Amerika'ya ilgisini ayrıca belirtti. Yayın izni münhasır değildir: Teranova şirketin acentesi ya da distribütörü değildir."
+        "value": "Şirketin önceliği yeni dış pazarlara girmek ve Güney Amerika'ya ilgisini ayrıca belirtti. Teranova şirketin acentesi ya da distribütörü değildir."
       },
       {
         "label": "Fiyatlar",
-        "value": "Fiyat talep üzerine. Şirketin ihracat fiyat listesini yayımlamıyoruz: tedarik fiyatları açığa çıktığında markanın diğer ülkelerdeki perakende fiyatı çöker. Gerçek koşullar işlem aşamasında Teranova üzerinden iletilir ve kendi hizmet bedelimizden ayrı bir satırda gösterilir."
+        "value": "Fiyat talep üzerine. Gerçek koşullar işlem aşamasında Teranova üzerinden iletilir ve kendi hizmet bedelimizden ayrı bir satırda gösterilir."
       },
       {
         "label": "Asgari sipariş",
@@ -101,14 +101,14 @@
     "seoTitle": "SLOW LOUNGE — Kore yapımı el, vücut ve dudak bakımı · Teranova",
     "seoDesc": "TeamPass markası SLOW LOUNGE: çantanın dışında taşınan zincirli Kore el balmı, Stressfree, Waterdrop ve Sun Off serileri, vücut ve dudak bakımı.",
     "catalog_notes": [
-      "Balm for Hand, Stressfree — işte o anahtarlık balmı: kilit ve zincir sayesinde çantanın dışında taşınıyor. Yoğun balm dokusu, içinde yüzde 3 B-Circadin™, NAD+, NMN, adenozin ve niasinamid. Şirket yedi parametrede klinik test bildiriyor. Şirket ayrıca Balm for Hand'in yaşlanma karşıtı etkisine dair bir klinik test raporuna da sahip; bu rapor yayımlanmıyor, talep üzerine alıcılara iletiliyor.",
-      "Balm for Body, Stressfree — aynı patentli bileşenle yapılmış vücut balmı. Şirket kokuyu aromatik odunsu olarak tanımlıyor.",
+      "Balm for Hand, Stressfree — işte o anahtarlık balmı: kilit ve zincir sayesinde çantanın dışında taşınıyor. Yoğun balm dokusu, içinde yüzde 3 B-Circadin™, NAD+, NMN, adenozin ve niasinamid. Yedi parametrede klinik test yapıldı. Ayrıca Balm for Hand'in yaşlanma karşıtı etkisine dair bir klinik test raporu da var; bu rapor yayımlanmıyor, talep üzerine alıcılara iletiliyor.",
+      "Balm for Body, Stressfree — aynı patentli bileşenle yapılmış vücut balmı. Koku aromatik odunsu.",
       "Wash for Body, Stressfree — aynı serinin duş jeli, jelden köpüğe geçiyor. Koku, balmda olduğu gibi aromatik odunsu.",
-      "Balm for Hand, Waterdrop — nemlendirici serinin anahtarlık balmı. Doku, sürüldüğünde suya dönüşen jöle olarak anlatılıyor; içinde İtalyan termal suyu, beş seramit ve nem kapsülleri var.",
-      "Balm for Body, Waterdrop — aynı su dokusuna sahip vücut balmı. Şirket kokuyu suda müge olarak tanımlıyor.",
+      "Balm for Hand, Waterdrop — nemlendirici serinin anahtarlık balmı. Doku, sürüldüğünde suya dönüşen bir jöle; içinde İtalyan termal suyu, beş seramit ve nem kapsülleri var.",
+      "Balm for Body, Waterdrop — aynı su dokusuna sahip vücut balmı. Koku suda müge.",
       "Wash for Body, Waterdrop — Waterdrop serisinin duş jeli, jelden köpüğe geçiyor. Koku suda müge.",
       "Balm for Hand, Sun Off — SPF 15 PA++ günlük güneş korumalı anahtarlık balmı. İçinde UMF 20+ Yeni Zelanda manuka balı ve B-Circadin™ var.",
-      "Balm for Lip, Sun Off — SPF 10 PA++ kare dudak balmı. Şirket bunu plaj ürünü olarak değil, günlük dudak koruması olarak konumluyor.",
+      "Balm for Lip, Sun Off — SPF 10 PA++ kare dudak balmı. Plaj ürünü olarak değil, günlük dudak koruması olarak konumlanıyor.",
       "Balm for Lip, Nude — kare kavanozda renkli balm: doğal renk ve bakım bir arada. Markanın telefon tutucusuyla birlikte sunduğu biçim budur.",
       "Balm for Lip, Phone grip — aynı kare dudak balmı, telefon tutucuyla birlikte. Şirket balmın telefona sabit kalması için bu kombinasyonu öneriyor."
     ]
@@ -133,9 +133,9 @@
     "cta_btn": "Teranova üzerinden iletişime geçin",
     "more": "Profili aç →",
     "verified_suppliers": "Doğrulanmış tedarikçiler",
-    "certs_h": "Bildirilen işaretler",
-    "certs_note": "Vegan sertifikası beş ürün için belgeyle doğrulanmıştır: Balm for Hand (Stressfree ve Waterdrop), Balm for Body ve Wash for Body (Waterdrop), ve Balm for Lip (Nude). Sun Off serisi bu sertifikaya dahil değildir — içeriğindeki manuka balı nedeniyle. EWG Green puanı ve dermatolojik test şirketin beyanıdır; kopyalar işlem aşamasında verilir.",
+    "certs_h": "Belgeler ve testler",
+    "certs_note": "Vegan sertifikası beş ürün için belgeyle doğrulanmıştır: Balm for Hand (Stressfree ve Waterdrop), Balm for Body ve Wash for Body (Waterdrop), ve Balm for Lip (Nude). Sun Off serisi bu sertifikaya dahil değildir — içeriğindeki manuka balı nedeniyle. EWG Green puanı ve dermatolojik testin kopyaları işlem aşamasında verilir.",
     "gallery_h": "Nasıl taşınıyor",
-    "gallery_note": "Ürün fotoğrafları TeamPass tarafından sağlandı. Anahtarlık biçiminin ne işe yaradığını gösteriyorlar: balm çantanın dibinde kalmak yerine kulaklık ve gözlüğün yanında asılı duruyor. Bunlar şirketin kendi materyalleri, bizim fabrika ziyaretimiz değil: tedarikçi durumu «Bilgi şirket tarafından sağlandı»."
+    "gallery_note": "Ürün fotoğrafları anahtarlık biçiminin ne işe yaradığını gösteriyor: balm çantanın dibinde kalmak yerine kulaklık ve gözlüğün yanında asılı duruyor."
   }
 }

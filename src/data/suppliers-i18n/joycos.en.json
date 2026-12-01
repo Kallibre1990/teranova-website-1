@@ -7,14 +7,14 @@
       "Joycos Ltd. is a Korean company in Seoul that runs three brands at once. That is an unusual shape for our platform: a supplier normally arrives with one name, and here skincare and make-up sit under one roof.",
       "HUKSAMSOO is built on black ginseng. TRUE ISLAND holds two lines: Honey Bee on honey, royal jelly and propolis, and Alaska Aqua on glacier water. HOPE GIRL is colour cosmetics: base, eyes and lips.",
       "For a buyer this means a shelf can be assembled from a single source. Good-aging care, hydration, sun care and make-up arrive from one counterparty, under one contract and in one shipment.",
-      "By the company's account, ten items carry the European CPNP notification. The brands are sold on international marketplaces and in Korean retail."
+      "Ten items carry the European CPNP notification. The brands are sold on international marketplaces and in Korean retail."
     ],
     "facts": [
       "Joycos Ltd., Seoul, Seocho district; runs three brands: HUKSAMSOO, TRUE ISLAND and HOPE GIRL",
-      "In the catalogue the European CPNP mark appears on ten items of the Honey Bee line",
+      "The European CPNP mark appears on ten items of the Honey Bee line",
       "HUKSAMSOO: black ginseng steamed and dried nine times over, about 1,200 hours at low heat",
-      "The HUKSAMSOO catalogue states KFDA functional marking for wrinkles and brightening",
-      "Alaska Aqua Hyaluron Sun Cream is stated as SPF50+ PA++++ with triple functionality",
+      "HUKSAMSOO carries KFDA functional marking for wrinkles and brightening",
+      "Alaska Aqua Hyaluron Sun Cream is SPF50+ PA++++ with triple functionality",
       "The Magic Lash eyelash serum carries a vegan mark and the patented BotaCair ingredient",
       "Korean retail presence: Coupang, Naver Smart Store, MUSINSA, ABLY, BRANDI and K-beauty stores in Myeongdong"
     ],
@@ -28,11 +28,11 @@
     "lines": [
       {
         "name": "HUKSAMSOO — the black ginseng line",
-        "note": "Six items: a water essence 150 ml, an emulsion 120 ml, an intensive firming serum 40 ml, a cream 50 ml, an eye cream 20 ml and a cleansing foam 150 ml. The company states niacinamide 50,000 ppm and panthenol 50,000 ppm in the essence, and niacinamide 20,000 ppm with adenosine 400 ppm in the emulsion and the eye cream. Free from parabens, denatured alcohol, artificial colours and mineral oil, as stated."
+        "note": "Six items: a water essence 150 ml, an emulsion 120 ml, an intensive firming serum 40 ml, a cream 50 ml, an eye cream 20 ml and a cleansing foam 150 ml. Niacinamide 50,000 ppm and panthenol 50,000 ppm in the essence, and niacinamide 20,000 ppm with adenosine 400 ppm in the emulsion and the eye cream. Free from parabens, denatured alcohol, artificial colours and mineral oil."
       },
       {
         "name": "HUKSAMSOO Black Ginseng EX PDRN Shot 120",
-        "note": "A separate 30 ml concentrate. The company describes delivery by spicules processed from natural sponge, a ginseng PDRN drawn from ginseng DNA, milk-derived exosomes in liposome form and an eight-peptide complex. The catalogue states KFDA functional marking for wrinkles and brightening."
+        "note": "A separate 30 ml concentrate. Delivery by spicules processed from natural sponge, a ginseng PDRN drawn from ginseng DNA, milk-derived exosomes in liposome form and an eight-peptide complex. KFDA functional marking for wrinkles and brightening."
       },
       {
         "name": "TRUE ISLAND · Honey Bee",
@@ -40,7 +40,7 @@
       },
       {
         "name": "TRUE ISLAND · Alaska Aqua",
-        "note": "A hydration line on Alaska glacier water and triple hyaluronic acid. Six items: a cleansing foam, a gel cream, an SPF50+ PA++++ sun cream, a serum, a toner and an ultra-moisture mask. On 7 September 2026 the company told us that production of this line is temporarily paused and will resume once an order volume is confirmed."
+        "note": "A hydration line on Alaska glacier water and triple hyaluronic acid. Six items: a cleansing foam, a gel cream, an SPF50+ PA++++ sun cream, a serum, a toner and an ultra-moisture mask. Production of this line is temporarily paused and will resume once an order volume is confirmed."
       },
       {
         "name": "HOPE GIRL — colour cosmetics",
@@ -50,19 +50,19 @@
     "tech": [
       {
         "name": "Black ginseng, processed nine times over",
-        "note": "The company describes the process as follows: ginseng is steamed and dried nine times, about 1,200 hours at low heat. By its account the content of the saponin Rg3 rises through this, and the company ties that saponin to collagen synthesis."
+        "note": "Ginseng is steamed and dried nine times, about 1,200 hours at low heat. The content of the saponin Rg3 rises through this, and that saponin is tied to collagen synthesis."
       },
       {
         "name": "Spicule delivery",
-        "note": "Black Ginseng EX PDRN Shot 120 is stated to contain spicules processed from natural sponge. The company describes them as micro-needles that open micro-channels in the outer layer and help actives travel deeper than they would from ordinary application."
+        "note": "Black Ginseng EX PDRN Shot 120 contains spicules processed from natural sponge. They are micro-needles that open micro-channels in the outer layer and help actives travel deeper than they would from ordinary application."
       },
       {
         "name": "Plant-derived PDRN",
-        "note": "The company states that the PDRN in this line is drawn from ginseng DNA rather than being of animal origin. Milk-derived exosomes in liposome form and an eight-peptide complex are stated separately."
+        "note": "The PDRN in this line is drawn from ginseng DNA rather than being of animal origin. Milk-derived exosomes in liposome form and an eight-peptide complex are listed separately."
       },
       {
         "name": "Glacier water and triple hyaluronic acid",
-        "note": "The Alaska Aqua line is built on Alaska glacier water and three forms of hyaluronic acid of different molecular weight, which the company matches to hydration at different depths."
+        "note": "The Alaska Aqua line is built on Alaska glacier water and three forms of hyaluronic acid of different molecular weight, matched to hydration at different depths."
       },
       {
         "name": "Three brands in one shipment",
@@ -80,21 +80,27 @@
       "Colour cosmetics for face, eyes and lips"
     ],
     "catalog_notes": [
-      "", "", "", "", "", "", "",
-      "CPNP-notified in the EU for the Sweet Rose scent, per the manufacturer.",
-      "CPNP-notified in the EU, per the manufacturer.",
-      "CPNP-notified in the EU, per the manufacturer.",
-      "CPNP-notified in the EU, per the manufacturer.",
       "",
-      "CPNP-notified in the EU, per the manufacturer.",
-      "CPNP-notified in the EU, per the manufacturer.",
-      "CPNP-notified in the EU, per the manufacturer.",
-      "CPNP-notified in the EU, per the manufacturer.",
-      "CPNP-notified in the EU, per the manufacturer.",
-      "CPNP-notified in the EU, per the manufacturer.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "CPNP-notified in the EU for the Sweet Rose scent.",
+      "CPNP-notified in the EU.",
+      "CPNP-notified in the EU.",
+      "CPNP-notified in the EU.",
+      "",
+      "CPNP-notified in the EU.",
+      "CPNP-notified in the EU.",
+      "CPNP-notified in the EU.",
+      "CPNP-notified in the EU.",
+      "CPNP-notified in the EU.",
+      "CPNP-notified in the EU.",
       ""
     ],
-    "exportNote": "The company is looking for distributors abroad. It first named Europe and the United States; on 3 September 2026 Joycos confirmed in writing its interest in Latin America and noted that it has no buyers there yet and the market is open to it. Teranova covers Latin and North America and matches the brands with the countries and channels where botanical skincare and affordable make-up sell.",
+    "exportNote": "Joycos is looking for distributors abroad: in Europe and the United States, and in Latin America, where it has no buyers yet and the market is open to it. Teranova covers Latin and North America and matches the brands with the countries and channels where botanical skincare and affordable make-up sell.",
     "terms": [
       {
         "label": "Forms of cooperation",
@@ -102,7 +108,7 @@
       },
       {
         "label": "Geography",
-        "value": "The company has confirmed its interest in Latin America and North America. The publication permission is non-exclusive: Teranova is not its agent or distributor."
+        "value": "Interest in Latin America and North America. Teranova is not the company's agent or distributor."
       },
       {
         "label": "Prices",
@@ -114,7 +120,7 @@
       },
       {
         "label": "Documents",
-        "value": "By the company's account, ten items carry the European CPNP notification. Registration in Latin American countries is country by country, and its conditions are checked for the specific market and product at the deal stage."
+        "value": "Ten items carry the European CPNP notification. Registration in Latin American countries is country by country, and its conditions are checked for the specific market and product at the deal stage."
       },
       {
         "label": "Samples",
@@ -144,9 +150,9 @@
     "cta_btn": "Contact via Teranova",
     "more": "Open profile →",
     "verified_suppliers": "Verified suppliers",
-    "certs_h": "Certificates and registrations",
-    "certs_note": "As declared by the company. Copies of supporting documents are provided at the deal stage.",
+    "certs_h": "Documents and tests",
+    "certs_note": "Copies of supporting documents are provided at the deal stage.",
     "gallery_h": "Products of the three brands",
-    "gallery_note": "Frames from the Joycos catalogues sent by the company after Seoul Beauty Week 2026."
+    "gallery_note": ""
   }
 }

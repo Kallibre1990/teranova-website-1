@@ -4,15 +4,15 @@
     "descriptor": "A’ROMAFLAVUM: koreanisches Duftunternehmen mit eigener Duftentwicklung und OEM/ODM-Fertigung von Parfums, Diffusern, Deodorants und Textilparfums",
     "origin": "Korea",
     "about": [
-      "A’ROMAFLAVUM Co., Ltd. ist ein koreanisches Duftunternehmen. Laut offizieller Website wurde es 2010 gegründet und arbeitet als OEM/ODM-Hersteller auf Basis der eigenen Duftstoffproduktion – von Produktplanung und Entwicklung über Muster bis zur Serienfertigung.",
-      "Das Unternehmen nennt ein firmeneigenes Forschungsinstitut, ein Parfümerielabor und ein Designlabor. Nach Angaben des Unternehmens entwickelt das Labor Düfte selbst mithilfe von GC-MS-Analysen; Parfümeure und das F&E-Team kreieren die Düfte nach internen Qualitätsstandards.",
-      "Nach eigenen Angaben betreibt das Unternehmen Werk 1 in Anyang sowie die Werke 2 und 3 in Hwaseong; ein viertes Werk in Eumseong ist im Bau. Dies ist die Darstellung des Unternehmens selbst; Teranova hat sie nicht unabhängig geprüft."
+      "A’ROMAFLAVUM Co., Ltd. ist ein koreanisches Duftunternehmen. Es wurde 2010 gegründet und arbeitet als OEM/ODM-Hersteller auf Basis der eigenen Duftstoffproduktion – von Produktplanung und Entwicklung über Muster bis zur Serienfertigung.",
+      "Das Unternehmen verfügt über ein firmeneigenes Forschungsinstitut, ein Parfümerielabor und ein Designlabor. Das Labor entwickelt Düfte selbst mithilfe von GC-MS-Analysen; Parfümeure und das F&E-Team kreieren die Düfte nach internen Qualitätsstandards.",
+      "Das Unternehmen betreibt Werk 1 in Anyang sowie die Werke 2 und 3 in Hwaseong; ein viertes Werk in Eumseong ist im Bau."
     ],
     "facts": [
-      "Gegründet 2010 (Angaben des Unternehmens)",
+      "Gegründet 2010",
       "Duftentwicklung und OEM/ODM-Fertigung",
-      "Werke in Anyang und Hwaseong, Korea (Angaben des Unternehmens)",
-      "Eigene GC-MS-Duftanalyse (Angaben des Unternehmens)"
+      "Werke in Anyang und Hwaseong, Korea",
+      "Eigene GC-MS-Duftanalyse"
     ],
     "channels": [
       "Kosmetik- und Raumduftmarken auf der Suche nach einem OEM/ODM-Hersteller",
@@ -22,37 +22,37 @@
     "lines": [
       {
         "name": "Duftstoffe",
-        "note": "Nach Angaben des Unternehmens werden die Duftstoffe selbst entwickelt und hergestellt, mit GC-MS-Analyse im eigenen Labor."
+        "note": "Die Duftstoffe werden selbst entwickelt und hergestellt, mit GC-MS-Analyse im eigenen Labor."
       },
       {
         "name": "Aromachemikalien und ätherische Öle",
-        "note": "Nach eigenen Angaben importiert das Unternehmen Aromachemikalien und ätherische Öle in großen Mengen und liefert sie auch in kleinen Mengen."
+        "note": "Das Unternehmen importiert Aromachemikalien und ätherische Öle in großen Mengen und liefert sie auch in kleinen Mengen."
       },
       {
         "name": "Diffuser und Lufterfrischer",
-        "note": "Nach Angaben des Unternehmens individuelle Raumduftprodukte: Diffuser, Autodüfte, Gips-, Spray- und Gel-Lufterfrischer."
+        "note": "Individuelle Raumduftprodukte: Diffuser, Autodüfte, Gips-, Spray- und Gel-Lufterfrischer."
       },
       {
         "name": "Deodorants und Textilparfums",
-        "note": "Nach Angaben des Unternehmens Geruchsneutralisierer und Textilparfums auf Basis von Gärungsalkohol mit eigener Deo-Mischung."
+        "note": "Geruchsneutralisierer und Textilparfums auf Basis von Gärungsalkohol mit eigener Deo-Mischung."
       },
       {
         "name": "Parfums",
-        "note": "Nach Angaben des Unternehmens Parfums, darunter feste Parfums, sowie weitere beduftete Produkte wie Sprays und Handcremes."
+        "note": "Parfums, darunter feste Parfums, sowie weitere beduftete Produkte wie Sprays und Handcremes."
       }
     ],
     "tech": [
       {
         "name": "Eigene GC-MS-Analyse",
-        "note": "Nach Angaben des Unternehmens analysiert sein Parfümerielabor Duftrohstoffe mit GC-MS-Systemen und entwickelt Düfte selbst."
+        "note": "Das Parfümerielabor des Unternehmens analysiert Duftrohstoffe mit GC-MS-Systemen und entwickelt Düfte selbst."
       },
       {
         "name": "OEM/ODM aus einer Hand",
-        "note": "Das Unternehmen beschreibt den gesamten Ablauf: Produktplanung, Duftauswahl und -komposition, Sicherheitsmeldung des Produkts, Flakon- und Verpackungsdesign, Produktion und Qualitätskontrolle, Verpackung, Endkontrolle und Lieferung."
+        "note": "Der gesamte Ablauf: Produktplanung, Duftauswahl und -komposition, Sicherheitsmeldung des Produkts, Flakon- und Verpackungsdesign, Produktion und Qualitätskontrolle, Verpackung, Endkontrolle und Lieferung."
       },
       {
         "name": "Qualitätskontrolle in vier Stufen",
-        "note": "Nach Angaben des Unternehmens: Eingangsprüfung der Komponenten, Prüfungen während der Produktion u. a. von Dichte und Brechungsindex, Endkontrolle der Fertigware und QA-Bericht an den Kunden vor dem Versand."
+        "note": "Eingangsprüfung der Komponenten, Prüfungen während der Produktion u. a. von Dichte und Brechungsindex, Endkontrolle der Fertigware und QA-Bericht an den Kunden vor dem Versand."
       }
     ],
     "formats": [
@@ -63,7 +63,7 @@
       "Textilparfums",
       "Parfums"
     ],
-    "exportNote": "A’ROMAFLAVUM Co., Ltd. hat schriftlich einem Unternehmensprofil und Rohstoffseiten auf Grundlage der offiziellen Website und der offiziellen Unterlagen, die das Unternehmen bereitstellt, zugestimmt. Preise, Mindestabnahmemengen, Zertifizierungen, Produktionsmengen, Testergebnisse, Exportmärkte, direkte Kontakte und Produktfotos werden hier nicht veröffentlicht; sie werden für eine konkrete Anfrage bestätigt.",
+    "exportNote": "Preise, Mindestabnahmemengen, Zertifizierungen, Produktionsmengen, Testergebnisse und Exportmärkte werden für eine konkrete Anfrage bestätigt.",
     "terms": [
       {
         "label": "Zusammenarbeit",
@@ -100,7 +100,7 @@
     "cta_btn": "Über Teranova kontaktieren",
     "more": "Profil öffnen →",
     "verified_suppliers": "Geprüfte Lieferanten",
-    "certs_h": "Zertifizierungen",
+    "certs_h": "Dokumente und Tests",
     "certs_note": "",
     "products_h": "Produkte",
     "products_note": ""

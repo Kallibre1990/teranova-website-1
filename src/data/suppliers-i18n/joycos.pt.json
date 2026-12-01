@@ -7,14 +7,14 @@
       "A Joycos Ltd. é uma empresa coreana de Seul que gere três marcas ao mesmo tempo. É uma forma pouco habitual na nossa plataforma: um fornecedor costuma chegar com um só nome, e aqui o cuidado e a maquilhagem estão sob o mesmo teto.",
       "A HUKSAMSOO assenta no ginseng negro. A TRUE ISLAND mantém duas linhas: Honey Bee, com mel, geleia real e própolis, e Alaska Aqua, com água de glaciar. A HOPE GIRL é maquilhagem: base, olhos e lábios.",
       "Para o comprador isto significa poder montar o linear a partir de uma única fonte. Cuidado antienvelhecimento, hidratação, proteção solar e maquilhagem chegam de um só interlocutor, com um só contrato e num só embarque.",
-      "Segundo dados da empresa, dez referências têm a notificação europeia CPNP. As marcas são vendidas em marketplaces internacionais e no retalho coreano."
+      "Dez referências têm a notificação europeia CPNP. As marcas são vendidas em marketplaces internacionais e no retalho coreano."
     ],
     "facts": [
       "Joycos Ltd., Seul, distrito de Seocho; gere três marcas: HUKSAMSOO, TRUE ISLAND e HOPE GIRL",
-      "No catálogo a marca europeia CPNP aparece em dez referências da linha Honey Bee",
+      "A marca europeia CPNP aparece em dez referências da linha Honey Bee",
       "HUKSAMSOO: ginseng negro cozido a vapor e seco nove vezes, cerca de 1.200 horas a baixa temperatura",
-      "O catálogo da HUKSAMSOO indica a marcação funcional KFDA para rugas e luminosidade",
-      "O Alaska Aqua Hyaluron Sun Cream é declarado SPF50+ PA++++ com tripla funcionalidade",
+      "A HUKSAMSOO tem a marcação funcional KFDA para rugas e luminosidade",
+      "O Alaska Aqua Hyaluron Sun Cream é SPF50+ PA++++ com tripla funcionalidade",
       "O sérum de pestanas Magic Lash traz menção vegana e o ingrediente patenteado BotaCair",
       "Retalho na Coreia: Coupang, Naver Smart Store, MUSINSA, ABLY, BRANDI e as lojas K-beauty de Myeongdong"
     ],
@@ -28,11 +28,11 @@
     "lines": [
       {
         "name": "HUKSAMSOO — a linha de ginseng negro",
-        "note": "Seis referências: água-essência 150 ml, emulsão 120 ml, sérum reafirmante intensivo 40 ml, creme 50 ml, contorno de olhos 20 ml e espuma de limpeza 150 ml. A empresa indica niacinamida 50.000 ppm e pantenol 50.000 ppm na essência, e niacinamida 20.000 ppm com adenosina 400 ppm na emulsão e no contorno de olhos. Declara ausência de parabenos, álcool desnaturado, corantes artificiais e óleo mineral."
+        "note": "Seis referências: água-essência 150 ml, emulsão 120 ml, sérum reafirmante intensivo 40 ml, creme 50 ml, contorno de olhos 20 ml e espuma de limpeza 150 ml. Niacinamida 50.000 ppm e pantenol 50.000 ppm na essência, e niacinamida 20.000 ppm com adenosina 400 ppm na emulsão e no contorno de olhos. Sem parabenos, álcool desnaturado, corantes artificiais e óleo mineral."
       },
       {
         "name": "HUKSAMSOO Black Ginseng EX PDRN Shot 120",
-        "note": "Um concentrado à parte de 30 ml. A empresa descreve a libertação por espículas obtidas de esponja natural, um PDRN de ginseng extraído do ADN da planta, exossomas de leite em forma lipossomal e um complexo de oito péptidos. O catálogo indica a marcação funcional KFDA para rugas e luminosidade."
+        "note": "Um concentrado à parte de 30 ml. Libertação por espículas obtidas de esponja natural, um PDRN de ginseng extraído do ADN da planta, exossomas de leite em forma lipossomal e um complexo de oito péptidos. Marcação funcional KFDA para rugas e luminosidade."
       },
       {
         "name": "TRUE ISLAND · Honey Bee",
@@ -40,7 +40,7 @@
       },
       {
         "name": "TRUE ISLAND · Alaska Aqua",
-        "note": "Linha hidratante de água de glaciar do Alasca e triplo ácido hialurónico. Seis referências: espuma de limpeza, gel-creme, protetor solar SPF50+ PA++++, sérum, tónico e máscara ultra-hidratante. A 7 de setembro de 2026 a empresa informou-nos que a produção desta linha está temporariamente suspensa e será retomada quando um volume de encomenda for confirmado."
+        "note": "Linha hidratante de água de glaciar do Alasca e triplo ácido hialurónico. Seis referências: espuma de limpeza, gel-creme, protetor solar SPF50+ PA++++, sérum, tónico e máscara ultra-hidratante. A produção desta linha está temporariamente suspensa e será retomada quando um volume de encomenda for confirmado."
       },
       {
         "name": "HOPE GIRL — maquilhagem",
@@ -50,19 +50,19 @@
     "tech": [
       {
         "name": "Ginseng negro processado nove vezes",
-        "note": "A empresa descreve o processo assim: o ginseng é cozido a vapor e seco nove vezes, cerca de 1.200 horas a baixa temperatura. Segundo os seus dados, o teor da saponina Rg3 sobe de forma marcada, e a empresa liga essa saponina à síntese de colagénio."
+        "note": "O ginseng é cozido a vapor e seco nove vezes, cerca de 1.200 horas a baixa temperatura. O teor da saponina Rg3 sobe, e essa saponina é ligada à síntese de colagénio."
       },
       {
         "name": "Libertação por espículas",
-        "note": "No Black Ginseng EX PDRN Shot 120 são declaradas espículas obtidas de esponja natural. A empresa descreve-as como microagulhas que abrem microcanais na camada córnea e ajudam os ativos a chegar mais fundo do que numa aplicação comum."
+        "note": "No Black Ginseng EX PDRN Shot 120 há espículas obtidas de esponja natural. São microagulhas que abrem microcanais na camada córnea e ajudam os ativos a chegar mais fundo do que numa aplicação comum."
       },
       {
         "name": "PDRN de origem vegetal",
-        "note": "A empresa indica que o PDRN desta linha é obtido do ADN do ginseng e não é de origem animal. São declarados à parte exossomas de leite em forma lipossomal e um complexo de oito péptidos."
+        "note": "O PDRN desta linha é obtido do ADN do ginseng e não é de origem animal. São indicados à parte exossomas de leite em forma lipossomal e um complexo de oito péptidos."
       },
       {
         "name": "Água de glaciar e triplo ácido hialurónico",
-        "note": "A linha Alaska Aqua assenta na água do glaciar do Alasca e em três formas de ácido hialurónico de peso molecular diferente, que a empresa associa à hidratação a profundidades distintas."
+        "note": "A linha Alaska Aqua assenta na água do glaciar do Alasca e em três formas de ácido hialurónico de peso molecular diferente, associadas à hidratação a profundidades distintas."
       },
       {
         "name": "Três marcas num embarque",
@@ -80,21 +80,27 @@
       "Maquilhagem de rosto, olhos e lábios"
     ],
     "catalog_notes": [
-      "", "", "", "", "", "", "",
-      "Notificação CPNP na UE, apenas para o aroma Sweet Rose, segundo o fabricante.",
-      "Notificação CPNP na UE, segundo o fabricante.",
-      "Notificação CPNP na UE, segundo o fabricante.",
-      "Notificação CPNP na UE, segundo o fabricante.",
       "",
-      "Notificação CPNP na UE, segundo o fabricante.",
-      "Notificação CPNP na UE, segundo o fabricante.",
-      "Notificação CPNP na UE, segundo o fabricante.",
-      "Notificação CPNP na UE, segundo o fabricante.",
-      "Notificação CPNP na UE, segundo o fabricante.",
-      "Notificação CPNP na UE, segundo o fabricante.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Notificação CPNP na UE, apenas para o aroma Sweet Rose.",
+      "Notificação CPNP na UE.",
+      "Notificação CPNP na UE.",
+      "Notificação CPNP na UE.",
+      "",
+      "Notificação CPNP na UE.",
+      "Notificação CPNP na UE.",
+      "Notificação CPNP na UE.",
+      "Notificação CPNP na UE.",
+      "Notificação CPNP na UE.",
+      "Notificação CPNP na UE.",
       ""
     ],
-    "exportNote": "A empresa procura distribuidores no estrangeiro. Começou por indicar a Europa e os Estados Unidos; a 3 de setembro de 2026 a Joycos confirmou por escrito o interesse na América Latina e observou que aí ainda não tem compradores e o mercado está aberto. A Teranova cobre a América Latina e a América do Norte e associa às marcas os países e canais onde funcionam o cuidado de origem vegetal e uma maquilhagem acessível.",
+    "exportNote": "A Joycos procura distribuidores no estrangeiro: na Europa e nos Estados Unidos, e na América Latina, onde ainda não tem compradores e o mercado está aberto. A Teranova cobre a América Latina e a América do Norte e associa às marcas os países e canais onde funcionam o cuidado de origem vegetal e uma maquilhagem acessível.",
     "terms": [
       {
         "label": "Formas de cooperação",
@@ -102,7 +108,7 @@
       },
       {
         "label": "Geografia",
-        "value": "A empresa confirmou o interesse na América Latina e na América do Norte. A autorização de publicação não é exclusiva: a Teranova não é seu agente nem distribuidor."
+        "value": "Interesse na América Latina e na América do Norte. A Teranova não é agente nem distribuidor da empresa."
       },
       {
         "label": "Preços",
@@ -114,7 +120,7 @@
       },
       {
         "label": "Documentos",
-        "value": "Segundo dados da empresa, dez referências têm a notificação europeia CPNP. O registo nos países da América Latina é país a país, e as suas condições são verificadas para o mercado e o produto concretos na fase da transação."
+        "value": "Dez referências têm a notificação europeia CPNP. O registo nos países da América Latina é país a país, e as suas condições são verificadas para o mercado e o produto concretos na fase da transação."
       },
       {
         "label": "Amostras",
@@ -144,9 +150,9 @@
     "cta_btn": "Falar através da Teranova",
     "more": "Abrir perfil →",
     "verified_suppliers": "Fornecedores verificados",
-    "certs_h": "Certificados e registros",
-    "certs_note": "Conforme declarado pela empresa. Cópias dos documentos comprobatórios são fornecidas na etapa da operação.",
+    "certs_h": "Documentos e testes",
+    "certs_note": "Cópias dos documentos comprobatórios são fornecidas na etapa da operação.",
     "gallery_h": "Os produtos das três marcas",
-    "gallery_note": "Imagens dos catálogos Joycos enviados pela empresa após a Seoul Beauty Week 2026."
+    "gallery_note": ""
   }
 }

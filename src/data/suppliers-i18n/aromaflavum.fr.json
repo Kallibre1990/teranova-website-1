@@ -4,15 +4,15 @@
     "descriptor": "A’ROMAFLAVUM : entreprise coréenne qui développe ses propres compositions parfumées et fabrique en OEM/ODM parfums, diffuseurs, désodorisants et parfums textiles",
     "origin": "Corée",
     "about": [
-      "A’ROMAFLAVUM Co., Ltd. est une entreprise coréenne spécialisée dans le parfum. Selon son site officiel, elle a été fondée en 2010 et travaille comme fabricant OEM/ODM à partir de sa propre production de compositions parfumées, de la conception et du développement du produit jusqu’aux échantillons et à la production en série.",
-      "L’entreprise mentionne un institut de recherche interne, un laboratoire de parfumerie et un laboratoire de design. Selon l’entreprise, son laboratoire développe les compositions en interne à l’aide d’analyses GC-MS, et ses parfumeurs et son équipe R&D créent les senteurs selon des normes de qualité internes.",
-      "L’entreprise indique exploiter l’usine 1 à Anyang et les usines 2 et 3 à Hwaseong, et qu’une quatrième usine est en construction à Eumseong. Il s’agit de la présentation de l’entreprise elle-même ; Teranova ne l’a pas vérifiée de manière indépendante."
+      "A’ROMAFLAVUM Co., Ltd. est une entreprise coréenne spécialisée dans le parfum. Elle a été fondée en 2010 et travaille comme fabricant OEM/ODM à partir de sa propre production de compositions parfumées, de la conception et du développement du produit jusqu’aux échantillons et à la production en série.",
+      "L’entreprise dispose d’un institut de recherche interne, d’un laboratoire de parfumerie et d’un laboratoire de design. Son laboratoire développe les compositions en interne à l’aide d’analyses GC-MS, et ses parfumeurs et son équipe R&D créent les senteurs selon des normes de qualité internes.",
+      "L’entreprise exploite l’usine 1 à Anyang et les usines 2 et 3 à Hwaseong, et une quatrième usine est en construction à Eumseong."
     ],
     "facts": [
-      "Fondée en 2010 (données de l’entreprise)",
+      "Fondée en 2010",
       "Développement de parfums et fabrication OEM/ODM",
-      "Usines à Anyang et Hwaseong, Corée (données de l’entreprise)",
-      "Analyse GC-MS des parfums en interne (données de l’entreprise)"
+      "Usines à Anyang et Hwaseong, Corée",
+      "Analyse GC-MS des parfums en interne"
     ],
     "channels": [
       "Marques de cosmétiques et de parfums d’intérieur à la recherche d’un fabricant OEM/ODM",
@@ -22,37 +22,37 @@
     "lines": [
       {
         "name": "Compositions parfumées",
-        "note": "Selon l’entreprise, les compositions sont développées et produites en interne, avec analyse GC-MS dans son propre laboratoire."
+        "note": "Les compositions sont développées et produites en interne, avec analyse GC-MS dans son propre laboratoire."
       },
       {
         "name": "Matières aromatiques et huiles essentielles",
-        "note": "L’entreprise indique importer des matières aromatiques et des huiles essentielles en grandes quantités et pouvoir aussi les fournir en petites quantités."
+        "note": "L’entreprise importe des matières aromatiques et des huiles essentielles en grandes quantités et peut aussi les fournir en petites quantités."
       },
       {
         "name": "Diffuseurs et désodorisants d’ambiance",
-        "note": "Selon l’entreprise, des parfums d’intérieur sur mesure : diffuseurs, désodorisants pour voiture, en plâtre, en spray et en gel."
+        "note": "Des parfums d’intérieur sur mesure : diffuseurs, désodorisants pour voiture, en plâtre, en spray et en gel."
       },
       {
         "name": "Désodorisants et parfums textiles",
-        "note": "Selon l’entreprise, des produits anti-odeurs et des parfums textiles à base d’alcool de fermentation avec son propre mélange désodorisant."
+        "note": "Des produits anti-odeurs et des parfums textiles à base d’alcool de fermentation avec son propre mélange désodorisant."
       },
       {
         "name": "Parfums",
-        "note": "Selon l’entreprise, des parfums, y compris solides, ainsi que d’autres produits parfumés comme des brumes et des crèmes pour les mains."
+        "note": "Des parfums, y compris solides, ainsi que d’autres produits parfumés comme des brumes et des crèmes pour les mains."
       }
     ],
     "tech": [
       {
         "name": "Analyse GC-MS en interne",
-        "note": "Selon l’entreprise, son laboratoire de parfumerie analyse les matières premières avec des systèmes GC-MS et développe les compositions en interne."
+        "note": "Le laboratoire de parfumerie de l’entreprise analyse les matières premières avec des systèmes GC-MS et développe les compositions en interne."
       },
       {
         "name": "OEM/ODM clé en main",
-        "note": "L’entreprise décrit tout le cycle : conception du produit, choix et composition du parfum, déclaration de sécurité du produit, design du flacon et de la boîte, production et contrôle qualité, conditionnement, contrôle final et livraison."
+        "note": "Tout le cycle : conception du produit, choix et composition du parfum, déclaration de sécurité du produit, design du flacon et de la boîte, production et contrôle qualité, conditionnement, contrôle final et livraison."
       },
       {
         "name": "Contrôle qualité en quatre étapes",
-        "note": "Selon l’entreprise : contrôle des composants à réception, contrôles en cours de production dont densité et indice de réfraction, contrôle final des produits finis et rapport QA au client avant expédition."
+        "note": "Contrôle des composants à réception, contrôles en cours de production dont densité et indice de réfraction, contrôle final des produits finis et rapport QA au client avant expédition."
       }
     ],
     "formats": [
@@ -63,7 +63,7 @@
       "Parfums textiles",
       "Parfums"
     ],
-    "exportNote": "A’ROMAFLAVUM Co., Ltd. a donné son consentement écrit à un profil d’entreprise et à des pages de matières premières fondés sur son site officiel et les documents officiels qu’elle fournira. Les prix, quantités minimales de commande, certifications, volumes de production, résultats d’essais, marchés d’export, contacts directs et photos de produits ne sont pas publiés ici ; ils sont confirmés pour une demande précise.",
+    "exportNote": "Les prix, quantités minimales de commande, certifications, volumes de production, résultats d’essais et marchés d’export sont confirmés pour une demande précise.",
     "terms": [
       {
         "label": "Coopération",
@@ -100,7 +100,7 @@
     "cta_btn": "Contacter via Teranova",
     "more": "Ouvrir le profil →",
     "verified_suppliers": "Fournisseurs vérifiés",
-    "certs_h": "Certifications",
+    "certs_h": "Documents et tests",
     "certs_note": "",
     "products_h": "Produits",
     "products_note": ""

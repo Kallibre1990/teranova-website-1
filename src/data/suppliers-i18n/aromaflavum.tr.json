@@ -4,15 +4,15 @@
     "descriptor": "A’ROMAFLAVUM: kokuları kendisi geliştiren ve parfüm, difüzör, koku giderici ve tekstil parfümünü OEM/ODM olarak üreten Koreli koku şirketi",
     "origin": "Kore",
     "about": [
-      "A’ROMAFLAVUM Co., Ltd. Koreli bir koku şirketidir. Resmî web sitesine göre 2010 yılında kurulmuştur ve kendi esans üretimine dayanan bir OEM/ODM üreticisi olarak ürün planlamasından geliştirmeye, numuneden seri üretime kadar çalışır.",
-      "Şirket bir kurumsal araştırma enstitüsü, bir parfümeri laboratuvarı ve bir tasarım laboratuvarı olduğunu belirtir. Şirkete göre laboratuvar esansları GC-MS analiziyle kendisi geliştirir; parfümörler ve Ar-Ge ekibi kokuları iç kalite standartlarına göre oluşturur.",
-      "Şirket, Anyang’daki 1 numaralı fabrikayı ve Hwaseong’daki 2 ve 3 numaralı fabrikaları işlettiğini, Eumseong’da dördüncü bir fabrikanın yapım aşamasında olduğunu belirtir. Bu, şirketin kendi açıklamasıdır; Teranova bağımsız olarak doğrulamamıştır."
+      "A’ROMAFLAVUM Co., Ltd. Koreli bir koku şirketidir. 2010 yılında kurulmuştur ve kendi esans üretimine dayanan bir OEM/ODM üreticisi olarak ürün planlamasından geliştirmeye, numuneden seri üretime kadar çalışır.",
+      "Şirketin bir kurumsal araştırma enstitüsü, bir parfümeri laboratuvarı ve bir tasarım laboratuvarı vardır. Laboratuvar esansları GC-MS analiziyle kendisi geliştirir; parfümörler ve Ar-Ge ekibi kokuları iç kalite standartlarına göre oluşturur.",
+      "Şirket Anyang’daki 1 numaralı fabrikayı ve Hwaseong’daki 2 ve 3 numaralı fabrikaları işletmektedir; Eumseong’da dördüncü bir fabrika yapım aşamasındadır."
     ],
     "facts": [
-      "2010’da kuruldu (şirket verisi)",
+      "2010’da kuruldu",
       "Koku geliştirme ve OEM/ODM üretimi",
-      "Kore’de Anyang ve Hwaseong’da fabrikalar (şirket verisi)",
-      "Şirket içi GC-MS koku analizi (şirket verisi)"
+      "Kore’de Anyang ve Hwaseong’da fabrikalar",
+      "Şirket içi GC-MS koku analizi"
     ],
     "channels": [
       "OEM/ODM üreticisi arayan kozmetik ve ev kokusu markaları",
@@ -22,37 +22,37 @@
     "lines": [
       {
         "name": "Esanslar",
-        "note": "Şirkete göre esanslar, kendi laboratuvarındaki GC-MS analiziyle şirket bünyesinde geliştirilip üretilir."
+        "note": "Esanslar, kendi laboratuvarındaki GC-MS analiziyle şirket bünyesinde geliştirilip üretilir."
       },
       {
         "name": "Aroma kimyasalları ve uçucu yağlar",
-        "note": "Şirket, aroma kimyasallarını ve uçucu yağları büyük miktarlarda ithal ettiğini ve küçük miktarlarda da tedarik edebildiğini belirtir."
+        "note": "Şirket aroma kimyasallarını ve uçucu yağları büyük miktarlarda ithal eder ve küçük miktarlarda da tedarik edebilir."
       },
       {
         "name": "Difüzörler ve oda kokuları",
-        "note": "Şirkete göre siparişe özel ev kokusu ürünleri: difüzörler, araç kokuları, alçı, sprey ve jel oda kokuları."
+        "note": "Siparişe özel ev kokusu ürünleri: difüzörler, araç kokuları, alçı, sprey ve jel oda kokuları."
       },
       {
         "name": "Koku gidericiler ve tekstil parfümleri",
-        "note": "Şirkete göre fermente alkol bazlı ve şirketin kendi koku giderici karışımını içeren koku giderme ürünleri ve tekstil parfümleri."
+        "note": "Fermente alkol bazlı ve şirketin kendi koku giderici karışımını içeren koku giderme ürünleri ve tekstil parfümleri."
       },
       {
         "name": "Parfümler",
-        "note": "Şirkete göre katı parfümler dahil parfümler ve sprey, el kremi gibi diğer kokulu ürünler."
+        "note": "Katı parfümler dahil parfümler ve sprey, el kremi gibi diğer kokulu ürünler."
       }
     ],
     "tech": [
       {
         "name": "Şirket içi GC-MS analizi",
-        "note": "Şirkete göre parfümeri laboratuvarı koku hammaddelerini GC-MS sistemleriyle analiz eder ve esansları kendisi geliştirir."
+        "note": "Parfümeri laboratuvarı koku hammaddelerini GC-MS sistemleriyle analiz eder ve esansları kendisi geliştirir."
       },
       {
         "name": "Uçtan uca OEM/ODM",
-        "note": "Şirketin anlattığı tüm süreç: ürün planlama, koku seçimi ve kompozisyonu, ürün güvenliği bildirimi, şişe ve kutu tasarımı, üretim ve kalite kontrol, ambalaj, son kontrol ve teslimat."
+        "note": "Tüm süreç: ürün planlama, koku seçimi ve kompozisyonu, ürün güvenliği bildirimi, şişe ve kutu tasarımı, üretim ve kalite kontrol, ambalaj, son kontrol ve teslimat."
       },
       {
         "name": "Dört aşamalı kalite kontrol",
-        "note": "Şirkete göre: gelen bileşenlerin kontrolü, yoğunluk ve kırılma indisi dahil üretim içi kontroller, bitmiş ürünün son kontrolü ve sevkiyattan önce müşteriye QA raporu."
+        "note": "Gelen bileşenlerin kontrolü, yoğunluk ve kırılma indisi dahil üretim içi kontroller, bitmiş ürünün son kontrolü ve sevkiyattan önce müşteriye QA raporu."
       }
     ],
     "formats": [
@@ -63,7 +63,7 @@
       "Tekstil parfümleri",
       "Parfümler"
     ],
-    "exportNote": "A’ROMAFLAVUM Co., Ltd., resmî web sitesine ve şirketin sağlayacağı resmî materyallere dayanan bir şirket profili ve hammadde sayfaları için yazılı onay vermiştir. Fiyatlar, minimum sipariş miktarları, sertifikalar, üretim hacimleri, test sonuçları, ihracat pazarları, doğrudan iletişim bilgileri ve ürün fotoğrafları burada yayımlanmaz; somut bir talep için teyit edilir.",
+    "exportNote": "Fiyatlar, minimum sipariş miktarları, sertifikalar, üretim hacimleri, test sonuçları ve ihracat pazarları somut bir talep için teyit edilir.",
     "terms": [
       {
         "label": "İş birliği",
@@ -100,7 +100,7 @@
     "cta_btn": "Teranova üzerinden iletişime geçin",
     "more": "Profili aç →",
     "verified_suppliers": "Doğrulanmış tedarikçiler",
-    "certs_h": "Sertifikalar",
+    "certs_h": "Belgeler ve testler",
     "certs_note": "",
     "products_h": "Ürünler",
     "products_note": ""

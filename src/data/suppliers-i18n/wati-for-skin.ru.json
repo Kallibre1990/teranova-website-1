@@ -61,7 +61,13 @@
     "exportNote": "По запросу; публичного прайса нет.",
     "consentNote": "Свойства указаны по данным компании.",
     "seoTitle": "Wati for Skin — корейский уход (Two Tigers Corp) · Teranova",
-    "seoDesc": "Профиль Two Tigers Corp: Wati for Skin — уход на основе микроспикул и PDRN. 132 подтверждённых позиции каталога. B2B через Teranova."
+    "seoDesc": "Профиль Two Tigers Corp: Wati for Skin — уход на основе микроспикул и PDRN. 132 подтверждённых позиции каталога. B2B через Teranova.",
+    "terms": [
+      {
+        "label": "Территории",
+        "value": "В Греции, Ираке, Азербайджане и Бразилии у марки уже есть эксклюзивные партнёры."
+      }
+    ]
   },
   "ui": {
     "profile_sup": "Профиль поставщика",

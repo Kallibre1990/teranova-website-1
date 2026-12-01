@@ -11,9 +11,9 @@
     "facts": [
       "DOTS CORPORATION, Republik Korea; gegründet im April 2020",
       "17 Katalogartikel: Toner, Mist, Seren, Cremes, Sonnenschutz und Tuchmasken",
-      "Entwickelt unter Mitwirkung von 10 Apothekern in koreanischen OEM/ODM-Betrieben (Unternehmensangaben)",
-      "Die Vita3-Linie wird mit Doppelwirkung vorgestellt, Aufhellung und Faltenpflege; Reizungstests an empfindlicher Haut abgeschlossen (Unternehmensangaben)",
-      "Vertrieb in Korea über Olive Young, Coupang und Duty-free-Shops; in Japan in über 1.000 stationären Geschäften (Unternehmensangaben)",
+      "Entwickelt unter Mitwirkung von 10 Apothekern in koreanischen OEM/ODM-Betrieben",
+      "Die Vita3-Linie wirkt doppelt: aufhellend und faltenpflegend; Reizungstests an empfindlicher Haut abgeschlossen",
+      "Vertrieb in Korea über Olive Young, Coupang und Duty-free-Shops; in Japan in über 1.000 stationären Geschäften",
       "Expansionspriorität: Türkei und neue Märkte"
     ],
     "channels": [
@@ -54,15 +54,15 @@
       "Toner, Mists, Seren, Cremes, Sonnenschutz, Tuchmasken",
       "Größen und Sets auf Anfrage"
     ],
-    "exportNote": "Lieferungen nach Japan, Vietnam und China werden über Teranova nicht angeboten. Für GUS-Länder gelten Einschränkungen: Eine Lieferung wird im Einzelfall mit dem Unternehmen abgestimmt. Rezeptur, Kennzeichnung, Zertifikate und Registrierungen werden vor einem Abschluss für den jeweiligen Markt und das Projekt bestätigt. Kommerzielle Bedingungen werden individuell besprochen.",
+    "exportNote": "Japan, Vietnam und China sind Märkte, in denen die Marke bereits tätig ist. Für GUS-Länder wird eine Lieferung im Einzelfall mit dem Unternehmen abgestimmt. Rezeptur, Kennzeichnung, Zertifikate und Registrierungen werden vor einem Abschluss für den jeweiligen Markt und das Projekt bestätigt. Kommerzielle Bedingungen werden individuell besprochen.",
     "terms": [
       {
         "label": "Zusammenarbeit",
         "value": "B2B-Anfragen und Verhandlungen über Teranova."
       },
       {
-        "label": "Regionen",
-        "value": "Ohne Japan, Vietnam und China; GUS nur nach Abstimmung mit dem Unternehmen."
+        "label": "Gebiete",
+        "value": "Ohne Japan, Vietnam und China, wo die Marke bereits tätig ist; GUS nur nach Abstimmung mit dem Unternehmen."
       },
       {
         "label": "Muster",
@@ -70,7 +70,7 @@
       },
       {
         "label": "Zertifikate und Registrierungen",
-        "value": "Das Unternehmen kennzeichnet in seiner Preisliste die Produkte mit abgeschlossener Zertifizierung und Registrierung; Kopien der Unterlagen werden nach bestätigtem Geschäft bereitgestellt."
+        "value": "In der Preisliste sind die Produkte mit abgeschlossener Zertifizierung und Registrierung gekennzeichnet; Kopien der Unterlagen werden nach bestätigtem Geschäft bereitgestellt."
       },
       {
         "label": "Großhandelspreis und Mindestmenge",
@@ -101,8 +101,8 @@
     "verified_suppliers": "Geprüfte Lieferanten",
     "certs_h": "Zertifizierungen",
     "products_h": "Produkte",
-    "products_note": "Das Sortiment ist anhand der Unternehmensunterlagen beschrieben. Größen, Rezepturen und Spezifikationen werden auf Anfrage bestätigt.",
-    "gallery_h": "Unterlagen des Unternehmens",
-    "gallery_note": "Die Bilder stammen aus der Markenpräsentation, die DOTS CORPORATION Teranova zur Verfügung gestellt hat. Es sind Unterlagen des Unternehmens, kein eigener Werksbesuch."
+    "products_note": "Größen, Rezepturen und Spezifikationen werden auf Anfrage bestätigt.",
+    "gallery_h": "Produkte",
+    "gallery_note": ""
   }
 }

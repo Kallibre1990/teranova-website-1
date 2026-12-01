@@ -4,13 +4,13 @@
     "descriptor": "THEMAQUEEN si concentra su massaggiatori rinfrescanti, spazzole per la pulizia del viso e per il cuoio capelluto",
     "origin": "Republic of Korea",
     "about": [
-      "THEMAQUEEN è un produttore coreano di dispositivi beauty fondato nel 2014. Il sito ufficiale dichiara forniture OEM a marchi cosmetici coreani e internazionali e la gestione di un proprio marchio.",
-      "I siti ufficiali dichiarano produzione in Corea con stampi di proprietà e design protetti da brevetti. Teranova verifica separatamente i documenti produttivi, tecnici e di proprietà intellettuale applicabili a ogni progetto B2B."
+      "THEMAQUEEN è un produttore coreano di dispositivi beauty fondato nel 2014. Fornisce prodotti OEM a marchi cosmetici coreani e internazionali e gestisce anche un proprio marchio.",
+      "La produzione avviene in Corea con stampi di proprietà e i design sono protetti da brevetti. Teranova verifica separatamente i documenti produttivi, tecnici e di proprietà intellettuale applicabili a ogni progetto B2B."
     ],
     "facts": [
       "Fondata nel 2014",
       "Categorie: massaggio rinfrescante, spazzole detergenti e per il cuoio capelluto",
-      "Attività OEM dichiarata sul sito ufficiale",
+      "Attività OEM",
       "Documenti e idoneità verificati per ogni progetto"
     ],
     "channels": [
@@ -35,7 +35,7 @@
     "tech": [
       {
         "name": "Project-specific verification",
-        "note": "L’azienda descrive stampi di proprietà, design originale e produzione in Corea. Ambito della fornitura, diritti sul modello, test ed etichettatura vengono confermati separatamente prima della transazione."
+        "note": "Stampi di proprietà, design originale e produzione in Corea. Ambito della fornitura, diritti sul modello, test ed etichettatura vengono confermati separatamente prima della transazione."
       }
     ],
     "formats": [
@@ -43,7 +43,7 @@
       "Spazzole per la pulizia del viso",
       "Spazzole per il cuoio capelluto"
     ],
-    "exportNote": "THEMAQUEEN ha autorizzato per iscritto un profilo aziendale. Non vengono pubblicati pagine prodotto individuali, contatti diretti, elenchi clienti, numeri di brevetto, certificati, prezzi o condizioni riservate.",
+    "exportNote": "Non vengono pubblicati pagine prodotto individuali, contatti diretti, elenchi clienti, numeri di brevetto, certificati, prezzi o condizioni riservate.",
     "terms": [
       {
         "label": "Collaborazione",
@@ -83,6 +83,6 @@
     "certs_h": "Certificazioni",
     "certs_note": "",
     "products_h": "Prodotti",
-    "products_note": "Le immagini ufficiali THEMAQUEEN mostrano le categorie principali. Non vengono pubblicate schede prodotto individuali."
+    "products_note": "Le immagini THEMAQUEEN mostrano le categorie principali. Non vengono pubblicate schede prodotto individuali."
   }
 }

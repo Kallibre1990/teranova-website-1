@@ -4,12 +4,12 @@
     "descriptor": "CHAEWUNはTwelve Global Inc.が展開する韓国スキンケアブランドで、Pudding Mist Ampouleを中心としています",
     "origin": "韓国",
     "about": [
-      "CHAEWUNという名称は韓国語の「満たす」に由来します。公式ブランドストーリーでは、肌に必要なものを補い、日常に小さな安らぎを加える考え方として紹介されています。",
-      "公式ショップにはCollagen PDRN、Cica Cabbage、Vitamin、Hyaluronの100g Pudding Mist Ampoule 4種が掲載されています。処方、表示、書類、市場別表現は案件ごとに確認します。"
+      "CHAEWUNという名称は韓国語の「満たす」に由来します。肌に必要なものを補い、日常に小さな安らぎを加えるという考え方を表しています。",
+      "ラインナップはCollagen PDRN、Cica Cabbage、Vitamin、Hyaluronの100g Pudding Mist Ampoule 4種です。処方、表示、書類、市場別表現は案件ごとに確認します。"
     ],
     "facts": [
       "法人：Twelve Global Inc.",
-      "確認済み製品4種",
+      "製品4種",
       "形状：ミストアンプル、100g",
       "市場・案件別に書類確認"
     ],
@@ -25,7 +25,7 @@
       },
       {
         "name": "Cica Cabbage Pudding Mist Ampoule",
-        "note": "100gミストアンプル。製品名のみを効果の証明とはしません。"
+        "note": "100gミストアンプル。"
       },
       {
         "name": "Vitamin Pudding Mist Ampoule",
@@ -39,7 +39,7 @@
     "tech": [
       {
         "name": "案件別確認",
-        "note": "処方、INCI、試験、認証、製造者、表示、市場別訴求は取引前に確認します。医療的な約束や未確認の効果は掲載しません。"
+        "note": "処方、INCI、試験、認証、製造者、表示、市場別訴求は取引前に確認します。"
       }
     ],
     "formats": [
@@ -47,7 +47,7 @@
       "製品4種",
       "Teranova経由のB2B供給"
     ],
-    "exportNote": "本プロフィールはTeranovaを通じたB2B紹介用です。小売価格、供給元の直接連絡先、未確認の認証、製造情報、非公開の取引条件は掲載しません。",
+    "exportNote": "本プロフィールはTeranovaを通じたB2B紹介用です。小売価格、供給元の直接連絡先、製造情報、非公開の取引条件は掲載しません。",
     "terms": [
       {
         "label": "協力方法",
@@ -87,6 +87,6 @@
     "certs_h": "認証",
     "certs_note": "",
     "products_h": "製品",
-    "products_note": "CHAEWUN公式画像で4製品を紹介します。価格と非公開条件はお問い合わせください。"
+    "products_note": "4製品。価格と非公開条件はお問い合わせください。"
   }
 }

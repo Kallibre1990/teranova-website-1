@@ -4,13 +4,13 @@
     "descriptor": "THEMAQUEEN soğutucu masaj aletleri, yüz temizleme fırçaları ve saç derisi bakım fırçalarına odaklanır",
     "origin": "Republic of Korea",
     "about": [
-      "THEMAQUEEN, 2014 yılında kurulan Koreli bir güzellik cihazı üreticisidir. Resmî sitesi, Koreli ve uluslararası kozmetik markalarına OEM ürün tedarik ettiğini ve kendi markasını da işlettiğini belirtir.",
-      "Resmî siteler, şirkete ait kalıplarla Kore’de üretim ve patent korumalı tasarımlar beyan eder. Teranova her B2B projesi için geçerli üretim, teknik ve fikrî mülkiyet belgelerini ayrıca doğrular."
+      "THEMAQUEEN, 2014 yılında kurulan Koreli bir güzellik cihazı üreticisidir. Koreli ve uluslararası kozmetik markalarına OEM ürün tedarik eder ve kendi markasını da işletir.",
+      "Üretim Kore’de, şirkete ait kalıplarla yapılır; tasarımlar patentle korunur. Teranova her B2B projesi için geçerli üretim, teknik ve fikrî mülkiyet belgelerini ayrıca doğrular."
     ],
     "facts": [
       "2014 yılında kuruldu",
       "Kategoriler: soğutucu masaj, temizleme ve saç derisi fırçaları",
-      "OEM faaliyeti resmî sitede beyan ediliyor",
+      "OEM faaliyeti",
       "Belgeler ve uygunluk proje bazında doğrulanır"
     ],
     "channels": [
@@ -35,7 +35,7 @@
     "tech": [
       {
         "name": "Project-specific verification",
-        "note": "Şirket kendisine ait kalıpları, özgün tasarımı ve Kore’de üretimi açıklamaktadır. Tedarik kapsamı, modele ilişkin haklar, testler ve etiketleme işlemden önce ayrıca doğrulanır."
+        "note": "Şirkete ait kalıplar, özgün tasarım ve Kore’de üretim. Tedarik kapsamı, modele ilişkin haklar, testler ve etiketleme işlemden önce ayrıca doğrulanır."
       }
     ],
     "formats": [
@@ -43,7 +43,7 @@
       "Yüz temizleme fırçaları",
       "Saç derisi fırçaları"
     ],
-    "exportNote": "THEMAQUEEN kurumsal profil için yazılı izin vermiştir. Tekil ürün sayfaları, doğrudan iletişim bilgileri, müşteri listeleri, patent numaraları, sertifikalar, fiyatlar ve gizli koşullar yayımlanmaz.",
+    "exportNote": "Tekil ürün sayfaları, doğrudan iletişim bilgileri, müşteri listeleri, patent numaraları, sertifikalar, fiyatlar ve gizli koşullar yayımlanmaz.",
     "terms": [
       {
         "label": "İş birliği",
@@ -83,6 +83,6 @@
     "certs_h": "Sertifikalar",
     "certs_note": "",
     "products_h": "Ürünler",
-    "products_note": "THEMAQUEEN resmî görselleri ana kategorileri gösterir. Tekil ürün kartları yayımlanmaz."
+    "products_note": "THEMAQUEEN görselleri ana kategorileri gösterir. Tekil ürün kartları yayımlanmaz."
   }
 }

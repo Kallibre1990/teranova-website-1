@@ -4,7 +4,7 @@
     "descriptor": "Produttore coreano di packaging cosmetico a ciclo completo: stampi, iniezione, soffiaggio, stampa e assemblaggio sotto lo stesso tetto",
     "origin": "Corea",
     "about": [
-      "COCOSPACK Co., Ltd. produce packaging per cosmetica e farmaceutica dal 2010. L'azienda non si definisce un fornitore di contenitori ma un partner del marchio: la filosofia «CO-» significa che lo sviluppo procede insieme al cliente, dal primo schizzo al lotto pronto per la spedizione. Oggi sono più di 160 dipendenti e tre sedi: lo stabilimento principale a Hwaseong, un secondo impianto a Ujeong e un centro commerciale con R&S interna a Gwacheon.",
+      "COCOSPACK Co., Ltd. produce packaging per cosmetica e farmaceutica dal 2010. L'azienda non è un fornitore di contenitori ma un partner del marchio: la filosofia «CO-» significa che lo sviluppo procede insieme al cliente, dal primo schizzo al lotto pronto per la spedizione. Oggi sono più di 160 dipendenti e tre sedi: lo stabilimento principale a Hwaseong, un secondo impianto a Ujeong e un centro commerciale con R&S interna a Gwacheon.",
       "La differenza è che l'intero ciclo resta dentro l'azienda. Progettazione, disegno strutturale, costruzione stampi, stampaggio a iniezione, soffiaggio, stampa, assemblaggio e controllo qualità si svolgono su impianti propri. Per questo dallo schizzo al lotto vendibile passano due o tre mesi invece dei cinque o sei standard del settore, e dal costo spariscono le lavorazioni esterne e la logistica tra reparti.",
       "Gli impianti: 47 presse a iniezione da 110 a 380 tonnellate, 22 macchine di soffiaggio, 30 sistemi di stampa, 16 linee di etichettatura, 47 robot di estrazione e 16 zone di assemblaggio, incluse otto linee a nastro. L'azienda detiene brevetti sul packaging funzionale — nebulizzatori a micronebbia, vasetti a doppia camera per la miscelazione, applicatori vibranti, stick liquido — e lavora con plastica riciclata PCR, bioplastica PLA e mono-materiali riciclabili."
     ],
@@ -12,7 +12,7 @@
       "Attiva dal 2010: oltre 160 dipendenti e tre sedi in Corea",
       "Ciclo completo interno: stampi, iniezione, soffiaggio, stampa, assemblaggio, controllo qualità",
       "Dal progetto al lotto vendibile due o tre mesi, contro i cinque o sei del settore",
-      "Oltre 220 marchi clienti; tra quelli citati dall'azienda TIRTIR e APR",
+      "Oltre 220 marchi clienti; tra questi TIRTIR e APR",
       "Brevetti sul packaging funzionale: nebulizzatori a micronebbia, vasetti a doppia camera, applicatori vibranti"
     ],
     "channels": [
@@ -81,10 +81,6 @@
       {
         "label": "Certificazioni",
         "value": "ISO 9001, ISO 14001, ISO 22716, ISO 15378"
-      },
-      {
-        "label": "Materiali",
-        "value": "Profilo aziendale e catalogo prodotti ricevuti dal produttore a luglio 2026"
       }
     ],
     "consentNote": "Dati e materiali sono stati forniti da COCOSPACK Co., Ltd. e sono pubblicati con il consenso scritto dell'azienda del 13 luglio 2026. Le specifiche tecniche seguono i materiali dell'azienda; prezzi, volumi e tempi si confermano in fase di trattativa tramite Teranova.",
@@ -137,7 +133,7 @@
     "download_btn": "Scarica le condizioni (PDF)",
     "price_btn": "Scarica il listino (PDF)",
     "pres_btn": "Scarica la presentazione (PDF)",
-    "terms_disc": "Prezzi e condizioni sono indicativi e vengono definiti nella fase di trattativa tramite Teranova. I contatti diretti del fornitore non vengono pubblicati. I riferimenti di registrazione (EU CPNP, US MoCRA) sono forniti secondo i dati dell'azienda e non costituiscono un'approvazione da parte dell'autorità.",
+    "terms_disc": "Prezzi e condizioni sono indicativi e vengono definiti nella fase di trattativa tramite Teranova. I contatti diretti del fornitore non vengono pubblicati.",
     "cta_h": "Questo fornitore vi interessa?",
     "cta_d": "Contattateci — Teranova organizza le trattative, la verifica e l'assistenza alla transazione, dal primo contatto alla fornitura.",
     "cta_btn": "Contattare tramite Teranova",

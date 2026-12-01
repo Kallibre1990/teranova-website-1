@@ -5,7 +5,7 @@
     "origin": "韓国",
     "about": [
       "D.Braunersは、ソウル・江南のBraun Plastic Surgery & Dermatologyの医療・皮膚科学の知見をもとに開発され、韓国企業RUACH COSMETIC CO., LTD.が運営するクリニカルダーマコスメブランドです。ブランドが掲げるSkin Architecture Solutionは、肌を構造的なシステムとして捉え、バリア防御・弾力リフト・肌理の再生という3つのステップでアプローチします。",
-      "現行ラインナップは3ステップのクリニカルルーティンで構成されています。最初にZero-Step Gel to Foam Cleanserで洗顔し、続いてEXO:GENIC PDRN Hy Boosting AmpouleとEXO:GENIC PDRN Hy Repair Creamを使用します。アンプルとクリームは、ブランド独自の特許成分Madeca Exosome複合体(1本あたりプラント細胞培養エクソソーム1億個)にMadecassosideを組み合わせ、さらにPDRN、NMN、Centella PDRN、成長因子8種、10層ヒアルロン酸、フリーズドライコラーゲン、アミノ酸17種を配合しています。",
+      "現行ラインナップは3ステップのクリニカルルーティンで構成されています。最初にZero-Step Gel to Foam Cleanserで洗顔し、続いてEXO:GENIC PDRN Hy Boosting AmpouleとEXO:GENIC PDRN Hy Repair Creamを使用します。アンプルとクリームは、特許成分Madeca Exosome複合体(1本あたりプラント細胞培養エクソソーム1億個)にMadecassosideを組み合わせ、さらにPDRN、NMN、Centella PDRN、成長因子8種、10層ヒアルロン酸、フリーズドライコラーゲン、アミノ酸17種を配合しています。",
       "3製品すべてがMoCRAに基づく米国FDAの化粧品リスティング手続きを完了しており、D.Braunersは現在台湾向けに輸出を行っています。"
     ],
     "facts": [
@@ -18,13 +18,12 @@
       "現在の輸出先:台湾"
     ],
     "channels": [
-      "K-Beauty Expo Korea 2026——Teranovaはブランドのブースで接点を持ちました",
       "国際B2B供給——Teranova経由"
     ],
     "lines": [
       {
         "name": "EXO:GENIC",
-        "note": "中核をなす2製品。ブランド独自のMadeca Exosome複合体(1本あたりエクソソーム1億個)、PDRN、NMN、Centella PDRN、成長因子8種、10層ヒアルロン酸、フリーズドライコラーゲン、アミノ酸17種を配合した50mlアンプルと50mlクリーム。"
+        "note": "中核をなす2製品。Madeca Exosome複合体(1本あたりエクソソーム1億個)、PDRN、NMN、Centella PDRN、成長因子8種、10層ヒアルロン酸、フリーズドライコラーゲン、アミノ酸17種を配合した50mlアンプルと50mlクリーム。"
       },
       {
         "name": "Zero-Step Cleanser",
@@ -54,7 +53,7 @@
       },
       {
         "label": "最小発注数量",
-        "value": "SKUごとに100個から。"
+        "value": "Teranova経由でお問い合わせください。"
       },
       {
         "label": "輸出先",
@@ -86,14 +85,14 @@
     "catalog_h": "製品カタログ",
     "tech_h": "能力と生産",
     "products_h": "製品",
-    "products_note": "D.Braunersの製品3点:EXO:GENIC PDRNアンプル&クリーム、およびZero-Step Gel to Foam Cleanser。写真はRUACH COSMETICから直接提供された資料によるものです。",
+    "products_note": "D.Braunersの製品3点:EXO:GENIC PDRNアンプル&クリーム、およびZero-Step Gel to Foam Cleanser。",
     "formats_h": "製品形態",
     "export_h": "輸出と市場",
     "terms_h": "協業条件",
     "download_btn": "協業条件をダウンロード (PDF)",
     "price_btn": "価格表をダウンロード (PDF)",
     "pres_btn": "会社案内をダウンロード (PDF)",
-    "terms_disc": "価格と条件は参考であり、Teranova を通じた取引段階で最終確定します。サプライヤーの直接の連絡先は公開されません。登録参照（EU CPNP、US MoCRA）は規制当局の承認ではありません。",
+    "terms_disc": "価格と条件は参考であり、Teranova を通じた取引段階で最終確定します。サプライヤーの直接の連絡先は公開されません。",
     "cta_h": "このサプライヤーにご関心がありますか？",
     "cta_d": "お問い合わせください——Teranova が交渉、確認、そして取引全体を、最初の接触から供給まで支援します。",
     "cta_btn": "Teranova を通じて連絡",

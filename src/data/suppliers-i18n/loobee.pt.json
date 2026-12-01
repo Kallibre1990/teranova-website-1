@@ -5,15 +5,15 @@
     "origin": "Coreia",
     "about": [
       "A SEUNGGUN COSMETICS CO., LTD. é uma empresa coreana que lança cuidado da pele com a sua própria marca, LOOBEE, e ao mesmo tempo trabalha como fabricante: desenvolvimento de fórmulas, produção, exportação e serviços OEM, ODM e marca própria. O comprador pode levar uma marca pronta ou chegar com a sua.",
-      "A empresa constrói o posicionamento da LOOBEE em torno de fórmulas suaves para pele sensível. A certificação vegana abrange parte das referências: a 1 de setembro de 2026 a empresa esclareceu em separado que não se estende a toda a linha. Os materiais da marca organizam-se à volta de uma ideia: o cuidado deve ser calmo com a pele e honesto na composição.",
+      "A empresa constrói o posicionamento da LOOBEE em torno de fórmulas suaves para pele sensível. A certificação vegana abrange parte das referências: não se estende a toda a linha. Os materiais da marca organizam-se à volta de uma ideia: o cuidado deve ser calmo com a pele e honesto na composição.",
       "A gama divide-se em duas linhas com tarefas diferentes. A Panthenolca Repair trabalha a barreira e a secura: pantenol, TECA, PDRN e ceramida NP. A Signal Light cobre o ciclo diário: limpeza, proteção solar e máscaras, cada uma para a sua necessidade.",
-      "Hoje, segundo a empresa, a exportação vai sobretudo para a China e os Estados Unidos e as vendas são maioritariamente online: Taobao e Pinduoduo na China, TikTok Shop nos Estados Unidos. A empresa está aberta a outros mercados e refere em particular a América Latina e a América do Norte, onde procura importadores, distribuidores e cadeias de retalho."
+      "Hoje a exportação vai sobretudo para a China e os Estados Unidos e as vendas são maioritariamente online: Taobao e Pinduoduo na China, TikTok Shop nos Estados Unidos. A empresa está aberta a outros mercados e refere em particular a América Latina e a América do Norte, onde procura importadores, distribuidores e cadeias de retalho."
     ],
     "facts": [
       "Marca própria LOOBEE a par de desenvolvimento, produção e exportação",
       "OEM, ODM e marca própria sob a marca do comprador",
       "A certificação vegana cobre parte das referências, não toda a linha",
-      "Testes dermatológicos e classificação Dermatest® EXCELLENT — conforme declarado pela empresa",
+      "Testes dermatológicos e classificação Dermatest® EXCELLENT",
       "Exportação para a China e os Estados Unidos; venda online na Taobao, Pinduoduo e TikTok Shop",
       "América Latina e América do Norte apontadas como mercados prioritários"
     ],
@@ -27,11 +27,11 @@
     "lines": [
       {
         "name": "Panthenolca Repair",
-        "note": "A linha para pele sensível e barreira comprometida. A fórmula assenta em pantenol, TECA, PDRN e ceramida NP. Cinco produtos cobrem o ciclo completo: um limpador-máscara que fica de um a três minutos e se enxagua; um sérum de bolhas como booster depois da lavagem; uma bruma-creme que funciona também sobre a maquilhagem; um creme PDRN denso com niacinamida para luminosidade e rugas; e uma máscara em tecido de bambu. Segundo a empresa, os produtos passaram testes dermatológicos e testes em pele sensível."
+        "note": "A linha para pele sensível e barreira comprometida. A fórmula assenta em pantenol, TECA, PDRN e ceramida NP. Cinco produtos cobrem o ciclo completo: um limpador-máscara que fica de um a três minutos e se enxagua; um sérum de bolhas como booster depois da lavagem; uma bruma-creme que funciona também sobre a maquilhagem; um creme PDRN denso com niacinamida para luminosidade e rugas; e uma máscara em tecido de bambu. Os produtos passaram testes dermatológicos e testes em pele sensível."
       },
       {
         "name": "Signal Light",
-        "note": "A linha diária, seis produtos. Limpeza em dois passos: um óleo de limpeza vegano com 50 % de óleo de girassol e uma espuma de pH ligeiramente ácido com ectoína, pantenol e centella. Proteção solar tipo essência SPF 50+ PA++++ com filtros minerais, com efeito de tom uniforme e sem véu branco. E três máscaras separadas por necessidade: RED para hidratação e acalmia, YELLOW para falta de luminosidade, GREEN para firmeza com colagénio hidrolisado; esta última, segundo a empresa, está em preparação."
+        "note": "A linha diária, seis produtos. Limpeza em dois passos: um óleo de limpeza vegano com 50 % de óleo de girassol e uma espuma de pH ligeiramente ácido com ectoína, pantenol e centella. Proteção solar tipo essência SPF 50+ PA++++ com filtros minerais, com efeito de tom uniforme e sem véu branco. E três máscaras separadas por necessidade: RED para hidratação e acalmia, YELLOW para falta de luminosidade, GREEN para firmeza com colagénio hidrolisado; esta última está em preparação."
       }
     ],
     "tech": [
@@ -41,15 +41,15 @@
       },
       {
         "name": "PDRN",
-        "note": "Presente no limpador-máscara, no sérum de bolhas e no creme da linha Panthenolca Repair. A empresa apresenta-o como parte do cuidado diário suave, não como produto de cabina."
+        "note": "Presente no limpador-máscara, no sérum de bolhas e no creme da linha Panthenolca Repair. Faz parte do cuidado diário suave, não dos produtos de cabina."
       },
       {
         "name": "Certificação vegana",
-        "note": "O selo vegano vale apenas para as referências que têm o certificado. A 1 de setembro de 2026 a empresa confirmou por escrito que a Signal Light Red Mask não é um produto vegano e pediu que esse estado não conste da sua ficha. Temos cópia do certificado; a lista completa das referências abrangidas está a ser confirmada com a empresa."
+        "note": "O selo vegano vale apenas para as referências que têm o certificado. A Signal Light Red Mask não é um produto vegano."
       },
       {
         "name": "Ensaios",
-        "note": "Os materiais da marca trazem indicações de testes dermatológicos, classificação Dermatest® EXCELLENT e testes em pele sensível. São declarações da empresa; as cópias dos relatórios pedem-se na fase da operação."
+        "note": "Testes dermatológicos, classificação Dermatest® EXCELLENT e testes em pele sensível. As cópias dos relatórios pedem-se na fase da operação."
       },
       {
         "name": "Produção para outras marcas",
@@ -66,7 +66,7 @@
       "Máscaras de tecido",
       "Kits de cuidado"
     ],
-    "exportNote": "Segundo a empresa, a exportação vai hoje sobretudo para a China e os Estados Unidos, e as vendas são maioritariamente online: Taobao e Pinduoduo na China, TikTok Shop nos Estados Unidos. A empresa está aberta a cooperar noutros mercados e refere em particular a América Latina e a América do Norte, onde procura importadores, distribuidores, cadeias de retalho e outros canais profissionais. Através da Teranova está disponível para falar de parcerias de longo prazo nesses mercados.",
+    "exportNote": "A exportação vai hoje sobretudo para a China e os Estados Unidos, e as vendas são maioritariamente online: Taobao e Pinduoduo na China, TikTok Shop nos Estados Unidos. A empresa está aberta a cooperar noutros mercados e refere em particular a América Latina e a América do Norte, onde procura importadores, distribuidores, cadeias de retalho e outros canais profissionais. Através da Teranova está disponível para falar de parcerias de longo prazo nesses mercados.",
     "terms": [
       {
         "label": "Formas de cooperação",
@@ -74,11 +74,11 @@
       },
       {
         "label": "Território",
-        "value": "A prioridade da empresa é a América Latina e a América do Norte. A autorização de publicação é não exclusiva: a Teranova não é sua agente nem distribuidora."
+        "value": "A prioridade da empresa é a América Latina e a América do Norte."
       },
       {
         "label": "Preços",
-        "value": "Preço sob consulta. A lista de preços de exportação da empresa é confidencial e não é publicada: os preços em vigor chegam ao comprador na fase da operação através da Teranova, apresentados à parte do custo dos nossos serviços."
+        "value": "Preço sob consulta. Os preços em vigor chegam ao comprador na fase da operação através da Teranova, apresentados à parte do custo dos nossos serviços."
       },
       {
         "label": "Encomenda mínima",
@@ -103,7 +103,7 @@
       "Signal Light Tone-up Sun Cream: protetor solar tipo essência SPF 50+ PA++++ com filtros minerais. Niacinamida, adenosina e tocoferol. Tom uniforme sem véu branco.",
       "Signal Light RED Mask: máscara hidratante para momentos de vermelhidão e secura. Glicerina, trealose, ácido hialurónico, alantoína e betaglucano.",
       "Signal Light YELLOW Mask: máscara para pele baça. Pantenol, niacinamida, ácido hialurónico, tocoferol e extrato de fruto de espinheiro-marítimo.",
-      "Signal Light Green Mask: máscara de colagénio hidrolisado com trealose e ácido hialurónico. O nome e o formato vêm da empresa; a data de lançamento da versão GREEN COLLAGEN será comunicada em separado."
+      "Signal Light Green Mask: máscara de colagénio hidrolisado com trealose e ácido hialurónico. A data de lançamento da versão GREEN COLLAGEN será comunicada em separado."
     ]
   },
   "ui": {
@@ -127,6 +127,6 @@
     "more": "Abrir perfil →",
     "verified_suppliers": "Fornecedores verificados",
     "certs_h": "Certificações e registros",
-    "certs_note": "Os selos provêm dos materiais da própria empresa: fórmula vegana, testes dermatológicos e classificação Dermatest® EXCELLENT, e testes em pele sensível. São declarações do fabricante; as cópias dos relatórios e certificados pedem-se na fase da operação através da Teranova. O selo vegano não cobre a Signal Light Red Mask: a empresa esclareceu-o em separado a 1 de setembro de 2026."
+    "certs_note": "Fórmula vegana, testes dermatológicos e classificação Dermatest® EXCELLENT, e testes em pele sensível. As cópias dos relatórios e certificados pedem-se na fase da operação através da Teranova. O selo vegano não cobre a Signal Light Red Mask."
   }
 }

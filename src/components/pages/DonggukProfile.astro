@@ -8,6 +8,7 @@ const { lang } = Astro.props;
 const c = donggukContent(lang);
 const platforms = c.platformNames;
 const photos = ['imaging-ms', 'imaging-facs', 'imaging-hts'];
+import { profileSourceNote } from '../../i18n/profile-source-note.mjs';
 ---
 
 <article class="dg">
@@ -71,7 +72,7 @@ const photos = ['imaging-ms', 'imaging-facs', 'imaging-hts'];
       <ol>{c.steps.map(step => <li>{step}</li>)}</ol>
     </div>
   </section>
-  <footer class="wrap dg-source"><p>{c.source}</p></footer>
+  <footer class="wrap dg-source"><p>{profileSourceNote(lang)}</p></footer>
 </article>
 
 <style>

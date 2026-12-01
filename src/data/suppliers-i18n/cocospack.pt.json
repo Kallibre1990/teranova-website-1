@@ -4,7 +4,7 @@
     "descriptor": "Fabricante coreano de embalagem cosmética de ciclo completo: moldes, injecção, sopro, impressão e montagem sob o mesmo tecto",
     "origin": "Coreia",
     "about": [
-      "A COCOSPACK Co., Ltd. fabrica embalagem para cosmética e farmacêutica desde 2010. A empresa não se apresenta como fornecedora de recipientes mas como parceira da marca: a filosofia «CO-» significa que o desenvolvimento avança em conjunto com o cliente, do primeiro esboço ao lote pronto a expedir. Hoje são mais de 160 colaboradores e três instalações: a fábrica principal em Hwaseong, uma segunda fábrica em Ujeong e um centro comercial com I&D própria em Gwacheon.",
+      "A COCOSPACK Co., Ltd. fabrica embalagem para cosmética e farmacêutica desde 2010. A empresa não é fornecedora de recipientes mas parceira da marca: a filosofia «CO-» significa que o desenvolvimento avança em conjunto com o cliente, do primeiro esboço ao lote pronto a expedir. Hoje são mais de 160 colaboradores e três instalações: a fábrica principal em Hwaseong, uma segunda fábrica em Ujeong e um centro comercial com I&D própria em Gwacheon.",
       "A diferença está em todo o ciclo permanecer dentro da empresa. Planeamento, desenho estrutural, fabrico de moldes, injecção, sopro, impressão, montagem e controlo de qualidade fazem-se com equipamento próprio. Por isso o caminho do esboço ao lote vendável leva dois a três meses em vez dos cinco ou seis habituais no sector, e do custo desaparecem a subcontratação e a logística entre oficinas.",
       "O parque de máquinas: 47 injectoras de 110 a 380 toneladas, 22 sopradoras, 30 sistemas de impressão, 16 linhas de rotulagem, 47 robôs de extracção e 16 zonas de montagem, incluindo oito linhas de tapete. A empresa detém patentes de embalagem funcional — pulverizadores de névoa fina, boiões de dupla câmara para mistura, aplicadores vibratórios, stick líquido — e trabalha com plástico reciclado PCR, bioplástico PLA e monomateriais recicláveis."
     ],
@@ -12,7 +12,7 @@
       "Em actividade desde 2010: mais de 160 colaboradores e três instalações na Coreia",
       "Ciclo completo interno: moldes, injecção, sopro, impressão, montagem, controlo de qualidade",
       "Do projecto ao lote vendável em dois a três meses, contra cinco ou seis no sector",
-      "Mais de 220 marcas clientes; entre as que a empresa refere estão a TIRTIR e a APR",
+      "Mais de 220 marcas clientes; entre elas, a TIRTIR e a APR",
       "Patentes de embalagem funcional: pulverizadores de névoa fina, boiões de dupla câmara, aplicadores vibratórios"
     ],
     "channels": [
@@ -81,10 +81,6 @@
       {
         "label": "Certificações",
         "value": "ISO 9001, ISO 14001, ISO 22716, ISO 15378"
-      },
-      {
-        "label": "Materiais",
-        "value": "Perfil da empresa e catálogo de produtos recebidos do fabricante em Julho de 2026"
       }
     ],
     "consentNote": "Os dados e materiais foram fornecidos pela COCOSPACK Co., Ltd. e são publicados com o consentimento escrito da empresa de 13 de Julho de 2026. As características técnicas seguem os materiais da empresa; preços, volumes e prazos confirmam-se na fase de negociação através da Teranova.",
@@ -137,7 +133,7 @@
     "download_btn": "Baixar condições (PDF)",
     "price_btn": "Baixar tabela de preços (PDF)",
     "pres_btn": "Baixar apresentação (PDF)",
-    "terms_disc": "Os preços e as condições são indicativos e são definidos na etapa da operação por meio da Teranova. Os contatos diretos do fornecedor não são publicados. As referências de registro (EU CPNP, US MoCRA) são indicadas conforme dados da empresa e não constituem aprovação do regulador.",
+    "terms_disc": "Os preços e as condições são indicativos e são definidos na etapa da operação por meio da Teranova. Os contatos diretos do fornecedor não são publicados.",
     "cta_h": "Interessou-se por este fornecedor?",
     "cta_d": "Entre em contato — a Teranova organiza as negociações, a verificação e o acompanhamento da operação desde o primeiro contato até a entrega.",
     "cta_btn": "Entrar em contato pela Teranova",

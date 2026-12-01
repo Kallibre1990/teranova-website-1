@@ -4,14 +4,14 @@
     "descriptor": "VEO Biotech (为邑生物) bir PDRN hammaddesi üreticisidir. HELIO, VEO Biotech'in bir markasıdır. Kozmetik formülasyonlar için doğal kaynaklı PDRN hammaddesi (Sodium DNA), %99,9 saflıkta, ürün dokümanları, parti analiz sertifikaları (COA) ve değerlendirme numuneleriyle sunulur.",
     "origin": "Çin",
     "about": [
-      "VEO Biotech, PDRN hammaddeleri üretmektedir. Doğal kaynaklı PDRN'si, erkek somon testislerinden ekstraksiyon, ayırma, saflaştırma ve kurutma aşamalarıyla elde edilir ve kozmetik hammadde dokümantasyonunda Sodium DNA olarak tanımlanır. Şirket %99,9 saflık sunmakta, endotoksinin 0,01 EU/mg'ın altında olduğunu bildirmekte ve ürün dokümanlarını, geçerli parti analiz sertifikalarını (COA) ve değerlendirme numunelerini temin etmektedir.",
+      "VEO Biotech, PDRN hammaddeleri üretmektedir. Doğal kaynaklı PDRN'si, erkek somon testislerinden ekstraksiyon, ayırma, saflaştırma ve kurutma aşamalarıyla elde edilir ve kozmetik hammadde dokümantasyonunda Sodium DNA olarak tanımlanır. Şirket %99,9 saflık sunmakta, endotoksin değeri 0,01 EU/mg'ın altında olup ürün dokümanlarını, geçerli parti analiz sertifikalarını (COA) ve değerlendirme numunelerini temin etmektedir.",
       "Teranova, VEO Biotech (为邑生物) şirketini kozmetik markalarına, formülatörlere ve fason üreticilere tanıtır. Ürün dokümanları ve değerlendirme numuneleri Teranova aracılığıyla talep edilir; fiyatlar ve ticari koşullar talep üzerine paylaşılır, yayımlanmaz."
     ],
     "facts": [
       "Doğal kaynaklı PDRN hammaddesi üreticisi; kozmetik hammadde adı: Sodium DNA",
       "Başlangıç maddesi: erkek somon testisleri; süreç: ekstraksiyon, ayırma, saflaştırma ve kurutma",
       "%99,9 saflık; analiz yöntemi ve hesaplama esası geçerli ürün dokümanlarında belirtildiği şekildedir",
-      "Endotoksin 0,01 EU/mg'ın altında (şirketin bildirdiği değer)",
+      "Endotoksin 0,01 EU/mg'ın altında",
       "Ürün dokümanları, geçerli parti analiz sertifikaları (COA) ve değerlendirme numuneleri mevcuttur",
       "Münhasır distribütör yoktur — Teranova aracılığıyla bölgesel distribütörlere açıktır"
     ],
@@ -34,15 +34,15 @@
       },
       {
         "name": "Saflık kalitesi ve endotoksin",
-        "note": "Şirket %99,9 saflık sunmaktadır. Saflık kalitesine ilişkin analiz yöntemi ve hesaplama esası, geçerli ürün dokümanlarında ve parti analiz sertifikasında (COA) verilenlerdir. Şirket, endotoksinin 0,01 EU/mg'ın altında olduğunu bildirmektedir; bu, 1 mg/mL'lik test çözeltisinde 0,01 EU/mL'nin altına karşılık gelir."
+        "note": "Şirket %99,9 saflık sunmaktadır. Saflık kalitesine ilişkin analiz yöntemi ve hesaplama esası, geçerli ürün dokümanlarında ve parti analiz sertifikasında (COA) verilenlerdir. Endotoksin 0,01 EU/mg'ın altındadır; bu, 1 mg/mL'lik test çözeltisinde 0,01 EU/mL'nin altına karşılık gelir."
       },
       {
-        "name": "Ürün karşılaştırması, üreticinin kendi ifadesiyle",
-        "note": "%99 veya daha yüksek saflıktaki benzer PDRN ürünleri için VEO Biotech, teklifinin en düşük olduğunu belirtmektedir. Şirket ayrıca endotoksin seviyesinin sektördeki en düşük seviye olduğunu ve yayımlanan spesifikasyonun 0,01 EU/mg'ın altında olduğunu belirtmektedir. Belirli fiyatlar yayımlanmaz."
+        "name": "Ürün karşılaştırması",
+        "note": "%99 veya daha yüksek saflıktaki benzer PDRN ürünleri için VEO Biotech'in teklifi en düşüktür. Endotoksin seviyesi de sektördeki en düşük seviyedir; yayımlanan spesifikasyon 0,01 EU/mg'ın altındadır. Belirli fiyatlar yayımlanmaz."
       },
       {
         "name": "Spesifikasyon özeti",
-        "note": "Şirketin Teknik Veri Sayfası'na (TDS v4.0) göre: beyaz, beyazımsı veya açık sarı toz, suda çözünür; %1'lik sulu çözeltide pH 5,0–9,0; kurşun, kadmiyum, arsenik ve cıva limitleri, toplam aerobik sayım, maya ve küf ile patojen yokluğu (termotolerant koliformlar, Staphylococcus aureus, Pseudomonas aeruginosa). Önerilen kullanım oranı %0,01–2,0; raf ömrü 24 ay. Parti değerleri geçerli analiz sertifikasında (COA) verilir."
+        "note": "Teknik Veri Sayfası (TDS v4.0): beyaz, beyazımsı veya açık sarı toz, suda çözünür; %1'lik sulu çözeltide pH 5,0–9,0; kurşun, kadmiyum, arsenik ve cıva limitleri, toplam aerobik sayım, maya ve küf ile patojen yokluğu (termotolerant koliformlar, Staphylococcus aureus, Pseudomonas aeruginosa). Önerilen kullanım oranı %0,01–2,0; raf ömrü 24 ay. Parti değerleri geçerli analiz sertifikasında (COA) verilir."
       }
     ],
     "formats": [
@@ -61,17 +61,13 @@
         "value": "Teknik Veri Sayfası (TDS), Güvenlik Bilgi Formu (SDS) ve geçerli parti analiz sertifikası (COA) ortaklarla paylaşılır. Analiz sertifikasının tamamı yayımlanmaz."
       },
       {
-        "label": "Materyaller ve haklar",
-        "value": "Şirket adı, logosu ve ürün bilgileri, VEO Biotech (为邑生物) şirketinin 22 Eylül 2026 tarihli yazılı izni, şirketin 9 Kasım 2026 tarihli onaylı özeti ve 14 Kasım 2026 tarihli ad düzeltmesi uyarınca kullanılmaktadır."
-      },
-      {
         "label": "Fiyat",
         "value": "Talep üzerine; herkese açık fiyat listesi yoktur."
       }
     ],
     "consentNote": "VEO Biotech (为邑生物) şirketinin adı, logosu ve ürün bilgileri, şirketin 22 Eylül 2026 tarihli yazılı izni uyarınca, 9 Kasım 2026 tarihli onaylı özetine ve 14 Kasım 2026 tarihli ad düzeltmesine dayanarak yayımlanmaktadır. Şirketin talebi üzerine analiz sertifikasının tamamı yayımlanmaz. Fiyatlar ve ödeme ayrıntıları yayımlanmaz. Tekliflere ve endotoksine ilişkin ifadeler şirketin kendi beyanıdır.",
     "seoTitle": "VEO Biotech (为邑生物) — Helio PDRN, doğal kaynaklı Sodium DNA hammaddesi · Teranova",
-    "seoDesc": "VEO Biotech (为邑生物): erkek somon testislerinden doğal kaynaklı PDRN (Sodium DNA), %99,9 saflık, şirket beyanına göre endotoksin 0,01 EU/mg'ın altında. Dokümanlar, parti COA ve numuneler Teranova aracılığıyla.",
+    "seoDesc": "VEO Biotech (为邑生物): erkek somon testislerinden doğal kaynaklı PDRN (Sodium DNA), %99,9 saflık, endotoksin 0,01 EU/mg'ın altında. Dokümanlar, parti COA ve numuneler Teranova aracılığıyla.",
     "references": {
       "title": "Üreticinin teknik materyalleri",
       "items": [
@@ -99,11 +95,11 @@
       },
       {
         "q": "Şirket hangi saflık ve endotoksin seviyesini sunuyor?",
-        "a": "%99,9 saflık; analiz yöntemi ve hesaplama esası geçerli ürün dokümanlarında belirtilmiştir. Şirket endotoksinin 0,01 EU/mg'ın altında olduğunu bildirmektedir."
+        "a": "%99,9 saflık; analiz yöntemi ve hesaplama esası geçerli ürün dokümanlarında belirtilmiştir. Endotoksin 0,01 EU/mg'ın altındadır."
       },
       {
         "q": "Hammaddeyle birlikte hangi dokümanlar gelir?",
-        "a": "Teknik Veri Sayfası (TDS), Güvenlik Bilgi Formu (SDS) ve geçerli parti analiz sertifikası (COA). Şirketin talebi üzerine analiz sertifikasının tamamı yayımlanmaz."
+        "a": "Teknik Veri Sayfası (TDS), Güvenlik Bilgi Formu (SDS) ve geçerli parti analiz sertifikası (COA). Analiz sertifikasının tamamı yayımlanmaz."
       },
       {
         "q": "Değerlendirme numunesi talep edilebilir mi?",
@@ -141,7 +137,7 @@
     "verified_suppliers": "Doğrulanmış tedarikçiler",
     "certs_h": "Sertifikalar ve kayıtlar",
     "gallery_h": "Hammadde ve üretim",
-    "gallery_note": "Üretim sahası ve hammadde fotoğrafları VEO Biotech (为邑生物) tarafından resmi web sitesi üzerinden sağlanmıştır. Bu bizim fabrika ziyaretimiz değildir: tedarikçinin durumu «Şirket tarafından sağlanan bilgi».",
+    "gallery_note": "",
     "faq_h": "Sık sorulan sorular"
   }
 }

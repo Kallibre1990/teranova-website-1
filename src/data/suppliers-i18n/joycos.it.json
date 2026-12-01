@@ -7,14 +7,14 @@
       "Joycos Ltd. è un'azienda coreana di Seoul che porta avanti tre marchi insieme. È una forma inusuale per la nostra piattaforma: di solito un fornitore arriva con un solo nome, qui skincare e make-up stanno sotto lo stesso tetto.",
       "HUKSAMSOO è costruito sul ginseng nero. TRUE ISLAND tiene due linee: Honey Bee su miele, pappa reale e propoli, e Alaska Aqua sull'acqua di ghiacciaio. HOPE GIRL è make-up: base, occhi e labbra.",
       "Per un acquirente significa poter comporre lo scaffale da una sola fonte. Cura anti-età, idratazione, protezione solare e make-up arrivano da un unico interlocutore, con un solo contratto e in una sola spedizione.",
-      "Secondo i dati dell'azienda, dieci referenze hanno la notifica europea CPNP. I marchi sono venduti su marketplace internazionali e nel retail coreano."
+      "Dieci referenze hanno la notifica europea CPNP. I marchi sono venduti su marketplace internazionali e nel retail coreano."
     ],
     "facts": [
       "Joycos Ltd., Seoul, distretto di Seocho; porta avanti tre marchi: HUKSAMSOO, TRUE ISLAND e HOPE GIRL",
-      "Nel catalogo il marchio europeo CPNP compare su dieci referenze della linea Honey Bee",
+      "Il marchio europeo CPNP compare su dieci referenze della linea Honey Bee",
       "HUKSAMSOO: ginseng nero cotto a vapore e essiccato nove volte, circa 1.200 ore a bassa temperatura",
-      "Il catalogo HUKSAMSOO riporta la marcatura funzionale KFDA per rughe e schiarimento",
-      "Alaska Aqua Hyaluron Sun Cream è dichiarato SPF50+ PA++++ con tripla funzionalità",
+      "HUKSAMSOO porta la marcatura funzionale KFDA per rughe e schiarimento",
+      "Alaska Aqua Hyaluron Sun Cream è SPF50+ PA++++ con tripla funzionalità",
       "Il siero ciglia Magic Lash porta una dicitura vegana e l'ingrediente brevettato BotaCair",
       "Presenza nel retail coreano: Coupang, Naver Smart Store, MUSINSA, ABLY, BRANDI e i negozi K-beauty di Myeongdong"
     ],
@@ -28,11 +28,11 @@
     "lines": [
       {
         "name": "HUKSAMSOO — la linea al ginseng nero",
-        "note": "Sei referenze: acqua-essenza 150 ml, emulsione 120 ml, siero rassodante intensivo 40 ml, crema 50 ml, contorno occhi 20 ml e schiuma detergente 150 ml. L'azienda indica niacinamide 50.000 ppm e pantenolo 50.000 ppm nell'essenza, niacinamide 20.000 ppm e adenosina 400 ppm nell'emulsione e nel contorno occhi. Dichiarata assenza di parabeni, alcol denaturato, coloranti artificiali e olio minerale."
+        "note": "Sei referenze: acqua-essenza 150 ml, emulsione 120 ml, siero rassodante intensivo 40 ml, crema 50 ml, contorno occhi 20 ml e schiuma detergente 150 ml. Niacinamide 50.000 ppm e pantenolo 50.000 ppm nell'essenza, niacinamide 20.000 ppm e adenosina 400 ppm nell'emulsione e nel contorno occhi. Senza parabeni, alcol denaturato, coloranti artificiali e olio minerale."
       },
       {
         "name": "HUKSAMSOO Black Ginseng EX PDRN Shot 120",
-        "note": "Un concentrato separato da 30 ml. L'azienda descrive il rilascio tramite spicole ricavate da spugna naturale, un PDRN di ginseng ottenuto dal DNA della pianta, esosomi di latte in forma liposomiale e un complesso di otto peptidi. Il catalogo riporta la marcatura funzionale KFDA per rughe e schiarimento."
+        "note": "Un concentrato separato da 30 ml. Rilascio tramite spicole ricavate da spugna naturale, un PDRN di ginseng ottenuto dal DNA della pianta, esosomi di latte in forma liposomiale e un complesso di otto peptidi. Marcatura funzionale KFDA per rughe e schiarimento."
       },
       {
         "name": "TRUE ISLAND · Honey Bee",
@@ -40,7 +40,7 @@
       },
       {
         "name": "TRUE ISLAND · Alaska Aqua",
-        "note": "Linea idratante su acqua di ghiacciaio dell'Alaska e tripla acido ialuronico. Sei referenze: schiuma detergente, gel crema, solare SPF50+ PA++++, siero, tonico e maschera ultra idratante. Il 7 settembre 2026 l'azienda ci ha comunicato che la produzione di questa linea è temporaneamente sospesa e riprenderà quando sarà confermato un volume d'ordine."
+        "note": "Linea idratante su acqua di ghiacciaio dell'Alaska e tripla acido ialuronico. Sei referenze: schiuma detergente, gel crema, solare SPF50+ PA++++, siero, tonico e maschera ultra idratante. La produzione di questa linea è temporaneamente sospesa e riprenderà quando sarà confermato un volume d'ordine."
       },
       {
         "name": "HOPE GIRL — make-up",
@@ -50,19 +50,19 @@
     "tech": [
       {
         "name": "Ginseng nero lavorato nove volte",
-        "note": "L'azienda descrive così il processo: il ginseng viene cotto a vapore ed essiccato nove volte, per circa 1.200 ore a bassa temperatura. Secondo i suoi dati il contenuto della saponina Rg3 sale in modo marcato, e l'azienda lega quella saponina alla sintesi del collagene."
+        "note": "Il ginseng viene cotto a vapore ed essiccato nove volte, per circa 1.200 ore a bassa temperatura. Il contenuto della saponina Rg3 sale, e quella saponina è legata alla sintesi del collagene."
       },
       {
         "name": "Rilascio con spicole",
-        "note": "Nel Black Ginseng EX PDRN Shot 120 sono dichiarate spicole ricavate da spugna naturale. L'azienda le descrive come micro-aghi che aprono micro-canali nello strato corneo e aiutano gli attivi ad arrivare più in profondità rispetto a un'applicazione normale."
+        "note": "Nel Black Ginseng EX PDRN Shot 120 sono contenute spicole ricavate da spugna naturale. Sono micro-aghi che aprono micro-canali nello strato corneo e aiutano gli attivi ad arrivare più in profondità rispetto a un'applicazione normale."
       },
       {
         "name": "PDRN di origine vegetale",
-        "note": "L'azienda indica che il PDRN di questa linea è ottenuto dal DNA del ginseng e non è di origine animale. Sono dichiarati separatamente esosomi di latte in forma liposomiale e un complesso di otto peptidi."
+        "note": "Il PDRN di questa linea è ottenuto dal DNA del ginseng e non è di origine animale. Sono indicati separatamente esosomi di latte in forma liposomiale e un complesso di otto peptidi."
       },
       {
         "name": "Acqua di ghiacciaio e tripla acido ialuronico",
-        "note": "La linea Alaska Aqua è costruita sull'acqua del ghiacciaio dell'Alaska e su tre forme di acido ialuronico a peso molecolare diverso, che l'azienda abbina all'idratazione a profondità diverse."
+        "note": "La linea Alaska Aqua è costruita sull'acqua del ghiacciaio dell'Alaska e su tre forme di acido ialuronico a peso molecolare diverso, abbinate all'idratazione a profondità diverse."
       },
       {
         "name": "Tre marchi in una spedizione",
@@ -80,21 +80,27 @@
       "Make-up per viso, occhi e labbra"
     ],
     "catalog_notes": [
-      "", "", "", "", "", "", "",
-      "Notifica CPNP nell'UE, solo per la fragranza Sweet Rose, secondo il produttore.",
-      "Notifica CPNP nell'UE, secondo il produttore.",
-      "Notifica CPNP nell'UE, secondo il produttore.",
-      "Notifica CPNP nell'UE, secondo il produttore.",
       "",
-      "Notifica CPNP nell'UE, secondo il produttore.",
-      "Notifica CPNP nell'UE, secondo il produttore.",
-      "Notifica CPNP nell'UE, secondo il produttore.",
-      "Notifica CPNP nell'UE, secondo il produttore.",
-      "Notifica CPNP nell'UE, secondo il produttore.",
-      "Notifica CPNP nell'UE, secondo il produttore.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Notifica CPNP nell'UE, solo per la fragranza Sweet Rose.",
+      "Notifica CPNP nell'UE.",
+      "Notifica CPNP nell'UE.",
+      "Notifica CPNP nell'UE.",
+      "",
+      "Notifica CPNP nell'UE.",
+      "Notifica CPNP nell'UE.",
+      "Notifica CPNP nell'UE.",
+      "Notifica CPNP nell'UE.",
+      "Notifica CPNP nell'UE.",
+      "Notifica CPNP nell'UE.",
       ""
     ],
-    "exportNote": "L'azienda cerca distributori all'estero. Inizialmente aveva indicato Europa e Stati Uniti; il 3 settembre 2026 Joycos ha confermato per iscritto l'interesse per l'America Latina, osservando che lì non ha ancora acquirenti e il mercato le è aperto. Teranova copre America Latina e Nord America e abbina ai marchi i paesi e i canali dove funzionano la skincare vegetale e un make-up dal prezzo accessibile.",
+    "exportNote": "Joycos cerca distributori all'estero: in Europa e negli Stati Uniti, e in America Latina, dove non ha ancora acquirenti e il mercato le è aperto. Teranova copre America Latina e Nord America e abbina ai marchi i paesi e i canali dove funzionano la skincare vegetale e un make-up dal prezzo accessibile.",
     "terms": [
       {
         "label": "Forme di collaborazione",
@@ -102,7 +108,7 @@
       },
       {
         "label": "Geografia",
-        "value": "L'azienda ha confermato l'interesse per l'America Latina e il Nord America. L'autorizzazione alla pubblicazione non è esclusiva: Teranova non è suo agente né distributore."
+        "value": "Interesse per l'America Latina e il Nord America. Teranova non è agente né distributore dell'azienda."
       },
       {
         "label": "Prezzi",
@@ -114,7 +120,7 @@
       },
       {
         "label": "Documenti",
-        "value": "Secondo i dati dell'azienda, dieci referenze hanno la notifica europea CPNP. La registrazione nei paesi dell'America Latina è paese per paese e le sue condizioni si verificano sul mercato e sul prodotto specifici in fase di trattativa."
+        "value": "Dieci referenze hanno la notifica europea CPNP. La registrazione nei paesi dell'America Latina è paese per paese e le sue condizioni si verificano sul mercato e sul prodotto specifici in fase di trattativa."
       },
       {
         "label": "Campioni",
@@ -144,9 +150,9 @@
     "cta_btn": "Contattare tramite Teranova",
     "more": "Apri il profilo →",
     "verified_suppliers": "Fornitori verificati",
-    "certs_h": "Certificazioni e registrazioni",
-    "certs_note": "Dichiarato dall'azienda. Le copie dei documenti di supporto vengono fornite in fase di trattativa.",
+    "certs_h": "Documenti e test",
+    "certs_note": "Le copie dei documenti di supporto vengono fornite in fase di trattativa.",
     "gallery_h": "I prodotti dei tre marchi",
-    "gallery_note": "Immagini dai cataloghi Joycos inviati dall’azienda dopo la Seoul Beauty Week 2026."
+    "gallery_note": ""
   }
 }

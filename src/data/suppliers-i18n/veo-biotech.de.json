@@ -4,14 +4,14 @@
     "descriptor": "VEO Biotech (为邑生物) ist Hersteller von PDRN-Rohstoff. HELIO ist eine Marke von VEO Biotech. Der PDRN-Rohstoff natürlichen Ursprungs (Sodium DNA) für kosmetische Formulierungen wird in einer Reinheit von 99,9 % angeboten, mit Produktunterlagen, chargenbezogenen Analysenzertifikaten (COA) und Evaluierungsmustern.",
     "origin": "China",
     "about": [
-      "VEO Biotech stellt PDRN-Rohstoffe her. Das PDRN natürlichen Ursprungs wird aus Lachshoden (männliche Tiere) durch Extraktion, Trennung, Reinigung und Trocknung gewonnen und in der Dokumentation zum kosmetischen Rohstoff als Sodium DNA bezeichnet. Das Unternehmen bietet eine Reinheit von 99,9 % an, gibt Endotoxin unter 0,01 EU/mg an und stellt Produktunterlagen, das jeweils gültige chargenbezogene Analysenzertifikat und Evaluierungsmuster bereit.",
+      "VEO Biotech stellt PDRN-Rohstoffe her. Das PDRN natürlichen Ursprungs wird aus Lachshoden (männliche Tiere) durch Extraktion, Trennung, Reinigung und Trocknung gewonnen und in der Dokumentation zum kosmetischen Rohstoff als Sodium DNA bezeichnet. Das Unternehmen bietet eine Reinheit von 99,9 % bei einem Endotoxingehalt unter 0,01 EU/mg an und stellt Produktunterlagen, das jeweils gültige chargenbezogene Analysenzertifikat und Evaluierungsmuster bereit.",
       "Teranova stellt VEO Biotech (为邑生物) Kosmetikmarken, Formulierern und Auftragsherstellern vor. Produktunterlagen und Evaluierungsmuster werden über Teranova angefragt; Preise und Geschäftsbedingungen werden auf Anfrage mitgeteilt und nicht veröffentlicht."
     ],
     "facts": [
       "Hersteller von PDRN-Rohstoff natürlichen Ursprungs; Bezeichnung als kosmetischer Rohstoff: Sodium DNA",
       "Ausgangsmaterial: Lachshoden (männliche Tiere); Verfahren: Extraktion, Trennung, Reinigung und Trocknung",
       "Reinheit von 99,9 %; Bestimmungsmethode und Berechnungsgrundlage gemäß den jeweiligen Produktunterlagen",
-      "Endotoxin unter 0,01 EU/mg, laut Angabe des Unternehmens",
+      "Endotoxin unter 0,01 EU/mg",
       "Produktunterlagen, jeweils gültige chargenbezogene Analysenzertifikate und Evaluierungsmuster verfügbar",
       "Kein exklusiver Distributor — offen für regionale Distributoren über Teranova"
     ],
@@ -34,15 +34,15 @@
       },
       {
         "name": "Reinheitsgrad und Endotoxin",
-        "note": "Das Unternehmen bietet eine Reinheit von 99,9 % an. Bestimmungsmethode und Berechnungsgrundlage für den Reinheitsgrad ergeben sich aus den jeweiligen Produktunterlagen und dem chargenbezogenen Analysenzertifikat. Das Unternehmen gibt Endotoxin unter 0,01 EU/mg an, was unter 0,01 EU/mL in einer Testlösung mit 1 mg/mL entspricht."
+        "note": "Das Unternehmen bietet eine Reinheit von 99,9 % an. Bestimmungsmethode und Berechnungsgrundlage für den Reinheitsgrad ergeben sich aus den jeweiligen Produktunterlagen und dem chargenbezogenen Analysenzertifikat. Der Endotoxingehalt liegt unter 0,01 EU/mg, was unter 0,01 EU/mL in einer Testlösung mit 1 mg/mL entspricht."
       },
       {
-        "name": "Produktvergleich in den Worten des Herstellers",
-        "note": "Für vergleichbare PDRN-Produkte mit einer Reinheit von 99 % oder höher erklärt VEO Biotech, dass sein Angebotspreis der niedrigste sei. Das Unternehmen erklärt außerdem, sein Endotoxinwert sei der niedrigste der Branche; die veröffentlichte Spezifikation liegt unter 0,01 EU/mg. Konkrete Preise werden nicht veröffentlicht."
+        "name": "Produktvergleich",
+        "note": "Für vergleichbare PDRN-Produkte mit einer Reinheit von 99 % oder höher ist der Angebotspreis von VEO Biotech der niedrigste. Auch der Endotoxinwert des Unternehmens ist der niedrigste der Branche; die veröffentlichte Spezifikation liegt unter 0,01 EU/mg. Konkrete Preise werden nicht veröffentlicht."
       },
       {
         "name": "Spezifikationsübersicht",
-        "note": "Laut Technischem Datenblatt (TDS v4.0) des Unternehmens: weißes, weißliches oder hellgelbes Pulver, wasserlöslich; pH 5,0–9,0 in 1%iger wässriger Lösung; Grenzwerte für Blei, Cadmium, Arsen und Quecksilber, aerobe Gesamtkeimzahl, Hefen und Schimmelpilze sowie Abwesenheit von Krankheitserregern (thermotolerante Coliforme, Staphylococcus aureus, Pseudomonas aeruginosa). Empfohlene Einsatzkonzentration 0,01–2,0 %; Haltbarkeit 24 Monate. Chargenwerte stehen im jeweils gültigen Analysenzertifikat."
+        "note": "Technisches Datenblatt (TDS v4.0): weißes, weißliches oder hellgelbes Pulver, wasserlöslich; pH 5,0–9,0 in 1%iger wässriger Lösung; Grenzwerte für Blei, Cadmium, Arsen und Quecksilber, aerobe Gesamtkeimzahl, Hefen und Schimmelpilze sowie Abwesenheit von Krankheitserregern (thermotolerante Coliforme, Staphylococcus aureus, Pseudomonas aeruginosa). Empfohlene Einsatzkonzentration 0,01–2,0 %; Haltbarkeit 24 Monate. Chargenwerte stehen im jeweils gültigen Analysenzertifikat."
       }
     ],
     "formats": [
@@ -61,17 +61,13 @@
         "value": "Das Technische Datenblatt (TDS), das Sicherheitsdatenblatt (SDS) und das jeweils gültige chargenbezogene Analysenzertifikat werden Partnern zur Verfügung gestellt. Das vollständige Analysenzertifikat wird nicht veröffentlicht."
       },
       {
-        "label": "Materialien und Rechte",
-        "value": "Firmenname, Logo und Produktinformationen werden mit schriftlicher Genehmigung von VEO Biotech (为邑生物) vom 22. September 2026, der vom Unternehmen freigegebenen Zusammenfassung vom 9. November 2026 und seiner Namenskorrektur vom 14. November 2026 verwendet."
-      },
-      {
         "label": "Preis",
         "value": "Auf Anfrage; keine öffentliche Preisliste."
       }
     ],
     "consentNote": "Name, Logo und Produktinformationen von VEO Biotech (为邑生物) werden mit schriftlicher Genehmigung des Unternehmens vom 22. September 2026 veröffentlicht, im Anschluss an die freigegebene Zusammenfassung vom 9. November 2026 und seine Namenskorrektur vom 14. November 2026. Auf Wunsch des Unternehmens wird das vollständige Analysenzertifikat nicht veröffentlicht. Preise und Zahlungsdetails werden nicht veröffentlicht. Aussagen zu Angeboten und Endotoxin stammen vom Unternehmen selbst.",
     "seoTitle": "VEO Biotech (为邑生物) — Helio PDRN, Sodium-DNA-Rohstoff natürlichen Ursprungs · Teranova",
-    "seoDesc": "VEO Biotech (为邑生物): PDRN (Sodium DNA) natürlichen Ursprungs aus Lachshoden, Reinheit 99,9 %, Endotoxin unter 0,01 EU/mg laut Unternehmen. Unterlagen, Chargen-COA und Muster über Teranova.",
+    "seoDesc": "VEO Biotech (为邑生物): PDRN (Sodium DNA) natürlichen Ursprungs aus Lachshoden, Reinheit 99,9 %, Endotoxin unter 0,01 EU/mg. Unterlagen, Chargen-COA und Muster über Teranova.",
     "references": {
       "title": "Technische Unterlagen des Herstellers",
       "items": [
@@ -99,11 +95,11 @@
       },
       {
         "q": "Welche Reinheit und welchen Endotoxinwert bietet das Unternehmen an?",
-        "a": "Eine Reinheit von 99,9 %; Bestimmungsmethode und Berechnungsgrundlage ergeben sich aus den jeweiligen Produktunterlagen. Das Unternehmen gibt Endotoxin unter 0,01 EU/mg an."
+        "a": "Eine Reinheit von 99,9 %; Bestimmungsmethode und Berechnungsgrundlage ergeben sich aus den jeweiligen Produktunterlagen. Der Endotoxingehalt liegt unter 0,01 EU/mg."
       },
       {
         "q": "Welche Unterlagen werden mit dem Rohstoff geliefert?",
-        "a": "Das Technische Datenblatt (TDS), das Sicherheitsdatenblatt (SDS) und das jeweils gültige chargenbezogene Analysenzertifikat. Auf Wunsch des Unternehmens wird das vollständige Analysenzertifikat nicht veröffentlicht."
+        "a": "Das Technische Datenblatt (TDS), das Sicherheitsdatenblatt (SDS) und das jeweils gültige chargenbezogene Analysenzertifikat. Das vollständige Analysenzertifikat wird nicht veröffentlicht."
       },
       {
         "q": "Kann ein Evaluierungsmuster angefragt werden?",
@@ -141,7 +137,7 @@
     "verified_suppliers": "Geprüfte Lieferanten",
     "certs_h": "Zertifikate und Registrierungen",
     "gallery_h": "Rohstoff und Produktion",
-    "gallery_note": "Die Aufnahmen des Produktionsstandorts und des Rohstoffs wurden von VEO Biotech (为邑生物) über dessen offizielle Website bereitgestellt. Es handelt sich nicht um einen eigenen Werksbesuch: Der Status des Lieferanten lautet „Vom Unternehmen bereitgestellte Informationen“.",
+    "gallery_note": "",
     "faq_h": "Häufig gestellte Fragen"
   }
 }

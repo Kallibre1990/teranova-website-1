@@ -7,14 +7,14 @@
       "Joycos Ltd., aynı anda üç marka yürüten Seul merkezli bir Kore şirketidir. Platformumuz için alışılmadık bir yapı: tedarikçi genelde tek bir isimle gelir, burada bakım ve makyaj aynı çatı altında.",
       "HUKSAMSOO siyah ginseng üzerine kuruludur. TRUE ISLAND iki seri yürütür: bal, arı sütü ve propolis ile Honey Bee, buzul suyu ile Alaska Aqua. HOPE GIRL ise makyaj: baz, göz ve dudak.",
       "Satın almacı için bu, rafı tek kaynaktan kurabilmek demektir. Yaşlanma karşıtı bakım, nemlendirme, güneş koruma ve makyaj tek muhataptan, tek sözleşmeyle ve tek sevkiyatta gelir.",
-      "Şirket verilerine göre on üründe Avrupa CPNP bildirimi bulunuyor. Markalar uluslararası pazar yerlerinde ve Kore perakendesinde satılıyor."
+      "On üründe Avrupa CPNP bildirimi bulunuyor. Markalar uluslararası pazar yerlerinde ve Kore perakendesinde satılıyor."
     ],
     "facts": [
       "Joycos Ltd., Seul, Seocho; üç marka yürütür: HUKSAMSOO, TRUE ISLAND ve HOPE GIRL",
-      "Katalogda Avrupa CPNP işareti Honey Bee serisinin on ürününde yer alıyor",
+      "Avrupa CPNP işareti: Honey Bee serisinin on ürünü",
       "HUKSAMSOO: dokuz kez buharlanıp dokuz kez kurutulan siyah ginseng, düşük sıcaklıkta yaklaşık 1.200 saat",
-      "HUKSAMSOO kataloğunda kırışıklık ve aydınlatma için KFDA işlevsellik işareti belirtiliyor",
-      "Alaska Aqua Hyaluron Sun Cream SPF50+ PA++++ ve üçlü işlevsellik olarak belirtiliyor",
+      "HUKSAMSOO: kırışıklık ve aydınlatma için KFDA işlevsellik işareti",
+      "Alaska Aqua Hyaluron Sun Cream SPF50+ PA++++ ve üçlü işlevselliğe sahiptir",
       "Kirpik serumu Magic Lash vegan işareti ve patentli BotaCair bileşeni taşıyor",
       "Kore perakendesi: Coupang, Naver Smart Store, MUSINSA, ABLY, BRANDI ve Myeongdong'daki K-beauty mağazaları"
     ],
@@ -28,11 +28,11 @@
     "lines": [
       {
         "name": "HUKSAMSOO — siyah ginseng serisi",
-        "note": "Altı ürün: su esansı 150 ml, emülsiyon 120 ml, yoğun sıkılaştırıcı serum 40 ml, krem 50 ml, göz kremi 20 ml ve temizleme köpüğü 150 ml. Şirket esansta niasinamid 50.000 ppm ve pantenol 50.000 ppm, emülsiyon ve göz kreminde niasinamid 20.000 ppm ile adenozin 400 ppm belirtiyor. Paraben, denatüre alkol, yapay renklendirici ve mineral yağ içermediği belirtiliyor."
+        "note": "Altı ürün: su esansı 150 ml, emülsiyon 120 ml, yoğun sıkılaştırıcı serum 40 ml, krem 50 ml, göz kremi 20 ml ve temizleme köpüğü 150 ml. Esansta niasinamid 50.000 ppm ve pantenol 50.000 ppm, emülsiyon ve göz kreminde niasinamid 20.000 ppm ile adenozin 400 ppm bulunur. Paraben, denatüre alkol, yapay renklendirici ve mineral yağ içermez."
       },
       {
         "name": "HUKSAMSOO Black Ginseng EX PDRN Shot 120",
-        "note": "30 ml'lik ayrı bir konsantre. Şirket doğal süngerden işlenmiş spiküllerle iletimi, ginseng DNA'sından elde edilen ginseng PDRN'sini, lipozom formunda süt kaynaklı eksozomları ve sekiz peptitli kompleksi anlatıyor. Katalogda kırışıklık ve aydınlatma için KFDA işlevsellik işareti var."
+        "note": "30 ml'lik ayrı bir konsantre. Doğal süngerden işlenmiş spiküllerle iletim, ginseng DNA'sından elde edilen ginseng PDRN'si, lipozom formunda süt kaynaklı eksozomlar ve sekiz peptitli kompleks öne çıkar. Kırışıklık ve aydınlatma için KFDA işlevsellik işareti bulunur."
       },
       {
         "name": "TRUE ISLAND · Honey Bee",
@@ -40,7 +40,7 @@
       },
       {
         "name": "TRUE ISLAND · Alaska Aqua",
-        "note": "Alaska buzul suyu ve üçlü hyaluronik asit temelli nemlendirme serisi. Altı ürün: temizleme köpüğü, jel krem, SPF50+ PA++++ güneş kremi, serum, tonik ve yoğun nem maskesi. Şirket 7 Eylül 2026'da bu serinin üretiminin geçici olarak durdurulduğunu ve sipariş miktarı onaylandığında yeniden başlayacağını bildirdi."
+        "note": "Alaska buzul suyu ve üçlü hyaluronik asit temelli nemlendirme serisi. Altı ürün: temizleme köpüğü, jel krem, SPF50+ PA++++ güneş kremi, serum, tonik ve yoğun nem maskesi. Bu serinin üretimi geçici olarak durdurulmuştur ve sipariş miktarı onaylandığında yeniden başlayacaktır."
       },
       {
         "name": "HOPE GIRL — makyaj",
@@ -50,19 +50,19 @@
     "tech": [
       {
         "name": "Dokuz kez işlenen siyah ginseng",
-        "note": "Şirket süreci şöyle anlatıyor: ginseng dokuz kez buharlanıp kurutulur, düşük sıcaklıkta yaklaşık 1.200 saat. Verilerine göre bu sırada Rg3 saponin içeriği belirgin biçimde artar ve şirket bu saponini kolajen sentezine bağlar."
+        "note": "Süreç şöyle: ginseng dokuz kez buharlanıp kurutulur, düşük sıcaklıkta yaklaşık 1.200 saat. Bu sırada Rg3 saponin içeriği belirgin biçimde artar ve bu saponin kolajen sentezine bağlanır."
       },
       {
         "name": "Spikülle iletim",
-        "note": "Black Ginseng EX PDRN Shot 120'de doğal süngerden işlenmiş spiküller belirtiliyor. Şirket bunları boynuzsu tabakada mikro kanallar açarak etkin maddelerin sıradan uygulamaya göre daha derine gitmesine yardımcı olan mikro iğneler olarak tanımlıyor."
+        "note": "Black Ginseng EX PDRN Shot 120'de doğal süngerden işlenmiş spiküller belirtiliyor. Bunlar, boynuzsu tabakada mikro kanallar açarak etkin maddelerin sıradan uygulamaya göre daha derine gitmesine yardımcı olan mikro iğnelerdir."
       },
       {
         "name": "Bitkisel kaynaklı PDRN",
-        "note": "Şirket bu serideki PDRN'nin hayvansal değil, ginseng DNA'sından elde edildiğini belirtiyor. Lipozom formunda süt kaynaklı eksozomlar ve sekiz peptitli kompleks ayrıca belirtiliyor."
+        "note": "Bu serideki PDRN hayvansal değil, ginseng DNA'sından elde edilir. Lipozom formunda süt kaynaklı eksozomlar ve sekiz peptitli kompleks ayrıca belirtiliyor."
       },
       {
         "name": "Buzul suyu ve üçlü hyaluronik asit",
-        "note": "Alaska Aqua serisi Alaska buzul suyu ve farklı moleküler ağırlıkta üç hyaluronik asit formu üzerine kurulu; şirket bunları farklı derinliklerdeki nemlendirmeye göre eşleştirdiğini söylüyor."
+        "note": "Alaska Aqua serisi Alaska buzul suyu ve farklı moleküler ağırlıkta üç hyaluronik asit formu üzerine kurulu; bunlar farklı derinliklerdeki nemlendirmeye göre eşleştirilmiştir."
       },
       {
         "name": "Tek sevkiyatta üç marka",
@@ -80,21 +80,27 @@
       "Yüz, göz ve dudak makyajı"
     ],
     "catalog_notes": [
-      "", "", "", "", "", "", "",
-      "AB CPNP bildirimi — yalnızca Sweet Rose kokusu için, üretici beyanına göre.",
-      "AB CPNP bildirimi — üretici beyanına göre.",
-      "AB CPNP bildirimi — üretici beyanına göre.",
-      "AB CPNP bildirimi — üretici beyanına göre.",
       "",
-      "AB CPNP bildirimi — üretici beyanına göre.",
-      "AB CPNP bildirimi — üretici beyanına göre.",
-      "AB CPNP bildirimi — üretici beyanına göre.",
-      "AB CPNP bildirimi — üretici beyanına göre.",
-      "AB CPNP bildirimi — üretici beyanına göre.",
-      "AB CPNP bildirimi — üretici beyanına göre.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "AB CPNP bildirimi — yalnızca Sweet Rose kokusu için.",
+      "AB CPNP bildirimi.",
+      "AB CPNP bildirimi.",
+      "AB CPNP bildirimi.",
+      "",
+      "AB CPNP bildirimi.",
+      "AB CPNP bildirimi.",
+      "AB CPNP bildirimi.",
+      "AB CPNP bildirimi.",
+      "AB CPNP bildirimi.",
+      "AB CPNP bildirimi.",
       ""
     ],
-    "exportNote": "Şirket yurt dışında distribütör arıyor. Önce Avrupa ve ABD'yi anmıştı; 3 Eylül 2026'da Joycos Latin Amerika'ya ilgisini yazılı olarak doğruladı ve orada henüz alıcısı olmadığını, pazarın kendisine açık olduğunu belirtti. Teranova Latin ve Kuzey Amerika'yı yürütür ve bitkisel bakımla uygun fiyatlı makyajın tuttuğu ülke ve kanalları markalara eşler.",
+    "exportNote": "Şirket yurt dışında distribütör arıyor. Önce Avrupa ve ABD hedefleniyor; Latin Amerika'ya da ilgi var, orada henüz alıcısı yok ve pazar açık. Teranova Latin ve Kuzey Amerika'yı yürütür ve bitkisel bakımla uygun fiyatlı makyajın tuttuğu ülke ve kanalları markalara eşler.",
     "terms": [
       {
         "label": "İşbirliği biçimleri",
@@ -102,7 +108,7 @@
       },
       {
         "label": "Coğrafya",
-        "value": "Şirket Latin ve Kuzey Amerika'ya ilgisini doğruladı. Yayın izni münhasır değildir: Teranova onun acentesi ya da distribütörü değildir."
+        "value": "Şirket Latin ve Kuzey Amerika ile ilgileniyor. Teranova onun acentesi ya da distribütörü değildir."
       },
       {
         "label": "Fiyatlar",
@@ -114,7 +120,7 @@
       },
       {
         "label": "Belgeler",
-        "value": "Şirket verilerine göre on üründe Avrupa CPNP bildirimi var. Latin Amerika ülkelerinde kayıt ülke bazındadır ve koşulları anlaşma aşamasında ilgili pazar ve ürün için doğrulanır."
+        "value": "On üründe Avrupa CPNP bildirimi var. Latin Amerika ülkelerinde kayıt ülke bazındadır ve koşulları anlaşma aşamasında ilgili pazar ve ürün için doğrulanır."
       },
       {
         "label": "Numuneler",
@@ -144,9 +150,9 @@
     "cta_btn": "Teranova üzerinden iletişime geçin",
     "more": "Profili aç →",
     "verified_suppliers": "Doğrulanmış tedarikçiler",
-    "certs_h": "Sertifikalar ve kayıtlar",
-    "certs_note": "Şirket beyanıdır. Destekleyici belgelerin kopyaları işlem aşamasında sağlanır.",
+    "certs_h": "Belgeler ve testler",
+    "certs_note": "Destekleyici belgelerin kopyaları işlem aşamasında sağlanır.",
     "gallery_h": "Üç markanın ürünleri",
-    "gallery_note": "Şirketin 2026 Seoul Beauty Week sonrasında gönderdiği Joycos kataloglarından kareler."
+    "gallery_note": ""
   }
 }

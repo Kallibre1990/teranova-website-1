@@ -16,7 +16,6 @@
       "Hipoalerjeniklik ve etkinlik için bağımsız laboratuvar testleri — pirinç hattı ve Reti Core / Reju Core kremleri"
     ],
     "channels": [
-      "Uluslararası güzellik fuarları (Beauty World)",
       "Uluslararası B2B tedarik — Teranova üzerinden"
     ],
     "lines": [
@@ -62,7 +61,7 @@
       "Tonik",
       "Temizleme köpüğü"
     ],
-    "exportNote": "Toptan fiyatlar ve minimum sipariş değeri, talep üzerine Teranova aracılığıyla alıcılarla paylaşılır.",
+    "exportNote": "Toptan fiyatlar, talep üzerine Teranova aracılığıyla alıcılarla paylaşılır.",
     "terms": [
       {
         "label": "Tedarik şartları",
@@ -136,7 +135,7 @@
     "for_whom": "Kimler için:",
     "lines_h": "Ürün serileri",
     "catalog_h": "Ürün kataloğu",
-    "tech_h": "Yetkinlikler ve üretim",
+    "tech_h": "Teknolojiler",
     "products_h": "Ürünler",
     "products_note": "NAAP'ın altı hat boyunca 31 ürünü: Reti & Reju Core kremleri, on ampul, on beş yaprak maske, Layer Shield bariyer kremi ve pirinç serisi.",
     "formats_h": "Ürün formatları",
@@ -145,7 +144,7 @@
     "download_btn": "Koşulları indir (PDF)",
     "price_btn": "Fiyat listesini indir (PDF)",
     "pres_btn": "Sunumu indir (PDF)",
-    "terms_disc": "Fiyatlar ve koşullar tahminidir ve işlem aşamasında Teranova aracılığıyla netleştirilir. Tedarikçinin doğrudan iletişim bilgileri yayımlanmaz. Kayıt referansları (EU CPNP, US MoCRA) düzenleyici onayı değildir.",
+    "terms_disc": "Fiyatlar ve koşullar tahminidir ve işlem aşamasında Teranova aracılığıyla netleştirilir. Tedarikçinin doğrudan iletişim bilgileri yayımlanmaz.",
     "cta_h": "Bu tedarikçi ilginizi çekti mi?",
     "cta_d": "Bizimle iletişime geçin — Teranova ilk temastan teslimata kadar müzakereyi, doğrulamayı ve işlemin takibini düzenler.",
     "cta_btn": "Teranova aracılığıyla iletişime geçin",

@@ -16,7 +16,6 @@
       "低刺激性・効果に関する独立試験機関のテスト — ライスラインおよびReti Core / Reju Coreクリーム"
     ],
     "channels": [
-      "国際美容見本市（Beauty World）",
       "国際B2B供給 — Teranova経由"
     ],
     "lines": [
@@ -62,7 +61,7 @@
       "トナー",
       "洗顔フォーム"
     ],
-    "exportNote": "卸売価格および最低発注金額は、Teranova経由で購入希望者の要望に応じて共有されます。",
+    "exportNote": "卸売価格は、Teranova経由で購入希望者の要望に応じて共有されます。",
     "terms": [
       {
         "label": "供給条件",
@@ -136,7 +135,7 @@
     "for_whom": "対象：",
     "lines_h": "製品ライン",
     "catalog_h": "製品カタログ",
-    "tech_h": "能力と生産",
+    "tech_h": "技術",
     "products_h": "製品",
     "products_note": "NAAPの6ラインにわたる31品目:Reti & Reju Coreクリーム、アンプル10種、シートマスク15種、Layer Shieldバリアクリーム、ライスラインです。",
     "formats_h": "製品形態",
@@ -145,7 +144,7 @@
     "download_btn": "協業条件をダウンロード (PDF)",
     "price_btn": "価格表をダウンロード (PDF)",
     "pres_btn": "会社案内をダウンロード (PDF)",
-    "terms_disc": "価格と条件は参考であり、Teranova を通じた取引段階で最終確定します。サプライヤーの直接の連絡先は公開されません。登録参照（EU CPNP、US MoCRA）は規制当局の承認ではありません。",
+    "terms_disc": "価格と条件は参考であり、Teranova を通じた取引段階で最終確定します。サプライヤーの直接の連絡先は公開されません。",
     "cta_h": "このサプライヤーにご関心がありますか？",
     "cta_d": "お問い合わせください——Teranova が交渉、確認、そして取引全体を、最初の接触から供給まで支援します。",
     "cta_btn": "Teranova を通じて連絡",
