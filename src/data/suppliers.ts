@@ -586,6 +586,21 @@ import naapHe from './suppliers-i18n/naap.he.json';
 import naapHi from './suppliers-i18n/naap.hi.json';
 import naapAr from './suppliers-i18n/naap.ar.json';
 import naapCatalog from './suppliers-i18n/naap.catalog.json';
+import missmoreRu from './suppliers-i18n/missmore.ru.json';
+import missmoreEn from './suppliers-i18n/missmore.en.json';
+import missmoreKo from './suppliers-i18n/missmore.ko.json';
+import missmoreZh from './suppliers-i18n/missmore.zh.json';
+import missmoreJa from './suppliers-i18n/missmore.ja.json';
+import missmoreIt from './suppliers-i18n/missmore.it.json';
+import missmoreDe from './suppliers-i18n/missmore.de.json';
+import missmoreFr from './suppliers-i18n/missmore.fr.json';
+import missmoreTr from './suppliers-i18n/missmore.tr.json';
+import missmoreEs from './suppliers-i18n/missmore.es.json';
+import missmorePt from './suppliers-i18n/missmore.pt.json';
+import missmoreHe from './suppliers-i18n/missmore.he.json';
+import missmoreHi from './suppliers-i18n/missmore.hi.json';
+import missmoreAr from './suppliers-i18n/missmore.ar.json';
+import missmoreCatalog from './suppliers-i18n/missmore.catalog.json';
 import dBraunersRu from './suppliers-i18n/d-brauners.ru.json';
 import dBraunersEn from './suppliers-i18n/d-brauners.en.json';
 import dBraunersKo from './suppliers-i18n/d-brauners.ko.json';
@@ -4344,6 +4359,33 @@ export const suppliers: SupplierProfile[] = [
       ar: mk(siorisAr as any),
     },
   },
+
+  {
+    slug: 'missmore',
+    category: 'cosmetics',
+    country: 'kr',
+    name: 'Missmore Co., Ltd.',
+    brand: 'MISSMORE · LOOX',
+    status: 'provided',
+    legalRole: 'owner',
+    /* Согласие на публикацию профиля и соцсетей — письмо 옥민경 (Ok Min-kyung)
+       01.12.2026 11:26 KST (msg 1a22f6cb5831b51f, ящик Ирины): профиль
+       «트랜디프로덕트와 미스모아(LOOX 브랜드 포함)» и использование их
+       материалов в соцсетях. Обе компании (Trendy Product, MISSMORE) и марка
+       LOOX названы ими самими. Материалы: каталог missmore e-catalog 2025,
+       Royal Shower peeling pad (26.3.4), FOOT STORY Product Proposal
+       (01.06.2026). Оптовые цены не публикуются (R-082), контакты марки на
+       странице не выводятся. Сертификатов и регистраций в материалах нет. */
+    brandColors: { deep: '#2b2b35', sky: '#e9a9a6', accent: '#d8453f', bg: '#fbf6f5' },
+    voice: 'natural',
+    logoUrl: '/img/suppliers/missmore/logo.png',
+    catalog: missmoreCatalog as SupplierProfile['catalog'],
+    certs: [],
+    i18n: {
+      ru: mk(missmoreRu as any), en: mk(missmoreEn as any), ko: mk(missmoreKo as any), zh: mk(missmoreZh as any), ja: mk(missmoreJa as any), it: mk(missmoreIt as any), de: mk(missmoreDe as any), fr: mk(missmoreFr as any), tr: mk(missmoreTr as any), es: mk(missmoreEs as any), pt: mk(missmorePt as any), he: mk(missmoreHe as any), hi: mk(missmoreHi as any), ar: mk(missmoreAr as any),
+    },
+  },
+
 ];
 
 /* Каталог, витрины и счётчики показывают только видимые профили — скрытые

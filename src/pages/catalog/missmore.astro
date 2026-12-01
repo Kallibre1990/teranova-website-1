@@ -1,0 +1,17 @@
+---
+/* Профиль поставщика: MISSMORE · LOOX (Trendy Product, Missmore Co., Ltd.). Согласие — письмо 01.12.2026. */
+import Base from '../../layouts/Base.astro';
+import SupplierProfile from '../../components/pages/SupplierProfile.astro';
+import { supplierBySlug, supplierContent } from '../../data/suppliers';
+import { supplierJsonLd } from '../../data/jsonld';
+import { isHiddenSupplier } from '../../data/site';
+
+const lang = 'ru' as const;
+const profile = supplierBySlug('missmore')!;
+const c = supplierContent(profile, lang);
+const jsonLd = supplierJsonLd(lang, profile);
+---
+
+<Base lang={lang} path={`/catalog/${profile.slug}`} title={c.seoTitle} description={c.seoDesc} image={`/brand/og-${profile.slug}.png`} jsonLd={jsonLd} noindex={isHiddenSupplier(profile.slug)}>
+  <SupplierProfile lang={lang} profile={profile} />
+</Base>
