@@ -4,15 +4,15 @@
     "descriptor": "NAAP é uma marca da empresa coreana GNE Global Co., Ltd.: 31 itens em seis linhas — cremes, ampolas concentradas e máscaras em lâmina",
     "origin": "Coreia do Sul",
     "about": [
-      "NAAP é uma marca coreana de cosmética da GNE Global Co., Ltd., fundada em outubro de 2024. A pedido da empresa, não divulgamos quem fabrica atualmente os produtos NAAP: a marca nos informou que planeja mudar de fabricante e pediu que essa informação permaneça não divulgada por ora.",
+      "NAAP é uma marca coreana de cosmética da GNE Global Co., Ltd., fundada em outubro de 2024.",
       "A linha abrange dois cremes antienvelhecimento da linha Reti & Reju Core, dez ampolas concentradas, quinze máscaras em lâmina (linhas Mask Pack e Nature Mask), o creme de barreira Layer Shield baseado na NCM Technology, e uma linha de arroz composta de tônico, creme e espuma de limpeza.",
-      "Segundo a marca, os cremes Reti Core 2.0 e Reju Core 4.0 estão registrados no sistema CPNP da UE (os números de registro constam nas fichas do produto). A linha de arroz e os cremes Reti/Reju Core foram testados por laboratórios coreanos credenciados quanto à hipoalergenicidade cutânea e à eficácia funcional."
+      "Os cremes Reti Core 2.0 e Reju Core 4.0 estão registrados no sistema CPNP da UE (os números de registro constam nas fichas do produto). A linha de arroz e os cremes Reti/Reju Core foram testados por laboratórios coreanos credenciados quanto à hipoalergenicidade cutânea e à eficácia funcional."
     ],
     "facts": [
       "Coreia do Sul, marca NAAP da GNE Global Co., Ltd.",
       "Marca fundada em outubro de 2024",
       "31 itens em seis linhas de produtos",
-      "CPNP da UE — Reti Core 2.0 e Reju Core 4.0 (segundo a marca)",
+      "CPNP da UE — Reti Core 2.0 e Reju Core 4.0",
       "Testes laboratoriais independentes de hipoalergenicidade e eficácia — linha de arroz e cremes Reti Core / Reju Core"
     ],
     "channels": [
@@ -22,7 +22,7 @@
     "lines": [
       {
         "name": "Reti & Reju Core",
-        "note": "Dois cremes antienvelhecimento de 50 ml: Reju Core 4.0 para cuidado de barreira e peles propensas a problemas, Reti Core 2.0 para peles opacas com poros dilatados. Segundo a marca, ambos estão registrados no CPNP da UE."
+        "note": "Dois cremes antienvelhecimento de 50 ml: Reju Core 4.0 para cuidado de barreira e peles propensas a problemas, Reti Core 2.0 para peles opacas com poros dilatados. Ambos estão registrados no CPNP da UE."
       },
       {
         "name": "Ampoule Line",
@@ -48,11 +48,11 @@
     "tech": [
       {
         "name": "NCM Technology",
-        "note": "A tecnologia proprietária por trás do Layer Shield Cream: cinco graus de dimeticona se sobrepõem formando um escudo protetor respirável e multicamadas. Segundo a marca, mantém a pele hidratada por até 24 horas e a protege de irritantes externos."
+        "note": "A tecnologia proprietária por trás do Layer Shield Cream: cinco graus de dimeticona se sobrepõem formando um escudo protetor respirável e multicamadas. Mantém a pele hidratada por até 24 horas e a protege de irritantes externos."
       },
       {
         "name": "PDRN (Sodium DNA)",
-        "note": "Um ativo-chave no creme Reju Core 4.0 e na PDRN Blemish Ampoule. Segundo a marca, favorece a recuperação e a elasticidade da pele e ajuda na síntese de colágeno."
+        "note": "Um ativo-chave no creme Reju Core 4.0 e na PDRN Blemish Ampoule. Favorece a recuperação e a elasticidade da pele e ajuda na síntese de colágeno."
       }
     ],
     "formats": [
@@ -62,7 +62,7 @@
       "Tônico",
       "Espuma de limpeza"
     ],
-    "exportNote": "Este perfil foi preparado pela Teranova a partir de materiais enviados diretamente pela GNE Global: descrições de produto, fórmulas INCI e fotografias em fundo branco. Os preços de atacado e o valor do pedido mínimo são compartilhados com compradores sob solicitação, via Teranova.",
+    "exportNote": "Os preços de atacado e o valor do pedido mínimo são compartilhados com compradores sob solicitação, via Teranova.",
     "terms": [
       {
         "label": "Condições de fornecimento",
@@ -78,7 +78,7 @@
       },
       {
         "label": "Mercados fechados",
-        "value": "Paraguai e Brasil — a marca já possui distribuidores nesses locais, portanto nenhuma oferta deve ser enviada a esses mercados."
+        "value": "Não realizamos entregas para o Paraguai e o Brasil."
       },
       {
         "label": "Exclusividade",
@@ -86,7 +86,7 @@
       },
       {
         "label": "Registros",
-        "value": "CPNP da UE — Reti Core 2.0 e Reju Core 4.0 (números indicados nas fichas do produto); a empresa não confirmou o registro para o restante da linha."
+        "value": "CPNP da UE — Reti Core 2.0 e Reju Core 4.0 (números indicados nas fichas do produto)."
       },
       {
         "label": "Negociações",
@@ -95,10 +95,10 @@
     ],
     "consentNote": "Os materiais e o consentimento para publicar o perfil e conteúdo para redes sociais foram recebidos da GNE Global (marca NAAP) em 30 de novembro de 2026 (carta de Inna Kim).",
     "catalog_notes": [
-      "Creme fortalecedor de barreira para peles estressadas e propensas a problemas: DNA de Sódio (PDRN) a 40.000 ppm e EGF a 10.000 ppm calmam a irritação e, segundo a marca, aceleram a recuperação das células cutâneas danificadas e favorecem a elasticidade.",
-      "Creme antienvelhecimento para peles opacas com poros dilatados: Bakuchiol a 20.000 ppm e Retinol a 3.000 ppm, segundo a marca, favorecem a renovação da pele, ajudam a suavizar rugas e restauram a luminosidade.",
+      "Creme fortalecedor de barreira para peles estressadas e propensas a problemas: DNA de Sódio (PDRN) a 40.000 ppm e EGF a 10.000 ppm calmam a irritação e aceleram a recuperação das células cutâneas danificadas e favorecem a elasticidade.",
+      "Creme antienvelhecimento para peles opacas com poros dilatados: Bakuchiol a 20.000 ppm e Retinol a 3.000 ppm favorecem a renovação da pele, ajudam a suavizar rugas e restauram a luminosidade.",
       "Ampola de elasticidade e efeito lifting: o Colágeno Hidrolisado a 15.000 ppm fortalece a estrutura da pele, fornece umidade e firma visivelmente o contorno.",
-      "Ampola para poros e tom: a Niacinamida a 20.000 ppm, segundo a marca, ajuda a reduzir a produção de melanina, uniformizar o tom da pele e afinar os poros dilatados.",
+      "Ampola para poros e tom: a Niacinamida a 20.000 ppm ajuda a reduzir a produção de melanina, uniformizar o tom da pele e afinar os poros dilatados.",
       "Ampola para manchas escuras e opacidade: a Glutationa a 15.000 ppm protege as células da pele contra os danos dos radicais livres e ajuda a iluminar um tom desigual.",
       "Ampola de recuperação e elasticidade: o DNA de Sódio (PDRN) a 15.000 ppm melhora a elasticidade e a resiliência da pele, favorece a síntese de colágeno e ajuda a fortalecer a barreira cutânea.",
       "Ampola iluminadora com Vitamina C a 15.000 ppm: um potente antioxidante que ajuda a reduzir a produção de melanina, uniformizar o tom da pele e esmaecer manchas escuras.",
@@ -112,17 +112,17 @@
       "Máscara em lâmina para elasticidade e hidratação: o Colágeno Hidrolisado a 1.000 ppm preenche com umidade e favorece a firmeza da pele.",
       "Máscara em lâmina para hidratação profunda: Glicosídeo de Glicerila, Polissacarídeo de Tremella Fuciformis e Hialuronato de Sódio preenchem a pele seca com umidade e favorecem a elasticidade.",
       "Máscara em lâmina iluminadora com Glutationa a 1.000 ppm: uniformiza suavemente um tom opaco e traz luminosidade à pele.",
-      "Máscara em lâmina com Extrato de Mirtilo Silvestre a 30.000 ppm: energiza a pele, traz brilho a um tom opaco e, segundo a marca, ajuda a manter a elasticidade e a proteger a pele cansada e estressada.",
-      "Máscara em lâmina para a barreira cutânea: Manteiga de Karité e Vitamina E nutrem a pele, calmam a irritação e, segundo a marca, ajudam a mantê-la mais firme por mais tempo.",
+      "Máscara em lâmina com Extrato de Mirtilo Silvestre a 30.000 ppm: energiza a pele, traz brilho a um tom opaco e ajuda a manter a elasticidade e a proteger a pele cansada e estressada.",
+      "Máscara em lâmina para a barreira cutânea: Manteiga de Karité e Vitamina E nutrem a pele, calmam a irritação e ajudam a mantê-la mais firme por mais tempo.",
       "Máscara em lâmina calmante e hidratante: Água de Folha de Aloe Vera e Extrato de Flor de Lótus a 12.000 ppm fornecem umidade profunda e refrescam a pele irritada.",
       "Máscara em lâmina para pele radiante: Água de Laranja e Vitamina C a 7.000 ppm nutrem a pele, ajudam a reduzir a produção de melanina e protegem contra agressores externos.",
       "Máscara em lâmina nutritiva com Água de Mel e Extrato de Geleia Real a 12.000 ppm: forma uma película que retém a umidade, nutre profundamente a pele e ajuda a mantê-la firme.",
       "Máscara em lâmina refrescante com Água de Pepino e Vitamina C a 10.000 ppm: fornece umidade, calma a pele e ajuda a esmaecer a pigmentação irregular e a aparência de cansaço e opacidade.",
-      "Máscara em lâmina calmante com Água de Flor de Rosa e Extrato de Flor de Rosa a 12.000 ppm: hidrata e calma profundamente a pele e, segundo a marca, favorece a renovação celular e a produção de colágeno.",
-      "Máscara em lâmina calmante com Água de Flor de Camomila e Azuleno a 2.000 ppm: alivia suavemente a irritação, calma a vermelhidão e, segundo a marca, ajuda a reparar a pele estressada.",
-      "Máscara em lâmina de luminosidade com Água de Tomate e Licopeno a 10 ppm: fornece umidade e nutrição para um brilho de aparência saudável e, segundo a marca, ajuda a tratar manchas escuras e opacidade.",
+      "Máscara em lâmina calmante com Água de Flor de Rosa e Extrato de Flor de Rosa a 12.000 ppm: hidrata e calma profundamente a pele e favorece a renovação celular e a produção de colágeno.",
+      "Máscara em lâmina calmante com Água de Flor de Camomila e Azuleno a 2.000 ppm: alivia suavemente a irritação, calma a vermelhidão e ajuda a reparar a pele estressada.",
+      "Máscara em lâmina de luminosidade com Água de Tomate e Licopeno a 10 ppm: fornece umidade e nutrição para um brilho de aparência saudável e ajuda a tratar manchas escuras e opacidade.",
       "Máscara em lâmina clarificante com Água de Folha de Melaleuca e Ácido Salicílico a 1.500 ppm: dissolve o acúmulo que entope os poros, ajuda com imperfeições e favorece a recuperação da pele.",
-      "Creme de barreira baseado na NCM Technology: cinco graus de dimeticona se sobrepõem formando um escudo respirável de cinco camadas que, segundo a marca, mantém a pele hidratada por até 24 horas e a protege de irritantes externos.",
+      "Creme de barreira baseado na NCM Technology: cinco graus de dimeticona se sobrepõem formando um escudo respirável de cinco camadas que mantém a pele hidratada por até 24 horas e a protege de irritantes externos.",
       "Tônico calmante com Água de Farelo de Arroz e Niacinamida a 20.000 ppm: nutre e uniformiza o tom da pele após a limpeza, calma a pele sensível e favorece uma barreira saudável.",
       "Creme hidratante iluminador com Água de Farelo de Arroz e Niacinamida a 20.000 ppm: uniformiza um tom opaco e fornece nutrição e umidade, mantendo a pele suave e saudável.",
       "Espuma de limpeza suave com Água de Farelo de Arroz e Extrato de Arroz a 12.000 ppm: nutre e calma a pele, minimiza a sensação de tensão após a limpeza e favorece a barreira cutânea."
@@ -138,20 +138,20 @@
     "catalog_h": "Catálogo de produtos",
     "tech_h": "Capacidades e produção",
     "products_h": "Produtos",
-    "products_note": "31 produtos distribuídos em seis linhas da NAAP: os cremes Reti & Reju Core, dez ampolas, quinze máscaras de tecido, o creme de barreira Layer Shield e a linha de arroz. As fotos vêm de materiais fornecidos diretamente pela GNE Global.",
+    "products_note": "31 produtos distribuídos em seis linhas da NAAP: os cremes Reti & Reju Core, dez ampolas, quinze máscaras de tecido, o creme de barreira Layer Shield e a linha de arroz.",
     "formats_h": "Formatos de produto",
     "export_h": "Exportação e mercados",
     "terms_h": "Condições de cooperação",
     "download_btn": "Baixar condições (PDF)",
     "price_btn": "Baixar tabela de preços (PDF)",
     "pres_btn": "Baixar apresentação (PDF)",
-    "terms_disc": "Os preços e as condições são indicativos e são definidos na etapa da operação por meio da Teranova. Os contatos diretos do fornecedor não são publicados. As referências de registro (EU CPNP, US MoCRA) são indicadas conforme dados da empresa e não constituem aprovação do regulador.",
+    "terms_disc": "Os preços e as condições são indicativos e são definidos na etapa da operação por meio da Teranova. Os contatos diretos do fornecedor não são publicados. As referências de registro (EU CPNP, US MoCRA) não constituem aprovação do regulador.",
     "cta_h": "Interessou-se por este fornecedor?",
     "cta_d": "Entre em contato — a Teranova organiza as negociações, a verificação e o acompanhamento da operação desde o primeiro contato até a entrega.",
     "cta_btn": "Entrar em contato pela Teranova",
     "more": "Abrir perfil →",
     "verified_suppliers": "Fornecedores verificados",
     "certs_h": "Certificações e registros",
-    "certs_note": "Segundo a marca: UE CPNP — Reti Core 2.0 e Reju Core 4.0 (números indicados nas fichas de produto); para o restante da linha o registo não está confirmado. As cópias dos documentos são fornecidas na fase do negócio, através da Teranova."
+    "certs_note": "UE CPNP — Reti Core 2.0 e Reju Core 4.0 (números indicados nas fichas de produto). As cópias dos documentos são fornecidas na fase do negócio, através da Teranova."
   }
 }

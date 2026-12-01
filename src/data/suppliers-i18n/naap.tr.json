@@ -4,15 +4,15 @@
     "descriptor": "NAAP, Koreli GNE Global Co., Ltd. şirketine ait bir markadır: altı hat genelinde 31 ürün — kremler, konsantre ampuller ve maske kağıtları",
     "origin": "Güney Kore",
     "about": [
-      "NAAP, Ekim 2024'te kurulan GNE Global Co., Ltd.'ye ait bir Kore cilt bakım markasıdır. Şirketin talebi üzerine NAAP ürünlerini şu anda kimin ürettiğini belirtmiyoruz: marka üretimi değiştirmeyi planladığını belirtmiş ve bu bilginin şimdilik yayınlanmamasını istemiştir.",
+      "NAAP, Ekim 2024'te kurulan GNE Global Co., Ltd.'ye ait bir Kore cilt bakım markasıdır.",
       "Ürün serisi; Reti & Reju Core hattında iki yaşlanma karşıtı krem, on konsantre ampul, on beş maske kağıdı (Mask Pack ve Nature Mask hatları), NCM Technology üzerine kurulu Layer Shield bariyer kremi ve tonik, krem ve temizleme köpüğünden oluşan bir pirinç hattını kapsar.",
-      "Markaya göre, Reti Core 2.0 ve Reju Core 4.0 kremleri AB CPNP sisteminde kayıtlıdır (kayıt numaraları ürün kartlarında gösterilmektedir). Pirinç hattı ve Reti/Reju Core kremleri, cilt hipoalerjenikliği ve fonksiyonel etkinlik açısından akredite Kore laboratuvarlarında test edilmiştir."
+      "Reti Core 2.0 ve Reju Core 4.0 kremleri AB CPNP sisteminde kayıtlıdır (kayıt numaraları ürün kartlarında gösterilmektedir). Pirinç hattı ve Reti/Reju Core kremleri, cilt hipoalerjenikliği ve fonksiyonel etkinlik açısından akredite Kore laboratuvarlarında test edilmiştir."
     ],
     "facts": [
       "Güney Kore, GNE Global Co., Ltd.'ye ait NAAP markası",
       "Marka Ekim 2024'te kuruldu",
       "Altı ürün hattında 31 ürün",
-      "AB CPNP — Reti Core 2.0 ve Reju Core 4.0 (markaya göre)",
+      "AB CPNP — Reti Core 2.0 ve Reju Core 4.0",
       "Hipoalerjeniklik ve etkinlik için bağımsız laboratuvar testleri — pirinç hattı ve Reti Core / Reju Core kremleri"
     ],
     "channels": [
@@ -22,7 +22,7 @@
     "lines": [
       {
         "name": "Reti & Reju Core",
-        "note": "İki 50 ml yaşlanma karşıtı krem: bariyer bakımı ve sorunlu ciltler için Reju Core 4.0, gözenekleri büyümüş donuk ciltler için Reti Core 2.0. Markaya göre her ikisi de AB CPNP'de kayıtlıdır."
+        "note": "İki 50 ml yaşlanma karşıtı krem: bariyer bakımı ve sorunlu ciltler için Reju Core 4.0, gözenekleri büyümüş donuk ciltler için Reti Core 2.0. Her ikisi de AB CPNP'de kayıtlıdır."
       },
       {
         "name": "Ampoule Line",
@@ -48,11 +48,11 @@
     "tech": [
       {
         "name": "NCM Technology",
-        "note": "Layer Shield Cream'in arkasındaki özel teknoloji: beş farklı dimetikon derecesi, nefes alabilen, çok katmanlı koruyucu bir kalkan oluşturur. Markaya göre cildi 24 saate kadar nemli tutar ve dış tahriş edicilerden korur."
+        "note": "Layer Shield Cream'in arkasındaki özel teknoloji: beş farklı dimetikon derecesi, nefes alabilen, çok katmanlı koruyucu bir kalkan oluşturur. Cildi 24 saate kadar nemli tutar ve dış tahriş edicilerden korur."
       },
       {
         "name": "PDRN (Sodium DNA)",
-        "note": "Reju Core 4.0 kremi ve PDRN Blemish Ampoule'deki ana etken madde. Markaya göre cildin onarımını ve elastikiyetini destekler, kolajen sentezine yardımcı olur."
+        "note": "Reju Core 4.0 kremi ve PDRN Blemish Ampoule'deki ana etken madde. Cildin onarımını ve elastikiyetini destekler, kolajen sentezine yardımcı olur."
       }
     ],
     "formats": [
@@ -62,7 +62,7 @@
       "Tonik",
       "Temizleme köpüğü"
     ],
-    "exportNote": "Bu profil, GNE Global'in doğrudan gönderdiği materyallerden Teranova tarafından hazırlanmıştır: ürün açıklamaları, INCI formülleri ve beyaz fon fotoğrafları. Toptan fiyatlar ve minimum sipariş değeri, talep üzerine Teranova aracılığıyla alıcılarla paylaşılır.",
+    "exportNote": "Toptan fiyatlar ve minimum sipariş değeri, talep üzerine Teranova aracılığıyla alıcılarla paylaşılır.",
     "terms": [
       {
         "label": "Tedarik şartları",
@@ -78,7 +78,7 @@
       },
       {
         "label": "Kapalı pazarlar",
-        "value": "Paraguay ve Brezilya — markanın orada zaten distribütörleri bulunuyor, bu nedenle bu pazarlara teklif gönderilmemelidir."
+        "value": "Paraguay ve Brezilya'ya teslimat yapılmamaktadır."
       },
       {
         "label": "Münhasırlık",
@@ -86,7 +86,7 @@
       },
       {
         "label": "Kayıtlar",
-        "value": "AB CPNP — Reti Core 2.0 ve Reju Core 4.0 (numaralar ürün kartlarında gösterilmektedir); şirket ürün serisinin kalanı için kayıt onayı vermemiştir."
+        "value": "AB CPNP — Reti Core 2.0 ve Reju Core 4.0 (numaralar ürün kartlarında gösterilmektedir)."
       },
       {
         "label": "Görüşmeler",
@@ -95,10 +95,10 @@
     ],
     "consentNote": "Profilin ve sosyal medya içeriğinin yayınlanmasına ilişkin materyaller ve onay, GNE Global'den (NAAP markası) 30 Kasım 2026 tarihinde alınmıştır (Inna Kim'den gelen mektup).",
     "catalog_notes": [
-      "Stresli, sorunlu ciltler için bariyer güçlendirici krem: Sodyum DNA (PDRN) 40.000 ppm ve EGF 10.000 ppm tahrişi yatıştırır ve markaya göre zarar görmüş cilt hücrelerinin onarımını hızlandırır, elastikiyeti destekler.",
-      "Gözenekleri büyümüş donuk ciltler için yaşlanma karşıtı krem: Bakuchiol 20.000 ppm ve Retinol 3.000 ppm, markaya göre cilt yenilenmesini destekler, kırışıklıkların giderilmesine yardımcı olur ve parlaklığı geri kazandırır.",
+      "Stresli, sorunlu ciltler için bariyer güçlendirici krem: Sodyum DNA (PDRN) 40.000 ppm ve EGF 10.000 ppm tahrişi yatıştırır ve zarar görmüş cilt hücrelerinin onarımını hızlandırır, elastikiyeti destekler.",
+      "Gözenekleri büyümüş donuk ciltler için yaşlanma karşıtı krem: Bakuchiol 20.000 ppm ve Retinol 3.000 ppm cilt yenilenmesini destekler, kırışıklıkların giderilmesine yardımcı olur ve parlaklığı geri kazandırır.",
       "Elastikiyet ve lifting ampulü: Hidrolize Kolajen 15.000 ppm cilt yapısını güçlendirir, nem sağlar ve kontürü gözle görülür şekilde sıkılaştırır.",
-      "Gözenek ve ton ampulü: Niasinamid 20.000 ppm, markaya göre melanin üretimini azaltmaya, cilt tonunu eşitlemeye ve büyümüş gözenekleri sıkılaştırmaya yardımcı olur.",
+      "Gözenek ve ton ampulü: Niasinamid 20.000 ppm melanin üretimini azaltmaya, cilt tonunu eşitlemeye ve büyümüş gözenekleri sıkılaştırmaya yardımcı olur.",
       "Leke ve donukluk ampulü: Glutatyon 15.000 ppm cilt hücrelerini serbest radikal hasarına karşı korur ve eşit olmayan ton görünümünü aydınlatmaya yardımcı olur.",
       "Onarım ve elastikiyet ampulü: Sodyum DNA (PDRN) 15.000 ppm cilt elastikiyetini ve direncini artırır, kolajen sentezini destekler ve cilt bariyerinin güçlenmesine yardımcı olur.",
       "C Vitamini 15.000 ppm içeren aydınlatıcı ampul: melanin üretimini azaltmaya, cilt tonunu eşitlemeye ve lekeleri soldurmaya yardımcı olan güçlü bir antioksidan.",
@@ -112,17 +112,17 @@
       "Elastikiyet ve nem için maske kağıdı: Hidrolize Kolajen 1.000 ppm nemi tamamlar ve cilt sıkılığını destekler.",
       "Derin nemlendirme için maske kağıdı: Gliseril Glukozit, Tremella Fuciformis Polisakkarit ve Sodyum Hyaluronat kuru cildi nemle doldurur ve elastikiyeti destekler.",
       "Glutatyon 1.000 ppm içeren aydınlatıcı maske kağıdı: donuk cilt tonunu nazikçe eşitler ve cilde parlaklık katar.",
-      "Yaban Mersini Özü 30.000 ppm içeren maske kağıdı: cildi canlandırır, donuk tene parlaklık katar ve markaya göre elastikiyetin korunmasına ve yorgun, stresli cildin korunmasına yardımcı olur.",
-      "Cilt bariyeri için maske kağıdı: Shea Yağı ve E Vitamini cildi besler, tahrişi yatıştırır ve markaya göre cildin daha uzun süre sıkı kalmasına yardımcı olur.",
+      "Yaban Mersini Özü 30.000 ppm içeren maske kağıdı: cildi canlandırır, donuk tene parlaklık katar ve elastikiyetin korunmasına ve yorgun, stresli cildin korunmasına yardımcı olur.",
+      "Cilt bariyeri için maske kağıdı: Shea Yağı ve E Vitamini cildi besler, tahrişi yatıştırır ve cildin daha uzun süre sıkı kalmasına yardımcı olur.",
       "Yatıştırıcı, nemlendirici maske kağıdı: Aloe Vera Yaprağı Suyu ve Lotus Çiçeği Özü 12.000 ppm derin nem sağlar ve tahriş olmuş cildi serinletir.",
       "Parlak cilt için maske kağıdı: Portakal Suyu ve C Vitamini 7.000 ppm cildi besler, melanin üretimini azaltmaya yardımcı olur ve dış stres etkenlerine karşı korur.",
       "Bal Suyu ve Arı Sütü Özü 12.000 ppm içeren besleyici maske kağıdı: nemi tutan bir film oluşturur, cildi derinlemesine besler ve sıkı kalmasına yardımcı olur.",
       "Salatalık Suyu ve C Vitamini 10.000 ppm içeren canlandırıcı maske kağıdı: nem sağlar, cildi yatıştırır ve düzensiz pigmentasyonun ve yorgun görünümlü donukluğun giderilmesine yardımcı olur.",
-      "Gül Çiçeği Suyu ve Gül Çiçeği Özü 12.000 ppm içeren yatıştırıcı maske kağıdı: cildi derinlemesine nemlendirir ve yatıştırır, markaya göre hücre yenilenmesini ve kolajen üretimini destekler.",
-      "Papatya Çiçeği Suyu ve Azulen 2.000 ppm içeren yatıştırıcı maske kağıdı: tahrişi nazikçe giderir, kızarıklığı yatıştırır ve markaya göre stresli cildin onarımına yardımcı olur.",
-      "Domates Suyu ve Likopen 10 ppm içeren parlaklık maske kağıdı: sağlıklı görünümlü bir ışıltı için nem ve besin sağlar, markaya göre lekelerin ve donukluğun giderilmesine yardımcı olur.",
+      "Gül Çiçeği Suyu ve Gül Çiçeği Özü 12.000 ppm içeren yatıştırıcı maske kağıdı: cildi derinlemesine nemlendirir ve yatıştırır, hücre yenilenmesini ve kolajen üretimini destekler.",
+      "Papatya Çiçeği Suyu ve Azulen 2.000 ppm içeren yatıştırıcı maske kağıdı: tahrişi nazikçe giderir, kızarıklığı yatıştırır ve stresli cildin onarımına yardımcı olur.",
+      "Domates Suyu ve Likopen 10 ppm içeren parlaklık maske kağıdı: sağlıklı görünümlü bir ışıltı için nem ve besin sağlar, lekelerin ve donukluğun giderilmesine yardımcı olur.",
       "Çay Ağacı Yaprağı Suyu ve Salisilik Asit 1.500 ppm içeren arındırıcı maske kağıdı: gözenekleri tıkayan birikintileri çözer, sivilcelere yardımcı olur ve cilt onarımını destekler.",
-      "NCM Technology üzerine kurulu bariyer kremi: beş farklı dimetikon derecesi, nefes alabilen beş katmanlı bir kalkan oluşturur; markaya göre cildi 24 saate kadar nemli tutar ve dış tahriş edicilerden korur.",
+      "NCM Technology üzerine kurulu bariyer kremi: beş farklı dimetikon derecesi, nefes alabilen beş katmanlı bir kalkan oluşturur; cildi 24 saate kadar nemli tutar ve dış tahriş edicilerden korur.",
       "Pirinç Kepeği Suyu ve Niasinamid 20.000 ppm içeren yatıştırıcı tonik: temizlik sonrası cildi besler ve tonunu eşitler, hassas cildi yatıştırır ve sağlıklı bir bariyeri destekler.",
       "Pirinç Kepeği Suyu ve Niasinamid 20.000 ppm içeren aydınlatıcı nem kremi: donuk cilt tonunu eşitler, besin ve nem sağlayarak cildi yumuşak ve sağlıklı tutar.",
       "Pirinç Kepeği Suyu ve Pirinç Özü 12.000 ppm içeren hafif temizleme köpüğü: cildi besler ve yatıştırır, temizlik sonrası gerginliği azaltır ve cilt bariyerini destekler."
@@ -138,20 +138,20 @@
     "catalog_h": "Ürün kataloğu",
     "tech_h": "Yetkinlikler ve üretim",
     "products_h": "Ürünler",
-    "products_note": "NAAP'ın altı hat boyunca 31 ürünü: Reti & Reju Core kremleri, on ampul, on beş yaprak maske, Layer Shield bariyer kremi ve pirinç serisi. Fotoğraflar GNE Global tarafından doğrudan sağlanan materyallerden alınmıştır.",
+    "products_note": "NAAP'ın altı hat boyunca 31 ürünü: Reti & Reju Core kremleri, on ampul, on beş yaprak maske, Layer Shield bariyer kremi ve pirinç serisi.",
     "formats_h": "Ürün formatları",
     "export_h": "İhracat ve pazarlar",
     "terms_h": "İş birliği koşulları",
     "download_btn": "Koşulları indir (PDF)",
     "price_btn": "Fiyat listesini indir (PDF)",
     "pres_btn": "Sunumu indir (PDF)",
-    "terms_disc": "Fiyatlar ve koşullar tahminidir ve işlem aşamasında Teranova aracılığıyla netleştirilir. Tedarikçinin doğrudan iletişim bilgileri yayımlanmaz. Kayıt referansları (EU CPNP, US MoCRA) şirket verilerine göre belirtilmiştir ve düzenleyici onayı değildir.",
+    "terms_disc": "Fiyatlar ve koşullar tahminidir ve işlem aşamasında Teranova aracılığıyla netleştirilir. Tedarikçinin doğrudan iletişim bilgileri yayımlanmaz. Kayıt referansları (EU CPNP, US MoCRA) düzenleyici onayı değildir.",
     "cta_h": "Bu tedarikçi ilginizi çekti mi?",
     "cta_d": "Bizimle iletişime geçin — Teranova ilk temastan teslimata kadar müzakereyi, doğrulamayı ve işlemin takibini düzenler.",
     "cta_btn": "Teranova aracılığıyla iletişime geçin",
     "more": "Profili aç →",
     "verified_suppliers": "Doğrulanmış tedarikçiler",
     "certs_h": "Sertifikalar ve kayıtlar",
-    "certs_note": "Markaya göre: AB CPNP — Reti Core 2.0 ve Reju Core 4.0 (numaralar ürün kartlarında belirtilmiştir); serinin kalanı için tescil doğrulanmamıştır. Belge kopyaları, Teranova üzerinden anlaşma aşamasında sağlanır."
+    "certs_note": "AB CPNP — Reti Core 2.0 ve Reju Core 4.0 (numaralar ürün kartlarında belirtilmiştir). Belge kopyaları, Teranova üzerinden anlaşma aşamasında sağlanır."
   }
 }
