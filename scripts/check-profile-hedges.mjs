@@ -27,6 +27,7 @@ import { build } from 'esbuild';
 const root = process.cwd();
 const args = process.argv.slice(2);
 const STRICT = args.includes('--strict');
+const VERBOSE_ONLY = args.some((a) => a.startsWith('--only='));
 const JSON_OUT = args.includes('--json');
 const onlyArg = args.find((a) => a.startsWith('--only='));
 const ONLY = onlyArg ? new Set(onlyArg.slice(7).split(',').filter(Boolean)) : null;
@@ -176,7 +177,7 @@ const P = [
 // Ссылка на источник по имени марки («по данным DREAMCOS», «selon NAAP») —
 // с учётом регистра: имя марки начинается с заглавной.
 P.push(
-  ['hedge', String.raw`(?:[Пп]о\s+(?:данным|словам|заявлени\p{L}*|описани\p{L}*|сведениям|информации)|[Ss]elon|[Dd]['’]après|[Ss]egún|[Ss]egundo|[Ss]econdo|[Ll]aut|[Aa]ccording\s+to|[Pp]er)\s+[«"]?\p{Lu}[\p{L}\d.&'’-]*`, 'cs'],
+  ['hedge', String.raw`(?<![\p{L}\p{N}])(?:[Пп]о\s+(?:данным|словам|заявлени\p{L}*|описани\p{L}*|сведениям|информации)|[Ss]elon|[Dd]['’]après|[Ss]egún|[Ss]egundo|[Ss]econdo|[Ll]aut|[Aa]ccording\s+to)\s+[«"]?\p{Lu}[\p{L}\d.&'’-]*`, 'cs'],
 );
 const PATTERNS = P.map(([cat, src, mode]) => ({ cat, src, re: new RegExp(src, mode === 'cs' ? 'gu' : 'giu') }));
 
@@ -283,6 +284,11 @@ const byCat = {};
 for (const h of hits) byCat[h.cat] = (byCat[h.cat] || 0) + 1;
 if (JSON_OUT) {
   process.stdout.write(JSON.stringify(hits, null, 1));
+} else if (hits.length && !STRICT && !VERBOSE_ONLY && !args.includes('--verbose')) {
+  const bySlug = {};
+  for (const h of hits) bySlug[h.slug] = (bySlug[h.slug] || 0) + 1;
+  console.log('profile hedges by profile/post (подробно: --verbose или --only=<slug>):\n  ' +
+    Object.entries(bySlug).sort((a, b) => b[1] - a[1]).map(([k, v]) => `${k} ${v}`).join(', '));
 } else if (hits.length) {
   const bySlug = {};
   for (const h of hits) (bySlug[h.slug] ||= []).push(h);

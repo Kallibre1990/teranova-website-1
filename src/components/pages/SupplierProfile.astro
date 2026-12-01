@@ -454,8 +454,9 @@ function monogram(name: string): string {
             {c.company.advisors.map((person) => <div class="sp-terms__row"><dt>{person.name}</dt><dd>{person.role}</dd></div>)}
           </dl></>
         )}
-        <p class="sp-body"><strong>{c.ui.contact_h ?? 'Contact'}:</strong> <a href={`mailto:${c.company.contactEmail}`}>{c.company.contactLabel}</a></p>
-        <p class="sp-visit__note">{c.company.sourceNote}</p>
+        {/* Прямые каналы марки на странице не публикуются (Антон 01.12.2026): строка контакта — только если поле заполнено. */}
+        {c.company.contactEmail && <p class="sp-body"><strong>{c.ui.contact_h ?? 'Contact'}:</strong> <a href={`mailto:${c.company.contactEmail}`}>{c.company.contactLabel}</a></p>}
+        {c.company.sourceNote && <p class="sp-visit__note">{c.company.sourceNote}</p>}
       </div>
     </section>
   )}
