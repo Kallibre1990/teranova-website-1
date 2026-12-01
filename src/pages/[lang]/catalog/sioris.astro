@@ -1,10 +1,5 @@
 ---
-/* Localized Zenkos Cosmetics Co., Ltd. / SIORIS draft profile (T-20261201-074).
-   ru/en/he/hi content exists (he/hi required: localizedContent() in
-   i18n/strict-content.ts throws for those two instead of falling back to
-   ru, and check-new-locales.mjs enforces their parity at build time).
-   Remaining languages fall back to ru content through supplierContent()
-   until their own translations are added. */
+/* Zenkos Cosmetics Co., Ltd. / SIORIS — supplier profile. */
 import Base from '../../../layouts/Base.astro';
 import SupplierProfile from '../../../components/pages/SupplierProfile.astro';
 import { supplierBySlug, supplierContent } from '../../../data/suppliers';

@@ -1,0 +1,101 @@
+{
+  "content": {
+    "tagline": "Cuidado de la piel orgánico, fresco y de temporada, de Corea",
+    "descriptor": "SIORIS de Zenkos Cosmetics: cuidado orgánico con ingredientes coreanos de temporada",
+    "origin": "Corea",
+    "about": [
+      "SIORIS es una marca coreana de cuidado orgánico de la piel propiedad de Zenkos Cosmetics Co., Ltd. El nombre procede de las palabras “simple” y “original”: aprovechamos la energía natural de ingredientes sencillos y frescos en su estado original.",
+      "Usamos plantas coreanas cosechadas en el punto álgido de la temporada en granjas orgánicas y las combinamos con activos probados en el tiempo, para que el cuidado sea eficaz y a la vez suave incluso con la piel sensible. Un pH respetuoso con la piel e ingredientes suaves como la caléndula y la avena hacen que la gama sea apta para toda la familia."
+    ],
+    "facts": [
+      "Zenkos Cosmetics Co., Ltd., Seúl, Corea: propietaria de la marca SIORIS",
+      "Certificada COSMOS ORGANIC desde 2026",
+      "Registrada en The Vegan Society: sin ingredientes de origen animal ni pruebas en animales",
+      "Miembro de 1% For The Planet: cada año el 1 % de los ingresos se dona a organizaciones ambientales",
+      "Registros: CPNP, SCPN, MoCRA",
+      "Ingredientes comprados a granjas orgánicas desde 2017",
+      "Más del 20 % de ingredientes orgánicos y más del 95 % de materias primas de origen natural"
+    ],
+    "channels": [
+      "Importadores y distribuidores",
+      "Cadenas y tiendas minoristas",
+      "Marketplaces y comercio electrónico"
+    ],
+    "lines": [
+      {
+        "name": "Limpieza",
+        "note": "Leche limpiadora Cleanse Me Softly Signature (200 ml), aceite limpiador de ciruela Fresh Moment (200 ml), gel limpiador de pH bajo Day By Day (150 ml), espuma limpiadora de avena Let Me Refresh (120 ml) y exfoliante de avena My Soft Grain (45 g)."
+      },
+      {
+        "name": "Esencias y bruma",
+        "note": "Dos esencias-tónico en uno (“essener”, 100 ml cada una): My First con té verde orgánico y artemisa, y Light It Up con extractos de flor de globo y brócoli; además Time Is Running Out, una bruma bifásica con agua de yuzu de temporada (100 ml)."
+      },
+      {
+        "name": "Cremas",
+        "note": "Crema iluminadora Enriched By Nature y crema Calm Me Down con extracto de bayas de omija (50 ml cada una), y crema de manos Back To My Memories con agua de manzanilla de Namwon y aceite de perilla (50 ml)."
+      },
+      {
+        "name": "Labios y cuerpo",
+        "note": "More Than Lip Balm (4 g) y Lipsafer Color Balm Reddish (4,5 g), gel de ducha de pH bajo Have A Fresh Day y crema corporal All Your Love (300 ml cada uno)."
+      }
+    ],
+    "tech": [
+      {
+        "name": "Descompresión a baja temperatura",
+        "note": "La fruta orgánica cosechada se limpia y se tritura; después, los nutrientes se extraen durante 12 horas a baja temperatura y presión reducida."
+      },
+      {
+        "name": "In-Season Water",
+        "note": "La base de las fórmulas sigue la cosecha: ciruela verde de Gwangyang, yuja de Goheung, omija de Mungyeong, té verde de Boseong, avena de Buan, doraji y manzanilla de Namwon, perilla de Uljin. La fórmula puede variar según la fecha de fabricación."
+      },
+      {
+        "name": "Envase sostenible",
+        "note": "Impresión con tinta de soja, estuches de subproducto de caña de azúcar al 100 % y envases reciclables."
+      }
+    ],
+    "formats": [
+      "Limpiadores: leche, aceite, gel, espuma y exfoliante",
+      "Esencias (essener) y bruma bifásica",
+      "Cremas faciales y crema de manos",
+      "Bálsamos labiales",
+      "Gel de ducha y crema corporal"
+    ],
+    "exportNote": "Principales regiones de exportación: Oriente Medio, Europa, EE. UU., Mongolia, México y Japón. SIORIS se suministra como producto terminado; las condiciones se acuerdan a través de Teranova.",
+    "terms": [
+      {
+        "label": "Cooperación",
+        "value": "Consultas B2B internacionales y negociaciones a través de Teranova."
+      },
+      {
+        "label": "Precio y pedido mínimo",
+        "value": "A consultar; no se publican."
+      }
+    ],
+    "consentNote": "Zenkos Cosmetics Co., Ltd. autorizó el 1 de diciembre de 2026 la publicación del perfil de SIORIS en el sitio web de Teranova.",
+    "seoTitle": "SIORIS — cuidado orgánico de la piel de Corea (Zenkos Cosmetics) · Teranova",
+    "seoDesc": "SIORIS de Zenkos Cosmetics: cuidado orgánico con ingredientes coreanos de temporada. COSMOS ORGANIC, The Vegan Society, 1% For The Planet. Condiciones bajo petición a través de Teranova."
+  },
+  "ui": {
+    "profile_sup": "Perfil de proveedor",
+    "about_h": "Sobre la empresa",
+    "for_whom": "A quién le encaja:",
+    "lines_h": "Línea de productos",
+    "catalog_h": "Catálogo de productos",
+    "tech_h": "Tecnología",
+    "formats_h": "Formatos de producto",
+    "export_h": "Exportación y condiciones",
+    "terms_h": "Condiciones de cooperación",
+    "download_btn": "Descargar condiciones (PDF)",
+    "pres_btn": "Descargar presentación (PDF)",
+    "terms_disc": "A petición; sin lista de precios pública.",
+    "cta_h": "¿Le interesa este proveedor?",
+    "cta_d": "Escríbanos — Teranova organiza la negociación, las verificaciones y toda la operación desde el primer contacto hasta la entrega.",
+    "cta_btn": "Contactar a través de Teranova",
+    "more": "Abrir perfil →",
+    "verified_suppliers": "Proveedores verificados",
+    "certs_h": "Certificaciones",
+    "certs_note": "",
+    "products_h": "Productos",
+    "products_note": ""
+  }
+}
