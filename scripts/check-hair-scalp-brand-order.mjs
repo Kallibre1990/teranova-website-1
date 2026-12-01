@@ -34,7 +34,7 @@ export function expectedSlugOrder() {
     const group = rows
       .filter((r) => r.e.tier === tier)
       .slice()
-      .sort((a, b) => collator.compare(mainBrand(a.e.brand ?? a.s.brand), mainBrand(b.e.brand ?? b.s.brand)) || a.s.name.localeCompare(b.s.name));
+      .sort((a, b) => collator.compare(mainBrand(a.s.brand), mainBrand(b.s.brand)) || a.s.name.localeCompare(b.s.name));
     out.push(...group.map((r) => r.e.slug));
   }
   return out;

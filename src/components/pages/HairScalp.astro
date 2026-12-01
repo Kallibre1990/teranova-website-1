@@ -43,15 +43,16 @@ const notes = p.notes as Record<string, string>;
 
 /* Если профиль снят с публикации, блок исчезает сам, а сборка не падает. */
 const rows = hairScalp.map((e) => ({ e, s: supplierBySlug(e.slug)! })).filter((r) => Boolean(r.s));
-/* Порядок внутри уровня — тот же, что в каталоге (R-085): по главному бренду,
-   общей функцией, а не отдельной сортировкой по имени. У записи может быть
-   свой бренд по волосам (e.brand), иначе берём главный бренд из профиля. */
+/* Порядок внутри уровня — тот же, что в каталоге (R-085): по главному бренду
+   профиля (s.brand), общей функцией. Бренд по волосам (e.brand) — отдельная
+   подпись в тексте (notes), а не ключ сортировки: иначе у CK Regeon порядок
+   шёл бы по HAIRREGEON, а не по DermaRegeon, как везде на сайте. */
 const byTier = (tier: HairTier) => rows
   .filter((r) => r.e.tier === tier)
   .slice()
   .sort((a, b) => compareByBrand(
-    { brand: a.e.brand ?? a.s.brand, name: a.s.name, slug: a.e.slug },
-    { brand: b.e.brand ?? b.s.brand, name: b.s.name, slug: b.e.slug },
+    { brand: a.s.brand, name: a.s.name, slug: a.e.slug },
+    { brand: b.s.brand, name: b.s.name, slug: b.e.slug },
   ));
 
 /* Фирменный цвет для мелкого текста выбираем по контрасту, а не по назначению.
@@ -204,7 +205,7 @@ const artGroups = hairArticleGroups
               </div>
 
               <h2 class="hs-b__nm">{s.name}</h2>
-              <p class="hs-b__br">{e.brand ?? s.brand}</p>
+              <p class="hs-b__br">{s.brand}</p>
               <p class="hs-b__note">{notes[s.slug]}</p>
 
               {e.routine ? (
