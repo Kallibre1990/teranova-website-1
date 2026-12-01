@@ -11,6 +11,7 @@ import { catalogText, catalogList } from '../../i18n/strict-content';
 import { effectNotStated } from '../../data/sku-effect-labels';
 import { supplierContent, linePages, type SupplierProfile } from '../../data/suppliers';
 import { brandOwnerFootnote } from '../../i18n/brand-owner-footnote.mjs';
+import { profileSourceNote } from '../../i18n/profile-source-note.mjs';
 import { postsBySupplier, postContent } from '../../data/blog';
 import { hairScalp } from '../../data/hair-scalp';
 import BrandField from '../visual/BrandField.astro';
@@ -744,7 +745,8 @@ function monogram(name: string): string {
         <p class="sp-cta__d">{c.ui.cta_d}</p>
         <a class="btn btn--primary btn--lg" href={anchorHref('ondemand', lang)}>{c.ui.cta_btn}</a>
       </div>
-      <p class="sp-consent">{c.consentNote}</p>
+      {/* Один общий ярлычок вместо сноски из данных профиля (Антон, 01.12.2026). */}
+      <p class="sp-consent sp-source-note">{profileSourceNote(lang)}</p>
     </div>
   </section>
 

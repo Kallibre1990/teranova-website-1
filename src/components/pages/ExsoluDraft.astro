@@ -5,6 +5,7 @@ import { exsoluPosts } from '../../data/blog-exsolu';
 import { localizePath } from '../../i18n/utils';
 import { storefront, rejectedProductImages } from '../../data/exsolu-storefront';
 import { brandOwnerFootnote } from '../../i18n/brand-owner-footnote.mjs';
+import { profileSourceNote } from '../../i18n/profile-source-note.mjs';
 interface Props { lang: ExsoluLocale; view: ExsoluView }
 const { lang, view } = Astro.props;
 const c = exsoluContent(lang);
@@ -71,6 +72,7 @@ const translatedPosts = exsoluPosts.filter(post => post.i18n[lang]);
     </div>
   </>}
   <aside><p>{c.notice}</p></aside>
+  {company && <p class="brand-note source-note">{profileSourceNote(lang)}</p>}
   {company && brandFootnote && <p class="brand-note">{brandFootnote}</p>}
 </article>
 
@@ -124,6 +126,7 @@ const translatedPosts = exsoluPosts.filter(post => post.i18n[lang]);
   dt { font-weight: 650; margin-top: 16px; } dd { margin: 4px 0 0; }
   .note { font-size: .95rem; }
   .brand-note { font-size: .78rem; line-height: 1.6; color: #8a8378; margin-top: 24px; }
+  .source-note + .brand-note { margin-top: 6px; }
   .photo-pending { border: 1px solid var(--rule); text-align: center; }
   .articles { margin-top: 72px; padding-top: 32px; border-top: 1px solid var(--rule); }
   .article-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; }

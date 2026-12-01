@@ -42,6 +42,7 @@ const gallery = [
   { src: 'products/agafar-site-02.webp', w: 1600, h: 1600, alt: 'NADXEN Serum' },
   { src: 'scenes/exoxen-booster-02.webp', w: 1600, h: 1067, alt: 'EXOXEN Booster' },
 ];
+import { profileSourceNote } from '../../i18n/profile-source-note.mjs';
 ---
 
 <article class="agafar" aria-labelledby="agafar-title">
@@ -209,6 +210,7 @@ const gallery = [
       <p>{c.ui.cta_d}</p>
       <a class="ag-button" href={contact}>{c.ui.cta_btn}</a>
       <p class="ag-contact__terms">{c.ui.terms_disc}</p>
+      <p class="ag-contact__terms ag-source-note">{profileSourceNote(lang)}</p>
     </div>
   </section>
 </article>
