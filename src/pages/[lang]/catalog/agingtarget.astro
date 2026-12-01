@@ -1,16 +1,17 @@
 ---
 /* AgingTarget — localized company profile. Every public locale, including
-   English and Russian, has an explicit prefixed route. */
+   English, has an explicit prefixed route; Russian is served unprefixed by src/pages/catalog/agingtarget.astro. */
 import Base from '../../../layouts/Base.astro';
 import SupplierProfile from '../../../components/pages/SupplierProfile.astro';
 import { supplierBySlug, supplierContent } from '../../../data/suppliers';
 import { supplierJsonLd } from '../../../data/jsonld';
 import { isHiddenSupplier } from '../../../data/site';
 import { localizePath } from '../../../i18n/utils';
-import { languages, type Lang } from '../../../i18n/ui';
+import { languages, defaultLang, type Lang } from '../../../i18n/ui';
 
 export function getStaticPaths() {
   return (Object.keys(languages) as Lang[])
+    .filter((l) => l !== defaultLang) // ru lives at /catalog/agingtarget/ (src/pages/catalog)
     .map((lang) => ({ params: { lang }, props: { lang } }));
 }
 

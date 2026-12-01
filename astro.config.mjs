@@ -2,7 +2,7 @@
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 import { publicLocaleCodes, languageAlternates, logicalPath } from './src/i18n/locale-policy.mjs';
-import { hiddenSupplierSlugs } from './src/data/site.ts';
+import { hiddenSupplierSlugs, indexableHiddenSupplierSlugs } from './src/data/site.ts';
 
 const SITE = 'https://teranovagroup.com';
 
@@ -33,7 +33,7 @@ export default defineConfig({
         if (path === '/404/' || path === '/404.html' || path === '/en/') return false;
         const slug = segments[segments.length - 1];
         const parent = segments[segments.length - 2];
-        if (parent === 'catalog' && hiddenSupplierSlugs.includes(slug)) return false;
+        if (parent === 'catalog' && hiddenSupplierSlugs.includes(slug) && !indexableHiddenSupplierSlugs.includes(slug)) return false;
         return true;
       },
       // Use the same URL map as HTML, including the English QR root, Russian
