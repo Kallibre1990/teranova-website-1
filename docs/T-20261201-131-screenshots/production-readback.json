@@ -1,0 +1,32 @@
+{
+  "task": "T-20261201-131",
+  "checked_at_utc": "2026-12-01T12:09Z",
+  "deployment": {
+    "commit_pushed_to_main": "60fcc62e",
+    "cloudflare_pages": "auto-deploy from main, confirmed live by image hash match (poll took ~8 minutes)"
+  },
+  "image_hash_match_commit_vs_production": {
+    "method": "sha256 of public/images/exsolu/s{0..4}.png in origin/main vs sha256 of https://teranovagroup.com/images/exsolu/s{0..4}.png",
+    "s0": "0a2d9c0f89875bf7f60b794e4edec37fe8cf392ca0c3fb10c6276cd6be86e76",
+    "s1": "ca57416632564c6f96d8d6b611f95c4a7efd6caa40a9609f6b91600aef93f2c",
+    "s2": "4252519185895454e19aeaa51d535a31afa015101dfbfed197409b8b6d9401",
+    "s3": "efe85e8dd3ee166dd691864ec3dcdd40ed730f3bfc46cebed61b3d4fc5b75e0",
+    "s4": "c8570ed1bbb0fc3fb8fbd278756808ebfff1f6a5a311b024c44486494869b93",
+    "result": "all 5 identical between committed source and live production response"
+  },
+  "live_render_check_390": {
+    "url": "https://teranovagroup.com/catalog/exsolu/",
+    "method": "chrome-devtools evaluate_script against the real production page (not localhost)",
+    "dir": "ltr",
+    "scrollWidth": 390,
+    "clientWidth": 390,
+    "hasHscroll": false,
+    "specimenCount": 5,
+    "rows": [
+      {"n": 3, "imgBottomSpread": 0, "capBottomSpread": 0, "imgHeightSpread": 0},
+      {"n": 2, "imgBottomSpread": 0, "capBottomSpread": 0, "imgHeightSpread": 0}
+    ],
+    "screenshot": "production-390-live.png"
+  },
+  "conclusion": "S0 and S3 are now equal in visible height/scale to S1, S2 and S4 on the live production profile, matching the accepted commit. No emails were sent to any counterparty during this task."
+}
