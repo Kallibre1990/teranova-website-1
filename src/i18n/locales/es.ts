@@ -447,7 +447,7 @@ const es: DeepPartial<UIDict> = {
         { q: "¿Qué hay en el catálogo y qué es bajo pedido?", a: "El catálogo es lo que ya hemos verificado. Si falta algo, encontramos una fábrica para su solicitud: buscamos, verificamos y organizamos el suministro." },
         { q: "¿Con qué áreas trabajan?", a: "Suministro naval; cosmética y cuidado (OEM/ODM); medicina y estética; equipos industriales; vehículos comerciales y especiales; sectores afines; química y materiales. Los automóviles de consumo quedan fuera de nuestro alcance." },
         { q: "¿De dónde son sus compradores?", a: "Acompañamos a compradores de la CEI, Europa, Türkiye, EE. UU., América Latina y Asia. Sobre el terreno estamos en Corea, Japón, China y Türkiye; otras regiones, bajo pedido." },
-        { q: "¿Publican los contactos de los proveedores?", a: "No. No publicamos los contactos personales de los proveedores: toda la comunicación pasa por Teranova. Un proveedor puede aceptar su publicación si así lo desea." },
+        { q: "¿Publican los contactos de los proveedores?", a: "No. No publicamos en ningún lugar los datos de contacto de la marca o la empresa: toda la comunicación pasa por Teranova." },
         { q: "¿Qué significan los registros MoCRA, CPNP y SCPN en los perfiles de marca?", a: "Son procedimientos de notificación. La empresa que introduce un producto en el mercado lo notifica a la autoridad reguladora correspondiente en Estados Unidos (MoCRA), en la Unión Europea (CPNP) o en el Reino Unido (SCPN). El registro no equivale a un permiso ni a una aprobación de la autoridad. La propia empresa responde de la composición y la seguridad del producto. En los perfiles indicamos que el producto está registrado y, si existe, incluimos el número de registro." },
       ],
     },

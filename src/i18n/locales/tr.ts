@@ -410,7 +410,7 @@ const tr: DeepPartial<UIDict> = {
         { q: "Katalogda ne var, talep üzerine ne var?", a: "Katalog, halihazırda doğruladığımız şeydir. Aradığınız yoksa, talebiniz için bir fabrika buluruz: bulur, doğrular ve tedariki düzenleriz." },
         { q: "Hangi alanlarda çalışıyorsunuz?", a: "Denizcilik tedariki; kozmetik ve bakım (OEM/ODM); tıp ve estetik; endüstriyel ekipman; ticari ve özel araçlar; ilgili sektörler; kimya ve malzemeler. Tüketici otomobilleri kapsam dışıdır." },
         { q: "Alıcılarınız nereden?", a: "BDT, Avrupa, Türkiye, ABD, Latin Amerika ve Asya'daki alıcıları destekliyoruz. Sahada Kore, Japonya, Çin ve Türkiye'deyiz; diğer bölgeler talep üzerine." },
-        { q: "Tedarikçilerin iletişim bilgilerini yayınlıyor musunuz?", a: "Hayır. Tedarikçilerin kişisel iletişim bilgilerini yayınlamıyoruz — tüm iletişim Teranova üzerinden gerçekleşir. Bir tedarikçi isterse yayınlanmasını kabul edebilir." },
+        { q: "Tedarikçilerin iletişim bilgilerini yayınlıyor musunuz?", a: "Hayır. Markanın veya şirketin iletişim bilgilerini hiçbir yerde yayınlamıyoruz — tüm iletişim Teranova üzerinden gerçekleşir." },
         { q: "Marka profillerindeki MoCRA, CPNP ve SCPN kayıtları ne anlama gelir?", a: "Bunlar bildirim prosedürleridir: ürünü piyasaya süren şirket, ürünü düzenleyici kuruma bildirir — ABD’de MoCRA, Avrupa Birliği’nde CPNP, Birleşik Krallık’ta SCPN. Kayıt, düzenleyici kurumun izni veya onayı değildir; ürünün bileşiminden ve güvenliğinden şirketin kendisi sorumludur. Profillerde kayıt ve varsa numarası belirtilir." },
       ],
     },
