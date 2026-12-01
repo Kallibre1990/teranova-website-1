@@ -13,7 +13,7 @@
       "Enfoque: pigmentación · aclarado del tono · firmeza · hidratación · poros",
       "Concepto propio de liberación de activos SILK (Skin-Ingredient Link Key)",
       "OEM/ODM — a través de socios de producción coreanos certificados",
-      "Referencias de registro EU CPNP / US MoCRA — según datos de la empresa"
+      "Referencias de registro EU CPNP / US MoCRA"
     ],
     "channels": [
       "Importadores y distribuidores de cosmética",
@@ -46,15 +46,15 @@
     "tech": [
       {
         "name": "Especialización en el cuidado de la piel",
-        "note": "Líneas especializadas para necesidades concretas —pigmentación, firmeza, hidratación, poros— sobre la base del concepto propio de liberación de activos SILK. Los materiales clínicos y de marketing los facilita la empresa tras el contrato; en el sitio no se reproducen como confirmados de forma independiente."
+        "note": "Líneas especializadas para necesidades concretas —pigmentación, firmeza, hidratación, poros— sobre la base del concepto propio de liberación de activos SILK. Los materiales clínicos y de marketing los facilita la empresa tras el contrato."
       },
       {
         "name": "OEM/ODM a través de socios",
-        "note": "OEM/ODM directo: desarrollo y fabricación bajo la marca del cliente a través de socios de producción coreanos certificados. No se declara como hecho la existencia de una planta propia."
+        "note": "OEM/ODM directo: desarrollo y fabricación bajo la marca del cliente a través de socios de producción coreanos certificados."
       },
       {
         "name": "Registros y estándares",
-        "note": "Según datos de la empresa: referencias de registro EU CPNP y US MoCRA, fabricación en instalaciones con estándar cGMP, así como declaraciones vegana y EWG. Se trata de datos de la empresa y referencias de registro, no de una aprobación del regulador; las copias de los documentos justificativos se facilitan en la etapa de la operación."
+        "note": "Referencias de registro EU CPNP y US MoCRA, fabricación en instalaciones con estándar cGMP, así como menciones vegana y EWG. Las copias de los documentos justificativos se facilitan en la etapa de la operación."
       }
     ],
     "formats": [
@@ -65,7 +65,7 @@
       "Cremas localizadas (spot)",
       "Sets"
     ],
-    "exportNote": "Los productos de la marca RAVIEL están presentes en la venta minorista coreana (incluido Olive Young), en el canal farmacéutico y de duty-free, así como en marketplaces internacionales en línea; según datos de la empresa, la exportación abarca los mercados de Asia, América del Norte y Europa. Para los destinos abiertos, incluidas América Latina y América del Norte, los materiales se publican a través de Teranova.",
+    "exportNote": "Los productos de la marca RAVIEL están presentes en la venta minorista coreana (incluido Olive Young), en el canal farmacéutico y de duty-free, así como en marketplaces internacionales en línea; la exportación abarca los mercados de Asia, América del Norte y Europa. Para los destinos abiertos, incluidas América Latina y América del Norte, los materiales se publican a través de Teranova.",
     "terms": [
       {
         "label": "Formatos de cooperación",
@@ -119,13 +119,13 @@
     "download_btn": "Descargar condiciones (PDF)",
     "price_btn": "Descargar lista de precios (PDF)",
     "pres_btn": "Descargar presentación (PDF)",
-    "terms_disc": "Los precios y las condiciones son indicativos y se concretan en la etapa de la operación a través de Teranova. Los contactos directos del proveedor no se publican. Las referencias de registro (EU CPNP, US MoCRA) se indican según datos de la empresa y no constituyen una aprobación del regulador.",
+    "terms_disc": "Los precios y las condiciones son indicativos y se concretan en la etapa de la operación a través de Teranova. Los contactos directos del proveedor no se publican.",
     "cta_h": "¿Le interesa este proveedor?",
     "cta_d": "Póngase en contacto — Teranova organiza las negociaciones, la verificación y el acompañamiento de la operación desde el primer contacto hasta la entrega.",
     "cta_btn": "Contactar a través de Teranova",
     "more": "Abrir perfil →",
     "verified_suppliers": "Proveedores verificados",
     "certs_h": "Certificaciones y registros",
-    "certs_note": "Declarado por la empresa. Las copias de los documentos justificativos y los registros se facilitan en la etapa de la operación. Un registro o listado no constituye una aprobación del regulador."
+    "certs_note": "Las copias de los documentos justificativos y los registros se facilitan en la etapa de la operación."
   }
 }

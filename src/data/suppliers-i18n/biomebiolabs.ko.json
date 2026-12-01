@@ -50,8 +50,7 @@
       { "label": "협력 형태", "value": "브랜드 공급 또는 OEM/ODM 자체 브랜드(PB) 생산; 정확한 조건은 거래 단계에서 확정됩니다" },
       { "label": "채널", "value": "온라인 리테일, 한국 화장품 수입·유통사" },
       { "label": "공급 조건", "value": "거래 단계에서 확정; 물류·통관은 Teranova가 조율" },
-      { "label": "인증", "value": "미국 FDA, 일본 후생노동성, 유럽 CPNP 인증 보유" },
-      { "label": "자료", "value": "2026년 11월 29~30일 이메일로 받은 Company Introduction 및 제품 카탈로그(Lactocell, Dr.Lactocell)" }
+      { "label": "인증", "value": "미국 FDA, 일본 후생노동성, 유럽 CPNP 인증 보유" }
     ],
     "consentNote": "자료는 바이옴바이오랩스(BiomeBioLabs Inc.)가 제공했으며, 2026년 11월 29일 대표이사 회신에서 밝힌 동의에 따라 게재됩니다: 회사는 자사 공식 자료를 기반으로 Teranova Group 플랫폼에 프로필을 제작·게재하는 데 동의했으며, 같은 자료를 Teranova 소셜 채널에 사용하는 것에도 동의했습니다. 최종 공급 조건은 Teranova를 통한 거래 단계에서 확정됩니다.",
     "seoTitle": "바이옴바이오랩스(Lactocell / Dr.Lactocell) — 한국 프로바이오틱 발효 스킨·스칼프케어 · Teranova",
@@ -73,7 +72,7 @@
     "catalog_h": "제품 카탈로그",
     "tech_h": "성분과 기술",
     "products_h": "제품",
-    "products_note": "바이옴바이오랩스 자체 카탈로그에 수록된 6개 제품입니다: Lactocell Glossy Coating Mist, Essence Ampoule, Nourishing Cream, 그리고 Dr.Lactocell Scalp Tonic Serum(구아샤), Spray, Roller. 제품 사진은 회사가 2026년 11월 29~30일에 보내온 제품 카탈로그에서 가져왔습니다.",
+    "products_note": "바이옴바이오랩스 자체 카탈로그에 수록된 6개 제품입니다: Lactocell Glossy Coating Mist, Essence Ampoule, Nourishing Cream, 그리고 Dr.Lactocell Scalp Tonic Serum(구아샤), Spray, Roller.",
     "formats_h": "제품 형태",
     "export_h": "수출과 시장",
     "terms_h": "협력 조건",
@@ -86,8 +85,8 @@
     "more": "프로필 열기 →",
     "verified_suppliers": "검증된 공급업체",
     "certs_h": "인증, 테스트와 특허 출원",
-    "certs_note": "Lactocell과 Dr.Lactocell은 세명대학교 GCC에서 임상시험(2025년 7월)을 거쳤으며, 바이옴바이오랩스는 발효 기술에 대해 한국 및 국제(PCT) 특허를 출원했습니다. 관련 문서는 거래 단계에서 Teranova를 통해 제공됩니다.",
+    "certs_note": "바이옴바이오랩스는 미국 FDA, 일본 후생노동성, 유럽 CPNP 인증을 보유하고 있습니다. Lactocell과 Dr.Lactocell은 세명대학교 GCC에서 임상시험(2025년 7월)을 거쳤으며, 바이옴바이오랩스는 발효 기술에 대해 한국 및 국제(PCT) 특허를 출원했습니다. 관련 문서는 거래 단계에서 Teranova를 통해 제공됩니다.",
     "gallery_h": "제품",
-    "gallery_note": "제품 사진은 회사의 자체 Lactocell·Dr.Lactocell 카탈로그(2026년 11월 29~30일 전달)에서 가져왔습니다."
+    "gallery_note": ""
   }
 }

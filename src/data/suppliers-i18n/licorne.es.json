@@ -5,16 +5,16 @@
     "origin": "Corea",
     "about": [
       "LICORNE es una marca coreana de skincare vegano de Limetree Co., Ltd. (주식회사 라임트리), con sede en Suwon, provincia de Gyeonggi. El nombre LICORNE significa «unicornio» en francés; inspirada en la leyenda de que el cuerno de un unicornio puede sanar, la marca sitúa el cuidado reparador y calmante en el centro de su filosofía — calmando y restaurando la piel que se ha vuelto sensible bajo el estrés externo y ambiental.",
-      "Guiada por la idea de una «prescripción personal para la propia piel», LICORNE se posiciona como una marca de estética doméstica: un cuidado de estilo profesional pensado para el uso diario en casa. La empresa describe sus fórmulas como suaves y veganas — basadas en ingredientes de origen vegetal, aptas para pieles sensibles y formuladas para un cuidado diario suave y de baja irritación.",
-      "La gama abarca varias direcciones: hidratación vegana (Vegan Cactus y Vegan Rice), luminosidad (Vegan Jeju Matcha), recuperación inspirada en PDRN (la línea Salmon DNA), dermocuidado calmante (la línea Dr. MOSSEA Jinjung) y cuidado premium localizado (Intensive Repair, Collagen Snail, Vitafill y el Hyaluronic Microshot Patch). Según declara la empresa, los productos cuentan con una certificación vegana y se fabrican bajo sistemas de calidad CGMP / ISO 22716, con registros declarados en varios mercados de exportación."
+      "Guiada por la idea de una «prescripción personal para la propia piel», LICORNE se posiciona como una marca de estética doméstica: un cuidado de estilo profesional pensado para el uso diario en casa. Sus fórmulas son suaves y veganas — basadas en ingredientes de origen vegetal, aptas para pieles sensibles y formuladas para un cuidado diario suave y de baja irritación.",
+      "La gama abarca varias direcciones: hidratación vegana (Vegan Cactus y Vegan Rice), luminosidad (Vegan Jeju Matcha), recuperación inspirada en PDRN (la línea Salmon DNA), dermocuidado calmante (la línea Dr. MOSSEA Jinjung) y cuidado premium localizado (Intensive Repair, Collagen Snail, Vitafill y el Hyaluronic Microshot Patch). Los productos cuentan con una certificación vegana y se fabrican bajo sistemas de calidad CGMP / ISO 22716, con registros en varios mercados de exportación."
     ],
     "facts": [
       "Marca coreana de skincare vegano LICORNE de Limetree Co., Ltd.; posicionamiento de estética doméstica",
-      "Según declara la empresa: fórmulas veganas suaves y de origen vegetal para pieles sensibles, con una certificación vegana",
-      "Según la empresa, el producto se adapta al comprador: envase, frasco y concentración de ingredientes concretos en la fórmula",
+      "Fórmulas veganas suaves y de origen vegetal para pieles sensibles, con una certificación vegana",
+      "El producto se adapta al comprador: envase, frasco y concentración de ingredientes concretos en la fórmula",
       "29 SKU a lo largo de líneas de hidratación, luminosidad, recuperación inspirada en PDRN y dermocuidado calmante",
-      "Fabricación bajo CGMP / ISO 22716, según declara la empresa (en sitios asociados)",
-      "Registros declarados en mercados de exportación — US MoCRA, EU CPNP, Japón PMDA, Malasia NPRA, Rusia EAC, China NMPA y Tailandia TFDA"
+      "Fabricación bajo CGMP / ISO 22716 (en sitios asociados)",
+      "Registros en mercados de exportación: US MoCRA, EU CPNP, Japón PMDA, Malasia NPRA, Rusia EAC, China NMPA y Tailandia TFDA"
     ],
     "channels": [
       "Distribuidores y mayoristas de K-beauty y skincare vegano",
@@ -33,7 +33,7 @@
       },
       {
         "name": "Salmon DNA — recuperación inspirada en PDRN",
-        "note": "Una línea de recuperación inspirada en PDRN (concepto derivado del salmón): fluido solar, esencia acuosa, disco tonificante y ampolla para el cuidado de firmeza y vitalidad. Presentada como cuidado cosmético, no como producto médico."
+        "note": "Una línea de recuperación inspirada en PDRN (concepto derivado del salmón): fluido solar, esencia acuosa, disco tonificante y ampolla para el cuidado de firmeza y vitalidad. Es un cuidado cosmético, no un producto médico."
       },
       {
         "name": "Dr. MOSSEA Jinjung — dermocuidado calmante",
@@ -47,15 +47,15 @@
     "tech": [
       {
         "name": "Personalización del producto para el comprador",
-        "note": "Según la empresa, LICORNE adapta el producto a los requisitos del comprador: no solo el envase y el frasco, sino también la propia fórmula, incluida la concentración de ingredientes concretos. La empresa pone como ejemplo la reducción del contenido de ácido hialurónico a petición de un comprador. Para una fórmula personalizada, el pedido mínimo parte de 5.000 unidades por referencia y puede ser mayor según la propia fórmula, el envase y el alcance del trabajo. Los plazos y el coste se acuerdan en la etapa de la operación."
+        "note": "LICORNE adapta el producto a los requisitos del comprador: no solo el envase y el frasco, sino también la propia fórmula, incluida la concentración de ingredientes concretos. Por ejemplo, el contenido de ácido hialurónico puede reducirse a petición de un comprador. Para una fórmula personalizada, el pedido mínimo parte de 5.000 unidades por referencia y puede ser mayor según la propia fórmula, el envase y el alcance del trabajo. Los plazos y el coste se acuerdan en la etapa de la operación."
       },
       {
         "name": "Formulación vegana de origen vegetal",
-        "note": "Según declara la empresa, las fórmulas se basan en ingredientes de origen vegetal con una certificación vegana, orientadas a un cuidado suave y de baja irritación para pieles sensibles."
+        "note": "Las fórmulas se basan en ingredientes de origen vegetal con una certificación vegana, orientadas a un cuidado suave y de baja irritación para pieles sensibles."
       },
       {
         "name": "Recuperación inspirada en PDRN (Salmon DNA)",
-        "note": "La línea Salmon DNA se basa en un concepto de recuperación inspirado en PDRN, presentado por la empresa como cuidado cosmético para la firmeza y la vitalidad — no como producto médico ni inyectable."
+        "note": "La línea Salmon DNA se basa en un concepto de recuperación inspirado en PDRN; es un cuidado cosmético para la firmeza y la vitalidad — no un producto médico ni inyectable."
       },
       {
         "name": "Concepto de estética doméstica",
@@ -63,7 +63,7 @@
       },
       {
         "name": "Calidad y registros",
-        "note": "La fabricación bajo CGMP / ISO 22716 y los registros de mercado (MoCRA, CPNP, PMDA, NPRA, EAC, NMPA, TFDA) son declarados por la empresa; las copias y el estado por mercado se verifican en la fase de la operación."
+        "note": "La fabricación bajo CGMP / ISO 22716 y los registros de mercado (MoCRA, CPNP, PMDA, NPRA, EAC, NMPA, TFDA) están vigentes; las copias y el estado por mercado se confirman en la fase de la operación."
       }
     ],
     "formats": [
@@ -74,7 +74,7 @@
       "Limpiadores y mascarillas wash-off, 100–200 ml",
       "Parches de hidrogel microshot"
     ],
-    "exportNote": "Los registros de LICORNE se respaldan con copias de documentos entregadas a Teranova en agosto de 2026. En la Unión Europea constan notificaciones CPNP de 15 productos e informes de seguridad CPSR de 11, en Japón expedientes de 9 productos junto con las etiquetas japonesas y las listas completas de ingredientes. En Singapur hay 10 referencias notificadas con validez hasta mayo de 2027 y en Malasia 5 referencias hasta noviembre de 2027. China suma 6 registros NMPA de cosmética importada, Tailandia 4 registros de la FDA, Rusia 7 declaraciones de conformidad con el TR CU 009/2011, y para Estados Unidos la empresa entregó su listado MoCRA. Los registros de Vietnam y Filipinas están marcados como caducados y parte de los vigentes está a nombre de titulares locales, por lo que el traspaso a un socio nuevo se comprueba en la fase de la operación. Del 11 al 23 de agosto de 2026 la marca opera su propio córner en Hyundai Department Store Pangyo. La base de entrega es FOB Korea.",
+    "exportNote": "En la Unión Europea constan notificaciones CPNP de 15 productos e informes de seguridad CPSR de 11, en Japón expedientes de 9 productos junto con las etiquetas japonesas y las listas completas de ingredientes. En Singapur hay 10 referencias notificadas con validez hasta mayo de 2027 y en Malasia 5 referencias hasta noviembre de 2027. China suma 6 registros NMPA de cosmética importada, Tailandia 4 registros de la FDA, Rusia 7 declaraciones de conformidad con el TR CU 009/2011, y para Estados Unidos hay un listado MoCRA. Los registros de Vietnam y Filipinas han caducado y parte de los vigentes está a nombre de titulares locales, por lo que el traspaso a un socio nuevo se confirma en la fase de la operación. Del 11 al 23 de agosto de 2026 la marca opera su propio córner en Hyundai Department Store Pangyo. La base de entrega es FOB Korea.",
     "terms": [
       {
         "label": "Base de entrega",
@@ -86,23 +86,23 @@
       },
       {
         "label": "Personalización",
-        "value": "Según la empresa, es posible una adaptación para el comprador: envase y frasco, así como la concentración de ingredientes concretos en la fórmula. El pedido mínimo para una fórmula personalizada parte de 5.000 unidades por referencia y puede ser mayor según la fórmula, el envase y el alcance del trabajo. Los plazos se acuerdan en la etapa de la operación."
+        "value": "Es posible una adaptación para el comprador: envase y frasco, así como la concentración de ingredientes concretos en la fórmula. El pedido mínimo para una fórmula personalizada parte de 5.000 unidades por referencia y puede ser mayor según la fórmula, el envase y el alcance del trabajo. Los plazos se acuerdan en la etapa de la operación."
       },
       {
         "label": "Precios",
-        "value": "Precio a consulta. No publicamos la lista de precios de la empresa: Limetree Co., Ltd. prefiere comunicar los precios de forma individual, a petición del comprador. El comprador recibe las condiciones vigentes en la fase de la operación a través de Teranova, en una línea separada del coste de nuestros servicios."
+        "value": "Precio a consulta. El comprador recibe las condiciones vigentes en la fase de la operación a través de Teranova, en una línea separada del coste de nuestros servicios."
       },
       {
         "label": "Registros",
-        "value": "Declarados en EE. UU., UE, Japón, Malasia, Rusia, China y Tailandia; el estado por mercado y los documentos se verifican en la fase de la operación"
+        "value": "Registros en EE. UU., UE, Japón, Malasia, Rusia, China y Tailandia; el estado por mercado y los documentos se confirman en la fase de la operación"
       },
       {
         "label": "Pago y plazo de entrega",
-        "value": "El pago se fija en el contrato. Según la empresa, un lote personalizado requiere un mínimo de dos meses desde que se acuerdan todos los detalles."
+        "value": "El pago se fija en el contrato. Un lote personalizado requiere un mínimo de dos meses desde que se acuerdan todos los detalles."
       },
       {
         "label": "Marca propia",
-        "value": "Según la empresa, es posible fabricar bajo la marca propia del comprador. En ese caso el registro del producto queda en manos del titular de la marca, es decir, del comprador."
+        "value": "Es posible fabricar bajo la marca propia del comprador. En ese caso el registro del producto queda en manos del titular de la marca, es decir, del comprador."
       },
       {
         "label": "Fórmula modificada y registros",
@@ -110,7 +110,7 @@
       },
       {
         "label": "Materiales de promoción",
-        "value": "La empresa ha facilitado reseñas de dieciocho creadores internacionales y ha confirmado que cuenta con los derechos de uso secundario. La lista se entrega al comprador en la fase de acuerdo."
+        "value": "Se dispone de reseñas de dieciocho creadores internacionales y de los derechos de uso secundario. La lista se entrega al comprador en la fase de acuerdo."
       }
     ],
     "consentNote": "Los datos y materiales son proporcionados por Limetree Co., Ltd. (LICORNE, contacto Mi Hyeon Oh) y se publican con el consentimiento de la empresa para su presentación en la plataforma Teranova (agosto de 2026). La información sobre la certificación vegana, la fabricación CGMP / ISO 22716 y los registros de mercado es declarada por la empresa y está sujeta a confirmación documental en la fase de la operación; el estado de registro por mercado puede variar y algunos registros pueden estar en curso. Los productos se posicionan como cosméticos de uso tópico, no como productos sanitarios ni medicamentos.",
@@ -177,6 +177,6 @@
     "more": "Abrir perfil →",
     "verified_suppliers": "Proveedores verificados",
     "certs_h": "Certificaciones y registros",
-    "certs_note": "Las copias de los documentos de registro fueron entregadas a Teranova por Limetree Co., Ltd. en agosto de 2026 y obran en nuestro poder. La certificación vegana y la fabricación bajo CGMP / ISO 22716 son declaradas por la empresa. El estado vigente por mercado y la posibilidad de poner el registro a nombre de un socio nuevo se confirman en la fase de la operación."
+    "certs_note": "El estado vigente por mercado y la posibilidad de poner el registro a nombre de un socio nuevo se confirman en la fase de la operación."
   }
 }

@@ -4,14 +4,14 @@
     "descriptor": "Empresa coreana que desenvolve candidatos de pequena molécula para aterosclerose e doença de Alzheimer.",
     "origin": "Coreia",
     "about": [
-      "A AgingTarget Inc. é uma empresa coreana que desenvolve candidatos farmacêuticos de pequena molécula. Segundo a empresa, em 5 de outubro de 2026, os seus dois programas de I&D abordam o «Desenvolvimento de novos fármacos antiateroscleróticos direcionados à senescência vascular» e o «Desenvolvimento de fármacos antialzheimer multidirecionados».",
-      "Ambos os candidatos encontram-se atualmente nas fases iniciais dos ensaios pré-clínicos. Trata-se de uma declaração da empresa, não uma avaliação da Teranova; o perfil não contém alegações de eficácia nem comparações com medicamentos aprovados."
+      "A AgingTarget Inc. é uma empresa coreana que desenvolve candidatos farmacêuticos de pequena molécula. Em 5 de outubro de 2026, os seus dois programas de I&D abordam o «Desenvolvimento de novos fármacos antiateroscleróticos direcionados à senescência vascular» e o «Desenvolvimento de fármacos antialzheimer multidirecionados».",
+      "Ambos os candidatos encontram-se atualmente nas fases iniciais dos ensaios pré-clínicos."
     ],
     "facts": [
       "Dois programas de I&D: aterosclerose e doença de Alzheimer",
       "Candidatos de pequena molécula",
-      "Ensaio pré-clínico, segundo a empresa em 5 de outubro de 2026",
-      "Licensing-out após o ensaio pré-clínico ou a Fase 1 clínica, segundo a empresa"
+      "Ensaio pré-clínico, em 5 de outubro de 2026",
+      "Licensing-out após o ensaio pré-clínico ou a Fase 1 clínica"
     ],
     "channels": [
       "Empresas farmacêuticas para licensing-in",
@@ -22,17 +22,17 @@
     "lines": [
       {
         "name": "Aterosclerose",
-        "note": "Candidato de pesquisa de pequena molécula que a empresa associa ao envelhecimento vascular."
+        "note": "Candidato de pesquisa de pequena molécula associado ao envelhecimento vascular."
       },
       {
         "name": "Doença de Alzheimer",
-        "note": "Candidato de pesquisa de pequena molécula que a empresa situa nas fases iniciais dos ensaios pré-clínicos."
+        "note": "Candidato de pesquisa de pequena molécula nas fases iniciais dos ensaios pré-clínicos."
       }
     ],
     "tech": [
       {
         "name": "Fase e informações",
-        "note": "A fase, os programas e o modelo de parceria baseiam-se em materiais da empresa datados de 5 de outubro de 2026. A Teranova não faz qualquer afirmação sobre a eficácia dos candidatos."
+        "note": "Fase, programas e modelo de parceria em 5 de outubro de 2026."
       }
     ],
     "formats": [
@@ -40,7 +40,7 @@
     ],
     "exportNote": "A empresa busca investimento, pesquisa colaborativa, transferência de tecnologia e parceiros de entrada no mercado. As condições são discutidas através da Teranova para cada consulta específica.",
     "company": {
-      "history": "A apresentação da empresa de 5 de outubro de 2026 descreve a direção, a equipa de síntese de novos fármacos e os consultores científicos; o material reduzido não traz histórico anterior.",
+      "history": "A empresa conta com uma direção, uma equipa de síntese de novos fármacos e consultores científicos (em 5 de outubro de 2026).",
       "leadership": [
         {
           "name": "Dr. Kim",
@@ -69,13 +69,13 @@
           "role": "consultor científico; síntese orgânica e modelação molecular"
         }
       ],
-      "contactLabel": "office@agingtarget.com",
-      "contactEmail": "office@agingtarget.com",
-      "sourceNote": "Nomes e funções constam na apresentação da empresa de 5 de outubro de 2026."
+      "contactLabel": "",
+      "contactEmail": "",
+      "sourceNote": ""
     },
     "consentNote": "A empresa deu consentimento por escrito para este perfil. O perfil utiliza os materiais reduzidos fornecidos pela empresa e exclui informações que a empresa reservou.",
     "seoTitle": "AgingTarget — programas de pesquisa para licenciamento · Teranova",
-    "seoDesc": "AgingTarget Inc.: candidatos de pesquisa de pequena molécula para aterosclerose e doença de Alzheimer, nas fases iniciais dos ensaios pré-clínicos segundo a empresa em 5 de outubro de 2026."
+    "seoDesc": "AgingTarget Inc.: candidatos de pesquisa de pequena molécula para aterosclerose e doença de Alzheimer, nas fases iniciais dos ensaios pré-clínicos em 5 de outubro de 2026."
   },
   "ui": {
     "profile_sup": "Perfil da empresa",
@@ -85,7 +85,7 @@
     "catalog_h": "Programas",
     "tech_h": "Foco da pesquisa",
     "products_h": "Programas",
-    "products_note": "Candidatos de pesquisa descritos pela empresa.",
+    "products_note": "Candidatos de pesquisa.",
     "formats_h": "Formato do programa",
     "export_h": "Parceria",
     "cta_h": "Interessado nesta empresa?",

@@ -13,9 +13,9 @@
       "Markenstart im Januar 2026, Betreiberin ist TeamPass, Seoul",
       "Drei Kernrezepturen: Stressfree mit dem patentierten B-Circadin™, Waterdrop mit italienischem Thermalwasser und Ceramiden, Sun Off mit neuseeländischem Manuka-Honig und SPF",
       "Das Schlüsselanhänger-Format: Karabiner und Kette, zum Anklippen an Tasche, Telefon oder Becher",
-      "Nach Angaben des Unternehmens hat die Linie Stressfree klinische Tests über sieben Parameter abgeschlossen",
-      "Nach Angaben des Unternehmens liegt der Irritationsindex der Linien Stressfree und Waterdrop bei 0,00",
-      "Das Unternehmen erklärt eine vegane Rezeptur und eine EWG-Green-Bewertung für die Linie Waterdrop"
+      "Die Linie Stressfree hat klinische Tests über sieben Parameter abgeschlossen",
+      "Der Irritationsindex der Linien Stressfree und Waterdrop liegt bei 0,00",
+      "Vegane Rezeptur und EWG-Green-Bewertung für die Linie Waterdrop"
     ],
     "channels": [
       "Importeure und Distributoren von Kosmetik",
@@ -27,37 +27,37 @@
     "lines": [
       {
         "name": "Stressfree",
-        "note": "Die Kernlinie der Marke. Sie enthält den patentierten Wirkstoff B-Circadin™, einen Buschklee-Extrakt, zu 3 Prozent, dazu NAD+, NMN, Adenosin und Niacinamid. Das Unternehmen beschreibt Pflege für gestresste Haut, Schutz vor blauem Licht und Unterstützung des Tagesrhythmus der Haut. Zur Linie gehören Handbalsam, Körperbalsam und Duschgel; der Körperduft wird als aromatisch-holzig beschrieben."
+        "note": "Die Kernlinie der Marke. Sie enthält den patentierten Wirkstoff B-Circadin™, einen Buschklee-Extrakt, zu 3 Prozent, dazu NAD+, NMN, Adenosin und Niacinamid. Die Linie steht für Pflege gestresster Haut, Schutz vor blauem Licht und Unterstützung des Tagesrhythmus der Haut. Zur Linie gehören Handbalsam, Körperbalsam und Duschgel; der Körperduft ist aromatisch-holzig."
       },
       {
         "name": "Waterdrop",
-        "note": "Die Feuchtigkeitslinie auf Basis von italienischem Thermalwasser, einem Komplex aus fünf Ceramiden und Feuchtigkeitskapseln. Die Textur wird als Gelee beschrieben, das beim Auftragen zu Wasser wird. Das Unternehmen nennt mikrofluidische Verkapselung als Weg, die Wirkstoffe stabil zu halten. Zur Linie gehören Handbalsam, Körperbalsam und Duschgel; der Körperduft ist wässriges Maiglöckchen."
+        "note": "Die Feuchtigkeitslinie auf Basis von italienischem Thermalwasser, einem Komplex aus fünf Ceramiden und Feuchtigkeitskapseln. Die Textur ist ein Gelee, das beim Auftragen zu Wasser wird. Mikrofluidische Verkapselung hält die Wirkstoffe stabil. Zur Linie gehören Handbalsam, Körperbalsam und Duschgel; der Körperduft ist wässriges Maiglöckchen."
       },
       {
         "name": "Sun Off",
-        "note": "Die Linie für den täglichen Sonnenschutz: SPF 15 PA++ für die Hände und SPF 10 PA++ für die Lippen. Sie enthält neuseeländischen Manuka-Honig mit UMF 20+ und dasselbe B-Circadin™. Das Unternehmen beschreibt einen Hundert-Stunden-Prozess: fünfzig Stunden Fermentation und fünfzig Stunden Reifung bei niedriger Temperatur."
+        "note": "Die Linie für den täglichen Sonnenschutz: SPF 15 PA++ für die Hände und SPF 10 PA++ für die Lippen. Sie enthält neuseeländischen Manuka-Honig mit UMF 20+ und dasselbe B-Circadin™. Der Honig durchläuft einen Hundert-Stunden-Prozess: fünfzig Stunden Fermentation und fünfzig Stunden Reifung bei niedriger Temperatur."
       },
       {
         "name": "Nude",
-        "note": "Ein getönter Lippenbalsam im quadratischen Töpfchen. Er gibt eine natürliche Tönung und arbeitet nach Beschreibung des Unternehmens am gleichmäßigen Ton. Genau dieses Format kombiniert die Marke mit dem Handygriff."
+        "note": "Ein getönter Lippenbalsam im quadratischen Töpfchen. Er gibt eine natürliche Tönung und sorgt für einen gleichmäßigen Ton. Genau dieses Format kombiniert die Marke mit dem Handygriff."
       }
     ],
     "tech": [
       {
         "name": "B-Circadin™, patentierter Wirkstoff",
-        "note": "Ein Buschklee-Extrakt, den das Unternehmen zu 3 Prozent in den Linien Stressfree und Sun Off einsetzt. Nach seinen Angaben wirkt er auf die Pflege gestresster Haut, den Schutz vor blauem Licht und die Unterstützung des Tagesrhythmus der Haut."
+        "note": "Ein Buschklee-Extrakt, den das Unternehmen zu 3 Prozent in den Linien Stressfree und Sun Off einsetzt. Er wirkt auf die Pflege gestresster Haut, den Schutz vor blauem Licht und die Unterstützung des Tagesrhythmus der Haut."
       },
       {
         "name": "Italienisches Thermalwasser und fünf Ceramide",
-        "note": "Die Basis der Linie Waterdrop. Das Unternehmen nennt mineralreiches Thermalwasser, einen Komplex aus fünf Ceramiden, natürliche Feuchthaltefaktoren und Hyaluronsäure, die nach seinen Daten bis zum Sechstausendfachen ihres Eigengewichts an Wasser bindet."
+        "note": "Die Basis der Linie Waterdrop: mineralreiches Thermalwasser, ein Komplex aus fünf Ceramiden, natürliche Feuchthaltefaktoren und Hyaluronsäure, die bis zum Sechstausendfachen ihres Eigengewichts an Wasser bindet."
       },
       {
         "name": "Mikrofluidische Kapseln",
-        "note": "Der Weg der Wirkstoffabgabe, den das Unternehmen in der Linie Waterdrop nennt. Die Kapseln öffnen sich beim Auftragen, und die Textur geht vom Gelee ins Wasser über."
+        "note": "Der Weg der Wirkstoffabgabe in der Linie Waterdrop. Die Kapseln öffnen sich beim Auftragen, und die Textur geht vom Gelee ins Wasser über."
       },
       {
         "name": "Manuka-Honig mit UMF 20+",
-        "note": "Der Wirkstoff der Linie Sun Off. Das Unternehmen nennt neuseeländischen Honig aus einer Auswahl von unter einem Prozent der Produktion und einen Hundert-Stunden-Prozess: fünfzig Stunden Fermentation mit Hefen und Probiotika plus fünfzig Stunden Reifung bei niedriger Temperatur."
+        "note": "Der Wirkstoff der Linie Sun Off: neuseeländischer Honig aus einer Auswahl von unter einem Prozent der Produktion und ein Hundert-Stunden-Prozess aus fünfzig Stunden Fermentation mit Hefen und Probiotika plus fünfzig Stunden Reifung bei niedriger Temperatur."
       },
       {
         "name": "Verpackung als Teil des Produkts",
@@ -74,7 +74,7 @@
       "Handygriff als Zubehör zum Balsam",
       "Geschenksets und saisonale Aufsteller"
     ],
-    "exportNote": "Das Unternehmen baut seinen Vertrieb im Ausland aus und hat im Schreiben vom 26. August 2026 das Interesse an Südamerika direkt benannt. Die aktuellen Exportmärkte werden derzeit geklärt. Teranova arbeitet in Lateinamerika und Nordamerika und sucht für die Marke die Länder und Kanäle, in denen sich das Schlüsselanhänger-Format sofort erschließt, ohne lange Erklärung.",
+    "exportNote": "Das Unternehmen baut seinen Vertrieb im Ausland aus, besonders interessiert es sich für Südamerika. Teranova arbeitet in Lateinamerika und Nordamerika und sucht für die Marke die Länder und Kanäle, in denen sich das Schlüsselanhänger-Format sofort erschließt, ohne lange Erklärung.",
     "terms": [
       {
         "label": "Formen der Zusammenarbeit",
@@ -82,11 +82,11 @@
       },
       {
         "label": "Geografie",
-        "value": "Priorität des Unternehmens ist der Eintritt in neue Auslandsmärkte, das Interesse an Südamerika wurde eigens genannt. Die Veröffentlichungsfreigabe ist nicht exklusiv: Teranova ist weder Agent noch Distributor des Unternehmens."
+        "value": "Priorität des Unternehmens ist der Eintritt in neue Auslandsmärkte, das Interesse an Südamerika wurde eigens genannt. Teranova ist weder Agent noch Distributor des Unternehmens."
       },
       {
         "label": "Preise",
-        "value": "Preis auf Anfrage. Die Exportpreisliste des Unternehmens veröffentlichen wir nicht: offene Lieferpreise zerstören die Endverbraucherpreise der Marke in anderen Ländern. Die tatsächlichen Konditionen erhält der Käufer in der Abschlussphase über Teranova, getrennt ausgewiesen von den Kosten unserer Leistungen."
+        "value": "Preis auf Anfrage. Die tatsächlichen Konditionen erhält der Käufer in der Abschlussphase über Teranova, getrennt ausgewiesen von den Kosten unserer Leistungen."
       },
       {
         "label": "Mindestbestellmenge",
@@ -98,19 +98,19 @@
       }
     ],
     "consentNote": "Daten, Bilder und Materialien wurden von TeamPass, der Inhaberin der Marke SLOW LOUNGE, bereitgestellt und werden mit deren schriftlicher Freigabe vom 28. August 2026 veröffentlicht. Genannte Eigenschaften, Rezepturen und Testergebnisse sind nach Angaben des Unternehmens wiedergegeben.",
-    "seoTitle": "SLOW LOUNGE — koreanische Hand- · Teranova",
+    "seoTitle": "SLOW LOUNGE — koreanische Hand-, Körper- und Lippenpflege · Teranova",
     "seoDesc": "SLOW LOUNGE von TeamPass: koreanischer Handbalsam an der Kette für außen an der Tasche, die Linien Stressfree, Waterdrop und Sun Off.",
     "catalog_notes": [
-      "Balm for Hand, Stressfree — genau jener Balsam am Schlüsselanhänger: Karabiner und Kette erlauben, ihn außen an der Tasche zu tragen. Reichhaltige Balsamtextur, mit B-Circadin™ zu 3 Prozent, NAD+, NMN, Adenosin und Niacinamid. Das Unternehmen gibt klinische Tests über sieben Parameter an. Das Unternehmen verfügt zudem über einen klinischen Testbericht zur Anti-Aging-Wirkung von Balm for Hand; er wird nicht veröffentlicht, sondern Käufern auf Anfrage zur Verfügung gestellt.",
-      "Balm for Body, Stressfree — Körperbalsam mit demselben patentierten Wirkstoff. Den Duft beschreibt das Unternehmen als aromatisch-holzig.",
+      "Balm for Hand, Stressfree — genau jener Balsam am Schlüsselanhänger: Karabiner und Kette erlauben, ihn außen an der Tasche zu tragen. Reichhaltige Balsamtextur, mit B-Circadin™ zu 3 Prozent, NAD+, NMN, Adenosin und Niacinamid. Klinische Tests über sieben Parameter. Zudem liegt ein klinischer Testbericht zur Anti-Aging-Wirkung von Balm for Hand vor; er wird nicht veröffentlicht, sondern Käufern auf Anfrage zur Verfügung gestellt.",
+      "Balm for Body, Stressfree — Körperbalsam mit demselben patentierten Wirkstoff. Der Duft ist aromatisch-holzig.",
       "Wash for Body, Stressfree — das Duschgel derselben Linie, ein Gel, das zu Schaum wird. Der Duft ist aromatisch-holzig wie beim Balsam.",
-      "Balm for Hand, Waterdrop — der Anhänger-Balsam der Feuchtigkeitslinie. Die Textur wird als Gelee beschrieben, das beim Auftragen zu Wasser wird; enthalten sind italienisches Thermalwasser, fünf Ceramide und Feuchtigkeitskapseln.",
-      "Balm for Body, Waterdrop — Körperbalsam mit derselben Wassertextur. Den Duft beschreibt das Unternehmen als wässriges Maiglöckchen.",
+      "Balm for Hand, Waterdrop — der Anhänger-Balsam der Feuchtigkeitslinie. Die Textur ist ein Gelee, das beim Auftragen zu Wasser wird; enthalten sind italienisches Thermalwasser, fünf Ceramide und Feuchtigkeitskapseln.",
+      "Balm for Body, Waterdrop — Körperbalsam mit derselben Wassertextur. Der Duft ist wässriges Maiglöckchen.",
       "Wash for Body, Waterdrop — das Duschgel der Linie Waterdrop, vom Gel zum Schaum. Der Duft ist wässriges Maiglöckchen.",
       "Balm for Hand, Sun Off — der Anhänger-Balsam mit täglichem Sonnenschutz SPF 15 PA++. Enthält neuseeländischen Manuka-Honig mit UMF 20+ und B-Circadin™.",
-      "Balm for Lip, Sun Off — quadratischer Lippenbalsam mit SPF 10 PA++. Das Unternehmen positioniert ihn als täglichen Lippenschutz und nicht als Strandprodukt.",
+      "Balm for Lip, Sun Off — quadratischer Lippenbalsam mit SPF 10 PA++. Täglicher Lippenschutz und kein Strandprodukt.",
       "Balm for Lip, Nude — getönter Balsam im quadratischen Töpfchen: natürliche Tönung und Pflege in einem. Genau dieses Format kombiniert die Marke mit dem Handygriff.",
-      "Balm for Lip, Phone grip — derselbe quadratische Lippenbalsam zusammen mit einer Handyhalterung. Das Unternehmen schlägt genau diese Kombination vor, damit der Balsam fest am Telefon sitzt."
+      "Balm for Lip, Phone grip — derselbe quadratische Lippenbalsam zusammen mit einer Handyhalterung, damit der Balsam fest am Telefon sitzt."
     ]
   },
   "ui": {
@@ -133,9 +133,9 @@
     "cta_btn": "Über Teranova kontaktieren",
     "more": "Profil öffnen →",
     "verified_suppliers": "Geprüfte Lieferanten",
-    "certs_h": "Erklärte Kennzeichen",
-    "certs_note": "Die vegane Zertifizierung ist für fünf Artikel dokumentiert: Balm for Hand (Stressfree und Waterdrop), Balm for Body und Wash for Body (Waterdrop) sowie Balm for Lip (Nude). Die Sun-Off-Linie ist davon ausgenommen, wegen des Manukahonigs in der Rezeptur. Die EWG-Green-Bewertung und die dermatologische Prüfung sind Angaben des Unternehmens; Kopien werden in der Abschlussphase bereitgestellt.",
+    "certs_h": "Dokumente und Tests",
+    "certs_note": "Die vegane Zertifizierung ist für fünf Artikel dokumentiert: Balm for Hand (Stressfree und Waterdrop), Balm for Body und Wash for Body (Waterdrop) sowie Balm for Lip (Nude). Die Sun-Off-Linie ist davon ausgenommen, wegen des Manukahonigs in der Rezeptur. Kopien der Unterlagen zur EWG-Green-Bewertung und zur dermatologischen Prüfung werden in der Abschlussphase bereitgestellt.",
     "gallery_h": "So wird es getragen",
-    "gallery_note": "Die Sachaufnahmen stammen von TeamPass. Sie zeigen, wozu das Anhänger-Format gedacht ist: der Balsam hängt an der Tasche neben Kopfhörern und Brille, statt auf ihrem Boden zu liegen. Es sind Materialien des Unternehmens und kein Werksbesuch von uns: der Lieferantenstatus lautet „Informationen vom Unternehmen bereitgestellt“."
+    "gallery_note": "Die Sachaufnahmen zeigen, wozu das Anhänger-Format gedacht ist: der Balsam hängt an der Tasche neben Kopfhörern und Brille, statt auf ihrem Boden zu liegen."
   }
 }

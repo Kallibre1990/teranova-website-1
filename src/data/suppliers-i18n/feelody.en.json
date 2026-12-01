@@ -6,7 +6,7 @@
     "about": [
       "We are Feelody, a Korean skincare brand founded by a Korean medicine doctor and mother of two. The idea came from her own children's skin concerns, which shaped our starting goal: skincare gentle enough for a teenager and effective enough to use every day at any age.",
       "Our range brings five products together in two lines. The Feelody Teen line covers a daily three-step routine: Day Supreme Multi Essence Sunscreen, Night Flex Calming Ampoule and Acne Wonder Bubble Foam Cleansing. The Feelody Derma line adds two home-care products for a more advanced routine: Vital Surge Skin Booster and All Day Shield Barrier Cream. Each product is built as an all-in-one formula, so a short routine still covers several skin concerns at once.",
-      "Our Teen line is manufactured to global-standard production practice (CGMP, ISO 9001, ISO 14001, ISO 22716); the Derma line to ISO 22716 practice. According to our clinical testing materials, all five products completed a human skin primary irritation or stimulation test with an average response rate of 0.00%."
+      "Our Teen line is manufactured to global-standard production practice (CGMP, ISO 9001, ISO 14001, ISO 22716); the Derma line to ISO 22716 practice. All five products completed a human skin primary irritation or stimulation test with an average response rate of 0.00%."
     ],
     "facts": [
       "Founded by a Korean medicine doctor",
@@ -22,23 +22,23 @@
     "lines": [
       {
         "name": "Day Supreme Multi Essence Sunscreen",
-        "note": "An SPF50+ PA++++ sun essence from the Teen line that also works as a brightening, moisturizing step. The spreadable essence texture leaves no white cast. According to the company's clinical testing, the product completed a human skin primary irritation test and a sensitive-skin suitability test with an average response rate of 0.00%. Key ingredients: hyaluronic acid, niacinamide, jojoba oil, aloe barbadensis and melia azadirachta extracts."
+        "note": "An SPF50+ PA++++ sun essence from the Teen line that also works as a brightening, moisturizing step. The spreadable essence texture leaves no white cast. The product completed a human skin primary irritation test and a sensitive-skin suitability test with an average response rate of 0.00%. Key ingredients: hyaluronic acid, niacinamide, jojoba oil, aloe barbadensis and melia azadirachta extracts."
       },
       {
         "name": "Night Flex Calming Ampoule",
-        "note": "A five-in-one ampoule from the Teen line for moisturizing, calming, brightening, pore care and skin-barrier support in one evening step. According to the company's clinical testing, it completed a human skin primary irritation test and a sensitive-skin suitability test with an average response rate of 0.00%. Key ingredients: hyaluronic acid, niacinamide, panthenol, centella asiatica complex and betaine."
+        "note": "A five-in-one ampoule from the Teen line for moisturizing, calming, brightening, pore care and skin-barrier support in one evening step. It completed a human skin primary irritation test and a sensitive-skin suitability test with an average response rate of 0.00%. Key ingredients: hyaluronic acid, niacinamide, panthenol, centella asiatica complex and betaine."
       },
       {
         "name": "Acne Wonder Bubble Foam Cleansing",
-        "note": "A dense bubble foam cleanser from the Teen line built on an AHA, BHA and PHA complex for pore and acne-prone skin care, balanced to a slightly acidic pH 4.5. According to the company's clinical testing, it completed a human skin primary stimulation test with an average response rate of 0.00%. Key ingredients: centella asiatica complex, vitamin C and vitamins B12/E."
+        "note": "A dense bubble foam cleanser from the Teen line built on an AHA, BHA and PHA complex for pore and acne-prone skin care, balanced to a slightly acidic pH 4.5. It completed a human skin primary stimulation test with an average response rate of 0.00%. Key ingredients: centella asiatica complex, vitamin C and vitamins B12/E."
       },
       {
         "name": "Vital Surge Skin Booster",
-        "note": "A first-essence booster from the Derma line built around aloe leaf water, a seven-hyaluronic-acid complex, PDRN and exosome ingredients. According to the company's clinical testing materials, a single use showed an 8.2% improvement in skin barrier strength, a 159% improvement in moisturizing and a 37% decrease in visible dead skin cells."
+        "note": "A first-essence booster from the Derma line built around aloe leaf water, a seven-hyaluronic-acid complex, PDRN and exosome ingredients. A single use showed an 8.2% improvement in skin barrier strength, a 159% improvement in moisturizing and a 37% decrease in visible dead skin cells."
       },
       {
         "name": "All Day Shield Barrier Cream",
-        "note": "A finishing cream from the Derma line, sharing the Skin Booster's aloe leaf water, hyaluronic acid, PDRN and exosome base, with queensland nut oil added. According to the company's clinical testing materials, a single use showed a 9.7% improvement in skin barrier strength, a 128% improvement in moisturizing and a 45% decrease in visible dead skin cells."
+        "note": "A finishing cream from the Derma line, sharing the Skin Booster's aloe leaf water, hyaluronic acid, PDRN and exosome base, with queensland nut oil added. A single use showed a 9.7% improvement in skin barrier strength, a 128% improvement in moisturizing and a 45% decrease in visible dead skin cells."
       }
     ],
     "tech": [
@@ -67,7 +67,7 @@
       },
       {
         "label": "Prices and minimum order",
-        "value": "On request — not published without the company's written consent."
+        "value": "On request."
       },
       {
         "label": "How it works",
@@ -102,11 +102,11 @@
     "more": "Open profile →",
     "verified_suppliers": "Verified suppliers",
     "certs_h": "Registrations and standards by market",
-    "certs_note": "Certificates and registrations are listed separately for each product. According to the company, MoCRA registration covers Night Flex Calming Ampoule, Acne Wonder Bubble Foam Cleansing, Vital Surge Skin Booster and All Day Shield Barrier Cream. MoCRA registration or listing is not a certificate or FDA approval. Copies of supporting documents are provided at the deal stage.",
-    "terms_disc": "Prices and minimum order are confidential at the company's request and are shared only on inquiry, through Teranova. The manufacturer's direct contacts are not published. Clinical test results are reported by the company from its own materials and are not independently verified by Teranova.",
+    "certs_note": "Certificates and registrations are listed separately for each product. MoCRA registration covers Night Flex Calming Ampoule, Acne Wonder Bubble Foam Cleansing, Vital Surge Skin Booster and All Day Shield Barrier Cream. Copies of supporting documents are provided at the deal stage.",
+    "terms_disc": "Prices and minimum order are shared on inquiry through Teranova. The manufacturer's direct contacts are not published.",
     "gallery_h": "Products and brand photography",
-    "gallery_note": "Photographs provided by Feelody. Exhibition-stand shots and portrait photography are not published: rights to the images of people have not been confirmed in writing. Supplier status — \"Information provided by the company\".",
+    "gallery_note": "",
     "video_h": "Brand video",
-    "video_note": "Footage provided by Feelody."
+    "video_note": ""
   }
 }

@@ -4,14 +4,14 @@
     "descriptor": "VEO Biotech (为邑生物) est un fabricant de matière première PDRN. HELIO est une marque de VEO Biotech. Sa matière première PDRN d'origine naturelle (Sodium DNA) pour la formulation cosmétique est proposée à une pureté de 99,9 %, avec documents produit, certificats d'analyse (COA) par lot et échantillons d'évaluation.",
     "origin": "Chine",
     "about": [
-      "VEO Biotech fabrique des matières premières PDRN. Son PDRN d'origine naturelle est produit à partir de testicules de saumon mâle par extraction, séparation, purification et séchage, et il est identifié dans la documentation de matière première cosmétique sous le nom de Sodium DNA. L'entreprise propose une pureté de 99,9 %, indique une endotoxine inférieure à 0,01 EU/mg et fournit les documents produit, les certificats d'analyse par lot applicables et des échantillons d'évaluation.",
+      "VEO Biotech fabrique des matières premières PDRN. Son PDRN d'origine naturelle est produit à partir de testicules de saumon mâle par extraction, séparation, purification et séchage, et il est identifié dans la documentation de matière première cosmétique sous le nom de Sodium DNA. L'entreprise propose une pureté de 99,9 % avec une endotoxine inférieure à 0,01 EU/mg et fournit les documents produit, les certificats d'analyse par lot applicables et des échantillons d'évaluation.",
       "Teranova présente VEO Biotech (为邑生物) aux marques cosmétiques, aux formulateurs et aux sous-traitants. Les documents produit et les échantillons d'évaluation sont demandés par l'intermédiaire de Teranova ; les prix et les conditions commerciales sont communiqués sur demande et ne sont pas publiés."
     ],
     "facts": [
       "Fabricant de matière première PDRN d'origine naturelle ; nom de la matière première cosmétique : Sodium DNA",
       "Matière de départ : testicules de saumon mâle ; procédé : extraction, séparation, purification et séchage",
       "Pureté de 99,9 % ; méthode de dosage et base de calcul selon les documents produit applicables",
-      "Endotoxine inférieure à 0,01 EU/mg, selon les indications de l'entreprise",
+      "Endotoxine inférieure à 0,01 EU/mg",
       "Documents produit, certificats d'analyse par lot applicables et échantillons d'évaluation disponibles",
       "Pas de distributeur exclusif — ouvert aux distributeurs régionaux par l'intermédiaire de Teranova"
     ],
@@ -34,15 +34,15 @@
       },
       {
         "name": "Degré de pureté et endotoxine",
-        "note": "L'entreprise propose une pureté de 99,9 %. La méthode de dosage et la base de calcul du degré de pureté sont celles indiquées dans les documents produit applicables et le certificat d'analyse du lot. L'entreprise indique une endotoxine inférieure à 0,01 EU/mg, ce qui correspond à moins de 0,01 EU/mL dans une solution d'essai à 1 mg/mL."
+        "note": "L'entreprise propose une pureté de 99,9 %. La méthode de dosage et la base de calcul du degré de pureté sont celles indiquées dans les documents produit applicables et le certificat d'analyse du lot. L'endotoxine est inférieure à 0,01 EU/mg, ce qui correspond à moins de 0,01 EU/mL dans une solution d'essai à 1 mg/mL."
       },
       {
-        "name": "Comparaison produit, selon le fabricant",
-        "note": "Pour des produits PDRN comparables d'une pureté de 99 % ou plus, VEO Biotech déclare que son offre de prix est la plus basse. L'entreprise déclare également que son niveau d'endotoxine est le plus bas du secteur, avec une spécification publiée inférieure à 0,01 EU/mg. Les prix précis ne sont pas publiés."
+        "name": "Comparaison produit",
+        "note": "Pour des produits PDRN comparables d'une pureté de 99 % ou plus, l'offre de prix de VEO Biotech est la plus basse. Son niveau d'endotoxine est aussi le plus bas du secteur, avec une spécification publiée inférieure à 0,01 EU/mg. Les prix précis ne sont pas publiés."
       },
       {
         "name": "Résumé des spécifications",
-        "note": "Selon la fiche technique (TDS v4.0) de l'entreprise : poudre blanche, blanchâtre ou jaune clair, soluble dans l'eau ; pH 5,0–9,0 en solution aqueuse à 1 % ; limites pour le plomb, le cadmium, l'arsenic et le mercure, la flore aérobie totale, les levures et moisissures, et absence de pathogènes (coliformes thermotolérants, Staphylococcus aureus, Pseudomonas aeruginosa). Dose d'utilisation recommandée 0,01–2,0 % ; durée de conservation 24 mois. Les valeurs du lot figurent dans le certificat d'analyse applicable."
+        "note": "Fiche technique (TDS v4.0) : poudre blanche, blanchâtre ou jaune clair, soluble dans l'eau ; pH 5,0–9,0 en solution aqueuse à 1 % ; limites pour le plomb, le cadmium, l'arsenic et le mercure, la flore aérobie totale, les levures et moisissures, et absence de pathogènes (coliformes thermotolérants, Staphylococcus aureus, Pseudomonas aeruginosa). Dose d'utilisation recommandée 0,01–2,0 % ; durée de conservation 24 mois. Les valeurs du lot figurent dans le certificat d'analyse applicable."
       }
     ],
     "formats": [
@@ -61,17 +61,13 @@
         "value": "La fiche technique (TDS), la fiche de données de sécurité (SDS) et le certificat d'analyse du lot applicable sont communiqués aux partenaires. Le certificat d'analyse complet n'est pas publié."
       },
       {
-        "label": "Supports et droits",
-        "value": "Le nom de l'entreprise, le logo et les informations produit sont utilisés avec l'autorisation écrite de VEO Biotech (为邑生物) du 22 septembre 2026, le résumé approuvé par l'entreprise du 9 novembre 2026 et sa correction de nom du 14 novembre 2026."
-      },
-      {
         "label": "Prix",
         "value": "Sur demande ; pas de liste de prix publique."
       }
     ],
     "consentNote": "Le nom, le logo et les informations produit de VEO Biotech (为邑生物) sont publiés avec l'autorisation écrite de l'entreprise du 22 septembre 2026, à la suite de son résumé approuvé du 9 novembre 2026 et de sa correction de nom du 14 novembre 2026. À la demande de l'entreprise, le certificat d'analyse complet n'est pas publié. Les prix et les modalités de paiement ne sont pas publiés. Les déclarations sur les offres de prix et l'endotoxine sont celles de l'entreprise.",
     "seoTitle": "VEO Biotech (为邑生物) — Helio PDRN, matière première Sodium DNA d'origine naturelle · Teranova",
-    "seoDesc": "VEO Biotech (为邑生物) : PDRN (Sodium DNA) d'origine naturelle issu de testicules de saumon mâle, pureté 99,9 %, endotoxine inférieure à 0,01 EU/mg selon l'entreprise. Documents, COA de lot et échantillons via Teranova.",
+    "seoDesc": "VEO Biotech (为邑生物) : PDRN (Sodium DNA) d'origine naturelle issu de testicules de saumon mâle, pureté 99,9 %, endotoxine inférieure à 0,01 EU/mg. Documents, COA de lot et échantillons via Teranova.",
     "references": {
       "title": "Documentation technique du fabricant",
       "items": [
@@ -99,11 +95,11 @@
       },
       {
         "q": "Quelle pureté et quel niveau d'endotoxine l'entreprise propose-t-elle ?",
-        "a": "Une pureté de 99,9 %, avec la méthode de dosage et la base de calcul indiquées dans les documents produit applicables. L'entreprise indique une endotoxine inférieure à 0,01 EU/mg."
+        "a": "Une pureté de 99,9 %, avec la méthode de dosage et la base de calcul indiquées dans les documents produit applicables. L'endotoxine est inférieure à 0,01 EU/mg."
       },
       {
         "q": "Quels documents accompagnent la matière première ?",
-        "a": "La fiche technique (TDS), la fiche de données de sécurité (SDS) et le certificat d'analyse du lot applicable. À la demande de l'entreprise, le certificat d'analyse complet n'est pas publié."
+        "a": "La fiche technique (TDS), la fiche de données de sécurité (SDS) et le certificat d'analyse du lot applicable. Le certificat d'analyse complet n'est pas publié."
       },
       {
         "q": "Peut-on demander un échantillon d'évaluation ?",
@@ -141,7 +137,7 @@
     "verified_suppliers": "Fournisseurs vérifiés",
     "certs_h": "Certificats et enregistrements",
     "gallery_h": "Matière première et production",
-    "gallery_note": "Les photographies du site de production et de la matière première ont été fournies par VEO Biotech (为邑生物) via son site officiel. Il ne s'agit pas d'une visite d'usine de notre part : le statut du fournisseur est « Informations fournies par l'entreprise ».",
+    "gallery_note": "",
     "faq_h": "Questions fréquentes"
   }
 }

@@ -50,8 +50,7 @@
       { "label": "İş birliği formatı", "value": "Markalı tedarik veya OEM/ODM özel marka üretimi; kesin koşullar anlaşma aşamasında belirlenir" },
       { "label": "Kanal", "value": "Çevrimiçi perakende, Kore kozmetiği distribütörleri ve ithalatçıları" },
       { "label": "Tedarik koşulları", "value": "Anlaşma aşamasında belirlenir; lojistik ve gümrük işlemlerini Teranova koordine eder" },
-      { "label": "Kayıtlar", "value": "ABD FDA, Japonya Sağlık, Çalışma ve Refah Bakanlığı (MHLW), AB CPNP" },
-      { "label": "Materyaller", "value": "29–30 Kasım 2026'da şirketten e-posta ile alınan şirket tanıtımı ve ürün katalogları (Lactocell, Dr.Lactocell)" }
+      { "label": "Kayıtlar", "value": "ABD FDA, Japonya Sağlık, Çalışma ve Refah Bakanlığı (MHLW), AB CPNP" }
     ],
     "consentNote": "Veriler ve materyaller BiomeBioLabs Inc. tarafından sağlanmıştır ve şirket direktörünün 29 Kasım 2026 tarihli yanıtında verdiği onayla yayımlanmaktadır: şirket, kendi resmi materyallerine dayanarak Teranova Group platformunda bir profil oluşturulmasını ve yayımlanmasını, aynı materyallerin Teranova'nın sosyal medya kanallarında kullanılmasını kabul etmiştir. Nihai tedarik koşulları anlaşma aşamasında Teranova aracılığıyla belirlenir.",
     "seoTitle": "BiomeBioLabs (Lactocell / Dr.Lactocell) — Kore probiyotik fermantasyon cilt ve saç derisi bakımı · Teranova",
@@ -73,7 +72,7 @@
     "catalog_h": "Ürün kataloğu",
     "tech_h": "Formülasyon ve testler",
     "products_h": "Ürünler",
-    "products_note": "BiomeBioLabs'ın kendi kataloglarından 6 ürün: Lactocell Glossy Coating Mist, Essence Ampoule ve Nourishing Cream, ayrıca Dr.Lactocell Scalp Tonic Serum (gua sha), Spray ve Roller. Fotoğraflar şirketin 29–30 Kasım 2026'da gönderdiği ürün kataloglarından alınmıştır.",
+    "products_note": "BiomeBioLabs'ın kendi kataloglarından 6 ürün: Lactocell Glossy Coating Mist, Essence Ampoule ve Nourishing Cream, ayrıca Dr.Lactocell Scalp Tonic Serum (gua sha), Spray ve Roller.",
     "formats_h": "Ürün formatları",
     "export_h": "İhracat ve pazarlar",
     "terms_h": "İş birliği koşulları",
@@ -86,8 +85,8 @@
     "more": "Profili aç →",
     "verified_suppliers": "Doğrulanmış tedarikçiler",
     "certs_h": "Kayıtlar, testler ve patent başvuruları",
-    "certs_note": "Lactocell ve Dr.Lactocell, Semyung Üniversitesi GCC'sinde (Temmuz 2025) klinik testlerden geçmiştir ve BiomeBioLabs fermantasyon teknolojisi için Kore ve uluslararası patent başvuruları yapmıştır. Belgeler, anlaşma aşamasında Teranova aracılığıyla sağlanır.",
+    "certs_note": "BiomeBioLabs'ın ABD (FDA), Japonya (MHLW) ve AB (CPNP) kayıtları vardır. Lactocell ve Dr.Lactocell, Semyung Üniversitesi GCC'sinde (Temmuz 2025) klinik testlerden geçmiştir ve BiomeBioLabs fermantasyon teknolojisi için Kore ve uluslararası patent başvuruları yapmıştır. Belgeler, anlaşma aşamasında Teranova aracılığıyla sağlanır.",
     "gallery_h": "Ürünler",
-    "gallery_note": "Ürün fotoğrafları, şirketin 29–30 Kasım 2026'da gönderdiği kendi Lactocell ve Dr.Lactocell kataloglarından alınmıştır."
+    "gallery_note": ""
   }
 }

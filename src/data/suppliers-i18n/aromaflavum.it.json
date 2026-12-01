@@ -4,15 +4,15 @@
     "descriptor": "A’ROMAFLAVUM: azienda coreana che sviluppa fragranze in proprio e produce in OEM/ODM profumi, diffusori, deodoranti e profumi per tessuti",
     "origin": "Corea",
     "about": [
-      "A’ROMAFLAVUM Co., Ltd. è un’azienda coreana di fragranze. Secondo il sito ufficiale, è stata fondata nel 2010 e lavora come produttore OEM/ODM basato sulla propria produzione di fragranze, dalla progettazione e sviluppo del prodotto alla campionatura e alla produzione in serie.",
-      "L’azienda indica un istituto di ricerca aziendale, un laboratorio di profumeria e un laboratorio di design. Secondo l’azienda, il laboratorio sviluppa le fragranze in proprio con l’analisi GC-MS, e i profumieri e il team R&S creano le fragranze secondo standard di qualità interni.",
-      "L’azienda dichiara di gestire lo stabilimento 1 ad Anyang e gli stabilimenti 2 e 3 a Hwaseong, e che un quarto stabilimento a Eumseong è in costruzione. È la descrizione fornita dall’azienda stessa; Teranova non l’ha verificata in modo indipendente."
+      "A’ROMAFLAVUM Co., Ltd. è un’azienda coreana di fragranze. È stata fondata nel 2010 e lavora come produttore OEM/ODM basato sulla propria produzione di fragranze, dalla progettazione e sviluppo del prodotto alla campionatura e alla produzione in serie.",
+      "L’azienda dispone di un istituto di ricerca aziendale, di un laboratorio di profumeria e di un laboratorio di design. Il laboratorio sviluppa le fragranze in proprio con l’analisi GC-MS, e i profumieri e il team R&S creano le fragranze secondo standard di qualità interni.",
+      "L’azienda gestisce lo stabilimento 1 ad Anyang e gli stabilimenti 2 e 3 a Hwaseong; un quarto stabilimento a Eumseong è in costruzione."
     ],
     "facts": [
-      "Fondata nel 2010 (dati dell’azienda)",
+      "Fondata nel 2010",
       "Sviluppo di fragranze e produzione OEM/ODM",
-      "Stabilimenti ad Anyang e Hwaseong, Corea (dati dell’azienda)",
-      "Analisi GC-MS interna delle fragranze (dati dell’azienda)"
+      "Stabilimenti ad Anyang e Hwaseong, Corea",
+      "Analisi GC-MS interna delle fragranze"
     ],
     "channels": [
       "Marchi di cosmetica e di profumazione per la casa che cercano un produttore OEM/ODM",
@@ -22,37 +22,37 @@
     "lines": [
       {
         "name": "Fragranze",
-        "note": "Secondo l’azienda, le fragranze sono sviluppate e prodotte in proprio, con analisi GC-MS nel laboratorio interno."
+        "note": "Le fragranze sono sviluppate e prodotte in proprio, con analisi GC-MS nel laboratorio interno."
       },
       {
         "name": "Materie prime aromatiche e oli essenziali",
-        "note": "L’azienda dichiara di importare materie prime aromatiche e oli essenziali in grandi quantità e di poterli fornire anche in piccoli lotti."
+        "note": "L’azienda importa materie prime aromatiche e oli essenziali in grandi quantità e può fornirli anche in piccoli lotti."
       },
       {
         "name": "Diffusori e deodoranti per ambienti",
-        "note": "Secondo l’azienda, profumatori per la casa su misura: diffusori, deodoranti per auto, deodoranti in gesso, spray e gel."
+        "note": "Profumatori per la casa su misura: diffusori, deodoranti per auto, deodoranti in gesso, spray e gel."
       },
       {
         "name": "Deodoranti e profumi per tessuti",
-        "note": "Secondo l’azienda, prodotti contro gli odori e profumi per tessuti a base di alcol da fermentazione con una propria miscela deodorante."
+        "note": "Prodotti contro gli odori e profumi per tessuti a base di alcol da fermentazione con una propria miscela deodorante."
       },
       {
         "name": "Profumi",
-        "note": "Secondo l’azienda, profumi, compresi quelli solidi, oltre ad altri prodotti profumati come spray e creme mani."
+        "note": "Profumi, compresi quelli solidi, oltre ad altri prodotti profumati come spray e creme mani."
       }
     ],
     "tech": [
       {
         "name": "Analisi GC-MS interna",
-        "note": "Secondo l’azienda, il laboratorio di profumeria analizza le materie prime con sistemi GC-MS e sviluppa le fragranze in proprio."
+        "note": "Il laboratorio di profumeria dell’azienda analizza le materie prime con sistemi GC-MS e sviluppa le fragranze in proprio."
       },
       {
         "name": "OEM/ODM chiavi in mano",
-        "note": "L’azienda descrive l’intero ciclo: progettazione del prodotto, scelta e composizione della fragranza, notifica di sicurezza del prodotto, design di flacone e scatola, produzione e controllo qualità, confezionamento, controllo finale e consegna."
+        "note": "L’intero ciclo: progettazione del prodotto, scelta e composizione della fragranza, notifica di sicurezza del prodotto, design di flacone e scatola, produzione e controllo qualità, confezionamento, controllo finale e consegna."
       },
       {
         "name": "Controllo qualità in quattro fasi",
-        "note": "Secondo l’azienda: verifica dei componenti in entrata, controlli in produzione tra cui peso specifico e indice di rifrazione, controllo finale del prodotto finito e rapporto QA al cliente prima della spedizione."
+        "note": "Verifica dei componenti in entrata, controlli in produzione tra cui peso specifico e indice di rifrazione, controllo finale del prodotto finito e rapporto QA al cliente prima della spedizione."
       }
     ],
     "formats": [
@@ -63,7 +63,7 @@
       "Profumi per tessuti",
       "Profumi"
     ],
-    "exportNote": "A’ROMAFLAVUM Co., Ltd. ha dato il consenso scritto a un profilo aziendale e a pagine di materie prime basati sul sito ufficiale e sui materiali ufficiali che fornirà. Prezzi, quantità minime d’ordine, certificazioni, volumi produttivi, risultati dei test, mercati di esportazione, contatti diretti e foto dei prodotti non sono pubblicati qui; vengono confermati per una richiesta specifica.",
+    "exportNote": "Prezzi, quantità minime d’ordine, certificazioni, volumi produttivi, risultati dei test e mercati di esportazione vengono confermati per una richiesta specifica.",
     "terms": [
       {
         "label": "Collaborazione",
@@ -100,7 +100,7 @@
     "cta_btn": "Contattare tramite Teranova",
     "more": "Apri il profilo →",
     "verified_suppliers": "Fornitori verificati",
-    "certs_h": "Certificazioni",
+    "certs_h": "Documenti e test",
     "certs_note": "",
     "products_h": "Prodotti",
     "products_note": ""

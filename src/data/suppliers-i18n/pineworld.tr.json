@@ -13,7 +13,7 @@
       "Odak: pigmentasyon · ton aydınlatma · sıkılık · nemlendirme · gözenekler",
       "Kendi aktif madde taşıma konsepti SILK (Skin-Ingredient Link Key)",
       "OEM/ODM — sertifikalı Koreli üretim ortakları aracılığıyla",
-      "EU CPNP / US MoCRA tescil referansları — şirket verilerine göre"
+      "EU CPNP / US MoCRA tescil referansları"
     ],
     "channels": [
       "Kozmetik ithalatçıları ve distribütörleri",
@@ -46,15 +46,15 @@
     "tech": [
       {
         "name": "Cilt bakımında uzmanlaşma",
-        "note": "Belirli ihtiyaçlara yönelik ihtisas serileri — pigmentasyon, sıkılık, nemlendirme, gözenekler — markaya özgü aktif madde taşıma konsepti SILK temelinde. Klinik ve pazarlama materyallerini şirket sözleşme sonrasında sağlar; sitede bağımsız olarak doğrulanmış gibi yer verilmez."
+        "note": "Belirli ihtiyaçlara yönelik ihtisas serileri — pigmentasyon, sıkılık, nemlendirme, gözenekler — markaya özgü aktif madde taşıma konsepti SILK temelinde. Klinik ve pazarlama materyallerini şirket sözleşme sonrasında sağlar."
       },
       {
         "name": "Ortaklar aracılığıyla OEM/ODM",
-        "note": "Doğrudan OEM/ODM — sertifikalı Koreli üretim ortakları aracılığıyla müşteri markası altında geliştirme ve üretim. Kendi fabrikasının varlığı bir olgu olarak beyan edilmez."
+        "note": "Doğrudan OEM/ODM — sertifikalı Koreli üretim ortakları aracılığıyla müşteri markası altında geliştirme ve üretim."
       },
       {
         "name": "Tesciller ve standartlar",
-        "note": "Şirket verilerine göre — EU CPNP ve US MoCRA tescil referansları, cGMP standardındaki tesislerde üretim, ayrıca vegan ve EWG beyanları. Bunlar şirket verileri ve tescil referanslarıdır, düzenleyici kurumun onayı değildir; destekleyici belgelerin kopyaları işlem aşamasında sağlanır."
+        "note": "EU CPNP ve US MoCRA tescil referansları, cGMP standardındaki tesislerde üretim, ayrıca vegan ve EWG ibareleri. Destekleyici belgelerin kopyaları işlem aşamasında sağlanır."
       }
     ],
     "formats": [
@@ -65,7 +65,7 @@
       "Nokta kremler (spot)",
       "Setler"
     ],
-    "exportNote": "RAVIEL markasının ürünleri Kore perakendesinde (Olive Young dahil), eczane kanalında ve duty-free'de, ayrıca uluslararası çevrimiçi pazaryerlerinde yer alır; şirket verilerine göre ihracat Asya, Kuzey Amerika ve Avrupa pazarlarını kapsar. Latin Amerika ve Kuzey Amerika dahil açık yönler için materyaller Teranova aracılığıyla yayınlanır.",
+    "exportNote": "RAVIEL markasının ürünleri Kore perakendesinde (Olive Young dahil), eczane kanalında ve duty-free'de, ayrıca uluslararası çevrimiçi pazaryerlerinde yer alır; ihracat Asya, Kuzey Amerika ve Avrupa pazarlarını kapsar. Latin Amerika ve Kuzey Amerika dahil açık yönler için materyaller Teranova aracılığıyla yayınlanır.",
     "terms": [
       {
         "label": "İş birliği biçimleri",
@@ -119,13 +119,13 @@
     "download_btn": "Koşulları indir (PDF)",
     "price_btn": "Fiyat listesini indir (PDF)",
     "pres_btn": "Sunumu indir (PDF)",
-    "terms_disc": "Fiyatlar ve koşullar yaklaşıktır ve Teranova aracılığıyla işlem aşamasında netleştirilir. Tedarikçinin doğrudan iletişim bilgileri yayınlanmaz. Tescil referansları (EU CPNP, US MoCRA) şirket verilerine göre belirtilmiştir ve düzenleyici kurumun onayı değildir.",
+    "terms_disc": "Fiyatlar ve koşullar yaklaşıktır ve Teranova aracılığıyla işlem aşamasında netleştirilir. Tedarikçinin doğrudan iletişim bilgileri yayınlanmaz.",
     "cta_h": "Bu tedarikçi ilginizi çekti mi?",
     "cta_d": "Bizimle iletişime geçin — Teranova, ilk temastan teslimata kadar müzakereleri, incelemeyi ve işlem takibini organize eder.",
     "cta_btn": "Teranova aracılığıyla iletişime geçin",
     "more": "Profili aç →",
     "verified_suppliers": "Doğrulanmış tedarikçiler",
     "certs_h": "Sertifikalar ve tesciller",
-    "certs_note": "Şirket tarafından beyan edilmiştir. Destekleyici belgelerin ve tescillerin kopyaları işlem aşamasında sağlanır. Tescil veya listeleme, düzenleyici kurumun onayı anlamına gelmez."
+    "certs_note": "Destekleyici belgelerin ve tescillerin kopyaları işlem aşamasında sağlanır."
   }
 }

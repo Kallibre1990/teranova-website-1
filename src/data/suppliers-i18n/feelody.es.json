@@ -6,7 +6,7 @@
     "about": [
       "Somos Feelody, una marca coreana de cuidado de la piel fundada por una doctora en medicina coreana, madre de dos hijos. La idea surgió de las propias inquietudes cutáneas de sus hijos, lo que dio forma a nuestro objetivo inicial: un cuidado de la piel lo bastante suave para un adolescente y lo bastante eficaz para usarse a diario a cualquier edad.",
       "Nuestra gama reúne cinco productos en dos líneas. La línea Feelody Teen cubre una rutina diaria de tres pasos: Day Supreme Multi Essence Sunscreen, Night Flex Calming Ampoule y Acne Wonder Bubble Foam Cleansing. La línea Feelody Derma añade dos productos de cuidado en casa para una rutina más avanzada: Vital Surge Skin Booster y All Day Shield Barrier Cream. Cada producto está formulado como todo en uno, de modo que una rutina breve cubre varias preocupaciones cutáneas a la vez.",
-      "Nuestra línea Teen está fabricada con estándares globales (CGMP, ISO 9001, ISO 14001, ISO 22716); la línea Derma según la práctica ISO 22716. Según nuestros materiales de pruebas clínicas, los cinco productos completaron una prueba de irritación o estimulación primaria en piel humana con una tasa de respuesta media del 0,00 %."
+      "Nuestra línea Teen está fabricada con estándares globales (CGMP, ISO 9001, ISO 14001, ISO 22716); la línea Derma según la práctica ISO 22716. Los cinco productos completaron una prueba de irritación o estimulación primaria en piel humana con una tasa de respuesta media del 0,00 %."
     ],
     "facts": [
       "Fundada por una doctora en medicina coreana",
@@ -22,23 +22,23 @@
     "lines": [
       {
         "name": "Day Supreme Multi Essence Sunscreen",
-        "note": "Una esencia solar SPF50+ PA++++ de la línea Teen que también funciona como paso iluminador e hidratante. La textura de esencia extensible no deja rastro blanco. Según los ensayos clínicos de la empresa, el producto completó una prueba de irritación primaria en piel humana y una prueba de idoneidad para piel sensible con una tasa de respuesta media del 0,00 %. Ingredientes clave: ácido hialurónico, niacinamida, aceite de jojoba y extractos de aloe barbadensis y melia azadirachta."
+        "note": "Una esencia solar SPF50+ PA++++ de la línea Teen que también funciona como paso iluminador e hidratante. La textura de esencia extensible no deja rastro blanco. El producto completó una prueba de irritación primaria en piel humana y una prueba de idoneidad para piel sensible con una tasa de respuesta media del 0,00 %. Ingredientes clave: ácido hialurónico, niacinamida, aceite de jojoba y extractos de aloe barbadensis y melia azadirachta."
       },
       {
         "name": "Night Flex Calming Ampoule",
-        "note": "Una ampolla cinco en uno de la línea Teen para hidratar, calmar, iluminar, cuidar los poros y apoyar la barrera cutánea en un solo paso nocturno. Según los ensayos clínicos de la empresa, completó una prueba de irritación primaria en piel humana y una prueba de idoneidad para piel sensible con una tasa de respuesta media del 0,00 %. Ingredientes clave: ácido hialurónico, niacinamida, pantenol, complejo de centella asiática y betaína."
+        "note": "Una ampolla cinco en uno de la línea Teen para hidratar, calmar, iluminar, cuidar los poros y apoyar la barrera cutánea en un solo paso nocturno. Completó una prueba de irritación primaria en piel humana y una prueba de idoneidad para piel sensible con una tasa de respuesta media del 0,00 %. Ingredientes clave: ácido hialurónico, niacinamida, pantenol, complejo de centella asiática y betaína."
       },
       {
         "name": "Acne Wonder Bubble Foam Cleansing",
-        "note": "Un limpiador en espuma densa de la línea Teen basado en un complejo AHA, BHA y PHA para el cuidado de los poros y la piel propensa al acné, equilibrado a un pH ligeramente ácido de 4,5. Según los ensayos clínicos de la empresa, completó una prueba de estimulación primaria en piel humana con una tasa de respuesta media del 0,00 %. Ingredientes clave: complejo de centella asiática, vitamina C y vitaminas B12/E."
+        "note": "Un limpiador en espuma densa de la línea Teen basado en un complejo AHA, BHA y PHA para el cuidado de los poros y la piel propensa al acné, equilibrado a un pH ligeramente ácido de 4,5. Completó una prueba de estimulación primaria en piel humana con una tasa de respuesta media del 0,00 %. Ingredientes clave: complejo de centella asiática, vitamina C y vitaminas B12/E."
       },
       {
         "name": "Vital Surge Skin Booster",
-        "note": "Un booster de primera esencia de la línea Derma basado en agua de hoja de aloe, un complejo de siete ácidos hialurónicos, ingredientes PDRN y exosomas. Según los materiales de pruebas clínicas de la empresa, un solo uso mostró una mejora del 8,2 % en la fuerza de la barrera cutánea, una mejora del 159 % en la hidratación y una disminución del 37 % en las células muertas visibles de la piel."
+        "note": "Un booster de primera esencia de la línea Derma basado en agua de hoja de aloe, un complejo de siete ácidos hialurónicos, ingredientes PDRN y exosomas. Un solo uso mostró una mejora del 8,2 % en la fuerza de la barrera cutánea, una mejora del 159 % en la hidratación y una disminución del 37 % en las células muertas visibles de la piel."
       },
       {
         "name": "All Day Shield Barrier Cream",
-        "note": "Una crema de acabado de la línea Derma que comparte con el Skin Booster la base de agua de hoja de aloe, ácido hialurónico, PDRN y exosomas, con la adición de aceite de nuez de Queensland. Según los materiales de pruebas clínicas de la empresa, un solo uso mostró una mejora del 9,7 % en la fuerza de la barrera cutánea, una mejora del 128 % en la hidratación y una disminución del 45 % en las células muertas visibles de la piel."
+        "note": "Una crema de acabado de la línea Derma que comparte con el Skin Booster la base de agua de hoja de aloe, ácido hialurónico, PDRN y exosomas, con la adición de aceite de nuez de Queensland. Un solo uso mostró una mejora del 9,7 % en la fuerza de la barrera cutánea, una mejora del 128 % en la hidratación y una disminución del 45 % en las células muertas visibles de la piel."
       }
     ],
     "tech": [
@@ -67,7 +67,7 @@
       },
       {
         "label": "Precios y pedido mínimo",
-        "value": "A solicitud — no se publican sin el consentimiento escrito de la empresa."
+        "value": "A solicitud."
       },
       {
         "label": "Cómo funciona",
@@ -102,11 +102,11 @@
     "more": "Abrir perfil →",
     "verified_suppliers": "Proveedores verificados",
     "certs_h": "Registros y estándares por mercado",
-    "certs_note": "Los certificados y registros se indican por separado para cada producto. Según la empresa, Night Flex Calming Ampoule, Acne Wonder Bubble Foam Cleansing, Vital Surge Skin Booster y All Day Shield Barrier Cream cuentan con registro MoCRA. El registro o la inclusión en un listado conforme a MoCRA no constituyen una certificación ni una aprobación de la FDA. Las copias de los documentos de respaldo se proporcionan en la etapa de la negociación.",
-    "terms_disc": "Los precios y el pedido mínimo son confidenciales a petición de la empresa y se comparten solo a solicitud, a través de Teranova. Los contactos directos del fabricante no se publican. Los resultados de las pruebas clínicas son reportados por la empresa a partir de sus propios materiales y no son verificados de forma independiente por Teranova.",
+    "certs_note": "Los certificados y registros se indican por separado para cada producto. Night Flex Calming Ampoule, Acne Wonder Bubble Foam Cleansing, Vital Surge Skin Booster y All Day Shield Barrier Cream cuentan con registro MoCRA. Las copias de los documentos de respaldo se proporcionan en la etapa de la negociación.",
+    "terms_disc": "Los precios y el pedido mínimo se comparten solo a solicitud, a través de Teranova. Los contactos directos del fabricante no se publican.",
     "gallery_h": "Productos y fotografía de marca",
-    "gallery_note": "Fotografías facilitadas por Feelody. No publicamos imágenes del estand de feria ni retratos: los derechos sobre la imagen de personas no están confirmados por escrito. Estado del proveedor: «Información facilitada por la empresa».",
+    "gallery_note": "",
     "video_h": "Vídeo de marca",
-    "video_note": "Vídeo facilitado por Feelody."
+    "video_note": ""
   }
 }

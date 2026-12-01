@@ -4,12 +4,12 @@
     "descriptor": "CHAEWUN ist eine koreanische Hautpflegemarke von Twelve Global Inc. mit Fokus auf Pudding Mist Ampoules",
     "origin": "Republik Korea",
     "about": [
-      "Der Name CHAEWUN ist mit dem koreanischen Verb „füllen“ verbunden. Die offizielle Markengeschichte beschreibt dies als Ergänzung dessen, was die Haut benötigt, und als kleinen Wohlfühlmoment im Alltag.",
-      "Der offizielle Shop listet vier Pudding Mist Ampoules à 100 g: Collagen PDRN, Cica Cabbage, Vitamin und Hyaluron. Rezeptur, Kennzeichnung, Unterlagen und marktspezifische Aussagen werden je Projekt geprüft."
+      "Der Name CHAEWUN ist mit dem koreanischen Verb „füllen“ verbunden. Die Markenidee ist die Ergänzung dessen, was die Haut benötigt, und als kleinen Wohlfühlmoment im Alltag.",
+      "Die Linie umfasst vier Pudding Mist Ampoules à 100 g: Collagen PDRN, Cica Cabbage, Vitamin und Hyaluron. Rezeptur, Kennzeichnung, Unterlagen und marktspezifische Aussagen werden je Projekt geprüft."
     ],
     "facts": [
       "Rechtsträger: Twelve Global Inc.",
-      "Vier bestätigte Produkte",
+      "Vier Produkte",
       "Format: Mist-Ampulle, 100 g",
       "Dokumente je Markt und Projekt geprüft"
     ],
@@ -25,7 +25,7 @@
       },
       {
         "name": "Cica Cabbage Pudding Mist Ampoule",
-        "note": "100-g-Mist-Ampulle; der Produktname gilt nicht als Wirksamkeitsnachweis."
+        "note": "100-g-Mist-Ampulle."
       },
       {
         "name": "Vitamin Pudding Mist Ampoule",
@@ -39,7 +39,7 @@
     "tech": [
       {
         "name": "Projektbezogene Prüfung",
-        "note": "Rezeptur, INCI, Tests, Zertifikate, Hersteller, Kennzeichnung und marktspezifische Claims werden vor dem Geschäft bestätigt. Medizinische Versprechen oder ungeprüfte Wirkungen werden nicht veröffentlicht."
+        "note": "Rezeptur, INCI, Tests, Zertifikate, Hersteller, Kennzeichnung und marktspezifische Claims werden vor dem Geschäft bestätigt."
       }
     ],
     "formats": [
@@ -47,7 +47,7 @@
       "Vier Produktvarianten",
       "B2B-Lieferung über Teranova"
     ],
-    "exportNote": "Dieses Profil dient der B2B-Vorstellung über Teranova. Verkaufspreise, direkte Lieferantenkontakte, ungeprüfte Zertifikate, Herstellungsdaten und vertrauliche Konditionen werden nicht veröffentlicht.",
+    "exportNote": "Dieses Profil dient der B2B-Vorstellung über Teranova. Verkaufspreise, direkte Lieferantenkontakte, Herstellungsdaten und vertrauliche Konditionen werden nicht veröffentlicht.",
     "terms": [
       {
         "label": "Zusammenarbeit",
@@ -87,6 +87,6 @@
     "certs_h": "Zertifizierungen",
     "certs_note": "",
     "products_h": "Produkte",
-    "products_note": "Vier Produkte mit offiziellen CHAEWUN-Bildern. Preise und vertrauliche Konditionen auf Anfrage."
+    "products_note": "Vier Produkte. Preise und vertrauliche Konditionen auf Anfrage."
   }
 }

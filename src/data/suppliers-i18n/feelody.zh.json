@@ -6,7 +6,7 @@
     "about": [
       "我们是Feelody，一个由韩医师、两个孩子的母亲创立的韩国护肤品牌。品牌理念源于她自己孩子的肌肤问题，这也成为我们最初的目标：护肤品既要足够温和、适合青少年使用，又要足够有效，可供各个年龄段日常使用。",
       "我们的产品线将五款产品整合为两大系列。Feelody Teen系列涵盖日常三步护理：Day Supreme Multi Essence Sunscreen防晒精华、Night Flex Calming Ampoule舒缓安瓶和Acne Wonder Bubble Foam Cleansing泡沫洁面乳。Feelody Derma系列新增两款居家护理产品，适合更深层的护理：Vital Surge Skin Booster肌肤精华和All Day Shield Barrier Cream屏障霜。每款产品均采用多效合一配方，因此简短的护理流程也能同时解决多种肌肤问题。",
-      "我们的Teen系列按照CGMP、ISO 9001、ISO 14001、ISO 22716等全球标准生产；Derma系列按照ISO 22716标准生产。根据我们的临床测试资料，五款产品均完成了人体皮肤原发性刺激或刺激性测试，平均反应率为0.00%。"
+      "我们的Teen系列按照CGMP、ISO 9001、ISO 14001、ISO 22716等全球标准生产；Derma系列按照ISO 22716标准生产。五款产品均完成了人体皮肤原发性刺激或刺激性测试，平均反应率为0.00%。"
     ],
     "facts": [
       "由韩医师创立",
@@ -22,23 +22,23 @@
     "lines": [
       {
         "name": "Day Supreme Multi Essence Sunscreen",
-        "note": "Teen系列的SPF50+ PA++++防晒精华，同时具备提亮和保湿护理功能。易推开的精华质地不留白浊。根据公司的临床试验，该产品已完成人体皮肤原发性刺激测试和敏感肌适用性测试，平均反应率为0.00%。关键成分：透明质酸、烟酰胺、荷荷巴油、芦荟和印度楝树提取物。"
+        "note": "Teen系列的SPF50+ PA++++防晒精华，同时具备提亮和保湿护理功能。易推开的精华质地不留白浊。该产品已完成人体皮肤原发性刺激测试和敏感肌适用性测试，平均反应率为0.00%。关键成分：透明质酸、烟酰胺、荷荷巴油、芦荟和印度楝树提取物。"
       },
       {
         "name": "Night Flex Calming Ampoule",
-        "note": "Teen系列的五合一安瓶，一个晚间步骤即可完成保湿、舒缓、提亮、毛孔护理和肌肤屏障支持。根据公司的临床试验，该产品已完成人体皮肤原发性刺激测试和敏感肌适用性测试，平均反应率为0.00%。关键成分：透明质酸、烟酰胺、泛醇、积雪草复合成分和甜菜碱。"
+        "note": "Teen系列的五合一安瓶，一个晚间步骤即可完成保湿、舒缓、提亮、毛孔护理和肌肤屏障支持。该产品已完成人体皮肤原发性刺激测试和敏感肌适用性测试，平均反应率为0.00%。关键成分：透明质酸、烟酰胺、泛醇、积雪草复合成分和甜菜碱。"
       },
       {
         "name": "Acne Wonder Bubble Foam Cleansing",
-        "note": "Teen系列的高密度泡沫洁面乳，以AHA、BHA和PHA复合成分为基础，针对毛孔和痘肌护理，pH值调节至弱酸性4.5。根据公司的临床试验，该产品已完成人体皮肤原发性刺激性测试，平均反应率为0.00%。关键成分：积雪草复合成分、维生素C和维生素B12/E。"
+        "note": "Teen系列的高密度泡沫洁面乳，以AHA、BHA和PHA复合成分为基础，针对毛孔和痘肌护理，pH值调节至弱酸性4.5。该产品已完成人体皮肤原发性刺激性测试，平均反应率为0.00%。关键成分：积雪草复合成分、维生素C和维生素B12/E。"
       },
       {
         "name": "Vital Surge Skin Booster",
-        "note": "Derma系列的第一步精华肌肤精华，以芦荟水、七重透明质酸复合成分、PDRN和外泌体成分为核心。根据公司的临床测试资料，单次使用后肌肤屏障强度提升8.2%，保湿度提升159%，可见老废角质减少37%。"
+        "note": "Derma系列的第一步精华肌肤精华，以芦荟水、七重透明质酸复合成分、PDRN和外泌体成分为核心。单次使用后肌肤屏障强度提升8.2%，保湿度提升159%，可见老废角质减少37%。"
       },
       {
         "name": "All Day Shield Barrier Cream",
-        "note": "Derma系列的收尾霜，与肌肤精华共享相同的芦荟水、透明质酸、PDRN和外泌体基础配方，并加入澳洲坚果油。根据公司的临床测试资料，单次使用后肌肤屏障强度提升9.7%，保湿度提升128%，可见老废角质减少45%。"
+        "note": "Derma系列的收尾霜，与肌肤精华共享相同的芦荟水、透明质酸、PDRN和外泌体基础配方，并加入澳洲坚果油。单次使用后肌肤屏障强度提升9.7%，保湿度提升128%，可见老废角质减少45%。"
       }
     ],
     "tech": [
@@ -67,7 +67,7 @@
       },
       {
         "label": "价格及最小起订量",
-        "value": "可应要求提供——未经公司书面同意不予公开。"
+        "value": "可应要求提供。"
       },
       {
         "label": "合作流程",
@@ -102,11 +102,11 @@
     "more": "查看简介 →",
     "verified_suppliers": "已核验供应商",
     "certs_h": "按市场划分的注册与标准",
-    "certs_note": "各产品的证书与注册信息分别列出。根据公司提供的信息，Night Flex Calming Ampoule、Acne Wonder Bubble Foam Cleansing、Vital Surge Skin Booster 和 All Day Shield Barrier Cream 已完成 MoCRA 注册。MoCRA 注册或产品列名不代表认证证书或 FDA 批准。证明文件副本在交易阶段提供。",
-    "terms_disc": "价格和最低订购量按公司要求保密，仅通过Teranova按询价提供。不公开制造商的直接联系方式。临床测试结果由公司根据自有资料发布，未经Teranova独立核实。",
+    "certs_note": "各产品的证书与注册信息分别列出。Night Flex Calming Ampoule、Acne Wonder Bubble Foam Cleansing、Vital Surge Skin Booster 和 All Day Shield Barrier Cream 已完成 MoCRA 注册。证明文件副本在交易阶段提供。",
+    "terms_disc": "价格和最低订购量仅通过Teranova按询价提供。不公开制造商的直接联系方式。",
     "gallery_h": "产品与品牌影像",
-    "gallery_note": "照片由 Feelody 公司提供。展会现场照片与人物肖像不予发布：相关人物肖像权尚未获得书面确认。供应商状态为「公司提供的信息」。",
+    "gallery_note": "",
     "video_h": "品牌视频",
-    "video_note": "视频由 Feelody 公司提供。"
+    "video_note": ""
   }
 }

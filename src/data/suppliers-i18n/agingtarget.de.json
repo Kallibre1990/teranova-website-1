@@ -4,14 +4,14 @@
     "descriptor": "Koreanisches Unternehmen, das niedermolekulare Wirkstoffkandidaten für Atherosklerose und Alzheimer-Krankheit entwickelt.",
     "origin": "Korea",
     "about": [
-      "AgingTarget Inc. ist ein koreanisches Unternehmen, das niedermolekulare Arzneimittelkandidaten entwickelt. Laut Unternehmensangaben vom 5. Oktober 2026 befassen sich die beiden F&E-Programme mit der „Entwicklung neuartiger anti-atherosklerotischer Wirkstoffe, die auf die vaskuläre Seneszenz abzielen“ und der „Entwicklung eines multi-zielgerichteten Alzheimer-Wirkstoffs“.",
-      "Beide Kandidaten befinden sich derzeit in der frühen Phase präklinischer Studien. Dies ist eine Aussage des Unternehmens und keine Bewertung durch Teranova; das Profil enthält keine Wirksamkeitsaussagen oder Vergleiche mit zugelassenen Arzneimitteln."
+      "AgingTarget Inc. ist ein koreanisches Unternehmen, das niedermolekulare Arzneimittelkandidaten entwickelt. Zum 5. Oktober 2026 befassen sich die beiden F&E-Programme mit der „Entwicklung neuartiger anti-atherosklerotischer Wirkstoffe, die auf die vaskuläre Seneszenz abzielen“ und der „Entwicklung eines multi-zielgerichteten Alzheimer-Wirkstoffs“.",
+      "Beide Kandidaten befinden sich derzeit in der frühen Phase präklinischer Studien."
     ],
     "facts": [
       "Zwei F&E-Programme: Atherosklerose und Alzheimer-Krankheit",
       "Niedermolekulare Kandidaten",
-      "Präklinische Studie, laut Unternehmensangaben vom 5. Oktober 2026",
-      "Licensing-out nach der präklinischen Studie oder Phase 1, laut Unternehmen"
+      "Präklinische Studie, Stand 5. Oktober 2026",
+      "Licensing-out nach der präklinischen Studie oder Phase 1"
     ],
     "channels": [
       "Pharmaunternehmen für Licensing-in",
@@ -22,17 +22,17 @@
     "lines": [
       {
         "name": "Atherosklerose",
-        "note": "Niedermolekularer Forschungskandidat, den das Unternehmen mit der Gefäßalterung in Verbindung bringt."
+        "note": "Niedermolekularer Forschungskandidat, der mit der Gefäßalterung in Verbindung steht."
       },
       {
         "name": "Alzheimer-Krankheit",
-        "note": "Niedermolekularer Forschungskandidat, den das Unternehmen in der frühen Phase präklinischer Studien einordnet."
+        "note": "Niedermolekularer Forschungskandidat, in der frühen Phase präklinischer Studien."
       }
     ],
     "tech": [
       {
         "name": "Phase und Informationen",
-        "note": "Phase, Programme und Partnerschaftsmodell basieren auf Unternehmensunterlagen vom 5. Oktober 2026. Teranova macht keine Aussage zur Wirksamkeit der Kandidaten."
+        "note": "Phase, Programme und Partnerschaftsmodell: Stand 5. Oktober 2026."
       }
     ],
     "formats": [
@@ -40,7 +40,7 @@
     ],
     "exportNote": "Das Unternehmen sucht Investitionen, gemeinsame Forschung, Technologietransfer und Partner für den Markteintritt. Die Konditionen werden über Teranova für eine konkrete Anfrage besprochen.",
     "company": {
-      "history": "Die Unternehmenspräsentation vom 5. Oktober 2026 beschreibt Führungsstruktur, Team für neue Arzneimittelsynthese und wissenschaftlichen Beirat; die gekürzten Unterlagen enthalten keine frühere Unternehmensgeschichte.",
+      "history": "Das Unternehmen verfügt über eine Führung, ein Team für neue Arzneimittelsynthese und einen wissenschaftlichen Beirat (Stand 5. Oktober 2026).",
       "leadership": [
         {
           "name": "Dr. Kim",
@@ -69,13 +69,13 @@
           "role": "wissenschaftlicher Berater; organische Synthese und molekulare Modellierung"
         }
       ],
-      "contactLabel": "office@agingtarget.com",
-      "contactEmail": "office@agingtarget.com",
-      "sourceNote": "Namen und Rollen stehen in der Unternehmenspräsentation vom 5. Oktober 2026."
+      "contactLabel": "",
+      "contactEmail": "",
+      "sourceNote": ""
     },
     "consentNote": "Das Unternehmen hat der Erstellung dieses Profils schriftlich zugestimmt. Das Profil verwendet die vom Unternehmen bereitgestellten gekürzten Materialien und enthält keine vom Unternehmen zurückgehaltenen Informationen.",
     "seoTitle": "AgingTarget — Forschungsprogramme für Lizenzvergabe · Teranova",
-    "seoDesc": "AgingTarget Inc.: Niedermolekulare Forschungskandidaten für Atherosklerose und Alzheimer-Krankheit, laut Unternehmensangaben vom 5. Oktober 2026 in der frühen Phase präklinischer Studien."
+    "seoDesc": "AgingTarget Inc.: Niedermolekulare Forschungskandidaten für Atherosklerose und Alzheimer-Krankheit in der frühen Phase präklinischer Studien (Stand 5. Oktober 2026)."
   },
   "ui": {
     "profile_sup": "Unternehmensprofil",
@@ -85,7 +85,7 @@
     "catalog_h": "Programme",
     "tech_h": "Forschungsschwerpunkt",
     "products_h": "Programme",
-    "products_note": "Vom Unternehmen beschriebene Forschungskandidaten.",
+    "products_note": "Forschungskandidaten.",
     "formats_h": "Programmformat",
     "export_h": "Partnerschaft",
     "cta_h": "Interesse an diesem Unternehmen?",
