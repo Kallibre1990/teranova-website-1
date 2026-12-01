@@ -31,3 +31,6 @@ scripts_build/
 
 # Локальный кэш wrangler (pages dev) — артефакт разработки
 .wrangler/
+
+# Git worktrees других карточек (git worktree add .worktrees/<имя>)
+.worktrees/
