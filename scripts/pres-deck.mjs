@@ -229,7 +229,7 @@ const page = (cfg, lbl, title, body, extra = '') => `
     <div class="rule"></div>
     ${body}
     ${extra}
-    <div class="foot"><span>${esc(cfg.supplier)} · ${esc(cfg.brand)}</span><span>Teranova Group</span></div>
+    <div class="foot"><span>${esc(cfg.brand)}</span><span>Teranova Group</span></div>
   </div></div>`;
 
 /**
@@ -287,7 +287,7 @@ export function deckHTML(cfg, lang, d, t, cat, hero, logo) {
      без совпадения .abs просто нет, и карточка остаётся текстовой, как раньше. */
   if ((d.lines || []).length) {
     const groups = chunkBy(d.lines, 1150, 7, (l) => (l.name || '').length + (l.note || '').length);
-    groups.forEach((g, i) => P.push(page(cfg, cfg.supplier,
+    groups.forEach((g, i) => P.push(page(cfg, cfg.brand,
       (u.lines_h || 'Product lines') + (groups.length > 1 ? ` (${i + 1}/${groups.length})` : ''),
       `<div class="cards">${g.map((l) => `<div class="card">${l.abs ? `<div class="card__ph"><img src="file://${l.abs}"></div>` : ''}<div class="n">${T(l.name)}</div><div class="d">${T(l.note)}</div></div>`).join('')}</div>`)));
   }
@@ -296,7 +296,7 @@ export function deckHTML(cfg, lang, d, t, cat, hero, logo) {
      когда раздел уже ушёл на страницу «О компании» (cfg.compactTech). */
   if (!cfg.compactTech && (d.tech || []).length) {
     const groups = chunkBy(d.tech, 1250, 5, (x) => (x.name || '').length + (x.note || '').length);
-    groups.forEach((g, i) => P.push(page(cfg, cfg.supplier,
+    groups.forEach((g, i) => P.push(page(cfg, cfg.brand,
       (u.tech_h || 'Approach and manufacturing') + (groups.length > 1 ? ` (${i + 1}/${groups.length})` : ''),
       `<div class="rows">${g.map((x) => `<div class="row"><div class="n">${esc(x.name)}</div><div class="d">${esc(x.note)}</div></div>`).join('')}</div>`)));
   }
@@ -331,7 +331,7 @@ export function deckHTML(cfg, lang, d, t, cat, hero, logo) {
        each product large, with its catalogue note, instead of a stretched row. */
     if (flat.length <= 3 && pages.length === 1) {
       const notes = d.catalogNotes || [];
-      P.push(page(cfg, cfg.supplier, u.catalog_h || u.products_h || 'Product catalog',
+      P.push(page(cfg, cfg.brand, u.catalog_h || u.products_h || 'Product catalog',
         (u.products_note ? `<p>${esc(u.products_note)}</p>` : '') +
         `<div class="grid grid--few">${flat.map((it, k) => `
           <div class="prod">
@@ -344,7 +344,7 @@ export function deckHTML(cfg, lang, d, t, cat, hero, logo) {
     pages.forEach((items, i) => {
       const rows = Math.ceil(items.length / 3);
       const gridStyle = rows < fullRows ? ' style="flex:1;align-content:space-evenly"' : '';
-      P.push(page(cfg, cfg.supplier,
+      P.push(page(cfg, cfg.brand,
         (u.catalog_h || u.products_h || 'Product catalog') + (pages.length > 1 ? ` (${i + 1}/${pages.length})` : ''),
         (i === 0 && u.products_note ? `<p>${esc(u.products_note)}</p>` : '') +
         `<div class="grid"${gridStyle}>${items.map((it) => `
@@ -368,7 +368,7 @@ export function deckHTML(cfg, lang, d, t, cat, hero, logo) {
     ? `<div class="lbl" style="margin-top:7mm">${esc(u.formats_h || 'Product formats')}</div>
        <div class="chips">${chips(d.formats)}</div>` : '';
   const exportBlock = `<p>${esc(d.exportNote)}</p>${certsBlock}${formatsBlock}`;
-  if (!cfg.compactExport) P.push(page(cfg, cfg.supplier, u.export_h || 'Export and markets', exportBlock));
+  if (!cfg.compactExport) P.push(page(cfg, cfg.brand, u.export_h || 'Export and markets', exportBlock));
 
   /* 7. Условия и контакт */
   {
@@ -377,7 +377,7 @@ export function deckHTML(cfg, lang, d, t, cat, hero, logo) {
     groups.forEach((g, i) => {
       const first = i === 0;
       const last = i === groups.length - 1;
-      P.push(page(cfg, cfg.supplier,
+      P.push(page(cfg, cfg.brand,
         cfg.compactExport ? (u.export_h || 'Export and markets') : ((t.terms_h || 'Terms of cooperation') + (groups.length > 1 ? ` (${i + 1}/${groups.length})` : '')),
         (cfg.compactExport && first ? exportBlock : '') +
         (cfg.compactExport ? `<div class="lbl" style="margin-top:7mm">${esc(t.terms_h || 'Terms of cooperation')}</div>` : '') +
