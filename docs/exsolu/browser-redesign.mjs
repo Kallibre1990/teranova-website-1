@@ -93,6 +93,7 @@ try {
   for (const target of [routeFor('ru', 'skincare'), routeFor('en')]) {
     await page.setViewportSize({ width: 1280, height: 900 });
     await page.goto(base + routeFor('ru'), { waitUntil: 'load' });
+    await page.locator('#preloader').waitFor({ state: 'hidden' });
     if (target === routeFor('en')) await page.locator('.langswitch summary').first().click();
     const link = page.locator(`a[href="${target}"], a[href="${target.replace(/\/$/, '')}"]`).filter({ visible: true }).first();
     const label = await link.innerText();
@@ -104,6 +105,7 @@ try {
   }
   for (const selector of ['.preview', '.article-card']) {
     await page.goto(base + routeFor('ru'), { waitUntil: 'load' });
+    await page.locator('#preloader').waitFor({ state: 'hidden' });
     const link = page.locator(selector).first();
     const label = await link.innerText();
     const expected = await link.getAttribute('href');
