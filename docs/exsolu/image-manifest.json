@@ -315,9 +315,9 @@
       "page": 2,
       "method": "embedded-image-extraction",
       "pdf_object_id": 1013,
-      "quality_note": "Original image, Poppler CMYK-to-RGB conversion; no crop or retouching.",
-      "sha256": "98adefad3bd81f7ab0ae9559043f507931ea4c67b4bebc0d17b4447488c0ab5e",
-      "bytes": 796672
+      "quality_note": "Original image, Poppler CMYK-to-RGB conversion; no crop or retouching. Normalized 2026-12-01 (T-20261201-131): cropped to content bounding box (near-white background), re-padded with uniform white margin (4% height / 8% width of bbox) so all five EXSOLU products render at equal visible height; no resize/scale, no distortion.",
+      "sha256": "0a2d9c0f89875bf7f60b794e4edec37fe8cf392ca0c3fb10c6276cd6be86e76e",
+      "bytes": 793801
     },
     {
       "product": "s1",
@@ -327,9 +327,9 @@
       "page": 2,
       "method": "embedded-image-extraction",
       "pdf_object_id": 1012,
-      "quality_note": "Original image, Poppler CMYK-to-RGB conversion; no crop or retouching.",
-      "sha256": "0dc9f80672b73539cd46f0a0235c382f26cb17b359f52f49ba45ba595c595e92",
-      "bytes": 988161
+      "quality_note": "Original image, Poppler CMYK-to-RGB conversion; no crop or retouching. Normalized 2026-12-01 (T-20261201-131): cropped to content bounding box (near-white background), re-padded with uniform white margin (4% height / 8% width of bbox) so all five EXSOLU products render at equal visible height; no resize/scale, no distortion.",
+      "sha256": "ca57416632564c6f96d8d6b611f95c4a7efd6caa40a9609f6b91600aef93f2c9",
+      "bytes": 999047
     },
     {
       "product": "s2",
@@ -339,9 +339,9 @@
       "page": 3,
       "method": "embedded-image-extraction",
       "pdf_object_id": 1018,
-      "quality_note": "Original image, Poppler CMYK-to-RGB conversion; no crop or retouching.",
-      "sha256": "8ceb7c33656bd9a2153f11f665b3f13c03c4d52fd9937571fe6c63619d93a6ec",
-      "bytes": 824165
+      "quality_note": "Original image, Poppler CMYK-to-RGB conversion; no crop or retouching. Normalized 2026-12-01 (T-20261201-131): cropped to content bounding box (near-white background), re-padded with uniform white margin (4% height / 8% width of bbox) so all five EXSOLU products render at equal visible height; no resize/scale, no distortion.",
+      "sha256": "4252519185895454e19aeaa51d535a31afa015101dfbfed197409b8b6d94013c",
+      "bytes": 839189
     },
     {
       "product": "s3",
@@ -351,9 +351,9 @@
       "page": 3,
       "method": "embedded-image-extraction",
       "pdf_object_id": 1019,
-      "quality_note": "Original image, Poppler CMYK-to-RGB conversion; no crop or retouching.",
-      "sha256": "e11abdd0a4d01dccb10585e7b0bdb2e37a99d9ea26462819ce5396888e3eabe4",
-      "bytes": 454123
+      "quality_note": "Original image, Poppler CMYK-to-RGB conversion; no crop or retouching. Normalized 2026-12-01 (T-20261201-131): cropped to content bounding box (near-white background), re-padded with uniform white margin (4% height / 8% width of bbox) so all five EXSOLU products render at equal visible height; no resize/scale, no distortion.",
+      "sha256": "efe85e8dd3ee166dd691864ec3dcdd40ed730f3bfc46cebed61b3d4fc5b75e0d",
+      "bytes": 430623
     },
     {
       "product": "s4",
@@ -363,9 +363,9 @@
       "page": 4,
       "method": "embedded-image-extraction",
       "pdf_object_id": 1023,
-      "quality_note": "Original image, Poppler CMYK-to-RGB conversion; no crop or retouching.",
-      "sha256": "90a00a355ad307d36a95fa32c4f0e739a4cdc4998e1ad7935bf905b9b02d2419",
-      "bytes": 908892
+      "quality_note": "Original image, Poppler CMYK-to-RGB conversion; no crop or retouching. Normalized 2026-12-01 (T-20261201-131): cropped to content bounding box (near-white background), re-padded with uniform white margin (4% height / 8% width of bbox) so all five EXSOLU products render at equal visible height; no resize/scale, no distortion.",
+      "sha256": "c8570ed1bbb0fc3fb8fbd278756808ebfff1f6a5a311b024c44486494869b934",
+      "bytes": 929517
     }
   ],
   "status": "prepared; visual review required before stage 2 completion",

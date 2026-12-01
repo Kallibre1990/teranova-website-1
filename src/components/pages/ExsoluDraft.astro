@@ -97,9 +97,6 @@ const translatedPosts = exsoluPosts.filter(post => post.i18n[lang]);
   .specimen:nth-child(4) { grid-column: 2 / 4; }
   .specimen:nth-child(5) { grid-column: 4 / 6; }
   .specimen img { max-height: 140px; }
-  /* The official S3 photograph has wide white margins. Crop that whitespace
-     in its display frame so the 10 mL bottle remains legible in the collection. */
-  .specimen img[src='/images/exsolu/s3.png'] { width: 70px; height: 140px; object-fit: cover; }
   .specimen span, .product-code { font-size: .8rem; letter-spacing: .06em; color: var(--accent); font-weight: 650; }
   .company-story { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); gap: 40px; padding-block: 48px; }
   .company-story h2 { margin: 0; }
