@@ -41,12 +41,16 @@ const products = view === 'company' ? [] : c.skincareProducts
 const jsonLd = [organization, breadcrumb, ...products];
 ---
 <Base lang={lang} path={path} title={title + ' | EXSOLU'} description={description} theme="beauty" jsonLd={jsonLd}>
+  <div class="exsolu-surface">
   <nav class="exsolu-nav">
     {links.map(link => <a href={localizePath(link.path, lang)} aria-current={link.view === view ? 'page' : undefined}>{link.label}</a>)}
   </nav>
   <ExsoluDraft lang={lang} view={view} />
+  </div>
 </Base>
 <style>
+  .exsolu-surface { --b-ink: oklch(30% .035 20); background: oklch(97% .012 65); color: oklch(30% .035 20); }
+  :global(body[data-theme='beauty']) .exsolu-surface :global(a) { color: inherit; }
   .exsolu-nav { max-width:1120px; margin:0 auto; padding:40px 24px 0; display:flex; flex-wrap:wrap; gap:16px 32px; overflow-wrap:anywhere; }
   a { text-underline-offset: .25em; max-width:100%; }
   a[aria-current] { font-weight:700; }

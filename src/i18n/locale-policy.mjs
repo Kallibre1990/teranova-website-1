@@ -28,14 +28,17 @@ export const publicLocaleCodes = Object.keys(localeDefinitions)
 export const sectionDefaultLocale = 'ru';
 export const homeDefaultLocale = 'en';
 
-/** T-20261129-060 round 2: EXSOLU's catalog profile (src/data/exsolu-he.ts,
- * exsolu-hi.ts) now covers all 14 public locales, including he/hi. The blog
- * articles (src/data/blog-exsolu.ts) still have no he/hi translation and no
- * independent fact-check for those two languages — keep them staged until a
- * follow-up task adds and fact-checks them. */
+/** T-20261201-076: the three existing EXSOLU articles now have full he/hi
+ * content. This exact allowlist does not open future untranslated articles;
+ * linguistic acceptance is still required before release. */
+const fullLocaleExsoluArticles = new Set([
+  '/blog/exsolu-novamedintl-company-profile',
+  '/blog/exsolu-skincare-pdrn-chitosan-ginseng',
+  '/blog/exsolu-exosomes-extracellular-vesicles-cosmetics',
+]);
 export function pageLocaleCodes(path) {
   const clean = '/' + path.replace(/^\/+|\/+$/g, '');
-  return /^\/blog\/exsolu-/.test(clean)
+  return /^\/blog\/exsolu-/.test(clean) && !fullLocaleExsoluArticles.has(clean)
     ? publicLocaleCodes.filter(code => code !== 'he' && code !== 'hi')
     : publicLocaleCodes;
 }

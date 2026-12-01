@@ -14,30 +14,33 @@ const ranges = [
 ];
 const company = view === 'company';
 const products = c.skincareProducts;
-// Blog articles aren't translated into every ExsoluLocale yet (he/hi are
-// staged for the blog in locale-policy.mjs, unlike the catalog profile) —
-// link only to the ones that exist for this language, same gate as the
-// blog route itself, instead of asserting every post is translated.
+// Link to actual translations only; all three existing articles cover 14 locales.
 const translatedPosts = exsoluPosts.filter(post => post.i18n[lang]);
 ---
 
 <article class="exsolu">
-  <header class="hero">
+  <header class="exsolu-hero">
     <div>
       <p class="brand">EXSOLU · NOVAMEDINTL</p>
-      <h1>{company ? c.company : c.skincare}</h1>
+      <h1>{company ? 'EXSOLU' : c.skincare}</h1>
+      {company && <p class="hero-subtitle">{c.skincare}</p>}
       <p class="intro">{company ? c.about : c.daily}</p>
       {company ? <div class="range-links">{ranges.map(range => <a href={link(range.slug)}>{range.title}<span>{range.products.length} {ui.products} →</span></a>)}</div> : <a href="#products">{ui.catalogue} · {products.length} {ui.products} ↓</a>}
     </div>
-    <figure class="hero-image"><img src={c.skincareProducts[1].image} alt={c.skincareProducts[1].name} fetchpriority="high" decoding="async" /></figure>
+    <div class="hero-collection" aria-label={ui.catalogue}>
+      {products.map((product, i) => <a href={link('skincare') + '#' + product.id} class="specimen">
+        <img src={product.image} alt={product.name} loading={i < 2 ? 'eager' : 'lazy'} decoding="async" />
+        <span dir="ltr">{product.id.toUpperCase()}</span>
+      </a>)}
+    </div>
   </header>
   {company ? <>
-    <p class="story">{c.story}</p>
+    <section class="company-story"><h2>{c.company}</h2><p class="story">{c.story}</p></section>
     <div class="ranges">{ranges.map(range => <section class="range" id={range.slug}>
       <a class="range-visual" href={link(range.slug)}><img src={range.products.find(product => !rejectedProductImages.has(product.id))!.image} alt={range.products.find(product => !rejectedProductImages.has(product.id))!.name} loading="lazy" decoding="async" /></a>
       <div class="range-copy"><p class="count">{range.products.length} {ui.products}</p><h2><a href={link(range.slug)}>{range.title}</a></h2><p>{range.intro}</p><a href={link(range.slug)}>{ui.explore} →</a></div>
-      <div class="previews">{range.products.filter(product => !rejectedProductImages.has(product.id)).slice(0, 3).map(product => <a class="preview" href={link(range.slug) + '#' + product.id}>
-        <figure><img src={product.image} alt={product.name} loading="lazy" decoding="async" /></figure><h3>{product.name}</h3><p>{product.description}</p>
+      <div class="previews">{range.products.filter(product => !rejectedProductImages.has(product.id)).map(product => <a class="preview" href={link(range.slug) + '#' + product.id}>
+        <figure><img src={product.image} alt={product.name} loading="lazy" decoding="async" /></figure><span class="product-code" dir="ltr">{product.id.toUpperCase()}</span><h3>{product.name}</h3><p>{product.description}</p>
       </a>)}</div>
     </section>)}</div>
     {translatedPosts.length > 0 && <section class="articles" aria-labelledby="articles-title"><h2 id="articles-title">{ui.articles}</h2><div class="article-grid">{translatedPosts.map(post => {
@@ -68,61 +71,76 @@ const translatedPosts = exsoluPosts.filter(post => post.i18n[lang]);
 
 <style>
   .exsolu, .exsolu * { box-sizing: border-box; }
-  .exsolu { max-width: 1200px; margin: auto; padding: 48px 32px 72px; overflow-wrap: anywhere; }
-  .hero { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); align-items: center; gap: 56px; padding-block: 24px 56px; }
-  .brand { font-size: .8rem; letter-spacing: .08em; font-weight: 650; }
-  h1 { font-size: clamp(2rem, 4.5vw, 3.75rem); line-height: 1.12; letter-spacing: -.025em; margin: 20px 0 24px; }
-  h2 { font-size: clamp(1.5rem, 3vw, 2.25rem); line-height: 1.2; letter-spacing: -.02em; }
-  h3 { font-size: 1.15rem; line-height: 1.4; }
-  p, dd { line-height: 1.7; max-width: 70ch; }
-  .intro { font-size: 1.1rem; }
+  .exsolu { --ink: oklch(30% .035 20); --accent: oklch(43% .10 20); --paper: oklch(98% .008 60); --rule: oklch(88% .015 55); max-width: 1200px; margin: auto; padding: 48px 32px 80px; color: var(--ink); overflow-wrap: anywhere; }
+  .exsolu-hero { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); align-items: center; gap: 56px; padding: 48px 0 64px; border-bottom: 1px solid var(--rule); }
+  .brand { font-size: .8rem; letter-spacing: .08em; font-weight: 650; color: var(--accent); }
+  h1 { font-size: clamp(2.5rem, 6vw, 5rem); line-height: 1.08; letter-spacing: -.035em; margin: 20px 0 24px; }
+  .hero-subtitle { font-size: clamp(1.3rem, 2.5vw, 1.8rem); line-height: 1.35; margin: 0 0 24px; }
+  h2 { font-size: clamp(1.5rem, 3vw, 2.25rem); line-height: 1.25; letter-spacing: -.02em; }
+  h3 { font-size: 1.1rem; line-height: 1.45; margin: 12px 0; }
+  p, dd { line-height: 1.75; max-width: 68ch; }
+  .intro { font-size: 1.05rem; }
   a { color: inherit; text-underline-offset: .25em; }
-  a:focus-visible { outline: 2px solid currentColor; outline-offset: 5px; }
-  .range-links { display: grid; gap: 16px; margin-top: 32px; }
-  .range-links a { display: flex; flex-wrap: wrap; gap: 8px 20px; justify-content: space-between; padding-block: 14px; border-bottom: 1px solid var(--line, #d8d3ca); text-decoration: none; }
-  .range-links span, .count { font-weight: 650; }
-  figure { margin: 0; display: flex; align-items: center; justify-content: center; min-width: 0; background: #fff; }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
+  .range-links { display: grid; margin-top: 32px; }
+  .range-links a { display: flex; flex-wrap: wrap; gap: 12px 20px; justify-content: space-between; padding-block: 18px; border-block: 1px solid var(--rule); text-decoration: none; }
+  .range-links span, .count { font-weight: 650; color: var(--accent); }
+  figure { margin: 0; display: flex; align-items: center; justify-content: center; min-width: 0; background: white; }
   img { display: block; max-width: 100%; width: auto; height: auto; object-fit: contain; }
-  .hero-image { padding: 16px; height: 256px; }
-  .hero-image img { max-height: 224px; }
-  .story { padding-block: 32px; font-size: 1.15rem; }
-  .ranges { display: grid; gap: 72px; }
-  .range { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); gap: 32px 56px; border-top: 1px solid var(--line, #d8d3ca); padding-top: 40px; }
-  .range-visual { display: flex; justify-content: center; align-items: center; background: white; height: 224px; padding: 16px; }
-  .range-visual img { max-height: 192px; }
+  .hero-collection { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 24px 12px; align-items: end; padding: 40px 16px; background: var(--paper); border-radius: 16px; }
+  .specimen { grid-column: span 2; display: flex; flex-direction: column; align-items: center; justify-content: end; gap: 16px; text-decoration: none; min-width: 0; }
+  .specimen:nth-child(4) { grid-column: 2 / 4; }
+  .specimen:nth-child(5) { grid-column: 4 / 6; }
+  .specimen img { max-height: 140px; }
+  /* The official S3 photograph has wide white margins. Crop that whitespace
+     in its display frame so the 10 mL bottle remains legible in the collection. */
+  .specimen img[src='/images/exsolu/s3.png'] { width: 70px; height: 140px; object-fit: cover; }
+  .specimen span, .product-code { font-size: .8rem; letter-spacing: .06em; color: var(--accent); font-weight: 650; }
+  .company-story { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); gap: 40px; padding-block: 48px; }
+  .company-story h2 { margin: 0; }
+  .story { margin: 0; font-size: 1.1rem; }
+  .ranges { display: grid; gap: 64px; }
+  .range { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); gap: 32px 56px; border-top: 1px solid var(--rule); padding-top: 40px; }
+  .range-visual { display: flex; justify-content: center; align-items: center; background: var(--paper); min-height: 192px; padding: 24px; border-radius: 12px; }
+  .range-visual img { max-height: 140px; }
   .range-copy { align-self: center; }
+  .range-copy h2 { margin-block: 12px 20px; }
   .range-copy h2 a { text-decoration: none; }
-  .previews { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
-  .preview { text-decoration: none; }
-  .preview figure { height: 168px; padding: 12px; }
-  .preview img { max-height: 144px; }
-  .preview p { font-size: .95rem; }
-  .products { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px 28px; }
-  .product { min-width: 0; border-top: 1px solid var(--line, #d8d3ca); padding-top: 24px; scroll-margin-top: 100px; }
+  .previews { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px 28px; }
+  .preview { text-decoration: none; min-width: 0; }
+  .preview figure { height: 172px; padding: 16px; background: var(--paper); border-radius: 12px; margin-bottom: 20px; }
+  .preview img { max-height: 140px; }
+  .preview p { font-size: .95rem; margin-bottom: 0; }
+  .products { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px 40px; }
+  .product { min-width: 0; border-top: 1px solid var(--rule); padding-top: 24px; scroll-margin-top: 100px; }
   .product > div { min-width: 0; }
-  .product figure { height: 172px; padding: 16px; }
+  .product figure { height: 184px; padding: 22px; background: var(--paper); border-radius: 12px; }
   .product img { max-height: 140px; }
   dt { font-weight: 650; margin-top: 16px; } dd { margin: 4px 0 0; }
   .note { font-size: .95rem; }
-  .photo-pending { border: 1px solid var(--line, #d8d3ca); background: transparent; color: #58554f; text-align: center; }
-  .articles { margin-top: 72px; padding-top: 32px; border-top: 1px solid var(--line, #d8d3ca); }
+  .photo-pending { border: 1px solid var(--rule); text-align: center; }
+  .articles { margin-top: 72px; padding-top: 32px; border-top: 1px solid var(--rule); }
   .article-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; }
-  .article-card { text-decoration: none; }
-  .article-card figure { height: 160px; padding: 12px; }
-  .article-card img { max-height: 136px; }
-  aside { border-top: 1px solid var(--line, #d8d3ca); margin-top: 56px; padding-top: 24px; }
+  .article-card { text-decoration: none; min-width: 0; }
+  .article-card figure { height: 160px; overflow: hidden; border-radius: 12px; }
+  .article-card img { max-width: min(100%, 315px); max-height: 140px; width: auto; height: auto; object-fit: contain; }
+  aside { border-top: 1px solid var(--rule); margin-top: 56px; padding-top: 24px; font-size: .9rem; }
   .caution { font-weight: 650; }
-  @media (max-width: 900px) { .products { grid-template-columns: repeat(2, minmax(0, 1fr)); } .hero, .range { gap: 28px; } }
+  @media (max-width: 900px) { .exsolu-hero, .range { gap: 28px; } .previews { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
   @media (max-width: 640px) {
-    .exsolu { padding: 32px 20px 48px; }
-    .hero, .range { grid-template-columns: minmax(0, 1fr); }
-    .hero { padding-top: 0; }
-    .hero-image { height: 208px; }
-    .hero-image img { max-height: 176px; }
-    .products, .previews, .article-grid { grid-template-columns: minmax(0, 1fr); }
-    .range-visual { height: 192px; }
-    .range-visual img { max-height: 160px; }
-    .story { padding-top: 0; }
+    .exsolu { padding: 24px 20px 48px; }
+    .exsolu-hero, .range, .company-story { grid-template-columns: minmax(0, 1fr); }
+    .exsolu-hero { padding: 16px 0 40px; }
+    .hero-collection { padding: 28px 12px; gap: 20px 8px; }
+    .products, .article-grid { grid-template-columns: minmax(0, 1fr); }
+    .previews { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+    .preview { display: grid; grid-template-columns: 104px minmax(0, 1fr); column-gap: 20px; }
+    .preview figure { grid-row: 1 / 5; margin: 0; height: 140px; padding: 8px; }
+    .preview .product-code { align-self: end; }
+    .preview h3 { margin-top: 8px; }
+    .preview p { grid-column: 1 / -1; }
+    .company-story { gap: 20px; padding-block: 36px; }
     .ranges { gap: 48px; }
+    .range { gap: 24px; }
   }
 </style>

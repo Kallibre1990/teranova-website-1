@@ -9,7 +9,7 @@ export const germanCopy = {
   compositionNote: 'Wir nennen ausgewählte Inhaltsstoffe, die in unseren Produktunterlagen offengelegt sind. Diese Listen ersetzen keine vollständige INCI-Deklaration.',
   professional: 'Unsere professionelle Produktlinie umfasst 17 Produkte, darunter Rezepturen mit Biopolymeren, Exosomen und Inhaltsstoffen für die Haut- und Kopfhautpflege.',
   daily: 'Unsere fünf Hautpflegeprodukte umfassen eine Nachtmaske und Seren für Feuchtigkeit, Festigkeit und einen strahlender wirkenden Teint.',
-  notice: 'Beachten Sie die Produktanleitung und die Anforderungen des Zielmarktes. Die Mindestbestellmenge erfahren Sie auf Anfrage.',
+  notice: 'Beachten Sie die Produktanleitung und die Anforderungen des Zielmarktes.',
   nad: 'Herstelleranweisung: Nicht injizieren. Zur Anwendung mit einem Vernebler; beachten Sie die Anweisungen des Herstellers.',
 };
 

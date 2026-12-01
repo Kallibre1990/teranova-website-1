@@ -1,3 +1,5 @@
+// ARCHIVE ONLY: historical 17+5 source records, never public release acceptance.
+// Public release: check-editorial.mjs and check-redesign.py.
 // Internal content checks. This does not substitute for route or browser QA.
 import { build } from 'esbuild';
 import { transform } from '@astrojs/compiler';
