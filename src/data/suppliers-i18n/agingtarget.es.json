@@ -69,8 +69,6 @@
           "role": "asesor científico; síntesis orgánica y modelado molecular"
         }
       ],
-      "contactLabel": "",
-      "contactEmail": "",
       "sourceNote": ""
     },
     "consentNote": "La empresa dio su consentimiento por escrito para este perfil. El perfil utiliza los materiales reducidos proporcionados por la empresa y excluye la información que la empresa se reservó.",
@@ -96,7 +94,6 @@
     "company_h": "Equipo y asesores científicos",
     "leadership_h": "Dirección",
     "advisors_h": "Asesores científicos",
-    "contact_h": "Contacto público",
     "download_btn": "Resumen de los programas de investigación (PDF)",
     "price_btn": "Resumen de los programas (PDF)",
     "pres_btn": "Presentación de la empresa (PDF)",

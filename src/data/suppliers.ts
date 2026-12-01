@@ -1075,7 +1075,6 @@ export interface SupplierUI {
   company_h?: string;
   leadership_h?: string;
   advisors_h?: string;
-  contact_h?: string;
   gallery_h?: string;
   gallery_note?: string;
   video_h?: string;
@@ -1093,10 +1092,6 @@ export interface SupplierContent {
   tech: SupplierTech[];
   formats: string[];
   exportNote: string;
-  /* Public pages of the company's own, listed only at the company's written
-     request (CONTENT-RULES §7). Weiyi Biotech asked for two technical
-     references on 08.11.2026 (T-20261108-105). */
-  references?: { title: string; items: { label: string; href: string }[] };
   /* Optional Q&A grounded only in the company's own confirmed materials
      already used elsewhere in this profile (facts/tech/terms/exportNote) —
      no new claims, prices, MOQ or contacts (T-20261116-002). */
@@ -1107,8 +1102,6 @@ export interface SupplierContent {
     history: string;
     leadership: { name: string; role: string }[];
     advisors: { name: string; role: string }[];
-    contactLabel: string;
-    contactEmail: string;
     sourceNote: string;
   };
   /* Optional band under the hero: one dated fact about the brand (a retail
@@ -1571,13 +1564,12 @@ const agingTargetRu: SupplierContent = {
     history: 'У AgingTarget есть руководство, команда синтеза новых препаратов и научный консультативный круг (на 05.10.2026).',
     leadership: [{ name: 'Dr. Kim', role: 'CEO/CTO, руководитель bio-команды' }, { name: 'Dr. Cheong', role: 'руководитель команды синтеза новых препаратов' }],
     advisors: [{ name: 'Prof. Tae Ho Lee', role: 'научный консультант; болезнь Альцгеймера' }, { name: 'Prof. Sang-Hyun Min', role: 'научный консультант; дизайн и разработка лекарств' }, { name: 'Prof. Jungho Kim', role: 'научный консультант; радиосенсибилизаторы' }, { name: 'Prof. Seongsoon Park', role: 'научный консультант; органический синтез и молекулярное моделирование' }],
-    contactLabel: '', contactEmail: '',
     sourceNote: '',
   },
   consentNote: 'Компания дала письменное согласие на профиль. Профиль собран по сокращённым материалам компании и не содержит исключённые компанией сведения.',
   seoTitle: 'AgingTarget — исследовательские программы для лицензирования · Teranova',
   seoDesc: 'AgingTarget Inc.: низкомолекулярные исследовательские кандидаты для атеросклероза и болезни Альцгеймера, на ранней стадии доклинических исследований на 05.10.2026.',
-  ui: { ...agingTargetUi, profile_sup: 'Профиль компании', about_h: 'О компании', for_whom: 'Ищет партнёров:', lines_h: 'Исследовательские программы', catalog_h: 'Программы', tech_h: 'Фокус исследований', products_h: 'Программы', products_note: 'Исследовательские кандидаты.', formats_h: 'Формат программ', export_h: 'Партнёрство', terms_h: 'Документы', download_btn: 'Сводка исследовательских программ (PDF)', price_btn: 'Обзор программ (PDF)', pres_btn: 'Презентация компании (PDF)', company_h: 'Команда и научные консультанты', leadership_h: 'Руководство', advisors_h: 'Научные консультанты', contact_h: 'Публичный контакт', cta_h: 'Интересна эта компания?', cta_d: 'Свяжитесь с Teranova, чтобы обсудить возможное партнёрство.', cta_btn: 'Связаться через Teranova', more: 'Открыть профиль →', verified_suppliers: 'Проверенные компании' },
+  ui: { ...agingTargetUi, profile_sup: 'Профиль компании', about_h: 'О компании', for_whom: 'Ищет партнёров:', lines_h: 'Исследовательские программы', catalog_h: 'Программы', tech_h: 'Фокус исследований', products_h: 'Программы', products_note: 'Исследовательские кандидаты.', formats_h: 'Формат программ', export_h: 'Партнёрство', terms_h: 'Документы', download_btn: 'Сводка исследовательских программ (PDF)', price_btn: 'Обзор программ (PDF)', pres_btn: 'Презентация компании (PDF)', company_h: 'Команда и научные консультанты', leadership_h: 'Руководство', advisors_h: 'Научные консультанты', cta_h: 'Интересна эта компания?', cta_d: 'Свяжитесь с Teranova, чтобы обсудить возможное партнёрство.', cta_btn: 'Связаться через Teranova', more: 'Открыть профиль →', verified_suppliers: 'Проверенные компании' },
 };
 
 const agingTargetEn: SupplierContent = {
@@ -1596,7 +1588,6 @@ const agingTargetEn: SupplierContent = {
     history: 'AgingTarget has a leadership team, a new-drug-synthesis team and a scientific advisory group (as of 5 October 2026).',
     leadership: [{ name: 'Dr. Kim', role: 'CEO/CTO, Bio-team Director' }, { name: 'Dr. Cheong', role: 'New Drug Synthesis Team Director' }],
     advisors: [{ name: 'Prof. Tae Ho Lee', role: 'Scientific adviser; Alzheimer’s disease' }, { name: 'Prof. Sang-Hyun Min', role: 'Scientific adviser; drug design and development' }, { name: 'Prof. Jungho Kim', role: 'Scientific adviser; radiosensitizing agents' }, { name: 'Prof. Seongsoon Park', role: 'Scientific adviser; organic synthesis and molecular modelling' }],
-    contactLabel: '', contactEmail: '',
     sourceNote: '',
   },
   consentNote: 'The company gave written consent for this profile. It uses the company’s reduced materials and excludes information the company reserved.',
@@ -1606,7 +1597,7 @@ const agingTargetEn: SupplierContent = {
      block via the spread above — every non-ru locale showed Russian chrome
      (headings, buttons) around English/machine-locale body text
      (T-20261016-054). */
-  ui: { ...agingTargetUi, company_h: 'Team and scientific advisers', leadership_h: 'Leadership', advisors_h: 'Scientific advisers', contact_h: 'Public contact' },
+  ui: { ...agingTargetUi, company_h: 'Team and scientific advisers', leadership_h: 'Leadership', advisors_h: 'Scientific advisers' },
 };
 
 export const suppliers: SupplierProfile[] = [

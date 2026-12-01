@@ -69,8 +69,6 @@
           "role": "conseiller scientifique ; synthèse organique et modélisation moléculaire"
         }
       ],
-      "contactLabel": "",
-      "contactEmail": "",
       "sourceNote": ""
     },
     "consentNote": "L'entreprise a donné son consentement écrit pour ce profil. Le profil utilise les documents réduits fournis par l'entreprise et exclut les informations que l'entreprise a réservées.",
@@ -96,7 +94,6 @@
     "company_h": "Équipe et conseillers scientifiques",
     "leadership_h": "Direction",
     "advisors_h": "Conseillers scientifiques",
-    "contact_h": "Contact public",
     "download_btn": "Résumé des programmes de recherche (PDF)",
     "price_btn": "Aperçu des programmes (PDF)",
     "pres_btn": "Présentation de l’entreprise (PDF)",

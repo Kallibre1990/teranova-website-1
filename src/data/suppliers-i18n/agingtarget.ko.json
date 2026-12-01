@@ -69,8 +69,6 @@
           "role": "과학 자문; 유기합성 및 분자모델링"
         }
       ],
-      "contactLabel": "",
-      "contactEmail": "",
       "sourceNote": ""
     },
     "consentNote": "회사는 본 프로필에 대해 서면으로 동의했습니다. 본 프로필은 회사가 제공한 축소된 자료를 사용하며, 회사가 공개하지 않기로 한 정보는 제외합니다.",
@@ -99,7 +97,6 @@
     "pres_btn": "회사 소개 자료 (PDF)",
     "company_h": "팀 및 과학 자문단",
     "leadership_h": "경영진",
-    "advisors_h": "과학 자문단",
-    "contact_h": "공개 연락처"
+    "advisors_h": "과학 자문단"
   }
 }
