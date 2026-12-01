@@ -5,21 +5,48 @@
     "origin": "Kore",
     "about": [
       "PLU markası altında vücut peelingleri, duş jelleri ve vücut losyonları üretiyoruz. Bu seçki şu serilerden oluşur: Original Body Scrub, Scrub Wash, Therapy Body Wash ve Therapy Body Lotion.",
-      "Üreticimiz Kore'deki ZIVON COSMETIC CO., LTD. şirketidir. ISO 22716:2007 sertifikası cilt, vücut ve saç bakım ürünlerinin üretimini kapsar."
+      "Üretim Kore'de gerçekleştirilir; ISO 22716:2007 sertifikası cilt, vücut ve saç bakım ürünlerinin üretimini kapsar."
     ],
-    "facts": ["Dört vücut bakım serisi", "Durulanan ürünler ve losyonlar", "Kore'de üretilmiştir"],
+    "facts": [
+      "Dört vücut bakım serisi",
+      "Durulanan ürünler ve losyonlar",
+      "Kore'de üretilmiştir"
+    ],
     "channels": [],
     "lines": [
-      {"name": "Original Body Scrub", "note": "Cilt yüzeyindeki ölü hücrelerin uzaklaştırılması için ceviz kabuğu tozu içeren köpüren peelingler. Islak cilde uygulayın, nazikçe masaj yapın ve iyice durulayın. Miktarı ve kullanım sıklığını cildinizin durumuna göre ayarlayın."},
-      {"name": "Scrub Wash", "note": "Ceviz kabuğu tozu ve bitki özleri içeren, temizlik ve peelingi bir araya getiren durulanan ürün. Islak ciltte nazik masaj hareketleriyle köpürtün, ardından ılık suyla durulayın."},
-      {"name": "Therapy Body Wash", "note": "Üç farklı koku birleşimiyle sunulan, gliserin içeren köpüren duş jelleri. Bir lif veya sünger üzerinde köpürtün, vücudunuza yayın ve ılık suyla durulayın."},
-      {"name": "Therapy Body Lotion", "note": "Cildi nemlendirmek ve yumuşatmak için peptitler ve bitki özleri içeren losyonlar. Duştan sonra cildinizi havluyla kurulayın ve gereken miktarı nazikçe masaj yaparak uygulayın. Yumuşak losyon dokusu kolay yayılır ve yapışkanlık bırakmaz."}
+      {
+        "name": "Original Body Scrub",
+        "note": "Cilt yüzeyindeki ölü hücrelerin uzaklaştırılması için ceviz kabuğu tozu içeren köpüren peelingler. Islak cilde uygulayın, nazikçe masaj yapın ve iyice durulayın. Miktarı ve kullanım sıklığını cildinizin durumuna göre ayarlayın."
+      },
+      {
+        "name": "Scrub Wash",
+        "note": "Ceviz kabuğu tozu ve bitki özleri içeren, temizlik ve peelingi bir araya getiren durulanan ürün. Islak ciltte nazik masaj hareketleriyle köpürtün, ardından ılık suyla durulayın."
+      },
+      {
+        "name": "Therapy Body Wash",
+        "note": "Üç farklı koku birleşimiyle sunulan, gliserin içeren köpüren duş jelleri. Bir lif veya sünger üzerinde köpürtün, vücudunuza yayın ve ılık suyla durulayın."
+      },
+      {
+        "name": "Therapy Body Lotion",
+        "note": "Cildi nemlendirmek ve yumuşatmak için peptitler ve bitki özleri içeren losyonlar. Duştan sonra cildinizi havluyla kurulayın ve gereken miktarı nazikçe masaj yaparak uygulayın. Yumuşak losyon dokusu kolay yayılır ve yapışkanlık bırakmaz."
+      }
     ],
     "tech": [
-      {"name": "Fiziksel peeling", "note": "Original Body Scrub ve Scrub Wash ürünlerimizde ceviz kabuğu tozu kullanıyoruz. Köpüren dokuları ürünün ıslak cilt üzerinde yayılmasını kolaylaştırır."},
-      {"name": "Duş sonrası bakım", "note": "Therapy losyonları, temizliği durulanmayan nemlendirici ve yumuşatıcı bakımla tamamlar. Kokuyu ürünün kullanım amacından ayrı olarak seçin."}
+      {
+        "name": "Fiziksel peeling",
+        "note": "Original Body Scrub ve Scrub Wash ürünlerimizde ceviz kabuğu tozu kullanıyoruz. Köpüren dokuları ürünün ıslak cilt üzerinde yayılmasını kolaylaştırır."
+      },
+      {
+        "name": "Duş sonrası bakım",
+        "note": "Therapy losyonları, temizliği durulanmayan nemlendirici ve yumuşatıcı bakımla tamamlar. Kokuyu ürünün kullanım amacından ayrı olarak seçin."
+      }
     ],
-    "formats": ["Original Body Scrub: 200 g", "Scrub Wash: 300 g", "Therapy Body Wash: 500 g", "Therapy Body Lotion: 200 ml"],
+    "formats": [
+      "Original Body Scrub: 200 g",
+      "Scrub Wash: 300 g",
+      "Therapy Body Wash: 500 g",
+      "Therapy Body Lotion: 200 ml"
+    ],
     "exportNote": "Başlıca ihracat pazarları: ABD, Çin, Hong Kong, Kuveyt, Brezilya, Rusya, Kazakistan, Özbekistan, Vietnam, Tayvan, Kamboçya, Tayland, Polonya ve Birleşik Krallık. Teranova, hedef pazara yönelik ürün seçkisi ve belge taleplerini koordine eder. Her talep için ilgili çeşitlerin bulunabilirliği ve güncel etiket bilgileri kontrol edilir.",
     "consentNote": "Bu profil ve resmî fotoğraflar, PLU tarafından sağlanan materyallere ve 30 Kasım 2026 tarihli yayın iznine dayanır. Açıklamalarda tam INCI listeleri değil, seçilmiş içerikler yer alır. Sertifikalar üreticiye ilişkindir.",
     "seoTitle": "PLU: Kore vücut peelingleri, duş jelleri ve losyonları | Teranova",
@@ -41,6 +68,24 @@
     ]
   },
   "ui": {
-    "profile_sup": "Marka profili", "about_h": "PLU hakkında", "for_whom": "Satış kanalları", "lines_h": "Vücut bakım serileri", "catalog_h": "Ürünler", "tech_h": "İçerikler ve bakım", "products_h": "Vücut bakımı", "products_note": "Dört seride 13 çeşit.", "formats_h": "Ambalaj miktarları", "export_h": "Ürün talepleri", "cta_h": "PLU ürünleriyle ilgileniyor musunuz?", "cta_d": "Teranova, pazarınıza yönelik ürün seçkisi ve belge taleplerini koordine eder.", "cta_btn": "Teranova üzerinden iletişim", "more": "Profili görüntüle →", "verified_suppliers": "Tedarikçiler", "certs_h": "Üretici belgeleri", "certs_note": "ZIVON COSMETIC CO., LTD. için 28 Aralık 2027 tarihine kadar geçerli ISO 22716:2007 KR004479 sertifikası ve 12 Mayıs 2026 tarihli CGMP 2026-A1-0732 belgesi.", "gallery_h": "Resmî fotoğraflar", "gallery_note": ""
+    "profile_sup": "Marka profili",
+    "about_h": "PLU hakkında",
+    "for_whom": "Satış kanalları",
+    "lines_h": "Vücut bakım serileri",
+    "catalog_h": "Ürünler",
+    "tech_h": "İçerikler ve bakım",
+    "products_h": "Vücut bakımı",
+    "products_note": "Dört seride 13 çeşit.",
+    "formats_h": "Ambalaj miktarları",
+    "export_h": "Ürün talepleri",
+    "cta_h": "PLU ürünleriyle ilgileniyor musunuz?",
+    "cta_d": "Teranova, pazarınıza yönelik ürün seçkisi ve belge taleplerini koordine eder.",
+    "cta_btn": "Teranova üzerinden iletişim",
+    "more": "Profili görüntüle →",
+    "verified_suppliers": "Tedarikçiler",
+    "certs_h": "Üretici belgeleri",
+    "certs_note": "28 Aralık 2027 tarihine kadar geçerli ISO 22716:2007 KR004479 sertifikası ve 12 Mayıs 2026 tarihli CGMP 2026-A1-0732 belgesi.",
+    "gallery_h": "Resmî fotoğraflar",
+    "gallery_note": ""
   }
 }
