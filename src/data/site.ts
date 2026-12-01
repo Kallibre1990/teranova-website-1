@@ -64,6 +64,11 @@ export const hiddenSupplierSlugs = [
   // Split into wati-for-skin + dr-papirub (T-20261127-042); kept only as the
   // brand-family hub at its old URL, out of catalog grids/counters.
   'two-tigers',
+  // Draft pending staff approval (T-20261201-074): out of catalog grids,
+  // counters and listings until Irina/Anton approve publication; the page
+  // itself (catalog/sioris.astro) does not redirect, so the direct URL
+  // still works for review.
+  'sioris',
 ] as const;
 /* Hidden from catalog grids/counters but still a real, indexable page (not a
    redirect stub): the Two Tigers brand-family hub. Kept in the sitemap so its

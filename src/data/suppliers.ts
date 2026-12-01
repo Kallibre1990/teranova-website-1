@@ -1484,6 +1484,11 @@ const ckRegeonRu: SupplierContent = {
   },
 };
 
+import siorisRu from './suppliers-i18n/sioris.ru.json';
+import siorisEn from './suppliers-i18n/sioris.en.json';
+import siorisHe from './suppliers-i18n/sioris.he.json';
+import siorisHi from './suppliers-i18n/sioris.hi.json';
+
 /* Translator agents return { content: {...}, ui: {...} }; flatten to SupplierContent. */
 const mk = (j: { content: Record<string, unknown>; ui: SupplierUI }): SupplierContent => ({ ...(j.content as unknown as Omit<SupplierContent, 'ui'>), ui: j.ui });
 
@@ -4298,7 +4303,32 @@ export const suppliers: SupplierProfile[] = [
       ar: mk(pluAr as any)
     },
   },
-
+  {
+    // Draft profile T-20261201-074, pending staff approval. Not in
+    // hiddenSupplierSlugs' redirect sense — reachable by direct URL for
+    // review, but kept out of catalog listings via hiddenSupplierSlugs
+    // in site.ts until Irina/Anton approve publication.
+    // Consent: company letter 01.12.2026 (thread 1a1539d9187b66ee) asked
+    // not to list wholesale prices and to receive the link after
+    // publication. No wholesale prices here; no letter sent to the company.
+    slug: 'sioris', category: 'cosmetics', country: 'kr',
+    name: 'Zenkos Cosmetics Co., Ltd.', brand: 'SIORIS',
+    status: 'provided', legalRole: 'owner',
+    brandColors: { deep: '#2f3a28', sky: '#cdd9b6', accent: '#6f8f4a', bg: '#f6f7f1' },
+    voice: 'natural',
+    gallery: [
+      '/img/suppliers/sioris/gallery/product-collage.jpg',
+      '/img/suppliers/sioris/gallery/expo-booth-certifications.jpg',
+    ],
+    logoUrl: '/img/suppliers/sioris/logo.png',
+    certs: ['COSMOS ORGANIC', 'The Vegan Society', '1% For The Planet', 'CPNP', 'SCPN', 'MOCRA'],
+    i18n: {
+      ru: mk(siorisRu as any),
+      en: mk(siorisEn as any),
+      he: mk(siorisHe as any),
+      hi: mk(siorisHi as any),
+    },
+  },
 ];
 
 /* Каталог, витрины и счётчики показывают только видимые профили — скрытые
