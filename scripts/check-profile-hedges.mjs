@@ -36,7 +36,7 @@ const ONLY = onlyArg ? new Set(onlyArg.slice(7).split(',').filter(Boolean)) : nu
 // Шаблоны намеренно широкие; ложные срабатывания гасит allow-файл.
 const P = [
   // ru
-  ['hedge', String.raw`по\s+(?:данным|словам|заявлени\p{L}*|описани\p{L}*|утверждени\p{L}*|сведениям|информации)\s+(?:сам\p{L}*\s+)?(?:компани|бренд|марк|производител|фирм|разработчик|владел|[A-Z«"])`],
+  ['hedge', String.raw`по\s+(?:данным|словам|заявлени\p{L}*|описани\p{L}*|утверждени\p{L}*|сведениям|информации)\s+(?:сам\p{L}*\s+)?(?:компани|бренд|марк|производител|фирм|разработчик|владел)`],
   ['hedge', String.raw`(?:согласно|по)\s+(?:материалам|данным|информации|сведениям)\s+(?:сам\p{L}*\s+)?(?:компани|бренд|марк|производител)`],
   ['hedge', String.raw`со\s+слов`],
   ['hedge', String.raw`(?:заявлен|указан|описан|сообщ[её]н)\p{L}*\s+(?:сам\p{L}*\s+)?(?:компанией|брендом|маркой|производителем)`],
@@ -88,7 +88,7 @@ const P = [
   ['hedge', String.raw`未经(?:认证|证实|核实|验证|独立)`],
   ['hedge', String.raw`(?:提供给|向)\s*Teranova\s*(?:提供)?`],
   // it
-  ['hedge', String.raw`secondo\s+(?:l['’]\s*azienda|il\s+marchio|il\s+brand|la\s+società|l['’]\s*impresa|il\s+produttore|quanto|[A-Z])`],
+  ['hedge', String.raw`secondo\s+(?:l['’]\s*azienda|il\s+marchio|il\s+brand|la\s+società|l['’]\s*impresa|il\s+produttore|quanto)`],
   ['hedge', String.raw`(?:dichiarat|riferit|indicat|comunicat|fornit)[oaie]\s+dall['’a]\s*(?:azienda|marchio|brand|società|produttore|impresa)`],
   ['hedge', String.raw`come\s+(?:dichiarato|riferito|indicato|descritto)\s+da`],
   ['hedge', String.raw`l['’]\s*azienda\s+(?:dichiara|afferma|riferisce|sostiene)`],
@@ -96,27 +96,27 @@ const P = [
   ['hedge', String.raw`fornit[oaie]\s+a\s+Teranova`],
   // de
   ['hedge', String.raw`nach\s+(?:eigenen\s+)?Angaben|Angaben\s+(?:des|der)\s+(?:Unternehmens|Firma|Marke|Herstellers)`],
-  ['hedge', String.raw`\blaut\s+(?:dem\s+|der\s+|eigenen\s+)?(?:Unternehmen|Firma|Marke|Hersteller|Angaben|[A-Z])`],
+  ['hedge', String.raw`\blaut\s+(?:dem\s+|der\s+|eigenen\s+)?(?:Unternehmen|Firma|Marke|Hersteller|Angaben)`],
   ['hedge', String.raw`wie\s+(?:vom|von\s+der)\s+(?:Unternehmen|Marke|Hersteller|Firma)\s+(?:angegeben|beschrieben|erklärt|mitgeteilt)`],
   ['hedge', String.raw`(?:das\s+Unternehmen|die\s+Marke|der\s+Hersteller)\s+(?:gibt\s+an|erklärt|behauptet|berichtet|beschreibt)`],
   ['hedge', String.raw`nicht\s+(?:zertifiziert|bestätigt|verifiziert|unabhängig\s+geprüft)`],
   ['hedge', String.raw`Teranova\s+(?:zur\s+Verfügung\s+)?(?:gestellt|übermittelt|überlassen)`],
   // fr
-  ['hedge', String.raw`selon\s+(?:l['’]\s*entreprise|la\s+marque|le\s+fabricant|la\s+société|ses\s+propres|l['’]\s*|[A-Z])`],
-  ['hedge', String.raw`d['’]\s*après\s+(?:l['’]\s*entreprise|la\s+marque|le\s+fabricant|la\s+société|ses|[A-Z])`],
+  ['hedge', String.raw`selon\s+(?:l['’]\s*entreprise|la\s+marque|le\s+fabricant|la\s+société|ses\s+propres)`],
+  ['hedge', String.raw`d['’]\s*après\s+(?:l['’]\s*entreprise|la\s+marque|le\s+fabricant|la\s+société)`],
   ['hedge', String.raw`(?:déclaré|indiqué|communiqué|fourni|décrit)e?s?\s+par\s+(?:l['’]\s*entreprise|la\s+marque|la\s+société|le\s+fabricant)`],
   ['hedge', String.raw`l['’]\s*entreprise\s+(?:affirme|déclare|indique|précise)`],
   ['hedge', String.raw`non\s+(?:certifié|vérifié|confirmé)e?s?`],
   ['hedge', String.raw`fourni(?:e|es|s)?\s+à\s+Teranova`],
   // es
-  ['hedge', String.raw`según\s+(?:la\s+empresa|la\s+marca|el\s+fabricante|la\s+compañía|sus\s+propios|[A-Z])`],
+  ['hedge', String.raw`según\s+(?:la\s+empresa|la\s+marca|el\s+fabricante|la\s+compañía|sus\s+propios)`],
   ['hedge', String.raw`de\s+acuerdo\s+con\s+(?:la\s+empresa|la\s+marca|el\s+fabricante|la\s+compañía)`],
   ['hedge', String.raw`(?:declarad|indicad|informad|facilitad|proporcionad|descrit)[oa]s?\s+por\s+(?:la\s+empresa|la\s+marca|el\s+fabricante|la\s+compañía)`],
   ['hedge', String.raw`la\s+(?:empresa|marca|compañía)\s+(?:afirma|declara|indica|señala|asegura)`],
   ['hedge', String.raw`no\s+(?:certificad|verificad|confirmad)[oa]s?`],
   ['hedge', String.raw`(?:facilitad|proporcionad|entregad)[oa]s?\s+a\s+Teranova`],
   // pt
-  ['hedge', String.raw`segundo\s+(?:a\s+empresa|a\s+marca|o\s+fabricante|a\s+companhia|[A-Z])`],
+  ['hedge', String.raw`segundo\s+(?:a\s+empresa|a\s+marca|o\s+fabricante|a\s+companhia)`],
   ['hedge', String.raw`de\s+acordo\s+com\s+(?:a\s+empresa|a\s+marca|o\s+fabricante|a\s+companhia)`],
   ['hedge', String.raw`conforme\s+(?:informado|declarado|indicado|descrito)\s+pel`],
   ['hedge', String.raw`(?:declarad|informad|indicad|fornecid|descrit)[oa]s?\s+pel[oa]\s+(?:empresa|marca|fabricante|companhia)`],
@@ -173,7 +173,12 @@ const P = [
   ['channel', String.raw`(?:https?:\/\/|www\.)(?!(?:www\.)?teranovagroup\.com)[^\s"'<>)]+|\b[a-z0-9-]+\.(?:co\.kr|com|kr|net|shop|store)\b(?<!teranovagroup\.com)`],
   ['channel', String.raw`(?:\+82|\b0\d{1,2})[\s.-]?\d{3,4}[\s.-]\d{4}\b`],
 ];
-const PATTERNS = P.map(([cat, src]) => ({ cat, src, re: new RegExp(src, 'giu') }));
+// Ссылка на источник по имени марки («по данным DREAMCOS», «selon NAAP») —
+// с учётом регистра: имя марки начинается с заглавной.
+P.push(
+  ['hedge', String.raw`(?:[Пп]о\s+(?:данным|словам|заявлени\p{L}*|описани\p{L}*|сведениям|информации)|[Ss]elon|[Dd]['’]après|[Ss]egún|[Ss]egundo|[Ss]econdo|[Ll]aut|[Aa]ccording\s+to|[Pp]er)\s+[«"]?\p{Lu}[\p{L}\d.&'’-]*`, 'cs'],
+);
+const PATTERNS = P.map(([cat, src, mode]) => ({ cat, src, re: new RegExp(src, mode === 'cs' ? 'gu' : 'giu') }));
 
 /* ---------- allow list ---------- */
 const allowPath = resolve(root, 'scripts/profile-hedges-allow.json');
