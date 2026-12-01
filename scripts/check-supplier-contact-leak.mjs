@@ -1,38 +1,59 @@
 // R-086/R-087 (T-20261201-079, T-20261201-080): the only contact on a
 // supplier profile is Teranova. This build check scans the built dist
-// pages, the supplier source data and the blog articles for a leaked
-// email, phone or the brand's/company's own domain or social handle, and
-// for a profile that has no brand at all (R-087 needs a brand to show in
-// h1/title/the catalog card — there is nothing to disclose a footnote
-// about without one).
+// pages, the supplier source data, the blog articles AND the published
+// supplier PDFs (public/docs/*.pdf) for a leaked email, phone or the
+// brand's/company's own domain or social handle, and for a profile that
+// has no brand at all (R-087 needs a brand to show in h1/title/the catalog
+// card — there is nothing to disclose a footnote about without one).
 //
-// PDF text is not produced by `npm run build` (gen-supplier-pdfs.mjs needs
-// a local Chrome and is run by hand, like scripts/check-desert-free-public.mjs
-// already assumes for its own PDF argument) — so PDF scanning here is an
-// optional extra: pass a directory of pre-extracted `pdftotext -layout`
-// .txt files as the second argument. Without it, dist/data/blog are still
-// fully checked; only the PDF corpus is skipped, visibly, not silently.
+// PDF text is extracted with poppler's `pdftotext` (T-20261201-080 review
+// round 2: this used to be an optional, manually-run extra — a leaked PDF
+// would not fail a plain `npm run build`. It is now mandatory: this check
+// refuses to report clean if the PDF corpus can't be read at all, rather
+// than silently skipping it). If `pdftotext` is missing from PATH, install
+// poppler-utils (`brew install poppler` / `apt-get install poppler-utils`)
+// — or, if that is genuinely unavailable in a given build environment, pass
+// a directory of pre-extracted `pdftotext -layout` .txt files as the third
+// argument instead.
 import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import { resolve, join, extname } from 'node:path';
+import { execFileSync } from 'node:child_process';
 import { build } from 'esbuild';
 import { stripNonVisibleText } from './check-supplier-brand-disclosure.mjs';
 
 const dist = resolve(process.argv[2] ?? 'dist');
 const pdfTextDir = process.argv[3] ? resolve(process.argv[3]) : null;
+const PDF_DIR = resolve('public/docs');
 
 const TERANOVA_DOMAIN = 'teranovagroup.com';
-const PLACEHOLDER_EMAIL_DOMAINS = new Set(['example.com', 'example.org', 'email.com', 'company.com', 'gmail.com']);
+// Real-world mail providers (gmail.com and friends) are NOT placeholders —
+// a leaked supplier gmail address is a real leak. The only domains that are
+// never a real channel are the ones nobody actually emails: the .example
+// TLD and the generic form-field placeholders below (T-20261201-080 review:
+// gmail.com was wrongly in this set and hid a real sales@gmail.com leak —
+// it only ever appeared inside /* ... */ provenance comments in
+// suppliers.ts, already removed by stripJsComments() before this runs).
+const PLACEHOLDER_EMAIL_DOMAINS = new Set(['example.com', 'example.org', 'email.com', 'company.com']);
 // Research-publisher domains cited by the EXSOLU blog (studies, not a
 // supplier's own site/social channel) — a separate, explicit allowlist so a
 // real supplier domain can never hide behind "it looks like a citation".
 const CITATION_DOMAINS = new Set(['pubmed.ncbi.nlm.nih.gov', 'pmc.ncbi.nlm.nih.gov', 'ncbi.nlm.nih.gov', 'mdpi.com', 'wiley.com', 'doi.org']);
+// Standard XML/markup namespace URIs that every page's inline SVG carries
+// (xmlns="http://www.w3.org/2000/svg") — a protocol identifier, not a
+// contact channel. Discovered by T-20261201-080 review round 2's broader,
+// non-href-only URL scan: the old href="..."-only regex never saw these.
+const NAMESPACE_DOMAINS = new Set(['www.w3.org', 'w3.org']);
 const TERANOVA_PHONE_DIGITS = '+82-10-2286-0969'.replace(/\D/g, '');
 // Demo category cards are fictional placeholders (src/data/demoSuppliers.ts),
 // always phone `+82 (00) 0000-XXXX` — the all-zero area/exchange marks them.
 const isDemoPhone = (digits) => digits.includes('820000') || digits.includes('00000');
 
 const EMAIL_RE = /[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}/g;
-const HREF_RE = /href="https?:\/\/([^"/?#]+)/gi;
+// Any http(s) URL, not just one inside href="...": a bare link in plain
+// text, in a JSON string value, or in extracted PDF text is just as much a
+// leak as one in an <a href> (T-20261201-080 review — the old href-only
+// regex missed exactly these three shapes).
+const URL_RE = /https?:\/\/([^\s"'<>,;)\]]+)/gi;
 const HANDLE_RE = /@[A-Za-z0-9_][A-Za-z0-9_.]{1,30}\b/g;
 const PHONE_RE = /\+\d{1,3}[\s.-]?\(?\d{1,4}\)?[\s.-]?\d{3,4}[\s.-]?\d{3,4}\b/g;
 
@@ -41,13 +62,18 @@ function emailDomain(email) {
 }
 function isAllowedEmail(email) {
   const domain = emailDomain(email);
-  if (domain === TERANOVA_DOMAIN || domain.endsWith('.' + TERANOVA_DOMAIN) || domain.endsWith(TERANOVA_DOMAIN)) return true;
+  // Exact match or a subdomain of it ONLY — "evil-teranovagroup.com" must
+  // not pass just because the string ends with "teranovagroup.com"
+  // (T-20261201-080 review: the old `domain.endsWith(TERANOVA_DOMAIN)`
+  // branch allowed exactly that).
+  if (domain === TERANOVA_DOMAIN || domain.endsWith('.' + TERANOVA_DOMAIN)) return true;
   if (PLACEHOLDER_EMAIL_DOMAINS.has(domain) || domain.endsWith('.example')) return true;
   return false;
 }
 function isAllowedHrefDomain(host) {
   const domain = host.replace(/^www\./i, '').toLowerCase();
   if (domain === TERANOVA_DOMAIN || domain.endsWith('.' + TERANOVA_DOMAIN)) return true;
+  if (NAMESPACE_DOMAINS.has(domain)) return true;
   for (const d of CITATION_DOMAINS) {
     if (domain === d || domain.endsWith('.' + d)) return true;
   }
@@ -73,10 +99,11 @@ export function findContactLeaks(text) {
   const handles = textWithoutEmails.match(HANDLE_RE) ?? [];
   for (const handle of handles) found.push(`social handle ${handle}`);
 
-  let hrefMatch;
-  const hrefRe = new RegExp(HREF_RE);
-  while ((hrefMatch = hrefRe.exec(text))) {
-    if (!isAllowedHrefDomain(hrefMatch[1])) found.push(`link to ${hrefMatch[1]}`);
+  let urlMatch;
+  const urlRe = new RegExp(URL_RE);
+  while ((urlMatch = urlRe.exec(text))) {
+    const host = urlMatch[1].split(/[/?#]/)[0];
+    if (!isAllowedHrefDomain(host)) found.push(`link to ${host}`);
   }
 
   const phones = text.match(PHONE_RE) ?? [];
@@ -86,6 +113,39 @@ export function findContactLeaks(text) {
     found.push(`phone ${phone}`);
   }
   return found;
+}
+
+/** Read the real PDF corpus as text, mandatorily. Returns a list of
+    { file, text }. Throws (never returns empty-and-silent) if the corpus
+    can't be read, so a missing extractor or an empty docs folder can never
+    masquerade as "clean" (T-20261201-080 review round 2). */
+function extractPdfTexts() {
+  if (pdfTextDir) {
+    const texts = walk(pdfTextDir, ['.txt']);
+    if (!texts.length) {
+      throw new Error(`pre-extracted PDF text dir ${pdfTextDir} has no .txt files — refusing to pass a check with an empty PDF corpus`);
+    }
+    return texts.map((file) => ({ file, text: readFileSync(file, 'utf8') }));
+  }
+  if (!existsSync(PDF_DIR)) {
+    throw new Error(`${PDF_DIR} does not exist — expected the supplier PDF corpus; refusing to pass a check with nothing checked`);
+  }
+  const pdfFiles = walk(PDF_DIR, ['.pdf']);
+  if (!pdfFiles.length) {
+    throw new Error(`no PDFs found under ${PDF_DIR} — expected the supplier PDF corpus; refusing to pass a check with nothing checked`);
+  }
+  return pdfFiles.map((file) => {
+    let text;
+    try {
+      text = execFileSync('pdftotext', ['-layout', file, '-'], { encoding: 'utf8', maxBuffer: 1024 * 1024 * 64 });
+    } catch (err) {
+      throw new Error(
+        `pdftotext failed on ${file} — this mandatory PDF leak check needs poppler-utils' "pdftotext" on PATH ` +
+        `(brew install poppler / apt-get install poppler-utils), or pass a pre-extracted text dir as arg 3: ${err.message}`
+      );
+    }
+    return { file, text };
+  });
 }
 
 function walk(dir, exts) {
@@ -150,6 +210,26 @@ function runNegativeControls() {
   if (findContactLeaks(stripJsComments('/* fixed per sales@factory.com\'s note */ const x = 1;')).length) {
     throw new Error('negative control failed: an email inside a code comment was not stripped');
   }
+  // T-20261201-080 review round 2: a real mail provider (gmail.com) is a
+  // leak, not a placeholder; a domain that merely ends with the Teranova
+  // domain as a substring ("evil-teranovagroup.com") must not be let
+  // through; a bare URL with no href= wrapper (plain text or JSON string
+  // value) must be caught too.
+  if (!findContactLeaks('reach the factory at sales@gmail.com').some((f) => f.includes('email'))) {
+    throw new Error('negative control failed: a plain gmail.com supplier email was not caught');
+  }
+  if (!findContactLeaks('reach the factory at sales@evil-teranovagroup.com').some((f) => f.includes('email'))) {
+    throw new Error('negative control failed: a look-alike Teranova domain email was not caught');
+  }
+  if (!findContactLeaks('shop at https://acme-brand.com/shop for more').some((f) => f.includes('link to'))) {
+    throw new Error('negative control failed: a bare URL with no href= wrapper was not caught');
+  }
+  if (!findContactLeaks('{"website":"https://acme-brand.com/shop"}').some((f) => f.includes('link to'))) {
+    throw new Error('negative control failed: a URL inside a JSON string value was not caught');
+  }
+  if (findContactLeaks('<svg xmlns="http://www.w3.org/2000/svg"></svg>').length) {
+    throw new Error('negative control failed: the standard SVG xmlns namespace URI was wrongly flagged as a link');
+  }
 }
 
 async function main() {
@@ -183,22 +263,15 @@ async function main() {
     for (const leak of findContactLeaks(visible)) fail.push(`${page.replace(dist + '/', '')}: ${leak}`);
   }
 
-  let pdfChecked = 0;
-  if (pdfTextDir) {
-    const texts = walk(pdfTextDir, ['.txt']);
-    for (const file of texts) {
-      pdfChecked += 1;
-      const text = readFileSync(file, 'utf8');
-      for (const leak of findContactLeaks(text)) fail.push(`${file}: ${leak}`);
-    }
+  const pdfTexts = extractPdfTexts();
+  for (const { file, text } of pdfTexts) {
+    for (const leak of findContactLeaks(text)) fail.push(`${file}: ${leak}`);
   }
 
   if (fail.length) { console.error(fail.join('\n')); process.exit(1); }
   console.log(
     `supplier contact leak check OK: ${suppliers.length} profiles (brand present), ` +
-    `${sourceChecked} source data files, ${pagesChecked} dist pages` +
-    (pdfTextDir ? `, ${pdfChecked} extracted PDF texts` : ' (PDF text not supplied — pass a pdftotext extract dir as arg 2 to include it)') +
-    ' clean.'
+    `${sourceChecked} source data files, ${pagesChecked} dist pages, ${pdfTexts.length} PDF texts clean.`
   );
 }
 
