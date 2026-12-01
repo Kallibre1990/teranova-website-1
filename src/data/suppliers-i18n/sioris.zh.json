@@ -1,0 +1,101 @@
+{
+  "content": {
+    "tagline": "来自韩国的新鲜应季有机护肤",
+    "descriptor": "Zenkos Cosmetics旗下SIORIS：以韩国应季原料打造的有机护肤",
+    "origin": "韩国",
+    "about": [
+      "SIORIS是Zenkos Cosmetics Co., Ltd.旗下的韩国有机护肤品牌。品牌名源自“simple”（简单）与“original”（本源）：我们从简单、新鲜、保持原貌的原料中汲取自然能量。",
+      "我们选用在有机农场应季采收的韩国植物，搭配久经验证的活性成分，让护肤既有效，又温和到连敏感肌也能使用。亲肤的pH值以及金盏花、燕麦等温和成分，使整个系列适合全家人使用。"
+    ],
+    "facts": [
+      "Zenkos Cosmetics Co., Ltd.，韩国首尔——SIORIS品牌所有者",
+      "自2026年起获得COSMOS ORGANIC认证",
+      "已在The Vegan Society注册：不含动物源成分，不做动物实验",
+      "1% For The Planet成员：每年将1%的销售额捐给环保组织",
+      "注册：CPNP、SCPN、MoCRA",
+      "自2017年起从有机农场采购原料",
+      "有机成分超过20%，天然来源原料超过95%"
+    ],
+    "channels": [
+      "进口商与经销商",
+      "零售连锁与门店",
+      "电商平台与线上渠道"
+    ],
+    "lines": [
+      {
+        "name": "清洁",
+        "note": "Cleanse Me Softly 洁面乳 Signature（200 ml）、Fresh Moment 李子卸妆油（200 ml）、Day By Day 低pH洁面凝胶（150 ml）、Let Me Refresh 燕麦泡沫洁面（120 ml）、My Soft Grain 燕麦磨砂（45 g）。"
+      },
+      {
+        "name": "精华与喷雾",
+        "note": "两款二合一精华爽肤水（“essener”，各100 ml）：含有机绿茶与艾草的 My First，以及含桔梗与西兰花提取物的 Light It Up；另有含应季柚子水的双层喷雾 Time Is Running Out（100 ml）。"
+      },
+      {
+        "name": "面霜",
+        "note": "亮肤面霜 Enriched By Nature 与含五味子提取物的 Calm Me Down 面霜（各50 ml），以及含南原洋甘菊水与紫苏油的护手霜 Back To My Memories（50 ml）。"
+      },
+      {
+        "name": "唇部与身体",
+        "note": "More Than Lip Balm（4 g）与 Lipsafer Color Balm Reddish（4.5 g），低pH沐浴露 Have A Fresh Day 与身体乳霜 All Your Love（各300 ml）。"
+      }
+    ],
+    "tech": [
+      {
+        "name": "低温减压萃取",
+        "note": "将采收的有机水果清洗、粉碎后，在减压条件下以低温萃取营养成分，历时12小时。"
+      },
+      {
+        "name": "In-Season Water",
+        "note": "配方基底随采收季节而变：光阳青梅、高兴柚子、闻庆五味子、宝城绿茶、扶安燕麦、南原桔梗与洋甘菊、蔚珍紫苏。配方可能随生产日期有所不同。"
+      },
+      {
+        "name": "可持续包装",
+        "note": "大豆油墨印刷，外盒采用100%甘蔗副产物制成，包装可回收。"
+      }
+    ],
+    "formats": [
+      "洁面产品：乳、油、凝胶、泡沫与磨砂",
+      "精华（essener）与双层喷雾",
+      "面霜与护手霜",
+      "润唇膏",
+      "沐浴露与身体乳霜"
+    ],
+    "exportNote": "主要出口地区：中东、欧洲、美国、蒙古、墨西哥和日本。SIORIS以成品形式供应，条件通过Teranova协商。",
+    "terms": [
+      {
+        "label": "合作方式",
+        "value": "海外 B2B 询价与洽谈通过 Teranova 进行。"
+      },
+      {
+        "label": "价格与最低订货量",
+        "value": "按需提供；不公开。"
+      }
+    ],
+    "consentNote": "Zenkos Cosmetics Co., Ltd.已于2026年12月1日同意在Teranova网站发布SIORIS品牌介绍。",
+    "seoTitle": "SIORIS——来自韩国的有机护肤（Zenkos Cosmetics）· Teranova",
+    "seoDesc": "Zenkos Cosmetics旗下SIORIS：以韩国应季原料打造的有机护肤。COSMOS ORGANIC、The Vegan Society、1% For The Planet。详情请通过Teranova咨询。"
+  },
+  "ui": {
+    "profile_sup": "供应商档案",
+    "about_h": "公司简介",
+    "for_whom": "适合对象：",
+    "lines_h": "产品线",
+    "catalog_h": "产品目录",
+    "tech_h": "技术",
+    "formats_h": "产品形态",
+    "export_h": "出口与条件",
+    "terms_h": "合作条件",
+    "download_btn": "下载合作条件（PDF）",
+    "pres_btn": "下载品牌介绍（PDF）",
+    "terms_disc": "按需提供；无公开价目表。",
+    "cta_h": "对这家供应商感兴趣？",
+    "cta_d": "请与我们联系 — Teranova 负责谈判、核查以及从首次接触到交付的整个交易流程。",
+    "cta_btn": "通过 Teranova 联系",
+    "more": "查看档案 →",
+    "verified_suppliers": "已核实供应商",
+    "certs_h": "认证",
+    "certs_note": "",
+    "products_h": "产品",
+    "products_note": ""
+  }
+}

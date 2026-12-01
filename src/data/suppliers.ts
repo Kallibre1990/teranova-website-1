@@ -1484,6 +1484,22 @@ const ckRegeonRu: SupplierContent = {
   },
 };
 
+import siorisCatalog from './suppliers-i18n/sioris.catalog.json';
+import siorisRu from './suppliers-i18n/sioris.ru.json';
+import siorisEn from './suppliers-i18n/sioris.en.json';
+import siorisKo from './suppliers-i18n/sioris.ko.json';
+import siorisZh from './suppliers-i18n/sioris.zh.json';
+import siorisJa from './suppliers-i18n/sioris.ja.json';
+import siorisIt from './suppliers-i18n/sioris.it.json';
+import siorisDe from './suppliers-i18n/sioris.de.json';
+import siorisFr from './suppliers-i18n/sioris.fr.json';
+import siorisTr from './suppliers-i18n/sioris.tr.json';
+import siorisEs from './suppliers-i18n/sioris.es.json';
+import siorisPt from './suppliers-i18n/sioris.pt.json';
+import siorisHe from './suppliers-i18n/sioris.he.json';
+import siorisHi from './suppliers-i18n/sioris.hi.json';
+import siorisAr from './suppliers-i18n/sioris.ar.json';
+
 /* Translator agents return { content: {...}, ui: {...} }; flatten to SupplierContent. */
 const mk = (j: { content: Record<string, unknown>; ui: SupplierUI }): SupplierContent => ({ ...(j.content as unknown as Omit<SupplierContent, 'ui'>), ui: j.ui });
 
@@ -4298,7 +4314,36 @@ export const suppliers: SupplierProfile[] = [
       ar: mk(pluAr as any)
     },
   },
-
+  {
+    // Consent: company letter 01.12.2026 (msg 1a22f48db2cb4665): profile
+    // publication and use of materials in social media allowed; wholesale
+    // prices must not be listed. No prices, MOQ or direct contacts here.
+    slug: 'sioris', category: 'cosmetics', country: 'kr',
+    name: 'Zenkos Cosmetics Co., Ltd.', brand: 'SIORIS',
+    status: 'provided', legalRole: 'owner',
+    brandColors: { deep: '#2b2a26', sky: '#d9d2c0', accent: '#8a7f5f', bg: '#f7f5ef' },
+    voice: 'minimal',
+    logoUrl: '/img/suppliers/sioris/logo.png',
+    logoAlt: 'SIORIS',
+    catalog: siorisCatalog as { line: string; items: { name: string; img: string }[] }[],
+    certs: ['COSMOS ORGANIC', 'The Vegan Society', '1% For The Planet', 'CPNP', 'SCPN', 'MoCRA'],
+    i18n: {
+      ru: mk(siorisRu as any),
+      en: mk(siorisEn as any),
+      ko: mk(siorisKo as any),
+      zh: mk(siorisZh as any),
+      ja: mk(siorisJa as any),
+      it: mk(siorisIt as any),
+      de: mk(siorisDe as any),
+      fr: mk(siorisFr as any),
+      tr: mk(siorisTr as any),
+      es: mk(siorisEs as any),
+      pt: mk(siorisPt as any),
+      he: mk(siorisHe as any),
+      hi: mk(siorisHi as any),
+      ar: mk(siorisAr as any),
+    },
+  },
 ];
 
 /* Каталог, витрины и счётчики показывают только видимые профили — скрытые
