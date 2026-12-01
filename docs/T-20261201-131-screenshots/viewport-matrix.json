@@ -1,0 +1,44 @@
+{
+  "task": "T-20261201-131",
+  "page": "/catalog/exsolu/ (localhost:8923 dist build, commit 9d05feeb)",
+  "method": "chrome-devtools evaluate_script + emulate (real device viewport: width,height,DPR,[mobile,touch]), not window.resizeTo",
+  "selector": ".specimen img (S0-S4 hero product photos), .specimen span (captions)",
+  "pass_criterion": "all 5 img heights equal; img/caption bottoms equal within the same visual row; no horizontal scroll",
+  "widths": [
+    {"width": 320, "dpr": 2, "mobile": true, "innerWidth": 320, "hasHscroll": false, "imgHeights": [140,140,140,140,140], "row1_imgBottom": 973.95, "row2_imgBottom": 1170.41, "row1_capBottom": 1010.41, "row2_capBottom": 1206.88},
+    {"width": 390, "dpr": 3, "mobile": true, "innerWidth": 390, "hasHscroll": false, "imgHeights": [140,140,140,140,140], "row1_imgBottom": 877.57, "row2_imgBottom": 1074.04, "row1_capBottom": 914.04, "row2_capBottom": 1110.51},
+    {"width": 639, "dpr": 2, "mobile": true, "innerWidth": 639, "hasHscroll": false, "imgHeights": [140,140,140,140,140], "row1_imgBottom": 747.8, "row2_imgBottom": 944.27, "note": "<=640px media query: single column"},
+    {"width": 641, "dpr": 2, "mobile": false, "innerWidth": 641, "hasHscroll": false, "imgHeights": [140,140,140,140,140], "row1_imgBottom": 815.8, "row2_imgBottom": 1016.27, "note": "between 640 and 900: still single column via <=900px rule (commit 9d05feeb fix)"},
+    {"width": 650, "dpr": 2, "mobile": false, "innerWidth": 650, "hasHscroll": false, "imgHeights": [140,140,140,140,140], "row1_imgBottom": 815.8, "row2_imgBottom": 1016.27},
+    {"width": 660, "dpr": 2, "mobile": false, "innerWidth": 660, "hasHscroll": false, "imgHeights": [140,140,140,140,140], "row1_imgBottom": 815.8, "row2_imgBottom": 1016.27},
+    {"width": 700, "dpr": 2, "mobile": false, "innerWidth": 700, "hasHscroll": false, "imgHeights": [140,140,140,140,140], "row1_imgBottom": 817.89, "row2_imgBottom": 1018.36},
+    {"width": 899, "dpr": 2, "mobile": false, "innerWidth": 899, "hasHscroll": false, "imgHeights": [140,140,140,140,140], "row1_imgBottom": 832.57, "row2_imgBottom": 1033.04, "note": "last px of single-column band"},
+    {"width": 900, "dpr": 2, "mobile": false, "innerWidth": 900, "hasHscroll": false, "imgHeights": [140,140,140,140,140], "row1_imgBottom": 832.67, "row2_imgBottom": 1033.14, "note": "exact breakpoint, still single column (max-width:900px is inclusive)"},
+    {"width": 901, "dpr": 2, "mobile": false, "innerWidth": 901, "hasHscroll": false, "imgHeights": [140,140,140,140,140], "row1_imgBottom": 414.59, "row2_imgBottom": 615.06, "note": "one px past breakpoint: layout switches to two-column hero (copy + photo grid side by side); heights still equal, no squeeze"},
+    {"width": 1280, "dpr": 1, "mobile": false, "innerWidth": 1280, "hasHscroll": false, "imgHeights": [140,140,140,140,140], "row1_imgBottom": 414.59, "row2_imgBottom": 615.06}
+  ],
+  "rtl_check": {
+    "ar_390": {"dir": "rtl", "hasHscroll": false, "imgHeights": [140,140,140,140,140]},
+    "ar_320": {"dir": "rtl", "hasHscroll": false, "imgHeights": [140,140,140,140,140]},
+    "he_390": {"dir": "rtl", "hasHscroll": false, "imgHeights": [140,140,140,140,140]}
+  },
+  "all_14_locales_http_check": {
+    "method": "curl http status + grep class=\"specimen\" count + <html dir> attribute, dist build served by localhost:8923",
+    "locales": {
+      "ru(root)": {"http": 200, "specimen_count": 5, "dir": "ltr"},
+      "ar": {"http": 200, "specimen_count": 5, "dir": "rtl"},
+      "de": {"http": 200, "specimen_count": 5, "dir": "ltr"},
+      "en": {"http": 200, "specimen_count": 5, "dir": "ltr"},
+      "es": {"http": 200, "specimen_count": 5, "dir": "ltr"},
+      "fr": {"http": 200, "specimen_count": 5, "dir": "ltr"},
+      "he": {"http": 200, "specimen_count": 5, "dir": "rtl"},
+      "hi": {"http": 200, "specimen_count": 5, "dir": "ltr"},
+      "it": {"http": 200, "specimen_count": 5, "dir": "ltr"},
+      "ja": {"http": 200, "specimen_count": 5, "dir": "ltr"},
+      "ko": {"http": 200, "specimen_count": 5, "dir": "ltr"},
+      "pt": {"http": 200, "specimen_count": 5, "dir": "ltr(lang=pt-BR)"},
+      "tr": {"http": 200, "specimen_count": 5, "dir": "ltr"},
+      "zh": {"http": 200, "specimen_count": 5, "dir": "ltr"}
+    }
+  }
+}
