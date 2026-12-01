@@ -49,17 +49,21 @@ const LANGS = process.env.PDF_LANGS ? process.env.PDF_LANGS.split(',').filter((l
 
 const SIGN = 'Teranova Group · info@teranovagroup.com · teranovagroup.com · 2026';
 
-/* Brand colours and manner come from the site data, not from a second copy here:
-   the audit (D-404) already caught what happens when the same fact lives in two
-   files. Read src/data/suppliers.ts and let it win; the `colors` below survive
-   only as a fallback (they also carry `line`, which the site does not need). */
+/* Brand colours, manner and the brand name itself come from the site data, not
+   from a second copy here: the audit (D-404) already caught what happens when
+   the same fact lives in two files — colours were fixed then, but `brand`
+   below was still a second copy, and it had quietly drifted from the site for
+   five suppliers (R-085/086, T-20261201-070): acfit's PDF cover dropped the
+   main brand ACFIT entirely, skinroom's showed a description instead of a
+   name. Read src/data/suppliers.ts and let it win; the `brand` below survives
+   only as a fallback for ids the site doesn't carry. */
 function brandFromSite() {
   const src = fs.readFileSync(path.join(ROOT, 'src/data/suppliers.ts'), 'utf8');
   const re =
-    /slug: '([^']+)',[\s\S]{0,4000}?brandColors: \{ deep: '([^']+)', sky: '([^']+)', accent: '([^']+)', bg: '([^']+)' \},(?:\s*voice: '([^']+)',)?/g;
+    /slug: '([^']+)',[\s\S]{0,4000}?brand: '([^']+)',[\s\S]{0,4000}?brandColors: \{ deep: '([^']+)', sky: '([^']+)', accent: '([^']+)', bg: '([^']+)' \},(?:\s*voice: '([^']+)',)?/g;
   const out = {};
-  for (const [, slug, deep, sky, accent, bg, voice] of src.matchAll(re)) {
-    out[slug] = { deep, sky, accent, bg, voice };
+  for (const [, slug, brand, deep, sky, accent, bg, voice] of src.matchAll(re)) {
+    out[slug] = { brand, deep, sky, accent, bg, voice };
   }
   return out;
 }
@@ -1110,11 +1114,13 @@ if (only && targets.length === 0) { console.error(`Unknown supplier id: ${only}`
 
 let n = 0;
 for (const cfg of targets) {
-  /* Site palette wins, so a colour changed on the website reaches the PDFs too. */
+  /* Site palette and brand name win, so a change on the website reaches the
+     PDFs too — same main brand everywhere (R-085/086, T-20261201-070). */
   const site = SITE_BRAND[cfg.id];
   if (site) {
     cfg.colors = { ...cfg.colors, deep: site.deep, sky: site.sky, accent: site.accent, bg: site.bg };
     cfg.voice = site.voice;
+    if (site.brand) cfg.brand = site.brand;
   }
   const priceLines = cfg.noPrice
     ? null

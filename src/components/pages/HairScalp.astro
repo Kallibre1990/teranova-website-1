@@ -21,6 +21,7 @@ import { ui, type Lang } from '../../i18n/ui';
 import { hairScalp, hairTiers, hairSteps, stepCount, hairArticleGroups, type HairTier, type HairArticleGroup } from '../../data/hair-scalp';
 import { supplierBySlug, supplierContent, beautySuppliers } from '../../data/suppliers';
 import { postBySlug, postContent } from '../../data/blog';
+import { compareByBrand } from '../../data/brandSort';
 
 interface Props {
   lang: Lang;
@@ -42,7 +43,16 @@ const notes = p.notes as Record<string, string>;
 
 /* Если профиль снят с публикации, блок исчезает сам, а сборка не падает. */
 const rows = hairScalp.map((e) => ({ e, s: supplierBySlug(e.slug)! })).filter((r) => Boolean(r.s));
-const byTier = (tier: HairTier) => rows.filter((r) => r.e.tier === tier);
+/* Порядок внутри уровня — тот же, что в каталоге (R-085): по главному бренду,
+   общей функцией, а не отдельной сортировкой по имени. У записи может быть
+   свой бренд по волосам (e.brand), иначе берём главный бренд из профиля. */
+const byTier = (tier: HairTier) => rows
+  .filter((r) => r.e.tier === tier)
+  .slice()
+  .sort((a, b) => compareByBrand(
+    { brand: a.e.brand ?? a.s.brand, name: a.s.name, slug: a.e.slug },
+    { brand: b.e.brand ?? b.s.brand, name: b.s.name, slug: b.e.slug },
+  ));
 
 /* Фирменный цвет для мелкого текста выбираем по контрасту, а не по назначению.
    У DUFT&DOFT «sky» — жёлтый #f2c500, и на их же кремовом фоне строка бренда
