@@ -208,7 +208,7 @@ const statusInfo = {
             const sc = supplierContent(s, lang);
             return (
               <a class="scard scard--real" href={localizePath(`/catalog/${s.slug}`, lang)}>
-                <span class={`badge ${statusInfo[s.status].cls}`}><span class="dot" />{statusInfo[s.status].label}</span>
+                {s.status === 'visited' && <span class={`badge ${statusInfo[s.status].cls}`}><span class="dot" />{statusInfo[s.status].label}</span>}
                 <h3 class="scard__nm">{s.name}</h3>
                 <p class="scard__role">{s.brand} · {sc.descriptor}</p>
                 <span class="scard__foot">
@@ -234,7 +234,7 @@ const statusInfo = {
               <article class="scard">
                 <div class="scard__head">
                   <span class="scard__mono" aria-hidden="true">{s.initials}</span>
-                  <span class={`badge ${statusInfo[s.status].cls}`}><span class="dot" />{statusInfo[s.status].label}</span>
+                  {s.status === 'visited' && <span class={`badge ${statusInfo[s.status].cls}`}><span class="dot" />{statusInfo[s.status].label}</span>}
                 </div>
                 <h3 class="scard__nm">{s.name}</h3>
                 <p class="scard__role">{roleLabel[s.role]} · <span class="scard__demo">{g.demo_badge}</span></p>
@@ -289,7 +289,7 @@ const statusInfo = {
           const sc = supplierContent(s, lang);
           return (
             <a class="scard scard--real" href={localizePath(`/catalog/${s.slug}`, lang)}>
-              <span class={`badge ${statusInfo[s.status].cls}`}><span class="dot" />{statusInfo[s.status].label}</span>
+              {s.status === 'visited' && <span class={`badge ${statusInfo[s.status].cls}`}><span class="dot" />{statusInfo[s.status].label}</span>}
               {/* R-087 (Антон, 01.12.2026): в списках покупатель видит только
                   бренд — чья это компания, написано один раз в самом конце
                   страницы профиля, не здесь. */}

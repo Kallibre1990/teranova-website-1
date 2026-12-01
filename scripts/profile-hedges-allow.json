@@ -43,5 +43,449 @@
   {
     "context": "(?:selon|según)\\s+(?:la\\s+|le\\s+|el\\s+)?(?:quantité|cantidad|besoin|necesidad|type|tipo|volume|volumen)",
     "reason": "«в зависимости от количества/потребности/типа» — не ссылка на источник"
+  },
+  {
+    "file": "src/data/suppliers-i18n/cubecap.ar.json",
+    "path": "content.facts[3]",
+    "reason": "«по бренду заказчика» (OEM) — условие производства"
+  },
+  {
+    "file": "src/data/suppliers-i18n/cubecap.he.json",
+    "path": "content.facts[3]",
+    "reason": "«по бренду заказчика» (OEM) — условие производства"
+  },
+  {
+    "file": "src/data/suppliers-i18n/doobom.he.json",
+    "path": "content.lines[3].note",
+    "reason": "he: «по данным салонов-партнёров» — источник рецептур, не дистанцирование"
+  },
+  {
+    "file": "src/data/suppliers-i18n/dreamcos.ar.json",
+    "path": "content.terms[0].value",
+    "reason": "«по бренду» — условие поставки"
+  },
+  {
+    "file": "src/data/suppliers-i18n/dreamcos.he.json",
+    "path": "content.terms[0].value",
+    "reason": "«по бренду» — условие поставки"
+  },
+  {
+    "file": "src/data/suppliers-i18n/dreamcos.zh.json",
+    "path": "content.terms[1].value",
+    "reason": "«по бренду и продукту» — условие поставки"
+  },
+  {
+    "file": "src/data/suppliers-i18n/kift.de.json",
+    "path": "content.terms[1].value",
+    "reason": "de «laut Preisliste» — ссылка на прайс-лист для единицы заказа"
+  },
+  {
+    "file": "src/data/suppliers-i18n/pineworld.fr.json",
+    "path": "content.tech[0].note",
+    "reason": "«материалы передаются компанией после контракта» — порядок работы"
+  },
+  {
+    "file": "src/data/suppliers-i18n/pineworld.it.json",
+    "path": "content.tech[0].note",
+    "reason": "«материалы передаются компанией после контракта» — порядок работы"
+  },
+  {
+    "file": "src/data/suppliers-i18n/pineworld.pt.json",
+    "path": "content.tech[0].note",
+    "reason": "«материалы передаются компанией после контракта» — порядок работы"
+  },
+  {
+    "file": "src/data/suppliers-i18n/veo-biotech.en.json",
+    "path": "content.facts[2]",
+    "reason": "«as stated in the applicable product documents» — ссылка на документ продукта"
+  },
+  {
+    "file": "src/data/suppliers-i18n/veo-biotech.pt.json",
+    "path": "content.tech[1].note",
+    "reason": "pt «no certificado» = «в сертификате» (предлог), не оговорка"
+  },
+  {
+    "file": "src/data/blog.json",
+    "path": "[6].i18n.it.sections[1].p[0]",
+    "reason": "статья о двух статусах проверки Teranova («Проверено — личный визит» / «Информация предоставлена компанией») — политика сайта, не оговорка о марке (статья how-teranova-verifies-suppliers)"
+  },
+  {
+    "file": "src/data/blog.json",
+    "path": "[6].i18n.fr.sections[1].p[0]",
+    "reason": "статья о двух статусах проверки Teranova («Проверено — личный визит» / «Информация предоставлена компанией») — политика сайта, не оговорка о марке (статья how-teranova-verifies-suppliers)"
+  },
+  {
+    "file": "src/data/blog.json",
+    "path": "[6].i18n.es.sections[1].p[0]",
+    "reason": "статья о двух статусах проверки Teranova («Проверено — личный визит» / «Информация предоставлена компанией») — политика сайта, не оговорка о марке (статья how-teranova-verifies-suppliers)"
+  },
+  {
+    "file": "src/data/blog.json",
+    "path": "[6].i18n.pt.sections[1].p[0]",
+    "reason": "статья о двух статусах проверки Teranova («Проверено — личный визит» / «Информация предоставлена компанией») — политика сайта, не оговорка о марке (статья how-teranova-verifies-suppliers)"
+  },
+  {
+    "file": "src/data/blog.json",
+    "path": "[6].i18n.hi.sections[0].p[0]",
+    "reason": "статья о двух статусах проверки Teranova («Проверено — личный визит» / «Информация предоставлена компанией») — политика сайта, не оговорка о марке (статья how-teranova-verifies-suppliers)"
+  },
+  {
+    "file": "src/data/blog.json",
+    "path": "[7].i18n.ko.sections[1].p[1]",
+    "reason": "обучающая статья для покупателя: объясняет, как читать заявления, документы и цифры производителей (это тема статьи), а не оговорка о марке (статья azulene-soother-line)"
+  },
+  {
+    "file": "src/data/blog.json",
+    "path": "[7].i18n.ja.sections[1].p[1]",
+    "reason": "обучающая статья для покупателя: объясняет, как читать заявления, документы и цифры производителей (это тема статьи), а не оговорка о марке (статья azulene-soother-line)"
+  },
+  {
+    "file": "src/data/blog.json",
+    "path": "[8].i18n.ko.sections[1].p[0]",
+    "reason": "обучающая статья для покупателя: объясняет, как читать заявления, документы и цифры производителей (это тема статьи), а не оговорка о марке (статья artemisia-aka-line)"
+  },
+  {
+    "file": "src/data/blog.json",
+    "path": "[8].i18n.ja.sections[1].p[0]",
+    "reason": "обучающая статья для покупателя: объясняет, как читать заявления, документы и цифры производителей (это тема статьи), а не оговорка о марке (статья artemisia-aka-line)"
+  },
+  {
+    "file": "src/data/blog.json",
+    "path": "[11].i18n.ko.sections[2].p[0]",
+    "reason": "обучающая статья для покупателя: объясняет, как читать заявления, документы и цифры производителей (это тема статьи), а не оговорка о марке (статья sensitive-skin-care)"
+  },
+  {
+    "file": "src/data/blog.json",
+    "path": "[11].i18n.ja.sections[2].p[0]",
+    "reason": "обучающая статья для покупателя: объясняет, как читать заявления, документы и цифры производителей (это тема статьи), а не оговорка о марке (статья sensitive-skin-care)"
+  },
+  {
+    "file": "src/data/blog.json",
+    "path": "[12].i18n.ko.sections[1].p[0]",
+    "reason": "обучающая статья для покупателя: объясняет, как читать заявления, документы и цифры производителей (это тема статьи), а не оговорка о марке (статья oily-problem-skin-care)"
+  },
+  {
+    "file": "src/data/blog.json",
+    "path": "[12].i18n.ja.sections[1].p[0]",
+    "reason": "обучающая статья для покупателя: объясняет, как читать заявления, документы и цифры производителей (это тема статьи), а не оговорка о марке (статья oily-problem-skin-care)"
+  },
+  {
+    "file": "src/data/blog.json",
+    "path": "[15].i18n.en.sections[2].p[1]",
+    "reason": "ссылка на сравнительные научные данные о кислотах PHA/AHA, не на марку (статья pha-lha-gentle-acids)"
+  },
+  {
+    "file": "src/data/blog.json",
+    "path": "[15].i18n.ko.sections[2].p[1]",
+    "reason": "ссылка на сравнительные научные данные о кислотах PHA/AHA, не на марку (статья pha-lha-gentle-acids)"
+  },
+  {
+    "file": "src/data/blog.json",
+    "path": "[15].i18n.ja.sections[2].p[1]",
+    "reason": "ссылка на сравнительные научные данные о кислотах PHA/AHA, не на марку (статья pha-lha-gentle-acids)"
+  },
+  {
+    "file": "src/data/blog.json",
+    "path": "[15].i18n.he.sections[2].p[1]",
+    "reason": "ссылка на сравнительные научные данные о кислотах PHA/AHA, не на марку (статья pha-lha-gentle-acids)"
+  },
+  {
+    "file": "src/data/blog.json",
+    "path": "[32].i18n.ko.sections[3].p[0]",
+    "reason": "обучающая статья для покупателя: объясняет, как читать заявления, документы и цифры производителей (это тема статьи), а не оговорка о марке (статья raviel-brightening-pigmentation-care)"
+  },
+  {
+    "file": "src/data/blog.json",
+    "path": "[32].i18n.de.sections[3].p[0]",
+    "reason": "обучающая статья для покупателя: объясняет, как читать заявления, документы и цифры производителей (это тема статьи), а не оговорка о марке (статья raviel-brightening-pigmentation-care)"
+  },
+  {
+    "file": "src/data/blog.json",
+    "path": "[33].i18n.ko.sections[1].p[1]",
+    "reason": "обучающая статья для покупателя: объясняет, как читать заявления, документы и цифры производителей (это тема статьи), а не оговорка о марке (статья raviel-bakuchiol-retinol-alternative)"
+  },
+  {
+    "file": "src/data/blog.json",
+    "path": "[35].i18n.de.sections[4].p[1]",
+    "reason": "de «laut Preisliste» — единица заказа по прайс-листу (статья kift-all-in-one-skincare-concept)"
+  },
+  {
+    "file": "src/data/blog.json",
+    "path": "[36].i18n.de.sections[4].p[0]",
+    "reason": "обучающая статья для покупателя: объясняет, как читать заявления, документы и цифры производителей (это тема статьи), а не оговорка о марке (статья kift-bubble-mask-overnight-care)"
+  },
+  {
+    "file": "src/data/blog.json",
+    "path": "[37].i18n.de.sections[4].p[0]",
+    "reason": "обучающая статья для покупателя: объясняет, как читать заявления, документы и цифры производителей (это тема статьи), а не оговорка о марке (статья kift-clay-cleansing-bar-face-body)"
+  },
+  {
+    "file": "src/data/blog.json",
+    "path": "[50].i18n.tr.sections[3].p[0]",
+    "reason": "tr «markaya göre» — «под конкретную марку» (OEM) (статья cubecap-encapsulation-machines-oem)"
+  },
+  {
+    "file": "src/data/blog.json",
+    "path": "[53].i18n.he.sections[1].p[0]",
+    "reason": "обучающая статья для покупателя: объясняет, как читать заявления, документы и цифры производителей (это тема статьи), а не оговорка о марке (статья doobom-salon-programs-devices)"
+  },
+  {
+    "file": "src/data/blog.json",
+    "path": "[65].i18n.ko.sections[1].p[1]",
+    "reason": "обучающая статья для покупателя: объясняет, как читать заявления, документы и цифры производителей (это тема статьи), а не оговорка о марке (статья pdrn-in-daily-skincare-vs-clinic)"
+  },
+  {
+    "file": "src/data/blog.json",
+    "path": "[65].i18n.ko.sections[2].p[0]",
+    "reason": "обучающая статья для покупателя: объясняет, как читать заявления, документы и цифры производителей (это тема статьи), а не оговорка о марке (статья pdrn-in-daily-skincare-vs-clinic)"
+  },
+  {
+    "file": "src/data/blog.json",
+    "path": "[66].i18n.ko.sections[1].p[0]",
+    "reason": "обучающая статья для покупателя: объясняет, как читать заявления, документы и цифры производителей (это тема статьи), а не оговорка о марке (статья barrier-care-panthenol-teca-ceramides)"
+  },
+  {
+    "file": "src/data/blog.json",
+    "path": "[71].i18n.ja.sections[1].p[0]",
+    "reason": "обучающая статья для покупателя: объясняет, как читать заявления, документы и цифры производителей (это тема статьи), а не оговорка о марке (статья spf-in-hand-and-lip-care-what-to-clarify)"
+  },
+  {
+    "file": "src/data/blog.json",
+    "path": "[71].i18n.hi.sections[1].p[0]",
+    "reason": "обучающая статья для покупателя: объясняет, как читать заявления, документы и цифры производителей (это тема статьи), а не оговорка о марке (статья spf-in-hand-and-lip-care-what-to-clarify)"
+  },
+  {
+    "file": "src/data/blog.json",
+    "path": "[71].i18n.hi.sections[2].p[1]",
+    "reason": "обучающая статья для покупателя: объясняет, как читать заявления, документы и цифры производителей (это тема статьи), а не оговорка о марке (статья spf-in-hand-and-lip-care-what-to-clarify)"
+  },
+  {
+    "file": "src/data/blog.json",
+    "path": "[73].i18n.ko.sections[2].p[1]",
+    "reason": "обучающая статья для покупателя: объясняет, как читать заявления, документы и цифры производителей (это тема статьи), а не оговорка о марке (статья irritation-test-report-how-to-read-it)"
+  },
+  {
+    "file": "src/data/blog.json",
+    "path": "[73].i18n.it.sections[2].p[1]",
+    "reason": "обучающая статья для покупателя: объясняет, как читать заявления, документы и цифры производителей (это тема статьи), а не оговорка о марке (статья irritation-test-report-how-to-read-it)"
+  },
+  {
+    "file": "src/data/blog.json",
+    "path": "[73].i18n.tr.sections[2].p[1]",
+    "reason": "обучающая статья для покупателя: объясняет, как читать заявления, документы и цифры производителей (это тема статьи), а не оговорка о марке (статья irritation-test-report-how-to-read-it)"
+  },
+  {
+    "file": "src/data/blog.json",
+    "path": "[74].i18n.ko.sections[2].p[1]",
+    "reason": "обучающая статья для покупателя: объясняет, как читать заявления, документы и цифры производителей (это тема статьи), а не оговорка о марке (статья formulation-patent-what-it-means-for-a-buyer)"
+  },
+  {
+    "file": "src/data/blog.json",
+    "path": "[74].i18n.ko.sections[2].p[2]",
+    "reason": "обучающая статья для покупателя: объясняет, как читать заявления, документы и цифры производителей (это тема статьи), а не оговорка о марке (статья formulation-patent-what-it-means-for-a-buyer)"
+  },
+  {
+    "file": "src/data/blog.json",
+    "path": "[75].i18n.tr.sections[2].p[1]",
+    "reason": "обучающая статья для покупателя: объясняет, как читать заявления, документы и цифры производителей (это тема статьи), а не оговорка о марке (статья vegan-claim-in-cosmetics-what-buyers-ask-for)"
+  },
+  {
+    "file": "src/data/blog.json",
+    "path": "[76].i18n.de.sections[4].p[1]",
+    "reason": "обучающая статья для покупателя: объясняет, как читать заявления, документы и цифры производителей (это тема статьи), а не оговорка о марке (статья glabridin-vs-licorice-extract-what-to-specify)"
+  },
+  {
+    "file": "src/data/blog.json",
+    "path": "[77].i18n.ru.sections[4].p[1]",
+    "reason": "обучающая статья для покупателя: объясняет, как читать заявления, документы и цифры производителей (это тема статьи), а не оговорка о марке (статья certified-exporter-status-what-it-gives-a-buyer)"
+  },
+  {
+    "file": "src/data/blog.json",
+    "path": "[77].i18n.pt.sections[4].p[1]",
+    "reason": "обучающая статья для покупателя: объясняет, как читать заявления, документы и цифры производителей (это тема статьи), а не оговорка о марке (статья certified-exporter-status-what-it-gives-a-buyer)"
+  },
+  {
+    "file": "src/data/blog.json",
+    "path": "[77].i18n.he.sections[4].p[1]",
+    "reason": "обучающая статья для покупателя: объясняет, как читать заявления, документы и цифры производителей (это тема статьи), а не оговорка о марке (статья certified-exporter-status-what-it-gives-a-buyer)"
+  },
+  {
+    "file": "src/data/blog.json",
+    "path": "[80].i18n.hi.sections[3].p[1]",
+    "reason": "обучающая статья для покупателя: объясняет, как читать заявления, документы и цифры производителей (это тема статьи), а не оговорка о марке (статья aoi-stated-concentrations-how-to-read)"
+  },
+  {
+    "file": "src/data/blog.json",
+    "path": "[81].i18n.ru.sections[3].p[0]",
+    "reason": "обучающая статья для покупателя: объясняет, как читать заявления, документы и цифры производителей (это тема статьи), а не оговорка о марке (статья aoi-farm-sourcing-what-it-gives-a-buyer)"
+  },
+  {
+    "file": "src/data/blog.json",
+    "path": "[83].i18n.de.sections[3].h",
+    "reason": "обучающая статья для покупателя: объясняет, как читать заявления, документы и цифры производителей (это тема статьи), а не оговорка о марке (статья black-ginseng-nine-steamings-what-changes)"
+  },
+  {
+    "file": "src/data/blog.json",
+    "path": "[83].i18n.hi.sections[3].h",
+    "reason": "обучающая статья для покупателя: объясняет, как читать заявления, документы и цифры производителей (это тема статьи), а не оговорка о марке (статья black-ginseng-nine-steamings-what-changes)"
+  },
+  {
+    "file": "src/data/blog.json",
+    "path": "[86].i18n.hi.sections[3].h",
+    "reason": "обучающая статья для покупателя: объясняет, как читать заявления, документы и цифры производителей (это тема статьи), а не оговорка о марке (статья cpnp-notification-what-it-proves)"
+  },
+  {
+    "file": "src/data/blog.json",
+    "path": "[86].i18n.hi.sections[3].p[0]",
+    "reason": "обучающая статья для покупателя: объясняет, как читать заявления, документы и цифры производителей (это тема статьи), а не оговорка о марке (статья cpnp-notification-what-it-proves)"
+  },
+  {
+    "file": "src/data/blog.json",
+    "path": "[86].i18n.hi.sections[3].p[1]",
+    "reason": "обучающая статья для покупателя: объясняет, как читать заявления, документы и цифры производителей (это тема статьи), а не оговорка о марке (статья cpnp-notification-what-it-proves)"
+  },
+  {
+    "file": "src/data/blog.json",
+    "path": "[100].i18n.en.sections[1].p[1]",
+    "reason": "обучающая статья для покупателя: объясняет, как читать заявления, документы и цифры производителей (это тема статьи), а не оговорка о марке (статья functional-cosmetics-in-korea-the-three-claims)"
+  },
+  {
+    "file": "src/data/blog.json",
+    "path": "[100].i18n.hi.excerpt",
+    "reason": "обучающая статья для покупателя: объясняет, как читать заявления, документы и цифры производителей (это тема статьи), а не оговорка о марке (статья functional-cosmetics-in-korea-the-three-claims)"
+  },
+  {
+    "file": "src/data/blog.json",
+    "path": "[100].i18n.hi.sections[1].p[0]",
+    "reason": "обучающая статья для покупателя: объясняет, как читать заявления, документы и цифры производителей (это тема статьи), а не оговорка о марке (статья functional-cosmetics-in-korea-the-three-claims)"
+  },
+  {
+    "file": "src/data/blog.json",
+    "path": "[106].i18n.pt.sections[3].p[0]",
+    "reason": "обучающая статья для покупателя: объясняет, как читать заявления, документы и цифры производителей (это тема статьи), а не оговорка о марке (статья rosemary-in-scalp-formulas-what-to-specify)"
+  },
+  {
+    "file": "src/data/blog.json",
+    "path": "[108].i18n.pt.sections[1].p[1]",
+    "reason": "обучающая статья для покупателя: объясняет, как читать заявления, документы и цифры производителей (это тема статьи), а не оговорка о марке (статья centella-and-asiaticoside-for-scalp)"
+  },
+  {
+    "file": "src/data/blog.json",
+    "path": "[108].i18n.pt.sections[2].p[0]",
+    "reason": "обучающая статья для покупателя: объясняет, как читать заявления, документы и цифры производителей (это тема статьи), а не оговорка о марке (статья centella-and-asiaticoside-for-scalp)"
+  },
+  {
+    "file": "src/data/blog.json",
+    "path": "[108].i18n.it.sections[1].p[1]",
+    "reason": "обучающая статья для покупателя: объясняет, как читать заявления, документы и цифры производителей (это тема статьи), а не оговорка о марке (статья centella-and-asiaticoside-for-scalp)"
+  },
+  {
+    "file": "src/data/blog.json",
+    "path": "[108].i18n.fr.sections[1].p[1]",
+    "reason": "обучающая статья для покупателя: объясняет, как читать заявления, документы и цифры производителей (это тема статьи), а не оговорка о марке (статья centella-and-asiaticoside-for-scalp)"
+  },
+  {
+    "file": "src/data/blog.json",
+    "path": "[114].i18n.it.sections[4].p[0]",
+    "reason": "обучающая статья для покупателя: объясняет, как читать заявления, документы и цифры производителей (это тема статьи), а не оговорка о марке (статья plant-and-milk-exosomes-what-to-ask)"
+  },
+  {
+    "file": "src/data/blog.json",
+    "path": "[120].i18n.ko.sections[4].p[0]",
+    "reason": "обучающая статья для покупателя: объясняет, как читать заявления, документы и цифры производителей (это тема статьи), а не оговорка о марке (статья brewers-yeast-for-scalp-what-to-ask)"
+  },
+  {
+    "file": "src/data/blog.json",
+    "path": "[120].i18n.it.sections[5].p[2]",
+    "reason": "обучающая статья для покупателя: объясняет, как читать заявления, документы и цифры производителей (это тема статьи), а не оговорка о марке (статья brewers-yeast-for-scalp-what-to-ask)"
+  },
+  {
+    "file": "src/data/blog.json",
+    "path": "[120].i18n.fr.sections[5].p[2]",
+    "reason": "обучающая статья для покупателя: объясняет, как читать заявления, документы и цифры производителей (это тема статьи), а не оговорка о марке (статья brewers-yeast-for-scalp-what-to-ask)"
+  },
+  {
+    "file": "src/data/blog.json",
+    "path": "[120].i18n.pt.sections[5].p[2]",
+    "reason": "обучающая статья для покупателя: объясняет, как читать заявления, документы и цифры производителей (это тема статьи), а не оговорка о марке (статья brewers-yeast-for-scalp-what-to-ask)"
+  },
+  {
+    "file": "src/data/blog.json",
+    "path": "[121].i18n.en.sections[3].p[0]",
+    "reason": "обучающая статья для покупателя: объясняет, как читать заявления, документы и цифры производителей (это тема статьи), а не оговорка о марке (статья vegan-certification-which-body-matters)"
+  },
+  {
+    "file": "src/data/blog.json",
+    "path": "[121].i18n.ja.sections[3].p[0]",
+    "reason": "обучающая статья для покупателя: объясняет, как читать заявления, документы и цифры производителей (это тема статьи), а не оговорка о марке (статья vegan-certification-which-body-matters)"
+  },
+  {
+    "file": "src/data/blog.json",
+    "path": "[121].i18n.de.sections[3].p[0]",
+    "reason": "обучающая статья для покупателя: объясняет, как читать заявления, документы и цифры производителей (это тема статьи), а не оговорка о марке (статья vegan-certification-which-body-matters)"
+  },
+  {
+    "file": "src/data/blog.json",
+    "path": "[121].i18n.hi.sections[3].p[0]",
+    "reason": "обучающая статья для покупателя: объясняет, как читать заявления, документы и цифры производителей (это тема статьи), а не оговорка о марке (статья vegan-certification-which-body-matters)"
+  },
+  {
+    "file": "src/data/blog.json",
+    "path": "[123].i18n.en.sections[2].p[2]",
+    "reason": "обучающая статья для покупателя: объясняет, как читать заявления, документы и цифры производителей (это тема статьи), а не оговорка о марке (статья patent-in-cosmetics-who-owns-it)"
+  },
+  {
+    "file": "src/data/blog.json",
+    "path": "[125].i18n.ru.sections[3].p[0]",
+    "reason": "обучающая статья для покупателя: объясняет, как читать заявления, документы и цифры производителей (это тема статьи), а не оговорка о марке (статья human-application-test-how-to-read-percentages)"
+  },
+  {
+    "file": "src/data/blog.json",
+    "path": "[125].i18n.en.sections[3].p[0]",
+    "reason": "обучающая статья для покупателя: объясняет, как читать заявления, документы и цифры производителей (это тема статьи), а не оговорка о марке (статья human-application-test-how-to-read-percentages)"
+  },
+  {
+    "file": "src/data/blog.json",
+    "path": "[125].i18n.ko.sections[3].p[0]",
+    "reason": "обучающая статья для покупателя: объясняет, как читать заявления, документы и цифры производителей (это тема статьи), а не оговорка о марке (статья human-application-test-how-to-read-percentages)"
+  },
+  {
+    "file": "src/data/blog.json",
+    "path": "[125].i18n.zh.sections[3].p[0]",
+    "reason": "обучающая статья для покупателя: объясняет, как читать заявления, документы и цифры производителей (это тема статьи), а не оговорка о марке (статья human-application-test-how-to-read-percentages)"
+  },
+  {
+    "file": "src/data/blog.json",
+    "path": "[125].i18n.ja.sections[3].p[0]",
+    "reason": "обучающая статья для покупателя: объясняет, как читать заявления, документы и цифры производителей (это тема статьи), а не оговорка о марке (статья human-application-test-how-to-read-percentages)"
+  },
+  {
+    "file": "src/data/blog.json",
+    "path": "[125].i18n.de.sections[3].p[0]",
+    "reason": "обучающая статья для покупателя: объясняет, как читать заявления, документы и цифры производителей (это тема статьи), а не оговорка о марке (статья human-application-test-how-to-read-percentages)"
+  },
+  {
+    "file": "src/data/blog.json",
+    "path": "[125].i18n.he.sections[3].p[0]",
+    "reason": "обучающая статья для покупателя: объясняет, как читать заявления, документы и цифры производителей (это тема статьи), а не оговорка о марке (статья human-application-test-how-to-read-percentages)"
+  },
+  {
+    "file": "src/data/blog.json",
+    "path": "[125].i18n.hi.sections[3].p[0]",
+    "reason": "обучающая статья для покупателя: объясняет, как читать заявления, документы и цифры производителей (это тема статьи), а не оговорка о марке (статья human-application-test-how-to-read-percentages)"
+  },
+  {
+    "file": "src/data/blog-tonever.ts",
+    "path": "posts[tonever-botanical-processing].i18n.ko.sections[1].p[0]",
+    "reason": "ko «저희는 … 주장하지 않습니다» — сама марка говорит, что не сравнивает себя с конкурентами; не оговорка о марке"
+  },
+  {
+    "file": "src/data/tonever-2026.ts",
+    "path": "tonever2026.ko.articles[3].paragraphs[1]",
+    "reason": "ko «저희는 … 주장하지 않습니다» — сама марка говорит, что не сравнивает себя с конкурентами; не оговорка о марке"
+  },
+  {
+    "context": "(?:연구|연구 결과|임상 연구|논문)(?:에|에서)?\\s*따르면|研究(?:データ|結果)?(?:に)?(?:よると|よれば)|研究(?:表明|显示|数据)",
+    "reason": "ko/ja/zh: «по данным исследований» — ссылка на науку, не на марку"
   }
 ]

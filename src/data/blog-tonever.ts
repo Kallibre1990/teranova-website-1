@@ -21,7 +21,7 @@ const content = (c: Tonever2026, index: number): BlogPostContent => {
   return {
     title: article.title, excerpt: article.excerpt,
     seoTitle: `${article.title} · Teranova`, seoDesc: article.excerpt, sections,
-    photoCaptions: [index === 0 ? `${article.heads[3]}. ${c.credit}, p. 25.` : `${c.products['72k-film-ampoule'].format}. ${c.credit}, p. 49.`],
+    photoCaptions: [index === 0 ? article.heads[3] : c.products['72k-film-ampoule'].format],
     photoCredit: c.credit,
   };
 };

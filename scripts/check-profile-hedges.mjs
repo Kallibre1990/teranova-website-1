@@ -15,7 +15,8 @@
 // (src/i18n/profile-source-note.mjs) и в вёрстку оно не выводится.
 //
 // Ложные срабатывания — в scripts/profile-hedges-allow.json, по одной записи
-// с причиной. Режимы:
+// с причиной. С 01.12.2026 (чистка завершена) postbuild запускает --strict:
+// любая новая оговорка роняет сборку. Режимы:
 //   node scripts/check-profile-hedges.mjs            — отчёт, код 0 (предупреждение)
 //   node scripts/check-profile-hedges.mjs --strict   — при находках код 1
 //   node scripts/check-profile-hedges.mjs --json     — машинный отчёт в stdout

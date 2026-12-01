@@ -189,7 +189,7 @@ const artGroups = hairArticleGroups
             <span class="bsc-scene" aria-hidden="true"></span>
             <div class="wrap">
               <div class="hs-b__top">
-                <span class={`badge ${statusInfo[s.status].cls}`}><span class="dot" />{statusInfo[s.status].label}</span>
+                {s.status === 'visited' && <span class={`badge ${statusInfo[s.status].cls}`}><span class="dot" />{statusInfo[s.status].label}</span>}
                 <span class="hs-b__geo">{countryFlag[s.country ?? 'kr']} {countryName(s.country ?? 'kr')}</span>
               </div>
 

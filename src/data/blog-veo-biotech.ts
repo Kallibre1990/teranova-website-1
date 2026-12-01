@@ -24,7 +24,7 @@ const i18n = build({
     title: 'Сырьё PDRN: почему одного среднего молекулярного веса недостаточно',
     excerpt: 'Техническая заметка VEO Biotech о распределении фрагментов PDRN: почему для рецептур с заданным диапазоном фрагментов среднего значения недостаточно.',
     seoTitle: 'Распределение фрагментов PDRN: техническая заметка VEO Biotech · Teranova',
-    seoDesc: 'VEO Biotech (为邑生物) о выборе сырья PDRN по распределению фрагментов, а не только по среднему молекулярному весу — техническая заметка производителя через Teranova.',
+    seoDesc: 'VEO Biotech (为邑生物) о выборе сырья PDRN по распределению фрагментов, а не только по среднему молекулярному весу.',
     note: 'Ниже — техническая заметка VEO Biotech (为邑生物) о выборе сырья PDRN по распределению фрагментов, а не только по среднему молекулярному весу. Оригинал — на китайском языке, от 14 ноября 2026 года; перевод Teranova.',
     p: [
       'Два сырья PDRN с близким средним молекулярным весом всё равно могут отличаться по составу фрагментов: у одного они сосредоточены в узком диапазоне, у другого — больше коротких и длинных фрагментов. Для рецептурных проектов, где важен определённый диапазон фрагментов, кроме среднего значения нужно знать, сколько ДНК попадает в целевой диапазон и какая доля фрагментов лежит по обе его стороны.',
@@ -39,7 +39,7 @@ const i18n = build({
     title: 'PDRN raw material: why average molecular weight alone is not enough',
     excerpt: 'A technical note from VEO Biotech on fragment distribution in PDRN raw material — why a defined fragment range needs more than an average molecular weight figure.',
     seoTitle: "PDRN fragment distribution: VEO Biotech's technical note · Teranova",
-    seoDesc: 'VEO Biotech (为邑生物) on selecting PDRN raw material by fragment distribution, not average molecular weight alone — a manufacturer technical note via Teranova.',
+    seoDesc: 'VEO Biotech (为邑生物) on selecting PDRN raw material by fragment distribution, not average molecular weight alone.',
     note: "Below is a technical note from VEO Biotech (为邑生物) on selecting PDRN raw material by fragment distribution, not average molecular weight alone. The original is in Chinese, dated 14 November 2026; translation by Teranova.",
     p: [
       'Two PDRN raw materials with similar average molecular weight can still differ in fragment composition: one may concentrate within a narrow range, the other may contain more shorter and longer fragments. For formulation projects where a defined fragment range matters, the average on its own is not enough — it also matters how much DNA falls within the target range, and how much lies on either side of it.',
@@ -54,7 +54,7 @@ const i18n = build({
     title: 'PDRN原料选型，为什么平均分子量还不够',
     excerpt: '为邑生物（VEO Biotech）关于PDRN原料片段分布的技术说明——为什么需要明确片段范围的配方项目，仅凭平均分子量还不够。',
     seoTitle: 'PDRN片段分布：VEO Biotech技术说明 · Teranova',
-    seoDesc: '为邑生物（VEO Biotech）关于按片段分布而非仅凭平均分子量选择PDRN原料的技术说明，通过Teranova提供。',
+    seoDesc: '为邑生物（VEO Biotech）关于按片段分布而非仅凭平均分子量选择PDRN原料的技术说明。',
     note: '以下为为邑生物（VEO Biotech）提供的技术说明，介绍如何按片段分布而不仅按平均分子量来选择PDRN原料。原文由为邑生物于2026年11月14日提供，全文保留。',
     p: [
       '两款PDRN原料的平均分子量接近，片段组成仍可能不同：一款集中在较窄的范围，另一款包含更多偏短和偏长的片段。对需要明确片段范围的配方项目，平均值之外，还需要知道目标区间内有多少DNA，以及区间两侧的片段各占多少。',
@@ -69,7 +69,7 @@ const i18n = build({
     title: 'PDRN 원료 선택: 평균 분자량만으로는 충분하지 않은 이유',
     excerpt: 'PDRN 원료의 프래그먼트 분포에 대한 VEO Biotech의 기술 자료 — 특정 프래그먼트 구간이 중요한 처방에는 평균 분자량만으로는 부족한 이유.',
     seoTitle: 'PDRN 프래그먼트 분포: VEO Biotech 기술 자료 · Teranova',
-    seoDesc: 'VEO Biotech(为邑生物)가 설명하는 PDRN 원료의 프래그먼트 분포 기반 선택 — 평균 분자량만이 아닌 기준. Teranova를 통한 제조사 기술 자료.',
+    seoDesc: 'VEO Biotech(为邑生物)가 설명하는 PDRN 원료의 프래그먼트 분포 기반 선택 — 평균 분자량만이 아닌 기준.',
     note: '아래는 평균 분자량만이 아니라 프래그먼트 분포를 기준으로 PDRN 원료를 선택하는 방법에 대한 VEO Biotech(为邑生物)의 기술 자료입니다. 원문은 2026년 11월 14일 중국어로 제공되었으며, 아래는 Teranova의 번역입니다.',
     p: [
       '평균 분자량이 비슷한 두 가지 PDRN 원료도 프래그먼트 구성은 다를 수 있습니다. 한쪽은 좁은 구간에 집중되어 있고, 다른 쪽은 더 짧거나 더 긴 프래그먼트를 더 많이 포함할 수 있습니다. 특정 프래그먼트 구간이 중요한 처방 프로젝트라면, 평균값 외에 목표 구간 내 DNA 비율과 그 양쪽에 위치한 프래그먼트의 비율도 알아야 합니다.',
@@ -84,7 +84,7 @@ const i18n = build({
     title: 'PDRN原料の選定：平均分子量だけでは不十分な理由',
     excerpt: 'PDRN原料のフラグメント分布に関するVEO Biotechの技術資料 — 特定のフラグメント範囲が重要な処方で、平均分子量だけでは足りない理由。',
     seoTitle: 'PDRNフラグメント分布：VEO Biotechの技術資料 · Teranova',
-    seoDesc: 'VEO Biotech（为邑生物）によるPDRN原料のフラグメント分布に基づく選定について — 平均分子量だけに頼らない視点。Teranova経由の製造者技術資料。',
+    seoDesc: 'VEO Biotech（为邑生物）によるPDRN原料のフラグメント分布に基づく選定について — 平均分子量だけに頼らない視点。',
     note: '以下は、平均分子量だけでなくフラグメント分布に基づいてPDRN原料を選ぶ方法についての、VEO Biotech（为邑生物）による技術資料です。原文は2026年11月14日付の中国語で提供され、以下はTeranovaによる翻訳です。',
     p: [
       '平均分子量が近い2種類のPDRN原料でも、フラグメント組成は異なる場合があります。一方は狭い範囲に集中し、他方はより短い、あるいはより長いフラグメントを多く含むことがあります。特定のフラグメント範囲が重要な処方プロジェクトでは、平均値だけでなく、目標範囲内にどれだけのDNAが含まれるか、そしてその両側にどれだけのフラグメントがあるかを知る必要があります。',
@@ -99,7 +99,7 @@ const i18n = build({
     title: 'PDRN-Rohstoffauswahl: Warum das durchschnittliche Molekulargewicht allein nicht genügt',
     excerpt: 'Eine technische Notiz von VEO Biotech zur Fragmentverteilung bei PDRN-Rohstoff — warum ein definierter Fragmentbereich mehr erfordert als nur einen Durchschnittswert.',
     seoTitle: 'PDRN-Fragmentverteilung: technische Notiz von VEO Biotech · Teranova',
-    seoDesc: 'VEO Biotech (为邑生物) zur Auswahl von PDRN-Rohstoff nach Fragmentverteilung, nicht nur nach durchschnittlichem Molekulargewicht — eine technische Herstellernotiz über Teranova.',
+    seoDesc: 'VEO Biotech (为邑生物) zur Auswahl von PDRN-Rohstoff nach Fragmentverteilung, nicht nur nach durchschnittlichem Molekulargewicht.',
     note: 'Im Folgenden eine technische Notiz von VEO Biotech (为邑生物) zur Auswahl von PDRN-Rohstoff anhand der Fragmentverteilung, nicht allein des durchschnittlichen Molekulargewichts. Das Original liegt auf Chinesisch vor, datiert auf den 14. November 2026; die Übersetzung stammt von Teranova.',
     p: [
       'Zwei PDRN-Rohstoffe mit ähnlichem durchschnittlichem Molekulargewicht können sich in ihrer Fragmentzusammensetzung trotzdem unterscheiden: Bei einem konzentrieren sich die Fragmente auf einen engen Bereich, beim anderen gibt es mehr kürzere und längere Fragmente. Für Formulierungsprojekte, bei denen ein definierter Fragmentbereich wichtig ist, reicht der Durchschnittswert allein nicht aus — entscheidend ist auch, wie viel DNA im Zielbereich liegt und wie viele Fragmente auf beiden Seiten davon liegen.',
@@ -114,7 +114,7 @@ const i18n = build({
     title: 'Sélection du PDRN brut : pourquoi le poids moléculaire moyen seul ne suffit pas',
     excerpt: "Une note technique de VEO Biotech sur la distribution des fragments du PDRN — pourquoi une plage de fragments définie exige plus qu'un simple poids moléculaire moyen.",
     seoTitle: 'Distribution des fragments PDRN : note technique de VEO Biotech · Teranova',
-    seoDesc: 'VEO Biotech (为邑生物) sur la sélection du PDRN par distribution des fragments, et non par le seul poids moléculaire moyen — une note technique du fabricant via Teranova.',
+    seoDesc: 'VEO Biotech (为邑生物) sur la sélection du PDRN par distribution des fragments, et non par le seul poids moléculaire moyen.',
     note: "Voici une note technique de VEO Biotech (为邑生物) sur la sélection du PDRN selon la distribution des fragments, et non le seul poids moléculaire moyen. L'original est en chinois, daté du 14 novembre 2026 ; la traduction est assurée par Teranova.",
     p: [
       "Deux matières premières PDRN au poids moléculaire moyen proche peuvent néanmoins différer par leur composition en fragments : l'une peut se concentrer sur une plage étroite, l'autre contenir davantage de fragments plus courts et plus longs. Pour les projets de formulation où une plage de fragments définie compte, la moyenne seule ne suffit pas : il faut aussi savoir quelle part d'ADN se situe dans la plage cible, et quelle part se trouve de part et d'autre.",
@@ -129,7 +129,7 @@ const i18n = build({
     title: 'Selezione della materia prima PDRN: perché il peso molecolare medio da solo non basta',
     excerpt: 'Una nota tecnica di VEO Biotech sulla distribuzione dei frammenti nel PDRN — perché un intervallo di frammenti definito richiede più di un semplice valore medio.',
     seoTitle: 'Distribuzione dei frammenti PDRN: nota tecnica di VEO Biotech · Teranova',
-    seoDesc: 'VEO Biotech (为邑生物) sulla selezione del PDRN in base alla distribuzione dei frammenti, non solo al peso molecolare medio — una nota tecnica del produttore tramite Teranova.',
+    seoDesc: 'VEO Biotech (为邑生物) sulla selezione del PDRN in base alla distribuzione dei frammenti, non solo al peso molecolare medio.',
     note: "Di seguito una nota tecnica di VEO Biotech (为邑生物) sulla selezione della materia prima PDRN in base alla distribuzione dei frammenti, non solo al peso molecolare medio. L'originale è in cinese, datato 14 novembre 2026; la traduzione è a cura di Teranova.",
     p: [
       'Due materie prime PDRN con peso molecolare medio simile possono comunque differire nella composizione dei frammenti: in una possono concentrarsi in un intervallo ristretto, nell\'altra essere presenti più frammenti corti e lunghi. Per i progetti di formulazione in cui conta un intervallo di frammenti definito, il valore medio da solo non basta: occorre anche sapere quanto DNA rientra nell\'intervallo target e quanto si trova ai due lati di esso.',
@@ -144,7 +144,7 @@ const i18n = build({
     title: 'Seleção de matéria-prima PDRN: por que o peso molecular médio sozinho não basta',
     excerpt: 'Uma nota técnica da VEO Biotech sobre a distribuição de fragmentos no PDRN — por que uma faixa de fragmentos definida exige mais do que um valor médio.',
     seoTitle: 'Distribuição de fragmentos de PDRN: nota técnica da VEO Biotech · Teranova',
-    seoDesc: 'VEO Biotech (为邑生物) sobre a seleção de PDRN pela distribuição de fragmentos, não apenas pelo peso molecular médio — uma nota técnica do fabricante via Teranova.',
+    seoDesc: 'VEO Biotech (为邑生物) sobre a seleção de PDRN pela distribuição de fragmentos, não apenas pelo peso molecular médio.',
     note: 'A seguir, uma nota técnica da VEO Biotech (为邑生物) sobre a seleção de matéria-prima PDRN com base na distribuição de fragmentos, e não apenas no peso molecular médio. O original está em chinês, datado de 14 de novembro de 2026; a tradução é da Teranova.',
     p: [
       'Duas matérias-primas de PDRN com peso molecular médio semelhante ainda podem diferir na composição dos fragmentos: em uma, os fragmentos podem se concentrar em uma faixa estreita; na outra, pode haver mais fragmentos curtos e longos. Para projetos de formulação em que uma faixa de fragmentos definida importa, o valor médio sozinho não basta — também é preciso saber quanto DNA está dentro da faixa-alvo e quanto está de cada lado dela.',
@@ -159,7 +159,7 @@ const i18n = build({
     title: 'Selección de materia prima PDRN: por qué el peso molecular medio solo no basta',
     excerpt: 'Una nota técnica de VEO Biotech sobre la distribución de fragmentos en el PDRN — por qué un rango de fragmentos definido exige más que un valor medio.',
     seoTitle: 'Distribución de fragmentos de PDRN: nota técnica de VEO Biotech · Teranova',
-    seoDesc: 'VEO Biotech (为邑生物) sobre la selección de PDRN según la distribución de fragmentos, no solo el peso molecular medio — una nota técnica del fabricante a través de Teranova.',
+    seoDesc: 'VEO Biotech (为邑生物) sobre la selección de PDRN según la distribución de fragmentos, no solo el peso molecular medio.',
     note: 'A continuación, una nota técnica de VEO Biotech (为邑生物) sobre cómo seleccionar materia prima PDRN según la distribución de fragmentos, y no solo el peso molecular medio. El original está en chino, fechado el 14 de noviembre de 2026; la traducción es de Teranova.',
     p: [
       'Dos materias primas de PDRN con un peso molecular medio similar pueden diferir, aun así, en la composición de fragmentos: en una pueden concentrarse en un rango estrecho, en la otra puede haber más fragmentos cortos y largos. Para proyectos de formulación en los que importa un rango de fragmentos definido, el valor medio por sí solo no basta: también hay que saber cuánto ADN cae dentro del rango objetivo y cuánto queda a cada lado de él.',
@@ -174,7 +174,7 @@ const i18n = build({
     title: 'PDRN hammadde seçimi: ortalama molekül ağırlığı neden tek başına yeterli değil',
     excerpt: "VEO Biotech'in PDRN hammaddesindeki fragman dağılımına ilişkin teknik notu — belirli bir fragman aralığının önemli olduğu formülasyonlarda neden sadece ortalama değer yetmiyor.",
     seoTitle: 'PDRN fragman dağılımı: VEO Biotech teknik notu · Teranova',
-    seoDesc: "VEO Biotech (为邑生物), PDRN'in sadece ortalama molekül ağırlığına göre değil, fragman dağılımına göre seçilmesi hakkında — Teranova üzerinden üretici teknik notu.",
+    seoDesc: "VEO Biotech (为邑生物), PDRN'in sadece ortalama molekül ağırlığına göre değil, fragman dağılımına göre seçilmesi hakkında.",
     note: 'Aşağıda, PDRN hammaddesinin sadece ortalama molekül ağırlığına göre değil, fragman dağılımına göre seçilmesine ilişkin VEO Biotech (为邑生物) teknik notu bulunmaktadır. Orijinali 14 Kasım 2026 tarihli olarak Çince sağlanmıştır; çevirisi Teranova tarafından yapılmıştır.',
     p: [
       'Ortalama molekül ağırlığı birbirine yakın iki PDRN hammaddesi, fragman bileşimi açısından yine de farklılık gösterebilir: birinde fragmanlar dar bir aralıkta yoğunlaşabilirken, diğerinde daha fazla kısa ve uzun fragman bulunabilir. Belirli bir fragman aralığının önemli olduğu formülasyon projelerinde, ortalama değer tek başına yeterli değildir — hedef aralık içinde ne kadar DNA bulunduğunu ve bu aralığın her iki yanında ne kadar fragman olduğunu da bilmek gerekir.',
@@ -189,7 +189,7 @@ const i18n = build({
     title: 'בחירת חומר גלם PDRN: מדוע משקל מולקולרי ממוצע לבדו אינו מספיק',
     excerpt: 'הערה טכנית של VEO Biotech על התפלגות פרגמנטים בחומר הגלם PDRN — מדוע בפרויקטי פורמולציה שבהם חשוב טווח פרגמנטים מוגדר, הממוצע לבדו אינו מספיק.',
     seoTitle: 'התפלגות פרגמנטים ב-PDRN: הערה טכנית של VEO Biotech · Teranova',
-    seoDesc: 'VEO Biotech (为邑生物) על בחירת PDRN לפי התפלגות פרגמנטים, לא רק לפי משקל מולקולרי ממוצע — הערה טכנית של היצרן באמצעות Teranova.',
+    seoDesc: 'VEO Biotech (为邑生物) על בחירת PDRN לפי התפלגות פרגמנטים, לא רק לפי משקל מולקולרי ממוצע.',
     note: 'להלן הערה טכנית של VEO Biotech (为邑生物) על בחירת חומר גלם PDRN לפי התפלגות פרגמנטים, לא רק לפי משקל מולקולרי ממוצע. המקור נמסר בסינית בתאריך 14 בנובמבר 2026; התרגום באמצעות Teranova.',
     p: [
       'שני חומרי גלם PDRN בעלי משקל מולקולרי ממוצע קרוב עדיין עשויים להיבדל בהרכב הפרגמנטים: באחד הם עשויים להתרכז בטווח צר, ובשני ייתכנו יותר פרגמנטים קצרים וארוכים. בפרויקטי פורמולציה שבהם חשוב טווח פרגמנטים מוגדר, הממוצע לבדו אינו מספיק — יש לדעת גם כמה DNA נמצא בתוך טווח המטרה, וכמה פרגמנטים נמצאים משני צדיו.',
@@ -204,7 +204,7 @@ const i18n = build({
     title: 'PDRN कच्चा माल चयन: औसत आणविक भार अकेला पर्याप्त क्यों नहीं है',
     excerpt: 'PDRN कच्चे माल में फ्रैगमेंट वितरण पर VEO Biotech का तकनीकी नोट — क्यों एक तय फ्रैगमेंट रेंज वाली फॉर्मूलेशन परियोजनाओं के लिए केवल औसत आणविक भार पर्याप्त नहीं है।',
     seoTitle: 'PDRN फ्रैगमेंट वितरण: VEO Biotech का तकनीकी नोट · Teranova',
-    seoDesc: 'VEO Biotech (为邑生物) द्वारा PDRN के चयन पर, केवल औसत आणविक भार के आधार पर नहीं बल्कि फ्रैगमेंट वितरण के आधार पर — Teranova के माध्यम से निर्माता का तकनीकी नोट।',
+    seoDesc: 'VEO Biotech (为邑生物) द्वारा PDRN के चयन पर, केवल औसत आणविक भार के आधार पर नहीं बल्कि फ्रैगमेंट वितरण के आधार पर।',
     note: 'नीचे VEO Biotech (为邑生物) का एक तकनीकी नोट है, जो PDRN कच्चे माल को केवल औसत आणविक भार के बजाय फ्रैगमेंट वितरण के आधार पर चुनने के बारे में है। मूल पाठ 14 नवंबर 2026 को चीनी भाषा में प्रदान किया गया था; अनुवाद Teranova द्वारा किया गया है।',
     p: [
       'एक जैसे औसत आणविक भार वाले दो PDRN कच्चे माल फिर भी फ्रैगमेंट संरचना में भिन्न हो सकते हैं: एक में फ्रैगमेंट एक संकरी रेंज में केंद्रित हो सकते हैं, दूसरे में अधिक छोटे और लंबे फ्रैगमेंट हो सकते हैं। जिन फॉर्मूलेशन परियोजनाओं में एक तय फ्रैगमेंट रेंज महत्वपूर्ण होती है, उनके लिए औसत मूल्य अकेला पर्याप्त नहीं है — यह जानना भी जरूरी है कि लक्षित रेंज के भीतर कितना DNA है, और उसके दोनों ओर कितने फ्रैगमेंट हैं।',
@@ -219,7 +219,7 @@ const i18n = build({
     title: 'مادة PDRN الخام: لماذا لا يكفي متوسط الوزن الجزيئي وحده',
     excerpt: 'مذكرة تقنية من VEO Biotech حول توزيع الأجزاء في مادة PDRN الخام — لماذا تحتاج مشاريع التركيب التي تتطلب نطاقًا محدَّدًا من الأجزاء إلى أكثر من رقم متوسط الوزن الجزيئي.',
     seoTitle: 'توزيع أجزاء PDRN: المذكرة التقنية لـVEO Biotech · Teranova',
-    seoDesc: 'VEO Biotech (为邑生物) حول اختيار مادة PDRN الخام بحسب توزيع الأجزاء، لا بمتوسط الوزن الجزيئي وحده — مذكرة تقنية من المصنّع عبر Teranova.',
+    seoDesc: 'VEO Biotech (为邑生物) حول اختيار مادة PDRN الخام بحسب توزيع الأجزاء، لا بمتوسط الوزن الجزيئي وحده.',
     note: 'في ما يلي مذكرة تقنية من VEO Biotech (为邑生物) حول اختيار مادة PDRN الخام بحسب توزيع الأجزاء، لا بمتوسط الوزن الجزيئي وحده. الأصل بالصينية، بتاريخ 14 نوفمبر 2026؛ الترجمة بواسطة Teranova.',
     p: [
       'قد تختلف مادتان خام من PDRN بتركيب الأجزاء حتى مع تقارب متوسط الوزن الجزيئي: قد تتركّز إحداهما في نطاق ضيق، بينما تحتوي الأخرى على أجزاء أقصر وأطول أكثر. بالنسبة لمشاريع التركيب التي يهمها نطاق أجزاء محدَّد، لا يكفي المتوسط وحده — يهم أيضًا كم من الحمض النووي يقع ضمن النطاق المستهدف، وكم من الأجزاء يقع على جانبيه.',
@@ -242,7 +242,7 @@ const i18nSpec = build({
     title: 'Как читать спецификацию PDRN: содержание, молекулярный вес и эндотоксин',
     excerpt: 'Техническая заметка VEO Biotech о том, как читать спецификацию сырья PDRN: что означает процент чистоты, молекулярный вес и единицы эндотоксина EU/mg и EU/mL.',
     seoTitle: 'Спецификация PDRN: как читать показатели — материал VEO Biotech · Teranova',
-    seoDesc: 'VEO Biotech (为邑生物) о том, как читать спецификацию сырья PDRN: процент содержания, диапазон молекулярного веса и перевод эндотоксина между EU/mg и EU/mL — материал производителя через Teranova.',
+    seoDesc: 'VEO Biotech (为邑生物) о том, как читать спецификацию сырья PDRN: процент содержания, диапазон молекулярного веса и перевод эндотоксина между EU/mg и EU/mL.',
     note: 'Ниже — материал VEO Biotech (为邑生物) о том, как читать собственную спецификацию сырья PDRN: что означает заявленный процент, молекулярный вес и единицы эндотоксина. Перевод Teranova.',
     p: [
       'PDRN, или полидезоксирибонуклеотид, — нуклеиновое сырьё из фрагментов ДНК. На странице продукта название указывает категорию сырья. Название по номенклатуре INCI обозначает само вещество. Ни то, ни другое само по себе не говорит о виде-источнике или способе производства — это нужно искать в собственном описании источника у поставщика. Один из устоявшихся природных способов — выделение и очистка ДНК из молок лосося или форели; следует ли конкретный продукт этому способу и какое название INCI он использует, нужно проверять по его собственной документации.',
@@ -257,7 +257,7 @@ const i18nSpec = build({
     title: 'How to read a PDRN specification: content, molecular weight and endotoxin',
     excerpt: "A technical note from VEO Biotech on reading a PDRN raw-material specification — what a stated percentage, molecular weight range and endotoxin units in EU/mg or EU/mL actually mean.",
     seoTitle: "Reading a PDRN specification: VEO Biotech's technical note · Teranova",
-    seoDesc: 'VEO Biotech (为邑生物) on reading a PDRN raw-material specification — content, molecular-weight range and converting endotoxin between EU/mg and EU/mL — a manufacturer technical note via Teranova.',
+    seoDesc: 'VEO Biotech (为邑生物) on reading a PDRN raw-material specification — content, molecular-weight range and converting endotoxin between EU/mg and EU/mL.',
     note: "Below is a technical note from VEO Biotech (为邑生物) on how to read its own PDRN raw-material specification: what a stated percentage, molecular weight and endotoxin unit mean. Translation by Teranova.",
     p: [
       "PDRN, or polydeoxyribonucleotide, is a nucleic-acid ingredient made up of DNA fragments. On a product page, the name tells you the ingredient category. The INCI name identifies the substance. Neither on its own tells you the source species or the manufacturing route — that has to come from the supplier's own source description. One established natural-source route extracts and purifies DNA from salmon or trout milt; whether a particular product follows this route, and which INCI name it uses, should be checked in its own documentation.",
@@ -272,7 +272,7 @@ const i18nSpec = build({
     title: '如何读懂PDRN规格：含量、分子量与内毒素单位',
     excerpt: '为邑生物（VEO Biotech）关于如何读懂PDRN原料规格的技术说明——标注的百分比、分子量区间以及EU/mg与EU/mL之间的内毒素单位换算分别意味着什么。',
     seoTitle: '读懂PDRN规格：VEO Biotech技术说明 · Teranova',
-    seoDesc: '为邑生物（VEO Biotech）关于读懂PDRN原料规格的技术说明——含量、分子量区间，以及EU/mg与EU/mL之间内毒素单位的换算，通过Teranova提供的制造商技术资料。',
+    seoDesc: '为邑生物（VEO Biotech）关于读懂PDRN原料规格的技术说明——含量、分子量区间，以及EU/mg与EU/mL之间内毒素单位的换算。',
     note: '以下为为邑生物（VEO Biotech）提供的技术说明，介绍如何读懂其PDRN原料规格：标注的百分比、分子量和内毒素单位各自的含义。中文为Teranova翻译。',
     p: [
       'PDRN，即聚脱氧核糖核苷酸，是由DNA片段构成的核酸类原料。产品页面上的名称说明的是原料类别，INCI名称标识的是物质本身；两者单独都无法说明来源物种或制造路线，这需要查看供应商自身的来源说明。一种成熟的天然来源路线是从鲑鱼或鳟鱼鱼白中提取并纯化DNA；某一具体产品是否遵循这条路线、使用哪种INCI名称，应以其自身资料为准。',
@@ -287,7 +287,7 @@ const i18nSpec = build({
     title: 'PDRN 규격 읽는 법: 함량, 분자량과 엔도톡신 단위',
     excerpt: 'PDRN 원료 규격을 읽는 방법에 대한 VEO Biotech의 기술 자료 — 표기된 퍼센트, 분자량 구간, EU/mg와 EU/mL 사이 엔도톡신 단위 환산이 각각 의미하는 바.',
     seoTitle: 'PDRN 규격 읽기: VEO Biotech 기술 자료 · Teranova',
-    seoDesc: 'VEO Biotech(为邑生物)가 설명하는 PDRN 원료 규격 읽는 법 — 함량, 분자량 구간, EU/mg와 EU/mL 사이 엔도톡신 단위 환산. Teranova를 통한 제조사 기술 자료.',
+    seoDesc: 'VEO Biotech(为邑生物)가 설명하는 PDRN 원료 규격 읽는 법 — 함량, 분자량 구간, EU/mg와 EU/mL 사이 엔도톡신 단위 환산.',
     note: '아래는 VEO Biotech(为邑生物)가 자사 PDRN 원료 규격을 읽는 방법에 대해 제공한 기술 자료입니다: 표기된 퍼센트, 분자량, 엔도톡신 단위가 각각 무엇을 의미하는지 설명합니다. 한국어는 Teranova의 번역입니다.',
     p: [
       'PDRN, 즉 폴리데옥시리보뉴클레오타이드는 DNA 프래그먼트로 구성된 핵산 원료입니다. 제품 페이지의 이름은 원료의 범주를 나타내고, INCI 명칭은 물질 자체를 식별합니다. 둘 중 어느 것도 단독으로는 원료의 출처 종이나 제조 경로를 알려주지 않으며, 이는 공급사 자신의 출처 설명에서 확인해야 합니다. 확립된 천연 유래 경로 중 하나는 연어나 송어의 정액(어백)에서 DNA를 추출하고 정제하는 방식입니다. 특정 제품이 이 경로를 따르는지, 어떤 INCI 명칭을 쓰는지는 해당 제품 자체의 자료로 확인해야 합니다.',
@@ -302,7 +302,7 @@ const i18nSpec = build({
     title: 'PDRN規格の読み方：含量、分子量とエンドトキシン単位',
     excerpt: 'PDRN原料の規格の読み方に関するVEO Biotechの技術資料 — 記載された割合、分子量範囲、EU/mgとEU/mLの間のエンドトキシン単位換算がそれぞれ何を意味するか。',
     seoTitle: 'PDRN規格の読み方：VEO Biotechの技術資料 · Teranova',
-    seoDesc: 'VEO Biotech（为邑生物）によるPDRN原料規格の読み方について — 含量、分子量範囲、EU/mgとEU/mLの間のエンドトキシン単位換算。Teranova経由の製造者技術資料。',
+    seoDesc: 'VEO Biotech（为邑生物）によるPDRN原料規格の読み方について — 含量、分子量範囲、EU/mgとEU/mLの間のエンドトキシン単位換算。',
     note: '以下は、VEO Biotech（为邑生物）が自社のPDRN原料規格の読み方について提供した技術資料です：記載された割合、分子量、エンドトキシン単位がそれぞれ何を意味するかを説明します。日本語はTeranovaによる翻訳です。',
     p: [
       'PDRN（ポリデオキシリボヌクレオチド）は、DNAフラグメントから構成される核酸原料です。製品ページに記載された名称は原料の区分を示し、INCI名称は物質そのものを識別します。どちらも単独では原料の由来種や製造経路を示すものではなく、これはサプライヤー自身の原料説明で確認する必要があります。確立された天然由来の経路の一つは、サケまたはマスの精巣（白子）からDNAを抽出・精製する方法です。特定の製品がこの経路に従っているか、どのINCI名称を使用しているかは、その製品自身の資料で確認する必要があります。',
@@ -317,7 +317,7 @@ const i18nSpec = build({
     title: 'Eine PDRN-Spezifikation lesen: Gehalt, Molekulargewicht und Endotoxin-Einheiten',
     excerpt: 'Eine technische Notiz von VEO Biotech zum Lesen einer PDRN-Rohstoffspezifikation — was ein angegebener Prozentsatz, ein Molekulargewichtsbereich und die Umrechnung von Endotoxin zwischen EU/mg und EU/mL jeweils bedeuten.',
     seoTitle: 'PDRN-Spezifikation lesen: technische Notiz von VEO Biotech · Teranova',
-    seoDesc: 'VEO Biotech (为邑生物) zum Lesen einer PDRN-Rohstoffspezifikation — Gehalt, Molekulargewichtsbereich und Umrechnung von Endotoxin zwischen EU/mg und EU/mL — eine technische Herstellernotiz über Teranova.',
+    seoDesc: 'VEO Biotech (为邑生物) zum Lesen einer PDRN-Rohstoffspezifikation — Gehalt, Molekulargewichtsbereich und Umrechnung von Endotoxin zwischen EU/mg und EU/mL.',
     note: 'Im Folgenden eine technische Notiz von VEO Biotech (为邑生物) zum Lesen der eigenen PDRN-Rohstoffspezifikation: was ein angegebener Prozentsatz, das Molekulargewicht und die Endotoxin-Einheit jeweils bedeuten. Die Übersetzung stammt von Teranova.',
     p: [
       'PDRN, oder Polydesoxyribonukleotid, ist ein Nukleinsäure-Rohstoff aus DNA-Fragmenten. Auf einer Produktseite gibt der Name die Rohstoffkategorie an. Der INCI-Name identifiziert die Substanz selbst. Keiner von beiden sagt für sich allein etwas über die Ursprungsspezies oder den Herstellungsweg aus — das muss aus der eigenen Herkunftsbeschreibung des Lieferanten hervorgehen. Ein etablierter natürlicher Herstellungsweg gewinnt und reinigt DNA aus Lachs- oder Forellenmilch; ob ein bestimmtes Produkt diesem Weg folgt und welchen INCI-Namen es dabei verwendet, sollte in dessen eigener Dokumentation geprüft werden.',
@@ -332,7 +332,7 @@ const i18nSpec = build({
     title: "Lire une spécification PDRN : teneur, poids moléculaire et unités d'endotoxine",
     excerpt: "Une note technique de VEO Biotech sur la lecture d'une spécification de matière première PDRN — ce que signifient un pourcentage indiqué, une plage de poids moléculaire et la conversion de l'endotoxine entre EU/mg et EU/mL.",
     seoTitle: 'Lire une spécification PDRN : note technique de VEO Biotech · Teranova',
-    seoDesc: "VEO Biotech (为邑生物) sur la lecture d'une spécification de matière première PDRN — teneur, plage de poids moléculaire et conversion de l'endotoxine entre EU/mg et EU/mL — une note technique du fabricant via Teranova.",
+    seoDesc: "VEO Biotech (为邑生物) sur la lecture d'une spécification de matière première PDRN — teneur, plage de poids moléculaire et conversion de l'endotoxine entre EU/mg et EU/mL.",
     note: "Voici une note technique de VEO Biotech (为邑生物) sur la lecture de sa propre spécification de matière première PDRN : ce que signifient un pourcentage indiqué, le poids moléculaire et l'unité d'endotoxine. Traduction par Teranova.",
     p: [
       "Le PDRN, ou polydésoxyribonucléotide, est une matière première nucléique composée de fragments d'ADN. Sur une page produit, le nom indique la catégorie de l'ingrédient. Le nom INCI identifie la substance elle-même. Ni l'un ni l'autre, à lui seul, n'indique l'espèce d'origine ou la voie de fabrication — cela doit figurer dans la description de l'origine donnée par le fournisseur lui-même. Une voie naturelle bien établie consiste à extraire et purifier l'ADN à partir de laitance de saumon ou de truite ; pour savoir si un produit donné suit cette voie et quel nom INCI il utilise, il faut se référer à sa propre documentation.",
@@ -347,7 +347,7 @@ const i18nSpec = build({
     title: 'Come leggere una specifica PDRN: contenuto, peso molecolare e unità di endotossina',
     excerpt: "Una nota tecnica di VEO Biotech su come leggere una specifica della materia prima PDRN — cosa significano una percentuale indicata, un intervallo di peso molecolare e la conversione dell'endotossina tra EU/mg ed EU/mL.",
     seoTitle: 'Leggere una specifica PDRN: nota tecnica di VEO Biotech · Teranova',
-    seoDesc: "VEO Biotech (为邑生物) su come leggere una specifica della materia prima PDRN — contenuto, intervallo di peso molecolare e conversione dell'endotossina tra EU/mg ed EU/mL — una nota tecnica del produttore tramite Teranova.",
+    seoDesc: "VEO Biotech (为邑生物) su come leggere una specifica della materia prima PDRN — contenuto, intervallo di peso molecolare e conversione dell'endotossina tra EU/mg ed EU/mL.",
     note: "Di seguito una nota tecnica di VEO Biotech (为邑生物) su come leggere la propria specifica della materia prima PDRN: cosa significano una percentuale indicata, il peso molecolare e l'unità di endotossina. Traduzione a cura di Teranova.",
     p: [
       "Il PDRN, o polidesossiribonucleotide, è una materia prima nucleica composta da frammenti di DNA. Sulla pagina di un prodotto, il nome indica la categoria dell'ingrediente. Il nome INCI identifica la sostanza stessa. Nessuno dei due, da solo, indica la specie di origine o il metodo di produzione: questo deve emergere dalla descrizione dell'origine fornita dal fornitore stesso. Una via naturale consolidata estrae e purifica il DNA dal latte di salmone o trota; se un determinato prodotto segua questa via, e quale nome INCI utilizzi, va verificato nella sua stessa documentazione.",
@@ -362,7 +362,7 @@ const i18nSpec = build({
     title: 'Como ler uma especificação de PDRN: teor, peso molecular e unidades de endotoxina',
     excerpt: 'Uma nota técnica da VEO Biotech sobre como ler uma especificação de matéria-prima PDRN — o que significam um percentual indicado, uma faixa de peso molecular e a conversão de endotoxina entre EU/mg e EU/mL.',
     seoTitle: 'Lendo uma especificação de PDRN: nota técnica da VEO Biotech · Teranova',
-    seoDesc: 'VEO Biotech (为邑生物) sobre como ler uma especificação de matéria-prima PDRN — teor, faixa de peso molecular e conversão de endotoxina entre EU/mg e EU/mL — uma nota técnica do fabricante via Teranova.',
+    seoDesc: 'VEO Biotech (为邑生物) sobre como ler uma especificação de matéria-prima PDRN — teor, faixa de peso molecular e conversão de endotoxina entre EU/mg e EU/mL.',
     note: 'A seguir, uma nota técnica da VEO Biotech (为邑生物) sobre como ler sua própria especificação de matéria-prima PDRN: o que significam um percentual indicado, o peso molecular e a unidade de endotoxina. Tradução da Teranova.',
     p: [
       'O PDRN, ou polidesoxirribonucleotídeo, é uma matéria-prima de ácido nucleico composta por fragmentos de DNA. Em uma página de produto, o nome indica a categoria do ingrediente. O nome INCI identifica a própria substância. Nenhum dos dois, por si só, indica a espécie de origem ou a via de fabricação — isso precisa constar na descrição de origem do próprio fornecedor. Uma via natural estabelecida extrai e purifica DNA a partir de esperma de salmão ou truta; se um produto específico segue essa via, e qual nome INCI utiliza, deve ser verificado em sua própria documentação.',
@@ -377,7 +377,7 @@ const i18nSpec = build({
     title: 'Cómo leer una especificación de PDRN: contenido, peso molecular y unidades de endotoxina',
     excerpt: 'Una nota técnica de VEO Biotech sobre cómo leer una especificación de materia prima PDRN — qué significan un porcentaje indicado, un rango de peso molecular y la conversión de endotoxina entre EU/mg y EU/mL.',
     seoTitle: 'Leer una especificación de PDRN: nota técnica de VEO Biotech · Teranova',
-    seoDesc: 'VEO Biotech (为邑生物) sobre cómo leer una especificación de materia prima PDRN — contenido, rango de peso molecular y conversión de endotoxina entre EU/mg y EU/mL — una nota técnica del fabricante a través de Teranova.',
+    seoDesc: 'VEO Biotech (为邑生物) sobre cómo leer una especificación de materia prima PDRN — contenido, rango de peso molecular y conversión de endotoxina entre EU/mg y EU/mL.',
     note: 'A continuación, una nota técnica de VEO Biotech (为邑生物) sobre cómo leer su propia especificación de materia prima PDRN: qué significan un porcentaje indicado, el peso molecular y la unidad de endotoxina. Traducción de Teranova.',
     p: [
       'El PDRN, o polidesoxirribonucleótido, es una materia prima de ácido nucleico compuesta por fragmentos de ADN. En una página de producto, el nombre indica la categoría del ingrediente. El nombre INCI identifica la sustancia en sí. Ninguno de los dos, por sí solo, indica la especie de origen ni la vía de fabricación — eso debe figurar en la descripción de origen del propio proveedor. Una vía natural establecida extrae y purifica ADN a partir de lecha de salmón o trucha; si un producto concreto sigue esta vía, y qué nombre INCI utiliza, debe verificarse en su propia documentación.',
@@ -392,7 +392,7 @@ const i18nSpec = build({
     title: 'PDRN spesifikasyonu nasıl okunur: içerik, molekül ağırlığı ve endotoksin birimleri',
     excerpt: "VEO Biotech'in PDRN hammadde spesifikasyonunun nasıl okunacağına ilişkin teknik notu — belirtilen bir yüzdenin, molekül ağırlığı aralığının ve EU/mg ile EU/mL arasındaki endotoksin dönüşümünün ne anlama geldiği.",
     seoTitle: 'PDRN spesifikasyonu okuma: VEO Biotech teknik notu · Teranova',
-    seoDesc: 'VEO Biotech (为邑生物), PDRN hammadde spesifikasyonunun nasıl okunacağı hakkında — içerik, molekül ağırlığı aralığı ve EU/mg ile EU/mL arasında endotoksin dönüşümü — Teranova üzerinden üretici teknik notu.',
+    seoDesc: 'VEO Biotech (为邑生物), PDRN hammadde spesifikasyonunun nasıl okunacağı hakkında — içerik, molekül ağırlığı aralığı ve EU/mg ile EU/mL arasında endotoksin dönüşümü.',
     note: "Aşağıda, VEO Biotech'in (为邑生物) kendi PDRN hammadde spesifikasyonunun nasıl okunacağına ilişkin teknik notu bulunmaktadır: belirtilen bir yüzdenin, molekül ağırlığının ve endotoksin biriminin ne anlama geldiği açıklanmaktadır. Çevirisi Teranova tarafından yapılmıştır.",
     p: [
       "PDRN, yani polideoksiribonükleotit, DNA fragmanlarından oluşan bir nükleik asit hammaddesidir. Bir ürün sayfasında isim, hammadde kategorisini belirtir. INCI adı ise maddenin kendisini tanımlar. İkisi de tek başına kaynak türünü veya üretim yöntemini göstermez — bu, tedarikçinin kendi kaynak açıklamasından anlaşılmalıdır. Yerleşik bir doğal kaynak yöntemi, somon veya alabalık sütünden DNA'nın ekstraksiyonu ve saflaştırılmasıdır; belirli bir ürünün bu yöntemi izleyip izlemediği ve hangi INCI adını kullandığı, kendi belgelerinden kontrol edilmelidir.",
@@ -407,7 +407,7 @@ const i18nSpec = build({
     title: 'איך לקרוא מפרט PDRN: תכולה, משקל מולקולרי ויחידות אנדוטוקסין',
     excerpt: 'הערה טכנית של VEO Biotech על קריאת מפרט חומר הגלם PDRN — מה משמעות אחוז שמופיע, טווח משקל מולקולרי, והמרת אנדוטוקסין בין EU/mg ל-EU/mL.',
     seoTitle: 'קריאת מפרט PDRN: הערה טכנית של VEO Biotech · Teranova',
-    seoDesc: 'VEO Biotech (为邑生物) על קריאת מפרט חומר הגלם PDRN — תכולה, טווח משקל מולקולרי והמרת אנדוטוקסין בין EU/mg ל-EU/mL — הערה טכנית של היצרן באמצעות Teranova.',
+    seoDesc: 'VEO Biotech (为邑生物) על קריאת מפרט חומר הגלם PDRN — תכולה, טווח משקל מולקולרי והמרת אנדוטוקסין בין EU/mg ל-EU/mL.',
     note: 'להלן הערה טכנית של VEO Biotech (为邑生物) על קריאת המפרט שלה עצמה לחומר הגלם PDRN: מה משמעות אחוז שמופיע, משקל מולקולרי ויחידת אנדוטוקסין. התרגום באמצעות Teranova.',
     p: [
       'PDRN, או פולידאוקסיריבונוקלאוטיד, הוא חומר גלם מסוג חומצת גרעין המורכב מפרגמנטים של DNA. בעמוד מוצר, השם מציין את קטגוריית החומר. השם ה-INCI מזהה את החומר עצמו. אף אחד מהם בפני עצמו אינו מציין את מין המקור או את שיטת הייצור — זה חייב לעלות מתיאור המקור של הספק עצמו. דרך טבעית מבוססת אחת מפקת ומטהרת DNA מחלב של סלמון או טרוטה; האם מוצר מסוים הולך בדרך הזו, ואיזה שם INCI הוא משתמש בו, יש לבדוק בתיעוד שלו עצמו.',
@@ -422,7 +422,7 @@ const i18nSpec = build({
     title: 'PDRN स्पेसिफिकेशन कैसे पढ़ें: सामग्री, आणविक भार और एंडोटॉक्सिन इकाइयाँ',
     excerpt: 'PDRN कच्चे माल के स्पेसिफिकेशन को पढ़ने के बारे में VEO Biotech का तकनीकी नोट — बताए गए प्रतिशत, आणविक भार रेंज और EU/mg व EU/mL के बीच एंडोटॉक्सिन रूपांतरण का क्या अर्थ है।',
     seoTitle: 'PDRN स्पेसिफिकेशन पढ़ना: VEO Biotech का तकनीकी नोट · Teranova',
-    seoDesc: 'VEO Biotech (为邑生物) द्वारा PDRN कच्चे माल के स्पेसिफिकेशन को पढ़ने के बारे में — सामग्री, आणविक भार रेंज और EU/mg व EU/mL के बीच एंडोटॉक्सिन रूपांतरण। Teranova के माध्यम से निर्माता का तकनीकी नोट।',
+    seoDesc: 'VEO Biotech (为邑生物) द्वारा PDRN कच्चे माल के स्पेसिफिकेशन को पढ़ने के बारे में — सामग्री, आणविक भार रेंज और EU/mg व EU/mL के बीच एंडोटॉक्सिन रूपांतरण।',
     note: 'नीचे VEO Biotech (为邑生物) का तकनीकी नोट है, जो इस बारे में है कि इसके अपने PDRN कच्चे माल के स्पेसिफिकेशन को कैसे पढ़ा जाए: बताए गए प्रतिशत, आणविक भार और एंडोटॉक्सिन इकाई का क्या अर्थ है। अनुवाद Teranova द्वारा।',
     p: [
       'PDRN, यानी पॉलीडीऑक्सीराइबोन्यूक्लियोटाइड, DNA फ्रैगमेंट से बना एक न्यूक्लिक एसिड कच्चा माल है। उत्पाद पेज पर नाम सामग्री की श्रेणी बताता है। INCI नाम स्वयं पदार्थ की पहचान करता है। इनमें से कोई भी अकेले स्रोत प्रजाति या निर्माण विधि नहीं बताता — यह सप्लायर के अपने स्रोत विवरण से पता चलना चाहिए। एक स्थापित प्राकृतिक स्रोत विधि सैल्मन या ट्राउट के दुग्ध (मिल्ट) से DNA निकालती और शुद्ध करती है; कोई विशेष उत्पाद इस विधि का पालन करता है या नहीं, और वह कौन सा INCI नाम उपयोग करता है, यह उसके अपने दस्तावेज़ों में जाँचना चाहिए।',
@@ -437,7 +437,7 @@ const i18nSpec = build({
     title: 'كيف تقرأ مواصفة PDRN: المحتوى والوزن الجزيئي والإندوتوكسين',
     excerpt: 'مذكرة تقنية من VEO Biotech حول قراءة مواصفة مادة PDRN الخام — ماذا تعني نسبة معلَنة، ونطاق وزن جزيئي، ووحدات الإندوتوكسين بـEU/mg أو EU/mL فعليًا.',
     seoTitle: 'قراءة مواصفة PDRN: المذكرة التقنية لـVEO Biotech · Teranova',
-    seoDesc: 'VEO Biotech (为邑生物) حول قراءة مواصفة مادة PDRN الخام — المحتوى، ونطاق الوزن الجزيئي، وتحويل الإندوتوكسين بين EU/mg وEU/mL — مذكرة تقنية من المصنّع عبر Teranova.',
+    seoDesc: 'VEO Biotech (为邑生物) حول قراءة مواصفة مادة PDRN الخام — المحتوى، ونطاق الوزن الجزيئي، وتحويل الإندوتوكسين بين EU/mg وEU/mL.',
     note: 'في ما يلي مذكرة تقنية من VEO Biotech (为邑生物) حول كيفية قراءة مواصفتها الخاصة لمادة PDRN الخام: ماذا تعني النسبة المعلَنة والوزن الجزيئي ووحدة الإندوتوكسين. الترجمة بواسطة Teranova.',
     p: [
       'PDRN، أو عديد ديوكسي ريبونوكليوتيد، مكوّن من الأحماض النووية يتكوّن من أجزاء DNA. على صفحة المنتج، يشير الاسم إلى فئة المكوّن. ويحدِّد اسم INCI المادة نفسها. لا يشير أي منهما بمفرده إلى النوع المصدر أو طريقة التصنيع — يجب الحصول على ذلك من وصف المصدر الخاص بالمورّد. تعتمد طريقة طبيعية راسخة على استخلاص وتنقية DNA من حليب السلمون أو التراوت؛ ويجب التحقق مما إذا كان منتج معيّن يتبع هذه الطريقة وأي اسم INCI يستخدمه من وثائقه الخاصة.',
@@ -491,7 +491,7 @@ const i18nOem = build({
     title: "以您的品牌推出PDRN护肤品：为邑生物（VEO Biotech）如何推进OEM/ODM项目，从需求简报到成品",
     excerpt: "为邑生物（VEO Biotech）生产天然来源的PDRN原料，并通过旗下HELIO品牌为其他品牌开发PDRN护肤成品。以下说明项目如何从需求简报推进到生产。",
     seoTitle: "VEO Biotech PDRN护肤品OEM/ODM：从需求简报到成品 · Teranova",
-    seoDesc: "为邑生物（VEO Biotech）如何开展PDRN护肤品OEM/ODM项目：六种产品形式，配方与包装同步开发，项目分四步——经Teranova介绍。",
+    seoDesc: "为邑生物（VEO Biotech）如何开展PDRN护肤品OEM/ODM项目：六种产品形式，配方与包装同步开发，项目分四步。",
     note: "以下概述为邑生物（VEO Biotech）如何开展PDRN护肤成品的OEM和ODM项目。由Teranova整理并翻译。",
     p: [
       "为邑生物以雄性鲑鱼的鱼白为原料，生产天然来源的PDRN原料，其INCI名称为Sodium DNA。公司还通过旗下HELIO品牌为其他品牌开发PDRN护肤成品。项目可以从任一方向启动。在OEM项目中，品牌方提供现有配方和产品规格，公司负责梳理生产要求、包装配置和成品评估。在ODM项目中，起点是产品构想、目标客户或品牌简报，配方方向、质地、出料方式和包装作为一个整体项目来开发。",
@@ -506,7 +506,7 @@ const i18nOem = build({
     title: "귀사 브랜드로 만드는 PDRN 스킨케어: VEO Biotech가 OEM/ODM 프로젝트를 브리프부터 완제품까지 진행하는 방식",
     excerpt: "VEO Biotech는 천연 유래 PDRN 원료를 생산하며, HELIO 브랜드를 통해 다른 브랜드를 위한 PDRN 스킨케어 완제품을 개발합니다. 프로젝트가 브리프에서 생산까지 어떻게 진행되는지 소개합니다.",
     seoTitle: "VEO Biotech와 함께하는 PDRN 스킨케어 OEM/ODM: 브리프부터 완제품까지 · Teranova",
-    seoDesc: "VEO Biotech(为邑生物)의 PDRN 스킨케어 OEM/ODM 진행 방식: 6가지 제품 형태, 처방과 패키지 동시 개발, 4단계 프로젝트. Teranova 제공.",
+    seoDesc: "VEO Biotech(为邑生物)의 PDRN 스킨케어 OEM/ODM 진행 방식: 6가지 제품 형태, 처방과 패키지 동시 개발, 4단계 프로젝트.",
     note: "아래는 VEO Biotech(为邑生物)가 PDRN 스킨케어 완제품의 OEM 및 ODM 프로젝트를 진행하는 방식에 대한 개요입니다. Teranova 요약 및 번역.",
     p: [
       "VEO Biotech는 수컷 연어의 이리에서 얻은 천연 유래 PDRN 원료를 생산하며, 그 INCI 명칭은 Sodium DNA입니다. 회사는 HELIO 브랜드를 통해 다른 브랜드를 위한 PDRN 스킨케어 완제품도 개발합니다. 프로젝트는 어느 쪽에서든 시작할 수 있습니다. OEM 프로젝트에서는 브랜드가 기존 처방과 제품 사양을 가져오고, 회사는 생산 요건, 패키지 구성, 완제품 평가를 진행합니다. ODM 프로젝트에서는 제품 아이디어, 타깃 고객 또는 브랜드 브리프가 출발점이 되며, 처방 방향, 텍스처, 토출 방식, 패키지를 하나의 프로젝트로 개발합니다.",
@@ -521,7 +521,7 @@ const i18nOem = build({
     title: "自社ブランドのPDRNスキンケア：VEO BiotechがOEM/ODMプロジェクトをブリーフから完成品まで進める方法",
     excerpt: "VEO Biotechは天然由来のPDRN原料を製造し、HELIOブランドを通じて他ブランド向けのPDRNスキンケア完成品を開発しています。プロジェクトがブリーフから生産までどのように進むかを紹介します。",
     seoTitle: "VEO BiotechのPDRNスキンケアOEM/ODM：ブリーフから完成品まで · Teranova",
-    seoDesc: "VEO Biotech（为邑生物）によるPDRNスキンケアのOEM/ODMの進め方：6つの形態、処方と容器の同時開発、4段階のプロジェクト。Teranovaが紹介。",
+    seoDesc: "VEO Biotech（为邑生物）によるPDRNスキンケアのOEM/ODMの進め方：6つの形態、処方と容器の同時開発、4段階のプロジェクト。",
     note: "以下は、VEO Biotech（为邑生物）がPDRNスキンケア完成品のOEMおよびODMプロジェクトをどのように進めているかの概要です。要約・翻訳：Teranova。",
     p: [
       "VEO Biotechは、オスのサケの白子から天然由来のPDRN原料を製造しており、そのINCI名はSodium DNAです。同社はHELIOブランドを通じて、他ブランド向けのPDRNスキンケア完成品の開発も行っています。プロジェクトはどちらの側からも始められます。OEMプロジェクトでは、ブランドが既存の処方と製品仕様を持ち込み、同社が生産要件、容器・包装の構成、完成品の評価を進めます。ODMプロジェクトでは、製品アイデア、ターゲット顧客、またはブランドのブリーフが出発点となり、処方の方向性、テクスチャー、吐出方式、容器・包装を一つのプロジェクトとして開発します。",
@@ -626,7 +626,7 @@ const i18nOem = build({
     title: "טיפוח עור עם PDRN תחת המותג שלכם: כיצד VEO Biotech מובילה פרויקט OEM/ODM מהבריף ועד למוצר המוגמר",
     excerpt: "VEO Biotech מייצרת חומר גלם PDRN ממקור טבעי, ובאמצעות המותג HELIO שלה מפתחת מוצרי טיפוח מוגמרים עם PDRN עבור מותגים אחרים. כך מתקדם פרויקט מהבריף ועד לייצור.",
     seoTitle: "OEM/ODM לטיפוח עור עם PDRN עם VEO Biotech: מהבריף ועד למוצר המוגמר · Teranova",
-    seoDesc: "כיצד VEO Biotech (为邑生物) מנהלת פרויקטי OEM/ODM לטיפוח עם PDRN: שישה פורמטים, פורמולה ואריזה בפיתוח משותף, ארבעה שלבים – דרך Teranova.",
+    seoDesc: "כיצד VEO Biotech (为邑生物) מנהלת פרויקטי OEM/ODM לטיפוח עם PDRN: שישה פורמטים, פורמולה ואריזה בפיתוח משותף, ארבעה שלבים.",
     note: "להלן סקירה של האופן שבו VEO Biotech (为邑生物) מנהלת פרויקטי OEM ו-ODM למוצרי טיפוח מוגמרים עם PDRN. סיכום ותרגום: Teranova.",
     p: [
       "VEO Biotech מייצרת חומר גלם PDRN ממקור טבעי מחלב סלמון זכר; שם ה-INCI שלו הוא Sodium DNA. באמצעות המותג HELIO מפתחת החברה גם מוצרי טיפוח מוגמרים עם PDRN עבור מותגים אחרים. ניתן להתחיל פרויקט מכל אחד משני הכיוונים. בפרויקט OEM המותג מביא פורמולציה ומפרט מוצר קיימים, והחברה מטפלת בדרישות הייצור, בתצורת האריזה ובהערכת המוצר המוגמר. בפרויקט ODM נקודת המוצא היא רעיון למוצר, לקוח יעד או בריף של המותג, וכיוון הפורמולציה, המרקם, אופן ההוצאה והאריזה מפותחים כפרויקט אחד.",
@@ -641,7 +641,7 @@ const i18nOem = build({
     title: "आपके ब्रांड के तहत PDRN स्किनकेयर: VEO Biotech ब्रीफ से तैयार उत्पाद तक OEM/ODM प्रोजेक्ट कैसे चलाती है",
     excerpt: "VEO Biotech प्राकृतिक स्रोत से PDRN कच्चा माल बनाती है और अपने HELIO ब्रांड के माध्यम से अन्य ब्रांडों के लिए तैयार PDRN स्किनकेयर उत्पाद विकसित करती है। यहाँ बताया गया है कि कोई प्रोजेक्ट ब्रीफ से उत्पादन तक कैसे आगे बढ़ता है।",
     seoTitle: "VEO Biotech के साथ PDRN स्किनकेयर OEM/ODM: ब्रीफ से तैयार उत्पाद तक · Teranova",
-    seoDesc: "VEO Biotech (为邑生物) के PDRN स्किनकेयर OEM/ODM प्रोजेक्ट: छह फ़ॉर्मेट, फ़ॉर्मूला और पैकेजिंग साथ-साथ, चार चरण — Teranova द्वारा।",
+    seoDesc: "VEO Biotech (为邑生物) के PDRN स्किनकेयर OEM/ODM प्रोजेक्ट: छह फ़ॉर्मेट, फ़ॉर्मूला और पैकेजिंग साथ-साथ, चार चरण।",
     note: "नीचे इस बात का अवलोकन है कि VEO Biotech (为邑生物) तैयार PDRN स्किनकेयर के OEM और ODM प्रोजेक्ट कैसे चलाती है। सारांश और अनुवाद: Teranova।",
     p: [
       "VEO Biotech नर सैल्मन के दुग्ध (मिल्ट) से प्राकृतिक स्रोत वाला PDRN कच्चा माल बनाती है; इसका INCI नाम Sodium DNA है। अपने HELIO ब्रांड के माध्यम से कंपनी अन्य ब्रांडों के लिए तैयार PDRN स्किनकेयर उत्पाद भी विकसित करती है। प्रोजेक्ट किसी भी ओर से शुरू हो सकता है। OEM प्रोजेक्ट में ब्रांड अपना मौजूदा फ़ॉर्मूलेशन और उत्पाद विनिर्देश लेकर आता है, और कंपनी उत्पादन आवश्यकताओं, पैकेजिंग कॉन्फ़िगरेशन और तैयार उत्पाद के मूल्यांकन पर काम करती है। ODM प्रोजेक्ट में शुरुआती बिंदु कोई उत्पाद विचार, लक्षित ग्राहक या ब्रांड ब्रीफ होता है, और फ़ॉर्मूलेशन की दिशा, टेक्सचर, डिस्पेंसिंग और पैकेजिंग को एक ही प्रोजेक्ट के रूप में विकसित किया जाता है।",
