@@ -35,6 +35,14 @@ each candidate must be downloaded and inspected before use.
 
 ## First locale batch
 
+The overlap was reproduced in six line thumbnails: their image grew beyond
+the 84 px frame and crossed the following heading by up to 67.796875 px.
+The original product-card-only check missed this independent layout.
+The extended negative control reproduced the defect on all 60 measured
+combinations of three locales and 20 widths. The fix gives the line photo
+an explicit 120 px frame and an absolutely positioned contained image;
+the image cannot contribute intrinsic height to an implicit grid row.
+
 ru/en/ar use a localized “photo not yet available” message for six missing photos.
 Other locales still require that change and validation in subsequent batches
 of at most three locales per pass. The repair must not be released as complete
