@@ -1,17 +1,17 @@
 {
   "content": {
     "tagline": "NAAP, soins coréens : crèmes, ampoules et masques en tissu pour éclat, fermeté et peau apaisée",
-    "descriptor": "NAAP est une marque coréenne de soins de la peau : 31 produits répartis sur six gammes — crèmes, ampoules concentrées et masques en tissu",
+    "descriptor": "NAAP est une marque coréenne de soins de la peau : 33 produits répartis sur sept gammes — crèmes, ampoules concentrées, masques en tissu et disques tonifiants",
     "origin": "Corée du Sud",
     "about": [
       "NAAP est une marque coréenne de soins de la peau, fondée en octobre 2024.",
-      "La gamme comprend deux crèmes anti-âge de la ligne Reti & Reju Core, dix ampoules concentrées, quinze masques en tissu (les lignes Mask Pack et Nature Mask), la crème barrière Layer Shield reposant sur la NCM Technology, ainsi qu'une ligne au riz composée d'une lotion tonique, d'une crème et d'une mousse nettoyante.",
+      "La gamme comprend deux crèmes anti-âge de la ligne Reti & Reju Core, dix ampoules concentrées, quinze masques en tissu (les lignes Mask Pack et Nature Mask), la crème barrière Layer Shield reposant sur la NCM Technology, ainsi qu'une ligne au riz composée d'une lotion tonique, d'une crème et d'une mousse nettoyante, et deux boîtes de disques tonifiants au PDRN et à la centella.",
       "Les crèmes Reti Core 2.0 et Reju Core 4.0 sont enregistrées dans le système CPNP de l'UE (les numéros d'enregistrement figurent sur les fiches produit). La ligne au riz et les crèmes Reti/Reju Core ont été testées par des laboratoires coréens accrédités pour l'hypoallergénicité cutanée et l'efficacité fonctionnelle."
     ],
     "facts": [
       "Corée du Sud, marque NAAP",
       "Marque fondée en octobre 2024",
-      "31 produits répartis sur six gammes",
+      "33 produits répartis sur sept gammes",
       "CPNP UE — Reti Core 2.0 et Reju Core 4.0",
       "Tests de laboratoire indépendants sur l'hypoallergénicité et l'efficacité — ligne au riz et crèmes Reti Core / Reju Core"
     ],
@@ -42,6 +42,10 @@
       {
         "name": "Rice Line",
         "note": "Une lotion tonique (200 ml), une crème éclaircissante (100 ml) et une mousse nettoyante (150 ml) à base d'eau de son de riz et de niacinamide."
+      },
+      {
+        "name": "Toner Pad Line",
+        "note": "Deux boîtes de 60 disques tonifiants (180 ml) à base d'eau de centella et de PDRN à 7 000 ppm : l'une hydratante, l'autre réparatrice au collagène."
       }
     ],
     "tech": [
@@ -124,10 +128,12 @@
       "Crème barrière reposant sur la NCM Technology : cinq grades de diméthicone se superposent en un bouclier respirant à cinq mailles qui maintient l'hydratation de la peau jusqu'à 24 heures et la protège des agressions extérieures.",
       "Lotion tonique apaisante à l'Eau de Son de Riz et à la Niacinamide 20 000 ppm : nourrit et uniformise le teint après le nettoyage, apaise les peaux sensibles et soutient une barrière saine.",
       "Crème hydratante éclaircissante à l'Eau de Son de Riz et à la Niacinamide 20 000 ppm : uniformise un teint terne et apporte nutrition et hydratation, laissant la peau douce et saine.",
-      "Mousse nettoyante douce à l'Eau de Son de Riz et à l'Extrait de Riz 12 000 ppm : nourrit et apaise la peau, réduit la sensation de tiraillement après le nettoyage et soutient la barrière cutanée."
+      "Mousse nettoyante douce à l'Eau de Son de Riz et à l'Extrait de Riz 12 000 ppm : nourrit et apaise la peau, réduit la sensation de tiraillement après le nettoyage et soutient la barrière cutanée.",
+      "Disques tonifiants hydratants et apaisants à la centella et au PDRN 7 000 ppm : hydratent la peau en profondeur, apaisent les irritations et aident la peau à se régénérer et à rester ferme. Testés pour l'effet apaisant, l'hydratation et la réduction de la perte en eau.",
+      "Disques tonifiants réparateurs au collagène hydrolysé 12 000 ppm et au PDRN 7 000 ppm : soutiennent la fermeté et le soin des rides, unifient le teint, apaisent et rafraîchissent la peau. Testés pour l'effet apaisant, la fermeté, la densité cutanée et l'effet rafraîchissant."
     ],
     "seoTitle": "NAAP — Marque coréenne de soins de la peau : crèmes, ampoules, masques en tissu · Teranova",
-    "seoDesc": "Profil NAAP (Corée du Sud) : 31 produits — crèmes Reti/Reju Core, 10 ampoules, 15 masques en tissu, une crème barrière et une ligne au riz. Approvisionnement B2B via Teranova."
+    "seoDesc": "Profil NAAP (Corée du Sud) : 33 produits — crèmes Reti/Reju Core, 10 ampoules, 15 masques en tissu, une crème barrière, une ligne au riz et des disques tonifiants. Approvisionnement B2B via Teranova."
   },
   "ui": {
     "profile_sup": "Profil du fournisseur",
@@ -137,7 +143,7 @@
     "catalog_h": "Catalogue de produits",
     "tech_h": "Technologies",
     "products_h": "Produits",
-    "products_note": "31 produits répartis sur six lignes NAAP : les crèmes Reti & Reju Core, dix ampoules, quinze masques tissu, la crème barrière Layer Shield et la ligne au riz.",
+    "products_note": "33 produits répartis sur sept lignes NAAP : les crèmes Reti & Reju Core, dix ampoules, quinze masques tissu, la crème barrière Layer Shield, la ligne au riz et deux boîtes de disques tonifiants.",
     "formats_h": "Formats de produits",
     "export_h": "Export et marchés",
     "terms_h": "Conditions de collaboration",

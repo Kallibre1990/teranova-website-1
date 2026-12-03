@@ -300,5 +300,26 @@
         ]
       }
     ]
+  },
+  {
+    "line": "Toner Pad Line",
+    "items": [
+      {
+        "name": "CICA PDRN Hydrating Toner Pad",
+        "volume": "180 ml (60 pads)",
+        "actives": [
+          "Sodium DNA (PDRN)",
+          "Centella Asiatica Leaf Water"
+        ]
+      },
+      {
+        "name": "CICA PDRN Collagen Recovery Toner Pad",
+        "volume": "180 ml (60 pads)",
+        "actives": [
+          "Hydrolyzed Collagen",
+          "Sodium DNA (PDRN)"
+        ]
+      }
+    ]
   }
 ]

@@ -1,17 +1,17 @@
 {
   "content": {
     "tagline": "NAAP, cosmética coreana: cremes, ampolas e máscaras em lâmina para uma pele radiante, firme e calma",
-    "descriptor": "NAAP é uma marca coreana de cosmética para a pele: 31 itens em seis linhas — cremes, ampolas concentradas e máscaras em lâmina",
+    "descriptor": "NAAP é uma marca coreana de cosmética para a pele: 33 itens em sete linhas — cremes, ampolas concentradas, máscaras em lâmina e discos tônicos",
     "origin": "Coreia do Sul",
     "about": [
       "NAAP é uma marca coreana de cosmética, fundada em outubro de 2024.",
-      "A linha abrange dois cremes antienvelhecimento da linha Reti & Reju Core, dez ampolas concentradas, quinze máscaras em lâmina (linhas Mask Pack e Nature Mask), o creme de barreira Layer Shield baseado na NCM Technology, e uma linha de arroz composta de tônico, creme e espuma de limpeza.",
+      "A linha abrange dois cremes antienvelhecimento da linha Reti & Reju Core, dez ampolas concentradas, quinze máscaras em lâmina (linhas Mask Pack e Nature Mask), o creme de barreira Layer Shield baseado na NCM Technology, e uma linha de arroz composta de tônico, creme e espuma de limpeza, além de duas embalagens de discos tônicos com PDRN e centella.",
       "Os cremes Reti Core 2.0 e Reju Core 4.0 estão registrados no sistema CPNP da UE (os números de registro constam nas fichas do produto). A linha de arroz e os cremes Reti/Reju Core foram testados por laboratórios coreanos credenciados quanto à hipoalergenicidade cutânea e à eficácia funcional."
     ],
     "facts": [
       "Coreia do Sul, marca NAAP",
       "Marca fundada em outubro de 2024",
-      "31 itens em seis linhas de produtos",
+      "33 itens em sete linhas de produtos",
       "CPNP da UE — Reti Core 2.0 e Reju Core 4.0",
       "Testes laboratoriais independentes de hipoalergenicidade e eficácia — linha de arroz e cremes Reti Core / Reju Core"
     ],
@@ -42,6 +42,10 @@
       {
         "name": "Rice Line",
         "note": "Um tônico (200 ml), um creme iluminador (100 ml) e uma espuma de limpeza (150 ml) baseados em água de farelo de arroz e niacinamida."
+      },
+      {
+        "name": "Toner Pad Line",
+        "note": "Duas embalagens de 60 discos tônicos (180 ml) à base de água de centella com PDRN 7.000 ppm: uma hidratante e outra reparadora com colágeno."
       }
     ],
     "tech": [
@@ -124,10 +128,12 @@
       "Creme de barreira baseado na NCM Technology: cinco graus de dimeticona se sobrepõem formando um escudo respirável de cinco camadas que mantém a pele hidratada por até 24 horas e a protege de irritantes externos.",
       "Tônico calmante com Água de Farelo de Arroz e Niacinamida a 20.000 ppm: nutre e uniformiza o tom da pele após a limpeza, calma a pele sensível e favorece uma barreira saudável.",
       "Creme hidratante iluminador com Água de Farelo de Arroz e Niacinamida a 20.000 ppm: uniformiza um tom opaco e fornece nutrição e umidade, mantendo a pele suave e saudável.",
-      "Espuma de limpeza suave com Água de Farelo de Arroz e Extrato de Arroz a 12.000 ppm: nutre e calma a pele, minimiza a sensação de tensão após a limpeza e favorece a barreira cutânea."
+      "Espuma de limpeza suave com Água de Farelo de Arroz e Extrato de Arroz a 12.000 ppm: nutre e calma a pele, minimiza a sensação de tensão após a limpeza e favorece a barreira cutânea.",
+      "Discos tônicos hidratantes e calmantes com centella e PDRN 7.000 ppm: hidratam a pele por dentro e por fora, acalmam irritações e ajudam a pele a se regenerar e manter a firmeza. Testados quanto ao efeito calmante, hidratação e redução da perda de água.",
+      "Discos tônicos reparadores com colágeno hidrolisado 12.000 ppm e PDRN 7.000 ppm: favorecem a firmeza e o cuidado com as rugas, uniformizam o tom, acalmam e refrescam a pele. Testados quanto ao efeito calmante, firmeza, densidade da pele e efeito refrescante."
     ],
     "seoTitle": "NAAP — marca coreana de cosmética: cremes, ampolas, máscaras em lâmina · Teranova",
-    "seoDesc": "Perfil da NAAP (Coreia do Sul): 31 itens — cremes Reti/Reju Core, 10 ampolas, 15 máscaras em lâmina, um creme de barreira e uma linha de arroz. Fornecimento B2B via Teranova."
+    "seoDesc": "Perfil da NAAP (Coreia do Sul): 33 itens — cremes Reti/Reju Core, 10 ampolas, 15 máscaras em lâmina, um creme de barreira, uma linha de arroz e discos tônicos. Fornecimento B2B via Teranova."
   },
   "ui": {
     "profile_sup": "Perfil do fornecedor",
@@ -137,7 +143,7 @@
     "catalog_h": "Catálogo de produtos",
     "tech_h": "Tecnologias",
     "products_h": "Produtos",
-    "products_note": "31 produtos distribuídos em seis linhas da NAAP: os cremes Reti & Reju Core, dez ampolas, quinze máscaras de tecido, o creme de barreira Layer Shield e a linha de arroz.",
+    "products_note": "33 produtos distribuídos em sete linhas da NAAP: os cremes Reti & Reju Core, dez ampolas, quinze máscaras de tecido, o creme de barreira Layer Shield, a linha de arroz e duas embalagens de discos tônicos.",
     "formats_h": "Formatos de produto",
     "export_h": "Exportação e mercados",
     "terms_h": "Condições de cooperação",

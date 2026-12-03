@@ -239,6 +239,10 @@ function lineShot(name: string): string | undefined {
     groups.find((x) => norm(x.line).includes(key) || key.includes(norm(x.line)));
   const own = byGroup?.items.find((i) => i.img)?.img;
   if (own) return own;
+  /* The line has its own catalog group, but no photo in it yet (NAAP toner
+     pads): draw the mark rather than borrow a product from another line by a
+     shared word ("toner" would pull the rice toner). */
+  if (byGroup && norm(byGroup.line) === key) return undefined;
 
   /* No group by that name — the line may still be present as products. */
   for (const g of groups) {

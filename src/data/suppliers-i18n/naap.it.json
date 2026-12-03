@@ -1,17 +1,17 @@
 {
   "content": {
     "tagline": "Cosmesi coreana NAAP: creme, ampolle e maschere in tessuto per luminosità, compattezza e pelle calma",
-    "descriptor": "NAAP è un marchio coreano di cosmesi per la pelle: 31 prodotti distribuiti su sei linee — creme, ampolle concentrate e maschere in tessuto",
+    "descriptor": "NAAP è un marchio coreano di cosmesi per la pelle: 33 prodotti distribuiti su sette linee — creme, ampolle concentrate, maschere in tessuto e dischetti tonici",
     "origin": "Corea del Sud",
     "about": [
       "NAAP è un marchio coreano di cosmesi per la cura della pelle, fondato nell'ottobre 2024.",
-      "La gamma comprende due creme anti-età della linea Reti & Reju Core, dieci ampolle concentrate, quindici maschere in tessuto (linee Mask Pack e Nature Mask), la crema barriera Layer Shield basata sulla NCM Technology, e una linea al riso composta da tonico, crema e mousse detergente.",
+      "La gamma comprende due creme anti-età della linea Reti & Reju Core, dieci ampolle concentrate, quindici maschere in tessuto (linee Mask Pack e Nature Mask), la crema barriera Layer Shield basata sulla NCM Technology, e una linea al riso composta da tonico, crema e mousse detergente, oltre a due confezioni di dischetti tonici con PDRN e centella.",
       "Le creme Reti Core 2.0 e Reju Core 4.0 sono registrate nel sistema CPNP dell'UE (i numeri di registrazione sono indicati sulle schede prodotto). La linea al riso e le creme Reti/Reju Core sono state testate da laboratori coreani accreditati per l'ipoallergenicità cutanea e l'efficacia funzionale."
     ],
     "facts": [
       "Corea del Sud, marchio NAAP",
       "Marchio fondato nell'ottobre 2024",
-      "31 prodotti distribuiti su sei linee di prodotto",
+      "33 prodotti distribuiti su sette linee di prodotto",
       "CPNP UE — Reti Core 2.0 e Reju Core 4.0",
       "Test di laboratorio indipendenti per ipoallergenicità ed efficacia — linea al riso e creme Reti Core / Reju Core"
     ],
@@ -42,6 +42,10 @@
       {
         "name": "Rice Line",
         "note": "Un tonico (200 ml), una crema illuminante (100 ml) e una mousse detergente (150 ml) a base di acqua di crusca di riso e niacinamide."
+      },
+      {
+        "name": "Toner Pad Line",
+        "note": "Due confezioni da 60 dischetti tonici (180 ml) a base di acqua di centella con PDRN 7.000 ppm: una idratante e una rigenerante al collagene."
       }
     ],
     "tech": [
@@ -124,10 +128,12 @@
       "Crema barriera basata sulla NCM Technology: cinque gradi di dimeticone si stratificano in uno scudo traspirante a cinque reti che mantiene la pelle idratata fino a 24 ore e la protegge dagli agenti irritanti esterni.",
       "Tonico lenitivo con Acqua di Crusca di Riso e Niacinamide 20.000 ppm: nutre e uniforma il tono della pelle dopo la detersione, calma la pelle sensibile e sostiene una barriera sana.",
       "Crema idratante illuminante con Acqua di Crusca di Riso e Niacinamide 20.000 ppm: uniforma un incarnato spento e dona nutrimento e idratazione, mantenendo la pelle morbida e sana.",
-      "Mousse detergente delicata con Acqua di Crusca di Riso ed Estratto di Riso 12.000 ppm: nutre e calma la pelle, riduce la sensazione di tirare dopo la detersione e sostiene la barriera cutanea."
+      "Mousse detergente delicata con Acqua di Crusca di Riso ed Estratto di Riso 12.000 ppm: nutre e calma la pelle, riduce la sensazione di tirare dopo la detersione e sostiene la barriera cutanea.",
+      "Dischetti tonici idratanti e lenitivi con centella e PDRN 7.000 ppm: idratano la pelle in profondità, calmano le irritazioni e aiutano la pelle a rigenerarsi e a mantenersi elastica. Testati per l'effetto lenitivo, l'idratazione e la riduzione della perdita d'acqua.",
+      "Dischetti tonici rigeneranti con collagene idrolizzato 12.000 ppm e PDRN 7.000 ppm: sostengono l'elasticità e la cura delle rughe, uniformano il tono, calmano e rinfrescano la pelle. Testati per l'effetto lenitivo, l'elasticità, la densità cutanea e l'effetto rinfrescante."
     ],
     "seoTitle": "NAAP — Marchio coreano di cosmesi per la pelle: creme, ampolle, maschere in tessuto · Teranova",
-    "seoDesc": "Profilo NAAP (Corea del Sud): 31 prodotti — creme Reti/Reju Core, 10 ampolle, 15 maschere in tessuto, una crema barriera e una linea al riso. Fornitura B2B tramite Teranova."
+    "seoDesc": "Profilo NAAP (Corea del Sud): 33 prodotti — creme Reti/Reju Core, 10 ampolle, 15 maschere in tessuto, una crema barriera, una linea al riso e dischetti tonici. Fornitura B2B tramite Teranova."
   },
   "ui": {
     "profile_sup": "Profilo del fornitore",
@@ -137,7 +143,7 @@
     "catalog_h": "Catalogo prodotti",
     "tech_h": "Tecnologie",
     "products_h": "Prodotti",
-    "products_note": "31 prodotti distribuiti su sei linee NAAP: le creme Reti & Reju Core, dieci ampolle, quindici maschere in tessuto, la crema barriera Layer Shield e la linea al riso.",
+    "products_note": "33 prodotti distribuiti su sette linee NAAP: le creme Reti & Reju Core, dieci ampolle, quindici maschere in tessuto, la crema barriera Layer Shield, la linea al riso e due confezioni di dischetti tonici.",
     "formats_h": "Formati dei prodotti",
     "export_h": "Esportazione e mercati",
     "terms_h": "Condizioni di collaborazione",

@@ -1,17 +1,17 @@
 {
   "content": {
     "tagline": "NAAP koreanische Hautpflege: Cremes, Ampullen und Tuchmasken für Strahlkraft, Festigkeit und beruhigte Haut",
-    "descriptor": "NAAP ist eine koreanische Marke: 31 Produkte in sechs Linien — Cremes, konzentrierte Ampullen und Tuchmasken",
+    "descriptor": "NAAP ist eine koreanische Marke: 33 Produkte in sieben Linien — Cremes, konzentrierte Ampullen, Tuchmasken und Toner-Pads",
     "origin": "Südkorea",
     "about": [
       "NAAP ist eine koreanische Hautpflegemarke, gegründet im Oktober 2024.",
-      "Das Sortiment umfasst zwei Anti-Aging-Cremes der Linie Reti & Reju Core, zehn konzentrierte Ampullen, fünfzehn Tuchmasken (die Linien Mask Pack und Nature Mask), die Barrierecreme Layer Shield auf Basis der NCM Technology sowie eine Reislinie aus Toner, Creme und Reinigungsschaum.",
+      "Das Sortiment umfasst zwei Anti-Aging-Cremes der Linie Reti & Reju Core, zehn konzentrierte Ampullen, fünfzehn Tuchmasken (die Linien Mask Pack und Nature Mask), die Barrierecreme Layer Shield auf Basis der NCM Technology sowie eine Reislinie aus Toner, Creme und Reinigungsschaum und zwei Toner-Pads mit PDRN und Centella.",
       "Die Cremes Reti Core 2.0 und Reju Core 4.0 sind im EU-CPNP-System registriert (die Registrierungsnummern sind auf den Produktkarten angegeben). Die Reislinie und die Reti/Reju Core-Cremes wurden von akkreditierten koreanischen Laboren auf Hautfreundlichkeit und funktionale Wirksamkeit getestet."
     ],
     "facts": [
       "Südkorea, Marke NAAP",
       "Marke gegründet im Oktober 2024",
-      "31 Produkte in sechs Produktlinien",
+      "33 Produkte in sieben Produktlinien",
       "EU-CPNP — Reti Core 2.0 und Reju Core 4.0",
       "Unabhängige Labortests zu Hautfreundlichkeit und Wirksamkeit — Reislinie und Reti Core / Reju Core Cremes"
     ],
@@ -42,6 +42,10 @@
       {
         "name": "Rice Line",
         "note": "Ein Toner (200 ml), eine aufhellende Creme (100 ml) und ein Reinigungsschaum (150 ml) auf Basis von Reiskleiewasser und Niacinamid."
+      },
+      {
+        "name": "Toner Pad Line",
+        "note": "Zwei Toner-Pads mit je 60 Pads (180 ml) auf Basis von Centella-Wasser mit 7.000 ppm PDRN: eine feuchtigkeitsspendende und eine regenerierende Variante mit Kollagen."
       }
     ],
     "tech": [
@@ -124,10 +128,12 @@
       "Barrierecreme auf Basis der NCM Technology: fünf Dimethicon-Grade schichten sich zu einem atmungsaktiven Fünffach-Netz-Schild, der die Haut bis zu 24 Stunden feucht hält und vor äußeren Reizstoffen schützt.",
       "Beruhigender Toner mit Reiskleiewasser und Niacinamid 20.000 ppm: nährt und gleicht den Teint nach der Reinigung aus, beruhigt empfindliche Haut und unterstützt eine gesunde Barriere.",
       "Aufhellende Feuchtigkeitscreme mit Reiskleiewasser und Niacinamid 20.000 ppm: gleicht einen fahlen Teint aus und spendet Nährstoffe und Feuchtigkeit, wodurch die Haut weich und gesund bleibt.",
-      "Milder Reinigungsschaum mit Reiskleiewasser und Reis-Extrakt 12.000 ppm: nährt und beruhigt die Haut, mindert das Spannungsgefühl nach der Reinigung und unterstützt die Hautbarriere."
+      "Milder Reinigungsschaum mit Reiskleiewasser und Reis-Extrakt 12.000 ppm: nährt und beruhigt die Haut, mindert das Spannungsgefühl nach der Reinigung und unterstützt die Hautbarriere.",
+      "Feuchtigkeitsspendende, beruhigende Toner-Pads mit Centella und 7.000 ppm PDRN: versorgen die Haut von innen und außen mit Feuchtigkeit, beruhigen Irritationen und unterstützen die Regeneration und Spannkraft der Haut. Getestet auf beruhigende Wirkung, Feuchtigkeit und verringerten Feuchtigkeitsverlust.",
+      "Regenerierende Toner-Pads mit 12.000 ppm hydrolysiertem Kollagen und 7.000 ppm PDRN: unterstützen Spannkraft und Faltenpflege, gleichen den Teint aus, beruhigen und kühlen die Haut. Getestet auf beruhigende Wirkung, Spannkraft, Hautdichte und Kühleffekt."
     ],
     "seoTitle": "NAAP — Koreanische Hautpflegemarke: Cremes, Ampullen, Tuchmasken · Teranova",
-    "seoDesc": "NAAP-Profil (Südkorea): 31 Produkte — Reti/Reju Core Cremes, 10 Ampullen, 15 Tuchmasken, eine Barrierecreme und eine Reislinie. B2B-Lieferung über Teranova."
+    "seoDesc": "NAAP-Profil (Südkorea): 33 Produkte — Reti/Reju Core Cremes, 10 Ampullen, 15 Tuchmasken, eine Barrierecreme, eine Reislinie und Toner-Pads. B2B-Lieferung über Teranova."
   },
   "ui": {
     "profile_sup": "Lieferantenprofil",
@@ -137,7 +143,7 @@
     "catalog_h": "Produktkatalog",
     "tech_h": "Technologien",
     "products_h": "Produkte",
-    "products_note": "31 Produkte in sechs NAAP-Linien: die Reti- & Reju-Core-Cremes, zehn Ampullen, fünfzehn Tuchmasken, die Layer-Shield-Barrierecreme und die Reislinie.",
+    "products_note": "33 Produkte in sieben NAAP-Linien: die Reti- & Reju-Core-Cremes, zehn Ampullen, fünfzehn Tuchmasken, die Layer-Shield-Barrierecreme, die Reislinie und zwei Toner-Pads.",
     "formats_h": "Produktformate",
     "export_h": "Export und Märkte",
     "terms_h": "Bedingungen der Zusammenarbeit",

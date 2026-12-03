@@ -1,17 +1,17 @@
 {
   "content": {
     "tagline": "NAAP Kore kozmetiği: parlaklık, sıkılık ve sakinleştirilmiş cilt için kremler, ampuller ve maske kağıtları",
-    "descriptor": "NAAP, Koreli bir cilt bakım markasıdır: altı hat genelinde 31 ürün — kremler, konsantre ampuller ve maske kağıtları",
+    "descriptor": "NAAP, Koreli bir cilt bakım markasıdır: yedi hat genelinde 33 ürün — kremler, konsantre ampuller, maske kağıtları ve tonik pedler",
     "origin": "Güney Kore",
     "about": [
       "NAAP, Ekim 2024'te kurulan bir Kore cilt bakım markasıdır.",
-      "Ürün serisi; Reti & Reju Core hattında iki yaşlanma karşıtı krem, on konsantre ampul, on beş maske kağıdı (Mask Pack ve Nature Mask hatları), NCM Technology üzerine kurulu Layer Shield bariyer kremi ve tonik, krem ve temizleme köpüğünden oluşan bir pirinç hattını kapsar.",
+      "Ürün serisi; Reti & Reju Core hattında iki yaşlanma karşıtı krem, on konsantre ampul, on beş maske kağıdı (Mask Pack ve Nature Mask hatları), NCM Technology üzerine kurulu Layer Shield bariyer kremi ve tonik, krem ve temizleme köpüğünden oluşan bir pirinç hattını, ayrıca PDRN ve centella içeren iki tonik pedi kapsar.",
       "Reti Core 2.0 ve Reju Core 4.0 kremleri AB CPNP sisteminde kayıtlıdır (kayıt numaraları ürün kartlarında gösterilmektedir). Pirinç hattı ve Reti/Reju Core kremleri, cilt hipoalerjenikliği ve fonksiyonel etkinlik açısından akredite Kore laboratuvarlarında test edilmiştir."
     ],
     "facts": [
       "Güney Kore, NAAP markası",
       "Marka Ekim 2024'te kuruldu",
-      "Altı ürün hattında 31 ürün",
+      "Yedi ürün hattında 33 ürün",
       "AB CPNP — Reti Core 2.0 ve Reju Core 4.0",
       "Hipoalerjeniklik ve etkinlik için bağımsız laboratuvar testleri — pirinç hattı ve Reti Core / Reju Core kremleri"
     ],
@@ -42,6 +42,10 @@
       {
         "name": "Rice Line",
         "note": "Pirinç kepeği suyu ve niasinamid üzerine kurulu bir tonik (200 ml), aydınlatıcı krem (100 ml) ve temizleme köpüğü (150 ml)."
+      },
+      {
+        "name": "Toner Pad Line",
+        "note": "Centella suyu ve 7.000 ppm PDRN üzerine kurulu, her kutuda 60 ped (180 ml) bulunan iki tonik ped: nemlendirici ve kolajenli onarıcı."
       }
     ],
     "tech": [
@@ -124,10 +128,12 @@
       "NCM Technology üzerine kurulu bariyer kremi: beş farklı dimetikon derecesi, nefes alabilen beş katmanlı bir kalkan oluşturur; cildi 24 saate kadar nemli tutar ve dış tahriş edicilerden korur.",
       "Pirinç Kepeği Suyu ve Niasinamid 20.000 ppm içeren yatıştırıcı tonik: temizlik sonrası cildi besler ve tonunu eşitler, hassas cildi yatıştırır ve sağlıklı bir bariyeri destekler.",
       "Pirinç Kepeği Suyu ve Niasinamid 20.000 ppm içeren aydınlatıcı nem kremi: donuk cilt tonunu eşitler, besin ve nem sağlayarak cildi yumuşak ve sağlıklı tutar.",
-      "Pirinç Kepeği Suyu ve Pirinç Özü 12.000 ppm içeren hafif temizleme köpüğü: cildi besler ve yatıştırır, temizlik sonrası gerginliği azaltır ve cilt bariyerini destekler."
+      "Pirinç Kepeği Suyu ve Pirinç Özü 12.000 ppm içeren hafif temizleme köpüğü: cildi besler ve yatıştırır, temizlik sonrası gerginliği azaltır ve cilt bariyerini destekler.",
+      "Centella ve 7.000 ppm PDRN içeren nemlendirici ve yatıştırıcı tonik pedler: cildi içten ve dıştan nemlendirir, tahrişi yatıştırır, cildin yenilenmesine ve sıkılığını korumasına yardımcı olur. Yatıştırma, nemlendirme ve nem kaybının azaltılması açısından test edilmiştir.",
+      "12.000 ppm hidrolize kolajen ve 7.000 ppm PDRN içeren onarıcı tonik pedler: cilt sıkılığını ve kırışıklık bakımını destekler, cilt tonunu eşitler, cildi yatıştırır ve serinletir. Yatıştırma, sıkılık, cilt yoğunluğu ve serinletme etkisi açısından test edilmiştir."
     ],
     "seoTitle": "NAAP — Kore cilt bakım markası: kremler, ampuller, maske kağıtları · Teranova",
-    "seoDesc": "NAAP profili (Güney Kore): 31 ürün — Reti/Reju Core kremleri, 10 ampul, 15 maske kağıdı, bir bariyer kremi ve bir pirinç hattı. Teranova aracılığıyla B2B tedarik."
+    "seoDesc": "NAAP profili (Güney Kore): 33 ürün — Reti/Reju Core kremleri, 10 ampul, 15 maske kağıdı, bir bariyer kremi, bir pirinç hattı ve tonik pedler. Teranova aracılığıyla B2B tedarik."
   },
   "ui": {
     "profile_sup": "Tedarikçi profili",
@@ -137,7 +143,7 @@
     "catalog_h": "Ürün kataloğu",
     "tech_h": "Teknolojiler",
     "products_h": "Ürünler",
-    "products_note": "NAAP'ın altı hat boyunca 31 ürünü: Reti & Reju Core kremleri, on ampul, on beş yaprak maske, Layer Shield bariyer kremi ve pirinç serisi.",
+    "products_note": "NAAP'ın yedi hat boyunca 33 ürünü: Reti & Reju Core kremleri, on ampul, on beş yaprak maske, Layer Shield bariyer kremi, pirinç serisi ve iki tonik ped.",
     "formats_h": "Ürün formatları",
     "export_h": "İhracat ve pazarlar",
     "terms_h": "İş birliği koşulları",

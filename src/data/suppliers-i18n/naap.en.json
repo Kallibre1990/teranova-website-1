@@ -1,17 +1,17 @@
 {
   "content": {
     "tagline": "NAAP Korean skincare: creams, ampoules and sheet masks for radiance, firmness and calm skin",
-    "descriptor": "NAAP is a Korean skincare brand: 31 items across six lines — creams, concentrated ampoules and sheet masks",
+    "descriptor": "NAAP is a Korean skincare brand: 33 items across seven lines — creams, concentrated ampoules, sheet masks and toner pads",
     "origin": "South Korea",
     "about": [
       "NAAP is a Korean skincare brand founded in October 2024.",
-      "The range covers two anti-aging creams in the Reti & Reju Core line, ten concentrated ampoules, fifteen sheet masks (the Mask Pack and Nature Mask lines), the Layer Shield barrier cream built on NCM Technology, and a rice line of toner, cream and cleansing foam.",
+      "The range covers two anti-aging creams in the Reti & Reju Core line, ten concentrated ampoules, fifteen sheet masks (the Mask Pack and Nature Mask lines), the Layer Shield barrier cream built on NCM Technology, and a rice line of toner, cream and cleansing foam, plus two toner pads with PDRN and centella.",
       "The Reti Core 2.0 and Reju Core 4.0 creams are registered in the EU CPNP system (registration numbers are shown on the product cards). The rice line and the Reti/Reju Core creams have been tested by accredited Korean laboratories for skin hypoallergenicity and functional efficacy."
     ],
     "facts": [
       "South Korea, NAAP brand",
       "Brand founded in October 2024",
-      "31 items across six product lines",
+      "33 items across seven product lines",
       "EU CPNP — Reti Core 2.0 and Reju Core 4.0",
       "Independent lab tests for hypoallergenicity and efficacy — rice line and Reti Core / Reju Core creams"
     ],
@@ -42,6 +42,10 @@
       {
         "name": "Rice Line",
         "note": "A toner (200 ml), a brightening cream (100 ml) and a cleansing foam (150 ml) built on rice bran water and niacinamide."
+      },
+      {
+        "name": "Toner Pad Line",
+        "note": "Two toner pads, 60 pads (180 ml) per jar, built on centella water with 7,000 ppm PDRN: a hydrating one and a collagen recovery one."
       }
     ],
     "tech": [
@@ -124,10 +128,12 @@
       "Barrier cream built on NCM Technology: five grades of dimethicone layer into a breathable five-mesh shield that keeps skin moisturised for up to 24 hours and protects it from external irritants.",
       "Calming toner with Rice Bran Water and Niacinamide 20,000 ppm: nourishes and evens out skin tone after cleansing, soothes sensitive skin and supports a healthy barrier.",
       "Brightening moisture cream with Rice Bran Water and Niacinamide 20,000 ppm: evens out a dull complexion and delivers nourishment and moisture, keeping skin soft and healthy.",
-      "Mild cleansing foam with Rice Bran Water and Rice Extract 12,000 ppm: nourishes and calms the skin, minimises post-cleansing tightness and supports the skin barrier."
+      "Mild cleansing foam with Rice Bran Water and Rice Extract 12,000 ppm: nourishes and calms the skin, minimises post-cleansing tightness and supports the skin barrier.",
+      "Hydrating, soothing toner pads with centella and 7,000 ppm PDRN: moisturise the skin inside and out, calm irritation and help the skin renew and stay firm. Tested for soothing, hydration and reduced moisture loss.",
+      "Recovery toner pads with 12,000 ppm hydrolyzed collagen and 7,000 ppm PDRN: support firmness and wrinkle care, even out skin tone, soothe and cool the skin. Tested for soothing, firmness, skin density and cooling."
     ],
     "seoTitle": "NAAP — Korean skincare brand: creams, ampoules, sheet masks · Teranova",
-    "seoDesc": "NAAP profile (South Korea): 31 items — Reti/Reju Core creams, 10 ampoules, 15 sheet masks, a barrier cream and a rice line. B2B supply via Teranova."
+    "seoDesc": "NAAP profile (South Korea): 33 items — Reti/Reju Core creams, 10 ampoules, 15 sheet masks, a barrier cream, a rice line and toner pads. B2B supply via Teranova."
   },
   "ui": {
     "profile_sup": "Supplier profile",
@@ -137,7 +143,7 @@
     "catalog_h": "Product catalog",
     "tech_h": "Technologies",
     "products_h": "Products",
-    "products_note": "31 items across six NAAP lines: the Reti & Reju Core creams, ten ampoules, fifteen sheet masks, the Layer Shield barrier cream and the rice line.",
+    "products_note": "33 items across seven NAAP lines: the Reti & Reju Core creams, ten ampoules, fifteen sheet masks, the Layer Shield barrier cream, the rice line and two toner pads.",
     "formats_h": "Product formats",
     "export_h": "Export and markets",
     "terms_h": "Terms of cooperation",
