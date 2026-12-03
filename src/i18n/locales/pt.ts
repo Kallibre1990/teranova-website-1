@@ -475,7 +475,7 @@ export const pt: UIDict = {
         { q: 'O que está no catálogo e o que é sob demanda?', a: 'O catálogo é o que já verificamos. Se algo estiver faltando, encontramos uma fábrica para a sua solicitação: buscamos, verificamos e organizamos o fornecimento.' },
         { q: 'Com quais frentes vocês trabalham?', a: 'Suprimento naval; cosméticos e cuidados (OEM/ODM); medicina e estética; equipamentos industriais; veículos comerciais e especiais; setores adjacentes; química e materiais. Automóveis de passeio estão fora do escopo.' },
         { q: 'De onde são os seus compradores?', a: 'Acompanhamos compradores da CEI, da Europa, da Türkiye, dos EUA, da América Latina e da Ásia. No local, estamos na Coreia, no Japão, na China e na Türkiye; outras regiões, sob consulta.' },
-        { q: 'Vocês publicam os contatos dos fornecedores?', a: 'Não. Não publicamos os contatos pessoais dos fornecedores — toda a comunicação passa pela Teranova. Um fornecedor pode concordar com a publicação, se quiser.' },
+        { q: 'Vocês publicam os contatos dos fornecedores?', a: 'Não. Não publicamos em lugar nenhum os dados de contato da marca ou da empresa — toda a comunicação passa pela Teranova.' },
         { q: 'O que significam os registros MoCRA, CPNP e SCPN nos perfis de marca?', a: 'São procedimentos de notificação. A empresa que coloca um produto no mercado informa a autoridade reguladora sobre ele, seja nos Estados Unidos (MoCRA), na União Europeia (CPNP) ou no Reino Unido (SCPN). O registro não equivale a uma licença nem a uma aprovação da autoridade. A própria empresa responde pela composição e pela segurança do produto. Nos perfis, informamos que o produto está registrado e incluímos o número de registro, quando disponível.' },
       ],
     },

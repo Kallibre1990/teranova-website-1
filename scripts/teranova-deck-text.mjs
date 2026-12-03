@@ -40,7 +40,7 @@ export const TEXTS = {
       { n: '확인함 — 직접 방문', d: '저희 직원이 사무실이나 공장을 직접 찾아가 경영진을 만나고 사진을 촬영한 경우입니다. 페이지에 날짜와 사진이 함께 실립니다. 전시회에서의 만남은 방문으로 보지 않습니다.' },
       { n: '회사 제공 정보', d: '기본 표시입니다. 페이지의 모든 내용이 제조사가 제공한 자료에서 나왔음을 페이지에 그대로 밝힙니다.' },
     ],
-    verify_note: '방문은 저희가 직접 본 것에 대한 기록입니다. 인증과 등록은 회사가 밝힌 내용으로 표시하며, 사본은 거래 단계에서 바이어에게 제공됩니다.',
+    verify_note: '방문은 저희가 직접 본 것에 대한 기록입니다. 인증서와 등록 서류의 사본은 거래 단계에서 바이어에게 제공됩니다.',
 
     deal_h: '거래는 이렇게 진행됩니다',
     deal: [
@@ -112,7 +112,7 @@ export const TEXTS = {
       { n: 'Verified — personal visit', d: 'Our team member has been to the office or the plant, met management and taken photographs. The page carries the date and the photographs. A meeting at a trade show does not count as a visit.' },
       { n: 'Information provided by the company', d: 'The default. Everything on the page comes from the manufacturer’s own materials, and the page says so plainly.' },
     ],
-    verify_note: 'A visit is a documented fact about what we saw. Certificates and registrations are shown as stated by the company; copies are provided to a buyer at the deal stage.',
+    verify_note: 'A visit is a documented fact about what we saw. Copies of certificates and registrations are provided to a buyer at the deal stage.',
 
     deal_h: 'How a deal runs',
     deal: [
@@ -184,7 +184,7 @@ export const TEXTS = {
       { n: 'Проверено — личный визит', d: 'Наш сотрудник был в офисе или на производстве, встречался с руководством и делал фотографии. На странице стоят дата и снимки. Встреча на выставке визитом не считается.' },
       { n: 'Информация предоставлена компанией', d: 'Статус по умолчанию. Всё на странице взято из материалов производителя, и страница говорит об этом прямо.' },
     ],
-    verify_note: 'Визит — это задокументированный факт о том, что мы видели сами. Сертификаты и регистрации показываются так, как их заявила компания; копии передаются покупателю на стадии сделки.',
+    verify_note: 'Визит — это задокументированный факт о том, что мы видели сами. Копии сертификатов и регистраций передаются покупателю на стадии сделки.',
 
     deal_h: 'Как идёт сделка',
     deal: [

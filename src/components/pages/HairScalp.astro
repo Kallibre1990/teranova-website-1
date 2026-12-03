@@ -21,6 +21,7 @@ import { ui, type Lang } from '../../i18n/ui';
 import { hairScalp, hairTiers, hairSteps, stepCount, hairArticleGroups, type HairTier, type HairArticleGroup } from '../../data/hair-scalp';
 import { supplierBySlug, supplierContent, beautySuppliers } from '../../data/suppliers';
 import { postBySlug, postContent } from '../../data/blog';
+import { compareByBrand } from '../../data/brandSort';
 
 interface Props {
   lang: Lang;
@@ -42,7 +43,17 @@ const notes = p.notes as Record<string, string>;
 
 /* Если профиль снят с публикации, блок исчезает сам, а сборка не падает. */
 const rows = hairScalp.map((e) => ({ e, s: supplierBySlug(e.slug)! })).filter((r) => Boolean(r.s));
-const byTier = (tier: HairTier) => rows.filter((r) => r.e.tier === tier);
+/* Порядок внутри уровня — тот же, что в каталоге (R-085): по главному бренду
+   профиля (s.brand), общей функцией. Бренд по волосам (e.brand) — отдельная
+   подпись в тексте (notes), а не ключ сортировки: иначе у CK Regeon порядок
+   шёл бы по HAIRREGEON, а не по DermaRegeon, как везде на сайте. */
+const byTier = (tier: HairTier) => rows
+  .filter((r) => r.e.tier === tier)
+  .slice()
+  .sort((a, b) => compareByBrand(
+    { brand: a.s.brand, name: a.s.name, slug: a.e.slug },
+    { brand: b.s.brand, name: b.s.name, slug: b.e.slug },
+  ));
 
 /* Фирменный цвет для мелкого текста выбираем по контрасту, а не по назначению.
    У DUFT&DOFT «sky» — жёлтый #f2c500, и на их же кремовом фоне строка бренда
@@ -193,8 +204,10 @@ const artGroups = hairArticleGroups
                 <span class="hs-b__geo">{countryFlag[s.country ?? 'kr']} {countryName(s.country ?? 'kr')}</span>
               </div>
 
-              <h2 class="hs-b__nm">{s.name}</h2>
-              <p class="hs-b__br">{e.brand ?? s.brand}</p>
+              {/* R-087 (Антон, 01.12.2026): в списках покупатель видит только
+                  бренд — чья это компания, написано один раз в самом конце
+                  страницы профиля, не здесь. */}
+              <h2 class="hs-b__nm">{s.brand}</h2>
               <p class="hs-b__note">{notes[s.slug]}</p>
 
               {e.routine ? (
@@ -340,7 +353,6 @@ const artGroups = hairArticleGroups
   .hs-b__top { display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap; margin-bottom: 20px; }
   .hs-b__geo { font-size: 0.8rem; color: color-mix(in srgb, var(--bd) 62%, transparent); white-space: nowrap; }
   .hs-b__nm { font-size: clamp(1.5rem, 3vw, 2.15rem); font-weight: 800; color: var(--bd); line-height: 1.1; }
-  .hs-b__br { font-size: 0.95rem; font-weight: 700; color: var(--bk); margin-top: 6px; letter-spacing: 0.02em; }
   .hs-b__note { font-size: 1rem; line-height: 1.7; color: var(--bd); opacity: 0.86; max-width: 74ch; margin-top: 16px; }
   .hs-b__h { font-size: 0.74rem; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: var(--bk); margin-top: 40px; margin-bottom: 16px; }
   .hs-b__empty { font-size: 0.9rem; font-style: italic; color: color-mix(in srgb, var(--bd) 64%, transparent); margin-top: 22px; }

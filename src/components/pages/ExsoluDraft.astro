@@ -110,16 +110,16 @@ const translatedPosts = exsoluPosts.filter(post => post.i18n[lang]);
   .range-copy { align-self: center; }
   .range-copy h2 { margin-block: 12px 20px; }
   .range-copy h2 a { text-decoration: none; }
-  .previews { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px 28px; }
-  .preview { text-decoration: none; min-width: 0; }
-  .preview figure { height: 172px; padding: 16px; background: var(--paper); border-radius: 12px; margin-bottom: 20px; }
-  .preview img { max-height: 140px; }
+  .previews { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; max-width: 760px; width: 100%; }
+  .preview { display: block; text-decoration: none; min-width: 0; padding: 28px; background: white; border: 1px solid var(--rule); border-radius: 24px; }
+  .preview figure { width: 88px; height: 88px; padding: 10px; background: var(--paper); border: 1px solid var(--rule); border-radius: 20px; margin-bottom: 20px; }
+  .preview img { max-height: 66px; max-width: 66px; object-fit: contain; }
   .preview p { font-size: .95rem; margin-bottom: 0; }
-  .products { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px 40px; }
-  .product { min-width: 0; border-top: 1px solid var(--rule); padding-top: 24px; scroll-margin-top: 100px; }
+  .products { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; max-width: 760px; }
+  .product { min-width: 0; padding: 28px; background: white; border: 1px solid var(--rule); border-radius: 24px; scroll-margin-top: 100px; }
   .product > div { min-width: 0; }
-  .product figure { height: 184px; padding: 22px; background: var(--paper); border-radius: 12px; }
-  .product img { max-height: 140px; }
+  .product figure { width: 88px; height: 88px; padding: 10px; background: var(--paper); border: 1px solid var(--rule); border-radius: 20px; margin-bottom: 20px; }
+  .product img { max-height: 66px; max-width: 66px; object-fit: contain; }
   dt { font-weight: 650; margin-top: 16px; } dd { margin: 4px 0 0; }
   .note { font-size: .95rem; }
   .brand-note { font-size: .78rem; line-height: 1.6; color: #8a8378; margin-top: 24px; }
@@ -132,19 +132,14 @@ const translatedPosts = exsoluPosts.filter(post => post.i18n[lang]);
   .article-card img { max-width: min(100%, 315px); max-height: 140px; width: auto; height: auto; object-fit: contain; }
   aside { border-top: 1px solid var(--rule); margin-top: 56px; padding-top: 24px; font-size: .9rem; }
   .caution { font-weight: 650; }
-  @media (max-width: 900px) { .exsolu-hero, .range { gap: 28px; } .exsolu-hero { grid-template-columns: minmax(0, 1fr); } .previews { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 900px) { .exsolu-hero, .range { gap: 28px; } .exsolu-hero { grid-template-columns: minmax(0, 1fr); } }
   @media (max-width: 640px) {
     .exsolu { padding: 24px 20px 48px; }
     .exsolu-hero, .range, .company-story { grid-template-columns: minmax(0, 1fr); }
     .exsolu-hero { padding: 16px 0 40px; }
     .hero-collection { padding: 28px 12px; gap: 20px 8px; }
     .products, .article-grid { grid-template-columns: minmax(0, 1fr); }
-    .previews { grid-template-columns: minmax(0, 1fr); gap: 32px; }
-    .preview { display: grid; grid-template-columns: 104px minmax(0, 1fr); column-gap: 20px; }
-    .preview figure { grid-row: 1 / 5; margin: 0; height: 140px; padding: 8px; }
-    .preview .product-code { align-self: end; }
-    .preview h3 { margin-top: 8px; }
-    .preview p { grid-column: 1 / -1; }
+    .preview, .product { padding: 22px; }
     .company-story { gap: 20px; padding-block: 36px; }
     .ranges { gap: 48px; }
     .range { gap: 24px; }

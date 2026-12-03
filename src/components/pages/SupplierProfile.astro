@@ -12,6 +12,23 @@ import { effectNotStated } from '../../data/sku-effect-labels';
 import { supplierContent, linePages, type SupplierProfile } from '../../data/suppliers';
 import { brandOwnerFootnote } from '../../i18n/brand-owner-footnote.mjs';
 import { profileSourceNote } from '../../i18n/profile-source-note.mjs';
+// DAILY COMMA repair is validated in batches of at most three locales.
+const dailycommaPhotoPending: Partial<Record<Lang, string>> = {
+  ru: 'Фотография пока недоступна',
+  en: 'Photo not yet available',
+  ar: 'الصورة غير متوفرة بعد',
+  ko: '사진이 아직 제공되지 않았습니다',
+  zh: '暂无产品图片',
+  ja: '商品写真はまだありません',
+  de: 'Produktfoto derzeit nicht verfügbar',
+  fr: 'Photo du produit indisponible pour le moment',
+  it: 'Foto del prodotto al momento non disponibile',
+  tr: 'Ürün fotoğrafı henüz mevcut değil',
+  es: 'Foto del producto aún no disponible',
+  pt: 'Fotografia do produto ainda não disponível',
+  he: 'תמונת המוצר עדיין אינה זמינה',
+  hi: 'उत्पाद की तस्वीर अभी उपलब्ध नहीं है',
+};
 import { brandInk } from '../../lib/brand-ink.mjs';
 import { postsBySupplier, postContent } from '../../data/blog';
 import { hairScalp } from '../../data/hair-scalp';
@@ -530,7 +547,9 @@ function monogram(name: string): string {
                         <span class="sp-prod__ph">
                           {it.img
                             ? <img src={it.img} alt={[it.brand, catalogText(it.name, it.nameI18n, lang)].filter(Boolean).join(' · ')} loading="lazy" decoding="async" />
-                            : <span class="sp-prod__mono" aria-hidden="true">{monogram(it.name)}</span>}
+                            : profile.slug === 'dailycomma' && dailycommaPhotoPending[lang]
+                              ? <span class="sp-prod__photo-pending">{dailycommaPhotoPending[lang]}</span>
+                              : <span class="sp-prod__mono" aria-hidden="true">{monogram(it.name)}</span>}
                         </span>
                         <span class="sp-prod__body">
                           {it.brand && <span class="sp-prod__brand">{it.brand}</span>}
@@ -1054,6 +1073,15 @@ function monogram(name: string): string {
   .sp-prod--nopic .sp-prod__ph { background: color-mix(in srgb, var(--ds-sky) 10%, #fff); }
   .sp-prod__mono { font-size: clamp(1.1rem, 3.4vw, 1.6rem); font-weight: 800; letter-spacing: 0.06em; color: color-mix(in srgb, var(--ds-deep) 42%, #fff); user-select: none; }
   .sp-prod__body { display: flex; flex-direction: column; padding: 12px 13px 14px; }
+  /* Reserve independent rows: intrinsic image size and long translated names
+     must never compete for height or stretch a photo over its caption. */
+  .sp[data-supplier='dailycomma'] .sp-prod { display: grid; grid-template-rows: auto 1fr; align-content: start; padding: 0; min-width: 0; }
+  .sp[data-supplier='dailycomma'] .sp-prod__ph { position: relative; width: 100%; min-height: 0; padding: 0; box-sizing: border-box; }
+  .sp[data-supplier='dailycomma'] .sp-prod__ph img { position: absolute; inset: 0; width: 100%; height: 100%; padding: 12px; box-sizing: border-box; object-fit: contain; }
+  .sp[data-supplier='dailycomma'] .sp-prod__body { min-width: 0; overflow-wrap: anywhere; }
+  .sp[data-supplier='dailycomma'] .sp-catgrp__nm { min-width: 0; overflow-wrap: anywhere; }
+  .sp[data-supplier='dailycomma'] .sp-catgrp__nm::before { flex-shrink: 0; }
+  .sp-prod__photo-pending { padding: 24px; font-size: .85rem; line-height: 1.5; text-align: center; color: var(--ds-deep); }
   .sp-prod__nm { font-size: 0.84rem; font-weight: 700; color: var(--ds-deep); line-height: 1.3; }
   .sp-prod__vol { font-weight: 500; color: #7c8aa0; }
   .sp-prod__desc { font-size: 0.75rem; color: #5a6a80; line-height: 1.45; margin-top: 6px; }
@@ -1178,6 +1206,11 @@ function monogram(name: string): string {
     border: 1px solid color-mix(in srgb, var(--ds-sky) 22%, transparent);
   }
   .sp-line__shot img { width: 86%; height: 86%; object-fit: contain; mix-blend-mode: multiply; }
+  /* A percentage height inside an implicit grid row otherwise grows with a
+     tall catalog photograph; the image then covers the following heading. */
+  .sp[data-supplier='dailycomma'] .sp-line { min-width: 0; }
+  .sp[data-supplier='dailycomma'] .sp-line__shot { position: relative; display: block; width: 120px; height: 120px; overflow: hidden; box-sizing: border-box; }
+  .sp[data-supplier='dailycomma'] .sp-line__shot img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; padding: 10px; box-sizing: border-box; object-fit: contain; }
   .sp[data-supplier="plu"] .sp-line { display: flex; flex-direction: column; align-items: flex-start; min-width: 0; }
   .sp[data-supplier="plu"] .sp-line__shot { flex: none; overflow: hidden; box-sizing: border-box; }
   .sp[data-supplier="plu"] .sp-line__shot img { display: block; width: 86%; height: 86%; max-width: 100%; max-height: 100%; min-height: 0; object-fit: contain; }
