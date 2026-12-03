@@ -1,128 +1,230 @@
 {
   "content": {
-    "tagline": "Kore parfüm ve kişisel bakım markası DAILY COMMA",
-    "descriptor": "DAILY COMMA — Koreli OEM/ODM parfüm ve kişisel bakım markası: parfüm spreyleri, parfüm, katı parfüm, saç parfümü, el ve vücut bakımı, oda difüzörleri",
+    "tagline": "Doğaya benzeyen ve onu içinde taşıyan bir koku",
+    "descriptor": "DAILY COMMA — Koreli bir üreticinin kendi parfüm ve koku markası: parfüm spreyleri, katı parfüm, saç parfümü, eau de parfum, el ve vücut bakım ürünleri ve ev kokuları",
     "origin": "Kore",
     "about": [
-      "DAILY COMMA'nın arkasında, kozmetik ve oda kokusu üreten ve uzun yıllardır tanınmış Güney Kore markaları için üretim yapan Koreli bir OEM/ODM üretici var; Ar-Ge merkezi çevre dostu formüller geliştirmeye devam etmektedir.",
-      "DAILY COMMA, şirketin kendi parfüm ve kişisel bakım markasıdır: parfüm spreyleri, iki parfüm serisi, el ve vücut için yıkama jeli ile losyon, el kremi, katı parfüm ve parfüm balmı, saç parfümü, deodorant spreyi ve çubuklu ile degrade şişeli ev difüzörleri.",
-      "Marka, CEO Semin Ahn tarafından yönetilmektedir; şirket Kore'de 214-86-62706 numarasıyla kayıtlıdır ve merkezi Paju, Gyeonggi-do'dadır."
+      "DAILY COMMA, Koreli bir koku ve kozmetik üreticisinin kendi markasıdır. Temmuz 2000'de Gyeonggi-do eyaletinin Paju kentinde kurulan şirket, OEM/ODM modeliyle parfümler, el ve vücut bakım ürünleri, difüzörler, mumlar, oda spreyleri ve kumaş kokuları geliştirip üretir. Müşterileri arasında Daiso, Olive Young, E-mart, Lotte Mart, Homeplus, Amorepacific, LG H&H, Tamburins ve Nonfiction bulunur.",
+      "Şirketin Ar-Ge birimi, Kore Bilim ve Bilgi-İletişim Teknolojileri Bakanlığı tarafından tanınmıştır. Birim, çevre dostu formüller ve her müşterinin ihtiyacına göre ürünler geliştirir; üretim ise ISO 9001, ISO 14001 ve ISO 22716 (GMP) sertifikalıdır.",
+      "DAILY COMMA adıyla parfüm spreyleri, katı parfüm, saç parfümü, eau de parfum, el ve vücut bakım ürünleri ve ev kokuları sunulmaktadır. Ürünler Kore'de Daiso zinciri üzerinden, yurt dışında ise Malezya, Tayvan, Vietnam, Hong Kong, Arjantin ve Katar'da satılmaktadır. DAILY COMMA, 2018'de Kore'deki Tüketici Değerlendirmesi ve Marka Tercihi sıralamalarında difüzör kategorisinde birinci oldu.",
+      "Şirketi CEO Semin Ahn yönetmektedir; Kore'deki sicil numarası: 214-86-62706."
     ],
     "facts": [
-      "Kore merkezli",
-      "Marka: DAILY COMMA",
-      "Kozmetik ve oda kokusu OEM/ODM üreticisi",
-      "Parfüm spreyleri, parfüm, el ve vücut bakımı, katı parfüm, saç parfümü, deodorant spreyi, ev difüzörleri"
+      "2000'den beri, Paju (Kore)",
+      "Kendi OEM/ODM üretimi",
+      "ISO 9001 · ISO 14001 · ISO 22716 (GMP)",
+      "Daiso Korea'da satışta",
+      "Malezya, Tayvan, Vietnam, Hong Kong, Arjantin, Katar"
     ],
     "channels": [
-      "Parfüm ve kişisel bakım ürünleri ithalatçıları ve distribütörleri",
-      "Güzellik, hediye ve yaşam tarzı perakendecileri",
-      "Pazar yerleri ve e-ticaret platformları"
+      "Koku ve kişisel bakım ürünleri ithalatçıları ve distribütörleri",
+      "Güzellik ürünleri ve günlük tüketim ürünleri satan perakende zincirleri",
+      "Hediyelik eşya ve ev ürünleri mağazaları",
+      "Pazaryerleri ve e-ticaret",
+      "Koku ürünleri için OEM/ODM üreticisi arayan markalar"
     ],
+    "spotlight": {
+      "label": "Perakende · Kore",
+      "title": "Daiso Korea'da DAILY COMMA",
+      "text": "Markanın ürünleri Kore'de Daiso zincirinde, yurt dışında ise Watsons, POYA, Cosmed ve 7-Eleven mağazalarında ve Shopee pazaryerinde satılıyor. Ürün yelpazesinin nelerden oluştuğunu anlatıyoruz.",
+      "cta": "Seriler hakkında okuyun",
+      "post": "daily-comma-product-range"
+    },
     "lines": [
       {
         "name": "Aroma Perfume Mist",
-        "note": "Günlük kullanım için on koku seçeneğiyle sunulan 15 ml'lik taşınabilir bir sprey serisi."
-      },
-      {
-        "name": "Most Eau de Parfum",
-        "note": "Fransız esansiyel yağlar içeren altı kokulu 30 ml'lik bir parfüm."
-      },
-      {
-        "name": "Eau de Parfum",
-        "note": "Fransız lavanta esansiyel yağı içeren, altı unisex kokuda 30 ml'lik bir parfüm."
-      },
-      {
-        "name": "Most Perfume Hand Cream",
-        "note": "Shea yağı içeren 50 ml'lik bir el kremi, Most Eau de Parfum ile aynı altı kokuda."
-      },
-      {
-        "name": "Bello de Perfume Hand Wash & Lotion",
-        "note": "Bitkisel yağlar ve özlerle pH dengeli, 300 ml'lik bir el yıkama jeli ve losyon ikilisi."
-      },
-      {
-        "name": "Bello de Perfume Body Wash & Lotion",
-        "note": "Delight Rose kokulu 500 ml'lik bir vücut yıkama jeli ve losyon ikilisi."
-      },
-      {
-        "name": "Bello de Perfume Hand Cream",
-        "note": "Bello de Perfume serisinden 50 ml'lik bir el kremi."
-      },
-      {
-        "name": "Bello de Perfume Balm",
-        "note": "Dört kokuda sunulan 5,5 g'lık katı bir parfüm balmı."
+        "note": "Günlük kullanıma uygun on kokuda, 15 ml'lik kompakt bir parfüm spreyi."
       },
       {
         "name": "Bello de Solid Perfume",
-        "note": "Alkol içermeyen 4,7 g'lık katı bir parfüm; dört orijinal koku ve altı ek koku seçeneğiyle."
-      },
-      {
-        "name": "Signature Perfume Discovery Set",
-        "note": "DAILY COMMA'nın dört imza kokusunu bir araya getiren 3,3 ml'lik bir keşif seti."
+        "note": "On farklı koku seçeneği bulunan 4,7 g'lık alkolsüz katı parfüm. Yüksek esans oranı sayesinde kokusu uzun süre hissedilir. Almanya'daki Dermatest'ten “Excellent” notu almıştır."
       },
       {
         "name": "Most Hair Perfume",
-        "note": "Bitkisel özler ve protein bileşenleri içeren, orijinal ve ek koku setleriyle sunulan 30 ml'lik taşınabilir bir saç parfümü."
+        "note": "Bitki özleri ve proteinler içeren 30 ml'lik saç parfümü: tek seride sekiz koku. NIROVE, VALREN, SEVRON ve MERVOIR, aynı ürünün mevsimlik ambalaj tasarımlarıdır."
       },
       {
-        "name": "Perfume Deodorant Mist",
-        "note": "Serinletici ve pudra bitişli kuru tip olmak üzere iki seçenekte sunulan 50 ml'lik seyahat boyu bir deodorant spreyi."
+        "name": "Most Eau de Parfum",
+        "note": "Fransız esansiyel yağları içeren 30 ml'lik eau de parfum, altı kokuda."
+      },
+      {
+        "name": "Eau de Parfum",
+        "note": "Fransız lavanta yağı içeren 30 ml'lik eau de parfum, altı unisex kokuda."
+      },
+      {
+        "name": "Signature Perfume Discovery Set",
+        "note": "DAILY COMMA'nın dört imza kokusunu 3,3 ml'lik mini boylarda bir araya getiren set."
+      },
+      {
+        "name": "Most Perfume Hand Cream",
+        "note": "Shea yağı ve üç patentli bileşen içeren 50 ml'lik el kremi; Most Eau de Parfum ile aynı altı kokuda."
+      },
+      {
+        "name": "Bello de Perfume Hand Wash & Lotion",
+        "note": "pH dengeli, bitkisel yağlar ve özler içeren 300 ml'lik el yıkama jeli ve losyon."
+      },
+      {
+        "name": "Bello de Perfume Body Wash & Lotion",
+        "note": "500 ml'lik vücut yıkama jeli ve vücut losyonu. Dermatest'ten “Excellent” notu almıştır."
+      },
+      {
+        "name": "Bello de Perfume Hand Cream",
+        "note": "Patentli bileşenler içeren 50 ml'lik el kremi. Dermatest'ten “Excellent” notu almıştır."
+      },
+      {
+        "name": "Bello de Perfume Balm",
+        "note": "Dört kokuda, 5,5 g'lık katı parfüm balmı. Dermatest'ten “Excellent” notu almıştır."
+      },
+      {
+        "name": "Home Fragrance Line",
+        "note": "250 ml oda spreyi, 200 ml yastık spreyi ve 80 ml kumaş parfümü; her biri iki kokuda."
       },
       {
         "name": "Crystal Edition Diffuser",
-        "note": "Birkaç koku seçeneğiyle sunulan 100 ml'lik dekoratif bir çubuklu difüzör."
+        "note": "Altı kokuda, 100 ml'lik dekoratif çubuklu difüzör."
       },
       {
         "name": "Aurora Diffuser",
-        "note": "Clean Cotton ve Black Cherry kokularında sunulan, degrade şişeli 200 ml'lik bir çubuklu difüzör."
+        "note": "Degrade şişede 200 ml'lik difüzör; Clean Cotton ve Black Cherry kokularında."
       }
     ],
-    "tech": [],
+    "tech": [
+      {
+        "name": "Dermatest “Excellent”",
+        "note": "Bello de Solid Perfume, parfüm balmı ve Bello de Perfume el kremi ile vücut bakım ürünleri, Almanya'daki Dermatest enstitüsünden “Excellent” notu almıştır. Katı parfüm doğrudan cilde uygulanabilir."
+      },
+      {
+        "name": "El kreminde patentli bileşenler",
+        "note": "Most Perfume Hand Cream'deki shea yağı ve üç patentli bileşen birlikte cildi nemlendirir ve yatıştırır, oksidasyona ve kirliliğe karşı korur, cilt tonunu eşitler ve yoğun biçimde nemlendiren bir tabaka oluşturur."
+      },
+      {
+        "name": "Alkolsüz katı parfüm",
+        "note": "Bello de Solid Perfume vücut sıcaklığında yapışkanlık bırakmadan erir ve cildin kendi kokusuyla bütünleşir. Yüksek esans oranı sayesinde kokusu uzun süre hissedilir. Markanın en çok satan ürünüdür ve birçok ülkeden alıcı ürün hakkında bilgi istemektedir."
+      },
+      {
+        "name": "Uçtan uca OEM/ODM",
+        "note": "Üretici, projeyi danışmanlık ve şişe seçiminden güvenlik raporu ve tasarıma, ardından üretim ve sevkiyata kadar yürütür. Üretim hattında bileşenler tartılıp karıştırılır, ürünler doldurulup kapakları takılır, ardından sızdırmazlık testi, etiketleme, kontrol ve paketleme yapılır."
+      }
+    ],
     "formats": [
       "Parfüm spreyi 15 ml",
-      "Parfüm 30 ml",
-      "El kremi 50 ml",
-      "El/vücut yıkama jeli ve losyon 300–500 ml",
       "Katı parfüm ve balm 4,7–5,5 g",
-      "Keşif seti 3,3 ml",
       "Saç parfümü 30 ml",
-      "Deodorant spreyi 50 ml",
-      "Ev difüzörleri 100–200 ml"
+      "Eau de parfum 30 ml",
+      "Keşif seti 3,3 ml",
+      "El kremi 50 ml",
+      "El ve vücut yıkama jeli ve losyonu 300–500 ml",
+      "Oda spreyi, yastık spreyi, kumaş parfümü 80–250 ml",
+      "Difüzörler 100–200 ml"
     ],
-    "exportNote": "Toptan fiyat listesi ve kataloğun tamamı yayınlanmamaktadır; belirli bir pazar için özellikler ve gereklilikler sipariş öncesinde teyit edilir.",
+    "exportNote": "DAILY COMMA; Malezya, Tayvan, Vietnam, Hong Kong, Arjantin ve Orta Doğu'da (Katar) satılmaktadır. Marka fiziksel mağazalarda Watsons, POYA, Cosmed ve 7-Eleven zincirlerinde, çevrim içi olarak Shopee pazaryerinde, Kore'de ise Daiso zincirinde yer almaktadır. Belirli bir pazar için özellikler ve gereklilikler sipariş öncesinde netleştirilir.",
     "terms": [
       {
         "label": "İş birliği biçimleri",
-        "value": "DAILY COMMA bitmiş ürünlerinin toptan tedariki; OEM/ODM geliştirme ve üretim."
+        "value": "Satışa hazır DAILY COMMA ürünlerinin toptan tedariki ve üreticinin kendi fabrikasında OEM/ODM geliştirme ve üretim."
       },
       {
         "label": "Ürün yelpazesi",
-        "value": "Aroma parfüm mist, eau de parfum, el ve vücut bakımı, katı parfüm, saç parfümü, deodorant mist ve ev difüzörleri olmak üzere katalogdaki hacimlerde 14 ürün hattı."
+        "value": "14 seri: parfüm spreyleri, katı parfüm, saç parfümü, eau de parfum, el ve vücut bakımı, ev kokuları ve difüzörler; katalogda belirtilen hacimlerde."
       },
       {
         "label": "Nasıl işler",
-        "value": "Talep → Teranova incelemesi ve mutabakat → görüşmeler ve numuneler → lojistik, gümrük ve ödeme anahtar teslim."
+        "value": "Talep → Teranova'nın talebi incelemesi ve ayrıntıların netleştirilmesi → görüşmeler ve numuneler → lojistik, gümrük ve ödeme işlemlerinin anahtar teslim yürütülmesi."
       },
       {
         "label": "Numuneler",
-        "value": "Belirli bir talep için fabrika ile görüşülür."
+        "value": "Belirli bir talep için üreticiyle görüşülür."
       },
       {
         "label": "Belgeler",
-        "value": "İhracat belgeleri hedef pazara göre talep üzerine hazırlanır."
+        "value": "ISO 9001, ISO 14001 ve ISO 22716 sertifikaları; ihracat belgeleri hedef pazara göre talep üzerine hazırlanır."
       },
       {
         "label": "Minimum sipariş, teslim süresi ve fiyat",
         "value": "İşlem aşamasında Teranova ile netleştirilir."
       },
       {
-        "label": "İletişim dilleri",
+        "label": "Çalışma dilleri",
         "value": "Korece ve İngilizce."
       }
     ],
-    "consentNote": "Marka ve ürün bilgileri, Rachel Lee'nin (DAILY COMMA) 5 Kasım 2026 tarihli onayıyla yayımlanmaktadır; markanın toptan fiyat listesi yayımlanmamaktadır. Kataloğun tamamı da yayımlanmamaktadır — yalnızca fiyat içermeyen, doğrulanmış sayfalar yayımlanır.",
-    "seoTitle": "DAILY COMMA — Koreli parfüm ve kişisel bakım OEM/ODM · Teranova",
-    "seoDesc": "DAILY COMMA profili: parfüm spreyleri, parfüm, el ve vücut bakımı, katı parfüm, saç parfümü, deodorant spreyi ve ev difüzörleri. Fiyat talep üzerine. Teranova üzerinden B2B."
+    "consentNote": "Marka ve ürünler, DAILY COMMA'dan Rachel Lee'nin 5 Kasım 2026'da verdiği onayla yayımlanmaktadır. Şirket, perakende satış ve sertifika bilgileri, Lee'nin 2 Aralık 2026 tarihli mektubu esas alınarak eklenmiştir. Markanın toptan fiyat listesi yayımlanmamaktadır.",
+    "catalog_notes": [
+      "Zarif yasemin eşliğinde tatlı meyvemsi notalar.",
+      "Orman ve toprağı buluşturan ferah odunsu koku.",
+      "Taze beyaz çiçeklerle yumuşak, tatlı şeftali.",
+      "Baharın ilk nefesi gibi yoğun limon ve leylak.",
+      "Ferahlatıcı narenciyeyle açılıp egzotik bir çiçeksi kokuya dönüşür.",
+      "Ferah bir dokunuşla tatlı vanilyalı misk.",
+      "Yumuşak misk üzerinde temiz, ferah bergamot.",
+      "Yoğun pudralı koku; yumuşak ve rahatlatıcı.",
+      "Limon, mandalina ve tatlı meyvelerin serin, ferah karışımı.",
+      "Serin bir yaz yağmurunu andıran ferah, narenciyeli ve odunsu bir koku.",
+      "Taze pembe güller ve miskten çiçeksi bir buket.",
+      "Miskle ısınan sonbahar tatlılığı.",
+      "Yasemin taç yaprakları ve hoş kokulu yapraklarla tatlı vanilya.",
+      "Yoğun odunsu yeşil-narenciye notasıyla sıcak, yumuşak gül.",
+      "Ferah okaliptüs ve tatlı müge çiçeğiyle narenciyeli misk.",
+      "Pudralı çiçeksi: vanilyayla yumuşatılmış yasemin ve gül.",
+      "Vanilyayla yumuşatılmış yasemin ve gül notalarıyla pudralı, çiçeksi bir koku.",
+      "Sardunya ve sandal ağacıyla yumuşatılmış parlak narenciye ve portakal.",
+      "Sakin bitkisel-odunsu koku: bergamot, çam, amber ve misk.",
+      "Meyvemsi çiçeksi: amber üzerinde armut, portakal çiçeği, frezya ve gül.",
+      "Amber tabanı üzerinde armut, portakal çiçeği, frezya ve gül notalarıyla meyvemsi ve çiçeksi bir koku.",
+      "Ferah, parlak meyvemsi koku.",
+      "Sulu bir ferahlıkla meyvemsi çiçeksi.",
+      "Sulu meyvelerin ferahlığını taşıyan meyvemsi ve çiçeksi bir koku.",
+      "Deniz meltemi gibi serin, ferah narenciye.",
+      "Yumuşak, temiz gül notalarıyla çiçeksi koku.",
+      "Berrak, hafif meyvemsi-odunsu koku.",
+      "Berrak, narin çiçek notalarıyla çiçeksi misk.",
+      "Orman ağaçlarının yoğun sıcaklığını taşıyan derin misk.",
+      "Gür yeşil yapraklar ve tatlı incir.",
+      "Yumuşak portakallı sıcak koku.",
+      "Defne yaprağıyla taze orman meyveleri.",
+      "Temiz pamuk-sabun notasıyla yumuşak çiçeksi.",
+      "Temiz pamuk sabunu notası taşıyan yumuşak, çiçeksi bir koku.",
+      "Tatlı meyvemsi notalar, isli huş ağacı ve sıcak amber.",
+      "Serin, taze çimen ve derin ormanın yoğun odunları.",
+      "Serin, taze çimen kokusuna ormanın derinliklerini andıran yoğun odunsu notalar eşlik ediyor.",
+      "Toprak ve acı otların derin, sakinleştirici kokusu.",
+      "Mavi denizden esen rüzgâr gibi serin, ferah ve keskin.",
+      "Fransız lavanta uçucu yağı içeren eau de parfum.",
+      "Güneş ışığında yeni açmış çiçeklerin zarif çiçeksi kokusu.",
+      "Tatlı vanilyayla pudralı misk.",
+      "Bergamot ve taze neroli eşliğinde odunsu sandal ağacı.",
+      "Beyaz çiçek notalarıyla temiz misk.",
+      "Orman ağaçlarının yoğun sıcaklığını taşıyan derin misk.",
+      "Gür yeşil yapraklar ve tatlı incir.",
+      "Yumuşak portakallı sıcak koku.",
+      "Defne yaprağıyla taze orman meyveleri.",
+      "Temiz pamuk-sabun notasıyla yumuşak çiçeksi.",
+      "Temiz pamuk sabunu notası taşıyan yumuşak, çiçeksi bir koku.",
+      "Misk kokusunda yumuşak amberle hafif, havadar çiçeksi.",
+      "Misk tabanında yumuşak amberin eşlik ettiği hafif, uçuş uçuş bir çiçek kokusu.",
+      "Belli belirsiz gül ve odunsu bergamotla çiçeksi misk.",
+      "Serin bir esintide taze meyve ve çimenle narenciye.",
+      "Serin bir esintiyi andıran, taze meyve ve çimen notalarıyla birleşen narenciye kokusu.",
+      "Hoş kokulu, ferahlatıcı ve feminen bir çiçek kokusu.",
+      "Canlı yeşil çimen ve yeni açmış taze çiçekler.",
+      "Müge çiçeği ve narin gülle narenciyeli misk.",
+      "Limon, bergamot ve çiçek notalarıyla yumuşak narenciyeli çiçeksi.",
+      "Limon, bergamot ve çiçek notalarıyla yumuşak, narenciyeli ve çiçeksi bir koku.",
+      "Taze limon ve bergamotu zarif çiçek notalarıyla buluşturan yumuşak, narenciyeli ve çiçeksi bir koku.",
+      "Sulu şeftali, armut ve derin odunsu notalarla oryantal vanilya.",
+      "Büyüleyici, temiz ve ferahlatıcı koku.",
+      "Serin, zarif bir notayla yeni yıkanmış keten.",
+      "Yumuşak frezyayla serin, tatlı armut.",
+      "Romantik bir buluşmanın tatlı, neşelendiren kokusu.",
+      "Rahatlatıcı bir sıcaklığa sarılmış narin bahar çiçekleri.",
+      "Moral veren tatlı, ferahlatıcı kiraz.",
+      "Sıcak, zarif bir bitişle yeni yıkanmış keten.",
+      "Sıcak ve zarif bir son notayla yeni yıkanmış keten kokusu.",
+      "İki farklı koku seçeneğiyle oda spreyi.",
+      "İki farklı koku seçeneğiyle yastık spreyi."
+    ],
+    "seoTitle": "DAILY COMMA — Kore menşeli koku markası ve koku ürünlerinde OEM/ODM · Teranova",
+    "seoDesc": "DAILY COMMA, 2000'den beri faaliyet gösteren bir üreticinin Kore menşeli koku markasıdır. Parfüm spreyleri, katı parfüm, saç parfümü, eau de parfum, el ve vücut bakım ürünleri ve ev kokuları sunar. Kore'de Daiso'da satılır. ISO 22716. B2B iş birliği Teranova üzerinden yürütülür."
   },
   "ui": {
     "profile_sup": "Tedarikçi profili",
@@ -143,8 +245,9 @@
     "more": "Profili aç →",
     "verified_suppliers": "Doğrulanmış tedarikçiler",
     "certs_h": "Sertifikalar",
-    "certs_note": "",
+    "certs_note": "ISO 9001 ve ISO 14001 sertifikalarına 2018'den beri sahip olunmaktadır; güncel sertifikalar Ağustos 2027'ye kadar geçerlidir. ISO 22716 (GMP) Ekim 2027'ye kadar geçerlidir. Sertifikalar parfüm, difüzör, mum, ev ve kumaş kokularının geliştirilmesini ve üretimini kapsar.",
     "products_h": "Ürünler",
-    "products_note": ""
+    "products_note": "",
+    "video_h": "Video"
   }
 }

@@ -629,7 +629,8 @@ const SUPPLIERS = [
     basis: 'B2B · terms on request', noPrice: true, catalogOnly: true,
     colors: { deep: '#2E1A24', sky: '#F6D9DE', bg: '#FDF6F3', line: '#F0DCE1' },
     pres: true,
-    certs: [],
+    /* ISO certificates sent by Rachel Lee on 2 December 2026. */
+    certs: ['ISO 9001', 'ISO 14001', 'ISO 22716 (GMP)'],
   },
   {
     // ABELTY (UNIC Cosmetic): no formal certifications provided, so certs: [].

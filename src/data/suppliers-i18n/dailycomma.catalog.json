@@ -1,6 +1,6 @@
 [
   {
-    "line": "Aroma Perfume Mists & Eau de Parfum",
+    "line": "Aroma Perfume Mist",
     "items": [
       { "name": "Aroma Perfume Mist — Juicy Candy", "img": "/img/suppliers/dailycomma/products/apm-juicy-candy-official.jpg", "volume": "15 ml" },
       { "name": "Aroma Perfume Mist — Omnia Woody", "img": "/img/suppliers/dailycomma/products/apm-omnia-woody.jpg", "volume": "15 ml" },
@@ -11,7 +11,40 @@
       { "name": "Aroma Perfume Mist — Cotton & Musk", "img": "/img/suppliers/dailycomma/products/apm-cotton-musk.jpg", "volume": "15 ml" },
       { "name": "Aroma Perfume Mist — Baby Powder", "img": "/img/suppliers/dailycomma/products/apm-baby-powder.jpg", "volume": "15 ml" },
       { "name": "Aroma Perfume Mist — Flower Soap", "img": "/img/suppliers/dailycomma/products/apm-flower-soap.jpg", "volume": "15 ml" },
-      { "name": "Aroma Perfume Mist — Ocean Sparkle", "img": "/img/suppliers/dailycomma/products/apm-ocean-sparkle.jpg", "volume": "15 ml" },
+      { "name": "Aroma Perfume Mist — Ocean Sparkle", "img": "/img/suppliers/dailycomma/products/apm-ocean-sparkle.jpg", "volume": "15 ml" }
+    ]
+  },
+  {
+    "line": "Bello de Solid Perfume",
+    "items": [
+      { "name": "Bello de Solid Perfume — Dear Rosie", "img": "/img/suppliers/dailycomma/products/bsp-dear-rosie.jpg", "volume": "4.7 g" },
+      { "name": "Bello de Solid Perfume — Velvet Wood", "img": "/img/suppliers/dailycomma/products/bsp-velvet-wood.jpg", "volume": "4.7 g" },
+      { "name": "Bello de Solid Perfume — Vanilla Jazz", "img": "/img/suppliers/dailycomma/products/bsp-vanilla-jazz.jpg", "volume": "4.7 g" },
+      { "name": "Bello de Solid Perfume — Musk Dawn", "img": "/img/suppliers/dailycomma/products/bsp-musk-dawn.jpg", "volume": "4.7 g" },
+      { "name": "Bello de Solid Perfume — Pure Blue", "img": "/img/suppliers/dailycomma/products/bspn-pure-blue-official.jpg", "volume": "4.7 g" },
+      { "name": "Bello de Solid Perfume — Sugar Cloud", "img": "/img/suppliers/dailycomma/products/bspn-sugar-cloud-official.jpg", "volume": "4.7 g" },
+      { "name": "Bello de Solid Perfume — Soft Mellow", "img": "/img/suppliers/dailycomma/products/bspn-soft-mellow-official.jpg", "volume": "4.7 g" },
+      { "name": "Bello de Solid Perfume — Coral Muse", "img": "/img/suppliers/dailycomma/products/bspn-coral-muse-official.jpg", "volume": "4.7 g" },
+      { "name": "Bello de Solid Perfume — Sweet Coat", "img": "/img/suppliers/dailycomma/products/bspn-sweet-coat-official.jpg", "volume": "4.7 g" },
+      { "name": "Bello de Solid Perfume — Petal Wind", "img": "/img/suppliers/dailycomma/products/bspn-petal-wind-official.jpg", "volume": "4.7 g" }
+    ]
+  },
+  {
+    "line": "Most Hair Perfume",
+    "items": [
+      { "name": "Most Hair Perfume — Mademuse", "img": "/img/suppliers/dailycomma/products/mhp-mademuse.jpg", "volume": "30 ml" },
+      { "name": "Most Hair Perfume — Bloomea", "img": "/img/suppliers/dailycomma/products/mhp-bloomea.jpg", "volume": "30 ml" },
+      { "name": "Most Hair Perfume — Baby Glow", "img": "/img/suppliers/dailycomma/products/mhp-baby-glow.jpg", "volume": "30 ml" },
+      { "name": "Most Hair Perfume — Roselair", "img": "/img/suppliers/dailycomma/products/mhp-roselair.jpg", "volume": "30 ml" },
+      { "name": "Most Hair Perfume — Marine Breeze", "img": "/img/suppliers/dailycomma/products/mhp-marine-breeze-official.jpg", "volume": "30 ml" },
+      { "name": "Most Hair Perfume — Blanc Rose", "img": "/img/suppliers/dailycomma/products/mhp-blanc-rose-official.jpg", "volume": "30 ml" },
+      { "name": "Most Hair Perfume — Clean Vail", "img": "/img/suppliers/dailycomma/products/mhp-clean-veil-official.jpg", "volume": "30 ml" },
+      { "name": "Most Hair Perfume — Lily Bloom", "img": "/img/suppliers/dailycomma/products/mhp-lily-bloom-official.jpg", "volume": "30 ml" }
+    ]
+  },
+  {
+    "line": "Eau de Parfum",
+    "items": [
       { "name": "Most Eau de Parfum — Woody Garden", "img": "/img/suppliers/dailycomma/products/medp-woody-garden.jpg", "volume": "30 ml" },
       { "name": "Most Eau de Parfum — Musk Muhwagua", "img": "/img/suppliers/dailycomma/products/medp-musk-muhwagua.jpg", "volume": "30 ml" },
       { "name": "Most Eau de Parfum — Tender Paris", "img": "/img/suppliers/dailycomma/products/medp-tender-paris.jpg", "volume": "30 ml" },
@@ -23,11 +56,16 @@
       { "name": "Eau de Parfum — Naive Musk", "img": "/img/suppliers/dailycomma/products/edp-naive-musk.jpg", "volume": "30 ml" },
       { "name": "Eau de Parfum — Misty Garden", "img": "/img/suppliers/dailycomma/products/edp-misty-garden.jpg", "volume": "30 ml" },
       { "name": "Eau de Parfum — Natty Blue", "img": "/img/suppliers/dailycomma/products/edp-natty-blue.jpg", "volume": "30 ml" },
-      { "name": "Eau de Parfum — Musky Ceder", "img": "/img/suppliers/dailycomma/products/edp-musky-ceder.jpg", "volume": "30 ml" }
+      { "name": "Eau de Parfum — Musky Ceder", "img": "/img/suppliers/dailycomma/products/edp-musky-ceder.jpg", "volume": "30 ml" },
+      { "name": "Signature Perfume Discovery Set — Fleur Mood", "img": "/img/suppliers/dailycomma/products/spds-fleur-mood.jpg", "volume": "3.3 ml" },
+      { "name": "Signature Perfume Discovery Set — Pearl Studio", "img": "/img/suppliers/dailycomma/products/spds-pearl-studio.jpg", "volume": "3.3 ml" },
+      { "name": "Signature Perfume Discovery Set — Wild Cozy", "img": "/img/suppliers/dailycomma/products/spds-wild-cozy.jpg", "volume": "3.3 ml" },
+      { "name": "Signature Perfume Discovery Set — On The Gray", "img": "/img/suppliers/dailycomma/products/spds-on-the-gray.jpg", "volume": "3.3 ml" }
     ]
   },
   {
     "line": "Perfume Hand & Body Care",
+    "lineI18n": {"ru": "Уход за руками и телом", "ko": "퍼퓸 핸드·바디 케어", "zh": "香氛手部与身体护理", "ja": "パフューム ハンド＆ボディケア", "it": "Cura profumata di mani e corpo", "de": "Parfümierte Hand- und Körperpflege", "fr": "Soins parfumés pour les mains et le corps", "tr": "Parfümlü el ve vücut bakımı", "es": "Cuidado perfumado de manos y cuerpo", "pt": "Cuidados perfumados para mãos e corpo", "he": "מוצרי טיפוח מבושמים לידיים ולגוף", "hi": "परफ्यूम हैंड और बॉडी केयर", "ar": "عناية معطّرة باليدين والجسم"},
     "items": [
       { "name": "Most Perfume Hand Cream — Woody Garden", "img": "/img/suppliers/dailycomma/products/mphc-woody-garden.jpg", "volume": "50 ml" },
       { "name": "Most Perfume Hand Cream — Musk Muhwagua", "img": "/img/suppliers/dailycomma/products/mphc-musk-muhwagua.jpg", "volume": "50 ml" },
@@ -45,47 +83,17 @@
     ]
   },
   {
-    "line": "Solid Perfume, Balm & Discovery Set",
+    "line": "Bello de Perfume Balm",
     "items": [
       { "name": "Bello de Perfume Balm — Hushen", "img": "/img/suppliers/dailycomma/products/bpb-hushen-official.jpg", "volume": "5.5 g" },
       { "name": "Bello de Perfume Balm — Silver Moss", "img": "/img/suppliers/dailycomma/products/bpb-silver-moss-official.jpg", "volume": "5.5 g" },
       { "name": "Bello de Perfume Balm — Lumea", "img": "/img/suppliers/dailycomma/products/bpb-lumea-official.jpg", "volume": "5.5 g" },
-      { "name": "Bello de Perfume Balm — Noirvelle", "img": "/img/suppliers/dailycomma/products/bpb-noirvelle-official.jpg", "volume": "5.5 g" },
-      { "name": "Bello de Solid Perfume — Dear Rosie", "img": "/img/suppliers/dailycomma/products/bsp-dear-rosie.jpg", "volume": "4.7 g" },
-      { "name": "Bello de Solid Perfume — Velvet Wood", "img": "/img/suppliers/dailycomma/products/bsp-velvet-wood.jpg", "volume": "4.7 g" },
-      { "name": "Bello de Solid Perfume — Vanilla Jazz", "img": "/img/suppliers/dailycomma/products/bsp-vanilla-jazz.jpg", "volume": "4.7 g" },
-      { "name": "Bello de Solid Perfume — Musk Dawn", "img": "/img/suppliers/dailycomma/products/bsp-musk-dawn.jpg", "volume": "4.7 g" },
-      { "name": "Bello de Solid Perfume — Pure Blue", "img": "/img/suppliers/dailycomma/products/bspn-pure-blue-official.jpg", "volume": "4.7 g" },
-      { "name": "Bello de Solid Perfume — Sugar Cloud", "img": "/img/suppliers/dailycomma/products/bspn-sugar-cloud-official.jpg", "volume": "4.7 g" },
-      { "name": "Bello de Solid Perfume — Soft Mellow", "img": "/img/suppliers/dailycomma/products/bspn-soft-mellow-official.jpg", "volume": "4.7 g" },
-      { "name": "Bello de Solid Perfume — Coral Muse", "img": "/img/suppliers/dailycomma/products/bspn-coral-muse-official.jpg", "volume": "4.7 g" },
-      { "name": "Bello de Solid Perfume — Sweet Coat", "img": "/img/suppliers/dailycomma/products/bspn-sweet-coat-official.jpg", "volume": "4.7 g" },
-      { "name": "Bello de Solid Perfume — Petal Wind", "img": "/img/suppliers/dailycomma/products/bspn-petal-wind-official.jpg", "volume": "4.7 g" },
-      { "name": "Signature Perfume Discovery Set — Fleur Mood", "img": "/img/suppliers/dailycomma/products/spds-fleur-mood.jpg", "volume": "3.3 ml" },
-      { "name": "Signature Perfume Discovery Set — Pearl Studio", "img": "/img/suppliers/dailycomma/products/spds-pearl-studio.jpg", "volume": "3.3 ml" },
-      { "name": "Signature Perfume Discovery Set — Wild Cozy", "img": "/img/suppliers/dailycomma/products/spds-wild-cozy.jpg", "volume": "3.3 ml" },
-      { "name": "Signature Perfume Discovery Set — On The Gray", "img": "/img/suppliers/dailycomma/products/spds-on-the-gray.jpg", "volume": "3.3 ml" }
+      { "name": "Bello de Perfume Balm — Noirvelle", "img": "/img/suppliers/dailycomma/products/bpb-noirvelle-official.jpg", "volume": "5.5 g" }
     ]
   },
   {
-    "line": "Hair Perfume & Deodorant Mist",
-    "items": [
-      { "name": "Most Hair Perfume — Mademuse", "img": "/img/suppliers/dailycomma/products/mhp-mademuse.jpg", "volume": "30 ml" },
-      { "name": "Most Hair Perfume — Bloomea", "img": "/img/suppliers/dailycomma/products/mhp-bloomea.jpg", "volume": "30 ml" },
-      { "name": "Most Hair Perfume — Baby Glow", "img": "/img/suppliers/dailycomma/products/mhp-baby-glow.jpg", "volume": "30 ml" },
-      { "name": "Most Hair Perfume — Roselair", "img": "/img/suppliers/dailycomma/products/mhp-roselair.jpg", "volume": "30 ml" },
-      { "name": "Most Hair Perfume — Marine Breeze", "img": "/img/suppliers/dailycomma/products/mhp-marine-breeze-official.jpg", "volume": "30 ml" },
-      { "name": "Most Hair Perfume — Blanc Rose", "img": "/img/suppliers/dailycomma/products/mhp-blanc-rose-official.jpg", "volume": "30 ml" },
-      { "name": "Most Hair Perfume — Clean Veil", "img": "/img/suppliers/dailycomma/products/mhp-clean-veil-official.jpg", "volume": "30 ml" },
-      { "name": "Most Hair Perfume — Lily Bloom", "img": "/img/suppliers/dailycomma/products/mhp-lily-bloom-official.jpg", "volume": "30 ml" },
-      { "name": "Perfume Deodorant Mist — Cotton Veil", "img": "/img/suppliers/dailycomma/products/pdm-cotton-veil.jpg", "volume": "50 ml" },
-      { "name": "Perfume Deodorant Mist — Amber Bloom", "img": "/img/suppliers/dailycomma/products/pdm-amber-bloom.jpg", "volume": "50 ml" },
-      { "name": "Perfume Deodorant Mist — Fresh Air", "img": "/img/suppliers/dailycomma/products/pdm-fresh-air.jpg", "volume": "50 ml" },
-      { "name": "Perfume Deodorant Mist — Polar Vetiver", "img": "/img/suppliers/dailycomma/products/pdm-polar-vetiver.jpg", "volume": "50 ml" }
-    ]
-  },
-  {
-    "line": "Home Diffusers",
+    "line": "Home Fragrance",
+    "lineI18n": {"ru": "Ароматы для дома", "ko": "홈 프래그런스", "zh": "家居香氛", "ja": "ホームフレグランス", "it": "Profumi per la casa", "de": "Raumduft", "fr": "Parfums d'intérieur", "tr": "Ev kokuları", "es": "Fragancias para el hogar", "pt": "Fragrâncias para casa", "he": "ניחוחות לבית", "hi": "होम फ्रेग्रेंस", "ar": "عطور المنزل"},
     "items": [
       { "name": "Crystal Edition Diffuser — Black Cherry", "img": "/img/suppliers/dailycomma/products/ced-black-cherry-official.jpg", "volume": "100 ml" },
       { "name": "Crystal Edition Diffuser — Daily Five", "img": "/img/suppliers/dailycomma/products/ced-daily-five-official.jpg", "volume": "100 ml" },
@@ -94,7 +102,10 @@
       { "name": "Crystal Edition Diffuser — Romantic Vis", "img": "/img/suppliers/dailycomma/products/ced-romantic-vis-official.jpg", "volume": "100 ml" },
       { "name": "Crystal Edition Diffuser — Blanc Blanc", "img": "/img/suppliers/dailycomma/products/ced-blanc-blanc-official.jpg", "volume": "100 ml" },
       { "name": "Aurora Diffuser — Black Cherry", "img": "/img/suppliers/dailycomma/products/aur-black-cherry.jpg", "volume": "200 ml" },
-      { "name": "Aurora Diffuser — Clean Cotton", "img": "/img/suppliers/dailycomma/products/aur-clean-cotton.jpg", "volume": "200 ml" }
+      { "name": "Aurora Diffuser — Clean Cotton", "img": "/img/suppliers/dailycomma/products/aur-clean-cotton.jpg", "volume": "200 ml" },
+      { "name": "Room Spray", "img": "/img/suppliers/dailycomma/products/home-room-spray.jpg", "volume": "250 ml", "nameI18n": {"ru": "Спрей для комнаты", "ko": "룸 스프레이", "zh": "室内喷雾", "ja": "ルームスプレー", "it": "Spray per ambienti", "de": "Raumspray", "fr": "Spray d'ambiance", "tr": "Oda spreyi", "es": "Ambientador en spray", "pt": "Spray de ambiente", "he": "ספריי לחדר", "hi": "रूम स्प्रे", "ar": "بخاخ للغرف"} },
+      { "name": "Pillow Mist", "img": "/img/suppliers/dailycomma/products/home-pillow-mist.jpg", "volume": "200 ml", "nameI18n": {"ru": "Мист для подушки", "ko": "필로우 미스트", "zh": "枕头喷雾", "ja": "ピローミスト", "it": "Spray per cuscini", "de": "Kissenspray", "fr": "Brume d'oreiller", "tr": "Yastık spreyi", "es": "Bruma para almohada", "pt": "Bruma para travesseiro", "he": "מיסט לכרית", "hi": "पिलो मिस्ट", "ar": "رذاذ للوسادة"} },
+      { "name": "Fabric Perfume", "img": "/img/suppliers/dailycomma/products/home-fabric-perfume.jpg", "volume": "80 ml", "nameI18n": {"ru": "Парфюм для ткани", "ko": "섬유 향수", "zh": "织物香水", "ja": "ファブリックパフューム", "it": "Profumo per tessuti", "de": "Textilparfüm", "fr": "Parfum textile", "tr": "Kumaş parfümü", "es": "Perfume para tejidos", "pt": "Perfume para tecidos", "he": "בושם לבדים", "hi": "फ़ैब्रिक परफ्यूम", "ar": "عطر للأقمشة"} }
     ]
   }
 ]

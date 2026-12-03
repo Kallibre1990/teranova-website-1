@@ -1,28 +1,47 @@
 {
   "content": {
-    "tagline": "Marca coreana de perfumería y cuidado personal DAILY COMMA",
-    "descriptor": "DAILY COMMA — marca coreana de perfumería y cuidado personal, OEM/ODM: brumas perfumadas, eau de parfum, perfume sólido, perfume para el cabello, cuidado de manos y cuerpo, difusores para el hogar",
+    "tagline": "Una fragancia que evoca la naturaleza y la lleva dentro",
+    "descriptor": "DAILY COMMA — marca propia de un fabricante coreano de fragancias: brumas perfumadas, perfume sólido, perfume para el cabello, eau de parfum, productos para el cuidado de manos y cuerpo y fragancias para el hogar",
     "origin": "Corea",
     "about": [
-      "Detrás de DAILY COMMA hay un fabricante coreano OEM/ODM de cosméticos y ambientadores, que fabrica desde hace muchos años para marcas surcoreanas reconocidas; su centro de investigación sigue desarrollando fórmulas respetuosas con el medio ambiente.",
-      "DAILY COMMA es su propia marca de perfumería y cuidado personal: brumas perfumadas, dos líneas de eau de parfum, gel y loción para manos y cuerpo, crema de manos, perfume sólido y bálsamo perfumado, perfume para el cabello, bruma desodorante, y difusores para el hogar de varillas y de botella degradada.",
-      "La marca está dirigida por el CEO Semin Ahn; la empresa está registrada en Corea con el número 214-86-62706, con sede en Paju, Gyeonggi-do."
+      "DAILY COMMA es la marca propia de un fabricante coreano de fragancias y cosméticos. Fundada en julio de 2000 en Paju (Gyeonggi-do), la empresa desarrolla y fabrica en régimen OEM/ODM perfumes, productos para el cuidado de manos y cuerpo, difusores, velas, ambientadores en spray y perfumes para tejidos. Entre sus clientes están Daiso, Olive Young, E-mart, Lotte Mart, Homeplus, Amorepacific, LG H&H, Tamburins y Nonfiction.",
+      "Su departamento de I+D está reconocido por el Ministerio de Ciencia y TIC de Corea. Desarrolla fórmulas ecológicas y productos adaptados a las necesidades de cada cliente. La producción está certificada según ISO 9001, ISO 14001 e ISO 22716 (GMP).",
+      "Bajo el nombre DAILY COMMA se comercializan brumas perfumadas, perfume sólido, perfume para el cabello, eau de parfum, productos para el cuidado de manos y cuerpo y fragancias para el hogar. En Corea, los productos se venden a través de la cadena Daiso. En el extranjero se venden en Malasia, Taiwán, Vietnam, Hong Kong, Argentina y Catar. En 2018, DAILY COMMA ocupó el primer puesto en la categoría de difusores de las clasificaciones coreanas de evaluación de los consumidores y preferencia de marca.",
+      "La empresa está dirigida por su CEO, Semin Ahn; su número de registro en Corea es 214-86-62706."
     ],
     "facts": [
-      "Con sede en Corea",
-      "Marca: DAILY COMMA",
-      "Fabricante OEM/ODM de cosméticos y ambientadores",
-      "Brumas perfumadas, eau de parfum, cuidado de manos y cuerpo, perfume sólido, perfume para el cabello, bruma desodorante, difusores para el hogar"
+      "Desde 2000, Paju (Corea)",
+      "Producción OEM/ODM propia",
+      "ISO 9001 · ISO 14001 · ISO 22716 (GMP)",
+      "A la venta en Daiso Corea",
+      "Malasia, Taiwán, Vietnam, Hong Kong, Argentina, Catar"
     ],
     "channels": [
-      "Importadores y distribuidores de perfumería y productos de cuidado personal",
-      "Minoristas de belleza, regalos y estilo de vida",
-      "Marketplaces y plataformas de comercio electrónico"
+      "Importadores y distribuidores de perfumería y cuidado personal",
+      "Cadenas minoristas de productos de belleza y artículos de uso diario",
+      "Tiendas de regalos y artículos para el hogar",
+      "Marketplaces y comercio electrónico",
+      "Marcas que buscan un fabricante OEM/ODM de fragancias"
     ],
+    "spotlight": {
+      "label": "Venta minorista · Corea",
+      "title": "DAILY COMMA en Daiso Corea",
+      "text": "Los productos de la marca se venden en Corea a través de la cadena Daiso y, en el extranjero, en Watsons, POYA, Cosmed, 7-Eleven y la plataforma Shopee. Descubre qué productos componen la gama.",
+      "cta": "Conocer las líneas",
+      "post": "daily-comma-product-range"
+    },
     "lines": [
       {
         "name": "Aroma Perfume Mist",
-        "note": "Una línea de brumas portátiles de 15 ml disponible en diez fragancias para el uso diario."
+        "note": "Una bruma perfumada compacta de 15 ml en diez fragancias para el día a día."
+      },
+      {
+        "name": "Bello de Solid Perfume",
+        "note": "Perfume sólido sin alcohol de 4,7 g, disponible en diez aromas, con una alta concentración de fragancia y una estela duradera. Calificado como «Excellent» por el instituto alemán Dermatest."
+      },
+      {
+        "name": "Most Hair Perfume",
+        "note": "Un perfume para el cabello de 30 ml con extractos vegetales y proteínas: ocho fragancias en una misma línea. NIROVE, VALREN, SEVRON y MERVOIR son diseños de envase de temporada del mismo producto."
       },
       {
         "name": "Most Eau de Parfum",
@@ -30,74 +49,83 @@
       },
       {
         "name": "Eau de Parfum",
-        "note": "Un eau de parfum de 30 ml con aceite esencial de lavanda francesa, en seis fragancias unisex."
-      },
-      {
-        "name": "Most Perfume Hand Cream",
-        "note": "Una crema de manos de 50 ml con manteca de karité, en las mismas seis fragancias que Most Eau de Parfum."
-      },
-      {
-        "name": "Bello de Perfume Hand Wash & Lotion",
-        "note": "Un dúo de gel y loción para manos con pH equilibrado, aceites y extractos vegetales, de 300 ml."
-      },
-      {
-        "name": "Bello de Perfume Body Wash & Lotion",
-        "note": "Un dúo de gel de ducha y loción corporal con fragancia Delight Rose, de 500 ml."
-      },
-      {
-        "name": "Bello de Perfume Hand Cream",
-        "note": "Una crema de manos de 50 ml de la línea Bello de Perfume."
-      },
-      {
-        "name": "Bello de Perfume Balm",
-        "note": "Un bálsamo perfumado sólido de 5,5 g en cuatro fragancias."
-      },
-      {
-        "name": "Bello de Solid Perfume",
-        "note": "Un perfume sólido sin alcohol de 4,7 g, con cuatro fragancias originales y seis variantes adicionales."
+        "note": "Un eau de parfum de 30 ml con aceite de lavanda francesa, en seis fragancias unisex."
       },
       {
         "name": "Signature Perfume Discovery Set",
-        "note": "Un set de descubrimiento de 3,3 ml con cuatro fragancias insignia de DAILY COMMA."
+        "note": "Un set de minis de 3,3 ml con cuatro fragancias insignia de DAILY COMMA."
       },
       {
-        "name": "Most Hair Perfume",
-        "note": "Un perfume para el cabello portátil de 30 ml con extractos vegetales y proteínas, con sets de fragancias originales y adicionales."
+        "name": "Most Perfume Hand Cream",
+        "note": "Una crema de manos de 50 ml con manteca de karité y tres ingredientes patentados, en las mismas seis fragancias que Most Eau de Parfum."
       },
       {
-        "name": "Perfume Deodorant Mist",
-        "note": "Una bruma desodorante de viaje de 50 ml, en versión refrescante y en versión seca de acabado polvoso."
+        "name": "Bello de Perfume Hand Wash & Lotion",
+        "note": "Jabón y loción de manos de 300 ml, con pH equilibrado, aceites y extractos vegetales."
+      },
+      {
+        "name": "Bello de Perfume Body Wash & Lotion",
+        "note": "Gel de ducha y loción corporal de 500 ml. Calificados como «Excellent» por Dermatest."
+      },
+      {
+        "name": "Bello de Perfume Hand Cream",
+        "note": "Una crema de manos de 50 ml con ingredientes patentados. Calificada como «Excellent» por Dermatest."
+      },
+      {
+        "name": "Bello de Perfume Balm",
+        "note": "Un bálsamo perfumado sólido de 5,5 g en cuatro fragancias. Calificado como «Excellent» por Dermatest."
+      },
+      {
+        "name": "Home Fragrance Line",
+        "note": "Un ambientador en spray de 250 ml, una bruma para almohada de 200 ml y un perfume para tejidos de 80 ml, en dos fragancias cada uno."
       },
       {
         "name": "Crystal Edition Diffuser",
-        "note": "Un difusor de varillas decorativo de 100 ml, disponible en varias fragancias."
+        "note": "Un difusor de varillas decorativo de 100 ml en seis fragancias."
       },
       {
         "name": "Aurora Diffuser",
-        "note": "Un difusor de varillas con botella degradada de 200 ml, en las fragancias Clean Cotton y Black Cherry."
+        "note": "Un difusor de 200 ml en un frasco con degradado de color, disponible en Clean Cotton y Black Cherry."
       }
     ],
-    "tech": [],
+    "tech": [
+      {
+        "name": "Dermatest «Excellent»",
+        "note": "Bello de Solid Perfume, el bálsamo perfumado y la crema de manos y el cuidado corporal de Bello de Perfume obtuvieron la calificación «Excellent» del instituto alemán Dermatest. El perfume sólido puede aplicarse directamente sobre la piel."
+      },
+      {
+        "name": "Ingredientes patentados en la crema de manos",
+        "note": "En Most Perfume Hand Cream, la manteca de karité actúa junto con tres ingredientes patentados: hidratan y calman la piel, la protegen de la oxidación y la contaminación, unifican su tono y forman una película que aporta una hidratación intensa."
+      },
+      {
+        "name": "Perfume sólido sin alcohol",
+        "note": "Bello de Solid Perfume se funde a la temperatura del cuerpo sin dejar sensación pegajosa y se mezcla con el aroma natural de la piel. Su alta concentración de fragancia deja una estela duradera. Es el producto más vendido de la marca y recibe consultas de compradores de muchos países."
+      },
+      {
+        "name": "OEM/ODM de ciclo completo",
+        "note": "El fabricante se encarga del proyecto desde la consulta inicial y la elección del frasco hasta la producción y el envío, pasando por el informe de seguridad y el diseño. En la línea de producción se pesan y mezclan los ingredientes, se llenan y taponan los envases y se realizan las pruebas de estanqueidad, el etiquetado, la inspección y el embalaje."
+      }
+    ],
     "formats": [
       "Bruma perfumada 15 ml",
-      "Eau de parfum 30 ml",
-      "Crema de manos 50 ml",
-      "Gel/loción manos y cuerpo 300–500 ml",
       "Perfume sólido y bálsamo 4,7–5,5 g",
-      "Set de descubrimiento 3,3 ml",
       "Perfume para el cabello 30 ml",
-      "Bruma desodorante 50 ml",
-      "Difusores para el hogar 100–200 ml"
+      "Eau de parfum 30 ml",
+      "J set de muestras de 3,3 ml",
+      "Crema de manos 50 ml",
+      "Limpiadores y lociones de manos y cuerpo 300–500 ml",
+      "Ambientador en spray, bruma para almohada, perfume para tejidos 80–250 ml",
+      "Difusores 100–200 ml"
     ],
-    "exportNote": "La lista de precios al por mayor y el catálogo completo no se publican; las especificaciones y requisitos para un mercado concreto se confirman antes del pedido.",
+    "exportNote": "DAILY COMMA se vende en Malasia, Taiwán, Vietnam, Hong Kong, Argentina y Oriente Medio (Catar). En tiendas físicas la marca está en Watsons, POYA, Cosmed y 7-Eleven; en línea, en el marketplace Shopee, y en Corea, en la cadena Daiso. Las especificaciones y requisitos para un mercado concreto se confirman antes del pedido.",
     "terms": [
       {
         "label": "Formatos de cooperación",
-        "value": "Suministro mayorista de productos terminados DAILY COMMA; desarrollo y fabricación OEM/ODM."
+        "value": "Suministro mayorista de productos terminados de DAILY COMMA. Desarrollo y fabricación OEM/ODM en la planta propia del fabricante."
       },
       {
         "label": "Gama de productos",
-        "value": "14 líneas de producto — brumas de perfume, eau de parfum, cuidado de manos y cuerpo, perfume sólido, perfume para el cabello, bruma desodorante y difusores para el hogar — en los formatos indicados en el catálogo."
+        "value": "14 líneas: brumas perfumadas, perfume sólido, perfume para el cabello, eau de parfum, productos para el cuidado de manos y cuerpo, fragancias para el hogar y difusores, en los volúmenes indicados en el catálogo."
       },
       {
         "label": "Cómo funciona",
@@ -105,24 +133,98 @@
       },
       {
         "label": "Muestras",
-        "value": "Se acuerdan con la fábrica para una solicitud concreta."
+        "value": "La disponibilidad de muestras se consulta con el fabricante para cada solicitud."
       },
       {
         "label": "Documentos",
-        "value": "Los documentos de exportación se preparan a solicitud según el mercado de destino."
+        "value": "Certificados ISO 9001, ISO 14001 e ISO 22716; los documentos de exportación se preparan a solicitud según el mercado de destino."
       },
       {
         "label": "Pedido mínimo, plazos y precio",
-        "value": "Se confirman con Teranova en la etapa de la operación."
+        "value": "Se confirman con Teranova al concretar la operación."
       },
       {
         "label": "Idiomas de trabajo",
         "value": "Coreano e inglés."
       }
     ],
-    "consentNote": "La marca y los productos se publican con el consentimiento de Rachel Lee (DAILY COMMA) del 5 de noviembre de 2026; la lista de precios mayoristas de la marca no se publica. Tampoco se publica el catálogo completo: solo páginas verificadas y sin precios.",
-    "seoTitle": "DAILY COMMA — OEM/ODM coreano de perfumería y cuidado personal · Teranova",
-    "seoDesc": "Perfil de DAILY COMMA: brumas perfumadas, eau de parfum, cuidado de manos y cuerpo, perfume sólido, perfume para el cabello, bruma desodorante y difusores para el hogar. Precio bajo consulta. B2B a través de Teranova."
+    "consentNote": "La marca y los productos se publican con el consentimiento de Rachel Lee (DAILY COMMA) del 5 de noviembre de 2026; los datos de la empresa, la distribución y las certificaciones se añadieron a partir de su carta del 2 de diciembre de 2026. La lista de precios mayoristas de la marca no se publica.",
+    "catalog_notes": [
+      "Notas frutales dulces con un elegante jazmín.",
+      "Aroma amaderado fresco que fusiona bosque y tierra.",
+      "Melocotón suave y dulce con frescas flores blancas.",
+      "Limón y lila intensos, como el primer aliento de la primavera.",
+      "Cítricos refrescantes que se abren a un floral exótico.",
+      "Almizcle de vainilla dulce con un toque fresco.",
+      "Bergamota limpia y fresca sobre un almizcle suave.",
+      "Aroma atalcado intenso, suave y relajante.",
+      "Mezcla fresca y vibrante de limón, mandarina y frutas dulces.",
+      "Aroma fresco, cítrico y amaderado, como una lluvia fresca de verano.",
+      "Bouquet floral de rosas rosadas frescas y almizcle.",
+      "Dulzura otoñal templada por el almizcle.",
+      "Vainilla dulce con pétalos de jazmín y hojas aromáticas.",
+      "Rosa cálida y suave con una intensa nota amaderada de matices verdes y cítricos.",
+      "Almizcle cítrico con eucalipto fresco y dulce muguete.",
+      "Floral atalcado: jazmín y rosa suavizados con vainilla.",
+      "Amaderado dulce y acogedor de coco, vainilla, almizcle y sándalo.",
+      "Cítricos luminosos y naranja suavizados con geranio y sándalo.",
+      "Amaderado herbal sereno: bergamota, pino, ámbar y almizcle.",
+      "Frutal floral: pera, azahar, fresia y rosa sobre ámbar.",
+      "Almizcle floral con la fresca vitalidad de la naranja.",
+      "Aroma frutal fresco y luminoso.",
+      "Frutal floral de frescura jugosa.",
+      "Floral fresco de rosas elegantes mecidas por la brisa.",
+      "Aroma cítrico y refrescante como la brisa marina.",
+      "Floral con notas de rosa suaves y limpias.",
+      "Aroma ligero y diáfano, con notas frutales y amaderadas.",
+      "Almizcle floral con notas florales claras y delicadas.",
+      "Almizcle profundo con la calidez intensa de los árboles del bosque.",
+      "Hojas verdes exuberantes con higo dulce.",
+      "Aroma cálido con naranja suave.",
+      "Bayas frescas con hoja de laurel.",
+      "Floral suave con una nota limpia de jabón de algodón.",
+      "Aroma dulce y reconfortante de vainilla suave.",
+      "Notas frutales dulces, abedul ahumado y ámbar cálido.",
+      "Hierba fresca con intensas notas de madera del interior del bosque.",
+      "Flores suaves y dulces con almizcle, como una mañana de vacaciones.",
+      "Aroma profundo y sereno de tierra y hierba amarga.",
+      "Fresco y refrescante, con un toque astringente, como el viento que llega del mar azul.",
+      "Eau de parfum con aceite esencial de lavanda francesa.",
+      "Floral elegante de flores recién abiertas bajo el sol.",
+      "Almizcle atalcado con vainilla dulce.",
+      "Sándalo amaderado con bergamota y neroli fresco.",
+      "Almizcle limpio con notas de flores blancas.",
+      "Almizcle profundo con la calidez intensa de los árboles del bosque.",
+      "Hojas verdes exuberantes con higo dulce.",
+      "Aroma cálido con naranja suave.",
+      "Bayas frescas con hoja de laurel.",
+      "Floral suave con una nota limpia de jabón de algodón.",
+      "Aroma dulce y reconfortante de vainilla suave.",
+      "Floral ligero y etéreo con un ámbar suave en un acorde almizclado.",
+      "Hierba verde fresca con el rico aroma de flores en plena floración.",
+      "Almizcle floral con rosa sutil y bergamota amaderada.",
+      "Cítricos con fruta fresca y hierba, como en una brisa fresca.",
+      "Floral femenino, fragante y refrescante.",
+      "Almizcle atractivo que envuelve con calidez, como una brisa.",
+      "Hierba verde vibrante con flores frescas recién abiertas.",
+      "Almizcle cítrico con muguete y rosa delicada.",
+      "Floral cítrico suave con limón, bergamota y notas florales.",
+      "Floral cítrico suave: limón fresco y bergamota con flores elegantes.",
+      "Vainilla oriental con melocotón jugoso, pera y un fondo amaderado profundo.",
+      "Aroma de cereza dulce y refrescante.",
+      "Aroma cautivador, limpio y refrescante.",
+      "Lino recién lavado con una nota fresca y elegante.",
+      "Pera fresca y dulce con suave fresia.",
+      "Aroma dulce y alegre de una cita romántica.",
+      "Delicadas flores de primavera envueltas en una calidez acogedora.",
+      "Cereza dulce y refrescante que levanta el ánimo.",
+      "Lino recién lavado con un final cálido y elegante.",
+      "Spray aromático para ambientes; 2 fragancias a elegir.",
+      "Bruma perfumada para almohadas; 2 fragancias a elegir.",
+      "Perfume para tejidos; 2 fragancias a elegir."
+    ],
+    "seoTitle": "DAILY COMMA — marca coreana de fragancias y fabricación OEM/ODM de fragancias · Teranova",
+    "seoDesc": "DAILY COMMA — marca coreana de fragancias de un fabricante activo desde 2000: brumas perfumadas, perfume sólido, perfume para el cabello, eau de parfum, productos para el cuidado de manos y cuerpo y fragancias para el hogar. A la venta en Daiso en Corea. ISO 22716. B2B a través de Teranova."
   },
   "ui": {
     "profile_sup": "Perfil de proveedor",
@@ -143,8 +245,9 @@
     "more": "Abrir perfil →",
     "verified_suppliers": "Proveedores verificados",
     "certs_h": "Certificaciones",
-    "certs_note": "",
+    "certs_note": "ISO 9001 e ISO 14001 se mantienen desde 2018, y los certificados vigentes son válidos hasta agosto de 2027; ISO 22716 (GMP) es válida hasta octubre de 2027. Los certificados cubren el desarrollo y la fabricación de perfumes, difusores, velas y fragancias para el hogar y para tejidos.",
     "products_h": "Productos",
-    "products_note": ""
+    "products_note": "",
+    "video_h": "Vídeo"
   }
 }

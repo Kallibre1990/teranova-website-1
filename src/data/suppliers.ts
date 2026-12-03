@@ -4024,9 +4024,23 @@ export const suppliers: SupplierProfile[] = [
       '/img/suppliers/dailycomma/products/bsp-dear-rosie.jpg',
       '/img/suppliers/dailycomma/products/spds-fleur-mood.jpg',
       '/img/suppliers/dailycomma/products/mhp-mademuse.jpg',
-      '/img/suppliers/dailycomma/products/pdm-cotton-veil.jpg',
+      '/img/suppliers/dailycomma/products/home-room-spray.jpg',
       '/img/suppliers/dailycomma/products/aur-black-cherry.jpg',
     ],
+    /* 02.12.2026 Rachel Lee прислала ISO 9001/14001 (ICR, до 13.08.2027) и
+       ISO 22716 GMP (CreBIZ, до 10.10.2027) и разрешила показывать на странице
+       видео с YouTube-каналов DAILY COMMA и AD International: ролики лежат у нас
+       (CONTENT-RULES §7, без чужого плеера). Линейка домашних ароматов в продаже
+       по её же письму; фото — вырезка из каталога 2026 без цен (стр. 48). */
+    certs: ['ISO 9001:2015', 'ISO 14001:2015', 'ISO 22716:2007 (GMP)'],
+    videos: [
+      { src: '/video/dailycomma/solid-perfume.mp4', poster: '/video/dailycomma/solid-perfume.jpg', name: 'Bello dé Perfume Solid Perfume' },
+      { src: '/video/dailycomma/company-film.mp4', poster: '/video/dailycomma/company-film.jpg', name: 'OEM & ODM' },
+    ],
+    lineShots: {
+      'Home Fragrance Line': '/img/suppliers/dailycomma/products/home-room-spray.jpg',
+      'Eau de Parfum': '/img/suppliers/dailycomma/products/edp-fresh-citrus.jpg',
+    },
     catalog: dailycommaCatalog,
     termsFile: {
       ru: '/docs/dailycomma-terms-ru.pdf', en: '/docs/dailycomma-terms-en.pdf', ko: '/docs/dailycomma-terms-ko.pdf', zh: '/docs/dailycomma-terms-zh.pdf', ja: '/docs/dailycomma-terms-ja.pdf', it: '/docs/dailycomma-terms-it.pdf', de: '/docs/dailycomma-terms-de.pdf', fr: '/docs/dailycomma-terms-fr.pdf', tr: '/docs/dailycomma-terms-tr.pdf', es: '/docs/dailycomma-terms-es.pdf', pt: '/docs/dailycomma-terms-pt.pdf', he: '/docs/dailycomma-terms-he.pdf', hi: '/docs/dailycomma-terms-hi.pdf',
