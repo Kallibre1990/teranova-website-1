@@ -26,6 +26,7 @@ export const MIGRATED_SLUGS = new Set([
   'skinroom', 'hanscos', 'missmore', 'aberede', 'aoi', 'loobee', 'dongdonggurimoo', 'chaewun',
   'ck-regeon', 'rnh-bio', 'slow-lounge', 'fau', 'cubecap', 'cayclly',
   'dreamcos', 'sante', 'desert-free', 'dr-papirub', 'wati-for-skin', 'cheon365',
+  'biopt', 'pineworld', 'sioris',
 ]);
 
 function escapeRe(s) { return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); }
