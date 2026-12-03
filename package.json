@@ -7,10 +7,11 @@
     "dev": "astro dev",
     "prebuild": "node scripts/check-new-locales.mjs --public-only && node scripts/check-translator-notes.mjs && node scripts/check-confidential-prices.mjs && node scripts/check-desert-free-public.mjs && node scripts/check-supplier-brand-order.mjs && node scripts/check-supplier-pdf-brand-sync.mjs",
     "build": "astro build",
-    "postbuild": "node scripts/verify-home-locale.mjs && node scripts/check-supplier-brand-disclosure.mjs && node scripts/check-supplier-catalog-render-order.mjs && node scripts/check-hair-scalp-brand-order.mjs && node scripts/check-brand-contrast.mjs && node scripts/check-profile-hedges.mjs --strict",
+    "postbuild": "node scripts/verify-home-locale.mjs && node scripts/check-supplier-brand-disclosure.mjs && node scripts/check-supplier-contact-leak.mjs && node scripts/check-supplier-catalog-render-order.mjs && node scripts/check-hair-scalp-brand-order.mjs && node scripts/check-brand-contrast.mjs && node scripts/check-profile-hedges.mjs --strict",
     "check:new-locales": "node scripts/check-new-locales.mjs --release",
     "check:translator-notes": "node scripts/check-translator-notes.mjs",
     "check:profile-hedges": "node scripts/check-profile-hedges.mjs",
+    "check:supplier-contacts": "node scripts/check-supplier-contact-leak.mjs",
     "check:i18n-dist": "node scripts/verify-i18n-dist.mjs",
     "test:i18n": "node scripts/test-locale-policy.mjs && node scripts/test-dist-verifier.mjs && node scripts/test-home-locale.mjs && node scripts/test-catalog-copy.mjs && node scripts/test-compare-locale-opis.mjs",
     "check:home-locale": "node scripts/verify-home-locale.mjs",
@@ -32,5 +33,8 @@
     "esbuild@0.27.7": true,
     "sharp@0.34.5": true,
     "fsevents@2.3.3": true
+  },
+  "devDependencies": {
+    "pdf-parse": "^1.1.4"
   }
 }

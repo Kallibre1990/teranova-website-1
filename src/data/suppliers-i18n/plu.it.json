@@ -5,21 +5,48 @@
     "origin": "Corea",
     "about": [
       "Produciamo scrub, detergenti e lozioni per il corpo con il marchio PLU. Questa selezione presenta Original Body Scrub, Scrub Wash, Therapy Body Wash e Therapy Body Lotion.",
-      "Il nostro produttore è ZIVON COSMETIC CO., LTD., in Corea. Il certificato ISO 22716:2007 riguarda la produzione di prodotti per la cura della pelle, del corpo e dei capelli."
+      "La produzione è in Corea; il certificato ISO 22716:2007 riguarda la produzione di prodotti per la cura della pelle, del corpo e dei capelli."
     ],
-    "facts": ["Quattro linee per la cura del corpo", "Prodotti da risciacquare e lozioni", "Prodotto in Corea"],
+    "facts": [
+      "Quattro linee per la cura del corpo",
+      "Prodotti da risciacquare e lozioni",
+      "Prodotto in Corea"
+    ],
     "channels": [],
     "lines": [
-      {"name": "Original Body Scrub", "note": "Scrub schiumogeni con polvere di guscio di noce per rimuovere le cellule morte superficiali. Applicare sulla pelle bagnata, massaggiare delicatamente e risciacquare con cura. Regolare quantità e frequenza in base alle condizioni della pelle."},
-      {"name": "Scrub Wash", "note": "Detersione ed esfoliazione in un unico prodotto da risciacquare, con polvere di guscio di noce ed estratti vegetali. Massaggiare delicatamente sulla pelle bagnata fino a formare una schiuma, quindi risciacquare con acqua tiepida."},
-      {"name": "Therapy Body Wash", "note": "Detergenti corpo schiumogeni con glicerina in tre combinazioni di fragranze. Formare una schiuma su un panno da bagno o una spugna, massaggiare sul corpo e risciacquare con acqua tiepida."},
-      {"name": "Therapy Body Lotion", "note": "Lozioni con peptidi ed estratti vegetali per idratare e ammorbidire la pelle. Dopo la doccia, asciugare la pelle e applicare la quantità necessaria con un massaggio delicato. La texture morbida da lozione si stende con facilità e non lascia sensazione appiccicosa."}
+      {
+        "name": "Original Body Scrub",
+        "note": "Scrub schiumogeni con polvere di guscio di noce per rimuovere le cellule morte superficiali. Applicare sulla pelle bagnata, massaggiare delicatamente e risciacquare con cura. Regolare quantità e frequenza in base alle condizioni della pelle."
+      },
+      {
+        "name": "Scrub Wash",
+        "note": "Detersione ed esfoliazione in un unico prodotto da risciacquare, con polvere di guscio di noce ed estratti vegetali. Massaggiare delicatamente sulla pelle bagnata fino a formare una schiuma, quindi risciacquare con acqua tiepida."
+      },
+      {
+        "name": "Therapy Body Wash",
+        "note": "Detergenti corpo schiumogeni con glicerina in tre combinazioni di fragranze. Formare una schiuma su un panno da bagno o una spugna, massaggiare sul corpo e risciacquare con acqua tiepida."
+      },
+      {
+        "name": "Therapy Body Lotion",
+        "note": "Lozioni con peptidi ed estratti vegetali per idratare e ammorbidire la pelle. Dopo la doccia, asciugare la pelle e applicare la quantità necessaria con un massaggio delicato. La texture morbida da lozione si stende con facilità e non lascia sensazione appiccicosa."
+      }
     ],
     "tech": [
-      {"name": "Esfoliazione meccanica", "note": "Utilizziamo polvere di guscio di noce in Original Body Scrub e Scrub Wash. La consistenza schiumogena facilita la distribuzione del prodotto sulla pelle bagnata."},
-      {"name": "Cura dopo la doccia", "note": "Le lozioni Therapy completano la detersione con un trattamento idratante ed emolliente senza risciacquo. La scelta della fragranza è distinta dalla funzione del prodotto."}
+      {
+        "name": "Esfoliazione meccanica",
+        "note": "Utilizziamo polvere di guscio di noce in Original Body Scrub e Scrub Wash. La consistenza schiumogena facilita la distribuzione del prodotto sulla pelle bagnata."
+      },
+      {
+        "name": "Cura dopo la doccia",
+        "note": "Le lozioni Therapy completano la detersione con un trattamento idratante ed emolliente senza risciacquo. La scelta della fragranza è distinta dalla funzione del prodotto."
+      }
     ],
-    "formats": ["Original Body Scrub: 200 g", "Scrub Wash: 300 g", "Therapy Body Wash: 500 g", "Therapy Body Lotion: 200 ml"],
+    "formats": [
+      "Original Body Scrub: 200 g",
+      "Scrub Wash: 300 g",
+      "Therapy Body Wash: 500 g",
+      "Therapy Body Lotion: 200 ml"
+    ],
     "exportNote": "Principali mercati di esportazione: Stati Uniti, Cina, Hong Kong, Kuwait, Brasile, Russia, Kazakistan, Uzbekistan, Vietnam, Taiwan, Cambogia, Thailandia, Polonia e Regno Unito. Teranova coordina le richieste sull'assortimento e sulla documentazione per il mercato di destinazione. La disponibilità delle singole varianti e l'etichettatura attuale vengono verificate per ogni richiesta.",
     "consentNote": "Questo profilo e le fotografie ufficiali utilizzano materiali forniti da PLU, con consenso alla pubblicazione del 30 novembre 2026. Le descrizioni riportano alcuni ingredienti, non l'elenco INCI completo. I certificati riguardano il produttore.",
     "seoTitle": "PLU — Scrub, detergenti e lozioni corpo coreani | Teranova",
@@ -41,6 +68,24 @@
     ]
   },
   "ui": {
-    "profile_sup": "Profilo del marchio", "about_h": "Chi siamo: PLU", "for_whom": "Canali di vendita", "lines_h": "Linee per la cura del corpo", "catalog_h": "Prodotti", "tech_h": "Ingredienti e cura", "products_h": "Cura del corpo", "products_note": "13 varianti in quattro linee.", "formats_h": "Formati", "export_h": "Informazioni sui prodotti", "cta_h": "Vi interessano i prodotti PLU?", "cta_d": "Teranova coordina le richieste sull'assortimento e sulla documentazione per il vostro mercato.", "cta_btn": "Contattateci tramite Teranova", "more": "Visualizza il profilo →", "verified_suppliers": "Fornitori", "certs_h": "Documenti del produttore", "certs_note": "Certificato ISO 22716:2007 KR004479 per ZIVON COSMETIC CO., LTD., valido fino al 28 dicembre 2027, e documento CGMP 2026-A1-0732 del 12 maggio 2026.", "gallery_h": "Fotografie ufficiali", "gallery_note": ""
+    "profile_sup": "Profilo del marchio",
+    "about_h": "Chi siamo: PLU",
+    "for_whom": "Canali di vendita",
+    "lines_h": "Linee per la cura del corpo",
+    "catalog_h": "Prodotti",
+    "tech_h": "Ingredienti e cura",
+    "products_h": "Cura del corpo",
+    "products_note": "13 varianti in quattro linee.",
+    "formats_h": "Formati",
+    "export_h": "Informazioni sui prodotti",
+    "cta_h": "Vi interessano i prodotti PLU?",
+    "cta_d": "Teranova coordina le richieste sull'assortimento e sulla documentazione per il vostro mercato.",
+    "cta_btn": "Contattateci tramite Teranova",
+    "more": "Visualizza il profilo →",
+    "verified_suppliers": "Fornitori",
+    "certs_h": "Documenti del produttore",
+    "certs_note": "Certificato ISO 22716:2007 KR004479, valido fino al 28 dicembre 2027, e documento CGMP 2026-A1-0732 del 12 maggio 2026.",
+    "gallery_h": "Fotografie ufficiali",
+    "gallery_note": ""
   }
 }

@@ -69,8 +69,6 @@
           "role": "consulente scientifico; sintesi organica e modellazione molecolare"
         }
       ],
-      "contactLabel": "",
-      "contactEmail": "",
       "sourceNote": ""
     },
     "consentNote": "L'azienda ha dato il consenso scritto per questo profilo. Il profilo utilizza i materiali ridotti forniti dall'azienda ed esclude le informazioni che l'azienda ha riservato.",
@@ -96,7 +94,6 @@
     "company_h": "Team e consulenti scientifici",
     "leadership_h": "Direzione",
     "advisors_h": "Consulenti scientifici",
-    "contact_h": "Contatto pubblico",
     "download_btn": "Sintesi dei programmi di ricerca (PDF)",
     "price_btn": "Panoramica dei programmi (PDF)",
     "pres_btn": "Presentazione aziendale (PDF)",

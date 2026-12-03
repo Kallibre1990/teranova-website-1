@@ -69,8 +69,6 @@
           "role": "bilimsel danışman; organik sentez ve moleküler modelleme"
         }
       ],
-      "contactLabel": "",
-      "contactEmail": "",
       "sourceNote": ""
     },
     "consentNote": "Şirket bu profil için yazılı onay vermiştir. Profil, şirketin sağladığı sınırlı materyalleri kullanır ve şirketin paylaşmadığı bilgileri içermez.",
@@ -96,7 +94,6 @@
     "company_h": "Ekip ve bilimsel danışmanlar",
     "leadership_h": "Yönetim",
     "advisors_h": "Bilimsel danışmanlar",
-    "contact_h": "Açık iletişim",
     "download_btn": "Araştırma programları özeti (PDF)",
     "price_btn": "Programlara genel bakış (PDF)",
     "pres_btn": "Şirket sunumu (PDF)",

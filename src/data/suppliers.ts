@@ -1075,7 +1075,6 @@ export interface SupplierUI {
   company_h?: string;
   leadership_h?: string;
   advisors_h?: string;
-  contact_h?: string;
   gallery_h?: string;
   gallery_note?: string;
   video_h?: string;
@@ -1093,10 +1092,6 @@ export interface SupplierContent {
   tech: SupplierTech[];
   formats: string[];
   exportNote: string;
-  /* Public pages of the company's own, listed only at the company's written
-     request (CONTENT-RULES §7). Weiyi Biotech asked for two technical
-     references on 08.11.2026 (T-20261108-105). */
-  references?: { title: string; items: { label: string; href: string }[] };
   /* Optional Q&A grounded only in the company's own confirmed materials
      already used elsewhere in this profile (facts/tech/terms/exportNote) —
      no new claims, prices, MOQ or contacts (T-20261116-002). */
@@ -1107,8 +1102,6 @@ export interface SupplierContent {
     history: string;
     leadership: { name: string; role: string }[];
     advisors: { name: string; role: string }[];
-    contactLabel: string;
-    contactEmail: string;
     sourceNote: string;
   };
   /* Optional band under the hero: one dated fact about the brand (a retail
@@ -1277,7 +1270,7 @@ const santeRu: SupplierContent = {
     'Парфюмированный крем для рук с пантенолом и гиалуроновой кислотой, аромат Rosewood Vanilla. Лёгкая текстура, быстро впитывается и не оставляет липкости. Объём 55 мл.',
   ],
   seoTitle: 'Dr.SANTE — косметика из Кореи · Teranova',
-  seoDesc: 'SANTE COSMETICS (Dr.SANTE) — профессиональная эстетическая косметика из Кореи. Линейки Azulene Soother, Artemisia AKA, Collagen Leader, Hyalquad Core для чувствительной и проблемной кожи. Поставки и сопровождение сделки через Teranova.',
+  seoDesc: 'Dr.SANTE — профессиональная эстетическая косметика из Кореи. Линейки Azulene Soother, Artemisia AKA, Collagen Leader, Hyalquad Core для чувствительной и проблемной кожи. Поставки и сопровождение сделки через Teranova.',
   ui: {
     profile_sup: 'Профиль поставщика',
     about_h: 'О компании',
@@ -1316,7 +1309,7 @@ const dreamcosRu: SupplierContent = {
   descriptor: 'Корейская косметическая группа: OEM/ODM-производство и собственные бренды',
   origin: 'Корея',
   about: [
-    'DREAMCOS — головная компания корейской косметической группы, которая объединяет разработку, производство и вывод брендов на международный рынок. В группу входят собственный OEM/ODM-завод Atoz International и бренд-подразделения General Brands и Celebritykorea, каждое со своим портфелем марок.',
+    'Dreamcos Group — головная компания корейской косметической группы, которая объединяет разработку, производство и вывод брендов на международный рынок. В группу входят собственный OEM/ODM-завод Atoz International и бренд-подразделения General Brands и Celebritykorea, каждое со своим портфелем марок.',
     'Группа работает как платформа полного цикла: от разработки формулы и образца до производства, упаковки, экспорта и маркетинга. Продукция поставляется в страны Азии, Северной Америки и Европы через розничные сети и маркетплейсы.',
     'Компания отмечена как экспортёр на национальном уровне и входит в число перспективных предприятий Республики Корея.',
   ],
@@ -1345,8 +1338,8 @@ const dreamcosRu: SupplierContent = {
     { label: 'Как идёт работа', value: 'Заявка → проверка и согласование Teranova → переговоры и образцы → логистика, таможня и оплата под ключ.' },
   ],
   consentNote: 'Данные и материалы предоставлены компаниями группы Dreamcos (General Brands, Inc. и Celebritykorea Corporation) и публикуются с их письменного согласия для рынков Латинской Америки. Прямые контакты производителя не раскрываются. Teranova координирует и сопровождает сделку.',
-  seoTitle: 'DREAMCOS — корейская косметическая группа · Teranova',
-  seoDesc: 'DREAMCOS — головная компания корейской косметической группы: собственный OEM/ODM-завод и бренды DUFT&DOFT, SALMON:LAB, RUDIA, LOVELYCC, LADYBIZ, NOLIE. Поставки и сопровождение сделки через Teranova.',
+  seoTitle: 'Dreamcos Group — корейская косметическая группа · Teranova',
+  seoDesc: 'Dreamcos Group — головная компания корейской косметической группы: собственный OEM/ODM-завод и бренды DUFT&DOFT, SALMON:LAB, RUDIA, LOVELYCC, LADYBIZ, NOLIE. Поставки и сопровождение сделки через Teranova.',
   ui: {
     profile_sup: 'Профиль поставщика',
     about_h: 'О компании',
@@ -1405,7 +1398,7 @@ const dongdongguriRu: SupplierContent = {
   ],
   consentNote: 'Данные и материалы предоставлены компанией DONGDONGGURIMOO CO., LTD. и публикуются с её согласия. Прямые контакты производителя не раскрываются. Teranova координирует и сопровождает сделку.',
   seoTitle: 'LEBELAGE и HEEYUL — корейская косметика оптом · Teranova',
-  seoDesc: 'DONGDONGGURIMOO — корейская косметическая компания, бренды LEBELAGE и HEEYUL: уход, маски, солнцезащита, макияж, уход за волосами. 351 позиция. Поставки и сопровождение сделки через Teranova.',
+  seoDesc: 'LEBELAGE и HEEYUL — корейские бренды косметики: уход, маски, солнцезащита, макияж, уход за волосами. 351 позиция. Поставки и сопровождение сделки через Teranova.',
   ui: {
     profile_sup: 'Профиль поставщика',
     about_h: 'О компании',
@@ -1447,7 +1440,7 @@ const ckRegeonRu: SupplierContent = {
   descriptor: 'Корейская биотех-компания: бренды HAIRREGEON и HERIBON',
   origin: 'Корея',
   about: [
-    'CK Regeon Inc. — корейская биотехнологическая компания, основанная в 2016 году в Сеуле (Yonsei Engineering Research Park). Её возглавляет профессор Kang-Yell Choi, исследователь сигнального пути Wnt с более чем двадцатилетним опытом в регенеративной науке. Косметический портфель компании объединён под именем DermaRegeon и состоит из двух линий: HAIRREGEON для профессионального канала и HERIBON для домашнего ухода.',
+    'DermaRegeon — косметический бренд корейской биотехнологической компании, основанной в 2016 году в Сеуле (Yonsei Engineering Research Park) и возглавляемой профессором Kang-Yell Choi, исследователем сигнального пути Wnt с более чем двадцатилетним опытом в регенеративной науке. Бренд состоит из двух линий: HAIRREGEON для профессионального канала и HERIBON для домашнего ухода.',
     'За обеими линиями стоят десять лет исследований Wnt-сигналинга, пять патентов в США, Евросоюзе, Корее и Китае и регуляторные уведомления, оформленные в девяти странах. Технология «WNT ON» работает через белок CXXC5: PTD-DBM и KY19382 нарушают его связывание с белком Dishevelled и восстанавливают подавленный сигнальный путь Wnt/β-catenin в клетках кожи головы. Механизм описан в рецензируемых журналах — Journal of Investigative Dermatology (2017), British Journal of Pharmacology (2020 и 2021), Cells (2023) и Journal of Experimental Medicine (2015).',
     'Важно для корректной коммуникации: опубликованные исследования описывают механизм действия компонентов на доклиническом уровне — клеточные культуры, ex vivo и пилотные наблюдения, — а не подтверждают клиническую эффективность готовых продуктов. HAIRREGEON и HERIBON выпускаются и продаются как косметические средства, а не медицинские изделия, и не позиционируются как лечение алопеции.',
   ],
@@ -1472,8 +1465,8 @@ const ckRegeonRu: SupplierContent = {
     { label: 'Как идёт работа', value: 'Заявка → проверка и согласование Teranova → переговоры и образцы → логистика, таможня и оплата под ключ.' },
   ],
   consentNote: 'Данные и материалы предоставлены компанией CK Regeon Inc. и публикуются с её письменного согласия с сохранением исходного содержания. Прайс-лист не публикуется. Прямые контакты производителя не раскрываются. Teranova координирует и сопровождает сделку.',
-  seoTitle: 'CK Regeon (DermaRegeon) — уход за кожей головы · Teranova',
-  seoDesc: 'CK Regeon — корейская биотех-компания: бренды HAIRREGEON и HERIBON, технология WNT ON, пять патентов в США, ЕС, Корее и Китае, регистрации MoCRA, CPNP, SCPN и Dermatest. Оптовые поставки и сопровождение сделки через Teranova.',
+  seoTitle: 'DermaRegeon — уход за кожей головы · Teranova',
+  seoDesc: 'DermaRegeon — корейский косметический бренд: линии HAIRREGEON и HERIBON, технология WNT ON, пять патентов в США, ЕС, Корее и Китае, регистрации MoCRA, CPNP, SCPN и Dermatest. Оптовые поставки и сопровождение сделки через Teranova.',
   ui: {
     profile_sup: 'Профиль поставщика',
     about_h: 'О компании',
@@ -1571,13 +1564,12 @@ const agingTargetRu: SupplierContent = {
     history: 'У AgingTarget есть руководство, команда синтеза новых препаратов и научный консультативный круг (на 05.10.2026).',
     leadership: [{ name: 'Dr. Kim', role: 'CEO/CTO, руководитель bio-команды' }, { name: 'Dr. Cheong', role: 'руководитель команды синтеза новых препаратов' }],
     advisors: [{ name: 'Prof. Tae Ho Lee', role: 'научный консультант; болезнь Альцгеймера' }, { name: 'Prof. Sang-Hyun Min', role: 'научный консультант; дизайн и разработка лекарств' }, { name: 'Prof. Jungho Kim', role: 'научный консультант; радиосенсибилизаторы' }, { name: 'Prof. Seongsoon Park', role: 'научный консультант; органический синтез и молекулярное моделирование' }],
-    contactLabel: '', contactEmail: '',
     sourceNote: '',
   },
   consentNote: 'Компания дала письменное согласие на профиль. Профиль собран по сокращённым материалам компании и не содержит исключённые компанией сведения.',
   seoTitle: 'AgingTarget — исследовательские программы для лицензирования · Teranova',
   seoDesc: 'AgingTarget Inc.: низкомолекулярные исследовательские кандидаты для атеросклероза и болезни Альцгеймера, на ранней стадии доклинических исследований на 05.10.2026.',
-  ui: { ...agingTargetUi, profile_sup: 'Профиль компании', about_h: 'О компании', for_whom: 'Ищет партнёров:', lines_h: 'Исследовательские программы', catalog_h: 'Программы', tech_h: 'Фокус исследований', products_h: 'Программы', products_note: 'Исследовательские кандидаты.', formats_h: 'Формат программ', export_h: 'Партнёрство', terms_h: 'Документы', download_btn: 'Сводка исследовательских программ (PDF)', price_btn: 'Обзор программ (PDF)', pres_btn: 'Презентация компании (PDF)', company_h: 'Команда и научные консультанты', leadership_h: 'Руководство', advisors_h: 'Научные консультанты', contact_h: 'Публичный контакт', cta_h: 'Интересна эта компания?', cta_d: 'Свяжитесь с Teranova, чтобы обсудить возможное партнёрство.', cta_btn: 'Связаться через Teranova', more: 'Открыть профиль →', verified_suppliers: 'Проверенные компании' },
+  ui: { ...agingTargetUi, profile_sup: 'Профиль компании', about_h: 'О компании', for_whom: 'Ищет партнёров:', lines_h: 'Исследовательские программы', catalog_h: 'Программы', tech_h: 'Фокус исследований', products_h: 'Программы', products_note: 'Исследовательские кандидаты.', formats_h: 'Формат программ', export_h: 'Партнёрство', terms_h: 'Документы', download_btn: 'Сводка исследовательских программ (PDF)', price_btn: 'Обзор программ (PDF)', pres_btn: 'Презентация компании (PDF)', company_h: 'Команда и научные консультанты', leadership_h: 'Руководство', advisors_h: 'Научные консультанты', cta_h: 'Интересна эта компания?', cta_d: 'Свяжитесь с Teranova, чтобы обсудить возможное партнёрство.', cta_btn: 'Связаться через Teranova', more: 'Открыть профиль →', verified_suppliers: 'Проверенные компании' },
 };
 
 const agingTargetEn: SupplierContent = {
@@ -1596,7 +1588,6 @@ const agingTargetEn: SupplierContent = {
     history: 'AgingTarget has a leadership team, a new-drug-synthesis team and a scientific advisory group (as of 5 October 2026).',
     leadership: [{ name: 'Dr. Kim', role: 'CEO/CTO, Bio-team Director' }, { name: 'Dr. Cheong', role: 'New Drug Synthesis Team Director' }],
     advisors: [{ name: 'Prof. Tae Ho Lee', role: 'Scientific adviser; Alzheimer’s disease' }, { name: 'Prof. Sang-Hyun Min', role: 'Scientific adviser; drug design and development' }, { name: 'Prof. Jungho Kim', role: 'Scientific adviser; radiosensitizing agents' }, { name: 'Prof. Seongsoon Park', role: 'Scientific adviser; organic synthesis and molecular modelling' }],
-    contactLabel: '', contactEmail: '',
     sourceNote: '',
   },
   consentNote: 'The company gave written consent for this profile. It uses the company’s reduced materials and excludes information the company reserved.',
@@ -1606,7 +1597,7 @@ const agingTargetEn: SupplierContent = {
      block via the spread above — every non-ru locale showed Russian chrome
      (headings, buttons) around English/machine-locale body text
      (T-20261016-054). */
-  ui: { ...agingTargetUi, company_h: 'Team and scientific advisers', leadership_h: 'Leadership', advisors_h: 'Scientific advisers', contact_h: 'Public contact' },
+  ui: { ...agingTargetUi, company_h: 'Team and scientific advisers', leadership_h: 'Leadership', advisors_h: 'Scientific advisers' },
 };
 
 export const suppliers: SupplierProfile[] = [
@@ -2642,9 +2633,11 @@ export const suppliers: SupplierProfile[] = [
     slug: 'maoom',
     category: 'cosmetics',
     country: 'kr',
-    /* Заголовком идёт бренд: покупатель ищет MAOOM, а не юрлицо. Юрлицо
-       SkinRoom Co., Ltd. названо в тексте профиля и на второй странице. */
-    name: 'MAOOM',
+    /* Заголовком идёт бренд: покупатель ищет MAOOM, а не юрлицо. Юрлицо —
+       SkinRoom Co., Ltd.; R-087 (01.12.2026) называет его один раз, в
+       автосноске, а не в тексте профиля (старая версия этого комментария
+       предполагала обратное — устарела с приходом правила). */
+    name: 'SkinRoom Co., Ltd.',
     brand: 'MAOOM by SkinRoom',
     status: 'provided',
     /* Гамма взята с их же пакшотов: серебристый тюбик, алый логотип, почти белый
