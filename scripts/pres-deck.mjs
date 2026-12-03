@@ -9,7 +9,7 @@
    сами. Заглавные буквы к названиям брендов не применяем — турецкая локаль
    ломает на них i → İ (LICORNE → LİCORNE). */
 
-import { brandOwnerFootnote } from '../src/i18n/brand-owner-footnote.mjs';
+import { pdfOwnerNote } from './supplier-pdf-disclosure.mjs';
 
 export const esc = (s) =>
   String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -44,7 +44,7 @@ export const chips = (arr, cls = 'chip') =>
 /* R-087 (T-20261201-078): who owns the brand is one small line on the deck's
    last page, below the CTA — the cover (h1 below) stays brand-only. */
 function brandNote(cfg, lang) {
-  const note = brandOwnerFootnote(lang, cfg.brand, cfg.supplier);
+  const note = pdfOwnerNote(lang, cfg.brand, cfg.supplier);
   return note ? `<div class="brand-note">${bidiSafe(note, lang)}</div>` : '';
 }
 

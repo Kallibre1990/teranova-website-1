@@ -1,8 +1,9 @@
+import { checkPdfFile } from './supplier-pdf-disclosure.mjs';
 // R-087 (Антон, 01.12.2026): наверху и в карточках покупатель видит только
 // бренд; кому он принадлежит — одна мелкая сноска в самом конце страницы
 // профиля. Постбилд-проверка читает реальный dist, а не логику сортировки
 // (ту проверяет check-supplier-brand-order.mjs).
-import { existsSync, readFileSync } from 'node:fs';
+import { readdirSync, existsSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { build } from 'esbuild';
 import { publicLocaleCodes } from '../src/i18n/locale-policy.mjs';
@@ -403,6 +404,20 @@ async function main() {
     }
   }
 
+  let pdfCount = 0;
+  const docs = resolve(dist, 'docs');
+  const files = existsSync(docs) ? readdirSync(docs) : [];
+  for (const supplier of api.visibleSuppliers) {
+    const linked = new Set(['termsFile', 'priceFile', 'presFile'].flatMap((field) => Object.values(supplier[field] || {})).map((p) => p.split('/').at(-1)));
+    for (const name of linked) if (!files.includes(name)) fail.push(`${supplier.slug}: linked PDF missing: ${name}`);
+    for (const name of files.filter((f) => f.startsWith(`${supplier.slug}-`) && /-(?:presentation|terms|price|catalog)-[a-z]{2}\.pdf$/.test(f))) {
+      const locale = name.match(/-([a-z]{2})\.pdf$/)[1];
+      for (const issue of await checkPdfFile(resolve(docs, name), { brandField: supplier.brand, companyName: supplier.name, locale })) fail.push(`${name}: ${issue}`);
+      pdfCount++;
+    }
+  }
+  if (!pdfCount) fail.push('No supplier PDFs checked');
+  console.log(`PDF disclosure: ${pdfCount} documents checked`);
   if (fail.length) { console.error(fail.join('\n')); process.exit(1); }
   console.log(`supplier brand disclosure OK: ${checked} cosmetics profile pages checked across ${publicLocaleCodes.length} locales against dist, full content/JSON-LD check on every brand-differs-from-company slug, no exceptions.`);
 }
