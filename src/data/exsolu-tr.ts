@@ -1,10 +1,10 @@
 // Turkish draft translated from the restricted public projection.
 export const turkishCopy = {
-  company: 'NOVAMEDINTL / EXSOLU', professionalTitle: 'Profesyonel kozmetik bakım', skincare: 'Günlük cilt bakımı',
+  company: 'EXSOLU', professionalTitle: 'Profesyonel kozmetik bakım', skincare: 'Günlük cilt bakımı',
   about: 'EXSOLU markamız altında profesyonel kozmetik ürünler ve günlük cilt bakım ürünleri geliştiriyor ve üretiyoruz. Formül araştırması, özel OEM/ODM geliştirme ve üretimde kalite kontrolü çalışmalarımızın bir parçasıdır.',
   story: 'EXSOLU adı, “Extraordinary” ve “Solution” sözcüklerini bir araya getirir. Günlük ev bakımı için EXSOLU cilt bakım serimizi sunuyoruz.',
   ingredients: 'Başlıca bileşenler', description: 'Ürün açıklaması', pack: 'Ambalaj',
-  attribution: 'Aşağıdaki açıklamalar ve etkiler, NOVAMEDINTL tarafından ürün belgelerinde belirtilmiştir. Bunlar kozmetik ürün açıklamalarıdır; bağımsız olarak doğrulanmış klinik sonuçlar değildir.',
+  attribution: 'Aşağıdaki açıklamalar ve etkiler, ürün belgelerinden alınan kozmetik ürün açıklamalarıdır; bağımsız olarak doğrulanmış klinik sonuçlar değildir.',
   caution: 'Profesyonel serimiz için standart kozmetik belgeleri sağlıyoruz. Ürün sınıflandırması ve izin verilen kullanım, hedef pazara bağlıdır. Ürün talimatlarına uyun; bu katalog bir tedavi protokolü sunmaz.',
   compositionNote: 'Ürün belgelerimizde açıklanan bazı bileşenler burada gösterilmiştir. Bu listeler tam INCI beyanının yerini tutmaz.',
   professional: 'Profesyonel serimizde biyopolimerler, eksozomlar ve cilt ile saç derisi bakımına yönelik bileşenler içeren formüller dahil 17 ürün sunuyoruz.',

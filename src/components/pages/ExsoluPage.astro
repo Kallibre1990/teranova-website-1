@@ -40,7 +40,7 @@ const products = view === 'company' ? [] : c.skincareProducts
   }));
 const jsonLd = [organization, breadcrumb, ...products];
 ---
-<Base lang={lang} path={path} title={title + ' | EXSOLU'} description={description} theme="beauty" jsonLd={jsonLd}>
+<Base lang={lang} path={path} title={view === 'company' ? title : title + ' | EXSOLU'} description={description} theme="beauty" jsonLd={jsonLd}>
   <div class="exsolu-surface">
   <nav class="exsolu-nav">
     {links.map(link => <a href={localizePath(link.path, lang)} aria-current={link.view === view ? 'page' : undefined}>{link.label}</a>)}

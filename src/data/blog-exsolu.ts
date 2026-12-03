@@ -23,7 +23,7 @@ export const exsoluPosts: BlogPost[] = [
     "sources": [],
     "i18n": {
       "ru": {
-        "title": "NOVAMEDINTL и EXSOLU: как мы создаём средства для ежедневного ухода",
+        "title": "EXSOLU: как мы создаём средства для ежедневного ухода",
         "excerpt": "Мы разрабатываем косметические рецептуры, работаем с OEM/ODM и контролируем качество производства. В нашей линейке EXSOLU Skincare пять средств: ночная маска и четыре сыворотки.",
         "seoTitle": "NOVAMEDINTL и EXSOLU: компания и пять средств ухода · Teranova",
         "seoDesc": "Наша работа с рецептурами, OEM/ODM и качеством. Пять средств EXSOLU Skincare, их ингредиенты и форматы.",
@@ -60,7 +60,7 @@ export const exsoluPosts: BlogPost[] = [
         ]
       },
       "en": {
-        "title": "NOVAMEDINTL and EXSOLU: how we develop everyday skincare",
+        "title": "EXSOLU: how we develop everyday skincare",
         "excerpt": "We develop cosmetic formulations, provide OEM/ODM development and oversee production quality. Our EXSOLU Skincare range comprises five products: an overnight mask and four serums.",
         "seoTitle": "NOVAMEDINTL and EXSOLU: our company and five skincare products · Teranova",
         "seoDesc": "Our formulation, OEM/ODM and quality work. The five EXSOLU Skincare products, their ingredients and formats.",
@@ -97,7 +97,7 @@ export const exsoluPosts: BlogPost[] = [
         ]
       },
       "ko": {
-        "title": "NOVAMEDINTL과 EXSOLU: 데일리 스킨케어를 개발하는 과정",
+        "title": "EXSOLU: 데일리 스킨케어를 개발하는 과정",
         "excerpt": "저희는 화장품 처방을 개발하고 OEM/ODM 개발과 생산 품질 관리를 수행합니다. EXSOLU Skincare는 오버나이트 마스크와 세럼 네 가지로 구성된 다섯 제품의 라인입니다.",
         "seoTitle": "NOVAMEDINTL과 EXSOLU: 회사 소개와 스킨케어 5종 · Teranova",
         "seoDesc": "저희의 처방 연구, OEM/ODM 및 품질 관리와 EXSOLU Skincare 5종의 성분과 용량을 소개합니다.",
@@ -134,7 +134,7 @@ export const exsoluPosts: BlogPost[] = [
         ]
       },
       "ja": {
-        "title": "NOVAMEDINTLとEXSOLU：毎日のスキンケアを開発する私たちの仕事",
+        "title": "EXSOLU：毎日のスキンケアを開発する私たちの仕事",
         "excerpt": "私たちは化粧品処方の開発、OEM/ODM開発、生産品質の管理に取り組んでいます。EXSOLU Skincareは、ナイトマスクと4種類の美容液からなる5製品のラインです。",
         "seoTitle": "NOVAMEDINTLとEXSOLU：会社紹介と5つのスキンケア製品 · Teranova",
         "seoDesc": "私たちの処方開発、OEM/ODM、品質管理と、EXSOLU Skincareの5製品の成分・容量をご紹介します。",
@@ -171,7 +171,7 @@ export const exsoluPosts: BlogPost[] = [
         ]
       },
       "zh": {
-        "title": "NOVAMEDINTL 与 EXSOLU：我们如何开发日常护肤产品",
+        "title": "EXSOLU：我们如何开发日常护肤产品",
         "excerpt": "我们开发化妆品配方，提供 OEM/ODM 开发，并管理生产质量。EXSOLU Skincare 系列包含五款产品：一款睡眠面膜和四款精华液。",
         "seoTitle": "NOVAMEDINTL 与 EXSOLU：公司及五款护肤产品 · Teranova",
         "seoDesc": "介绍我们的配方研究、OEM/ODM 和质量管理，以及 EXSOLU Skincare 五款产品的成分与规格。",
@@ -208,7 +208,7 @@ export const exsoluPosts: BlogPost[] = [
         ]
       },
       "de": {
-        "title": "NOVAMEDINTL und EXSOLU: Wie wir Hautpflege für den Alltag entwickeln",
+        "title": "EXSOLU: Wie wir Hautpflege für den Alltag entwickeln",
         "excerpt": "Wir entwickeln kosmetische Rezepturen, bieten OEM/ODM-Entwicklung und überwachen die Produktionsqualität. Unsere Linie EXSOLU Skincare umfasst fünf Produkte: eine Nachtmaske und vier Seren.",
         "seoTitle": "NOVAMEDINTL und EXSOLU: unser Unternehmen und fünf Pflegeprodukte · Teranova",
         "seoDesc": "Unsere Arbeit an Rezepturen, OEM/ODM und Qualität. Die fünf Produkte von EXSOLU Skincare, ihre Inhaltsstoffe und Größen.",
@@ -245,7 +245,7 @@ export const exsoluPosts: BlogPost[] = [
         ]
       },
       "fr": {
-        "title": "NOVAMEDINTL et EXSOLU : comment nous développons les soins du quotidien",
+        "title": "EXSOLU : comment nous développons les soins du quotidien",
         "excerpt": "Nous développons des formules cosmétiques, proposons le développement OEM/ODM et assurons le suivi de la qualité de production. Notre gamme EXSOLU Skincare réunit cinq produits : un masque de nuit et quatre sérums.",
         "seoTitle": "NOVAMEDINTL et EXSOLU : notre entreprise et cinq soins · Teranova",
         "seoDesc": "Notre travail sur les formules, l’OEM/ODM et la qualité. Les cinq soins EXSOLU Skincare, leurs ingrédients et formats.",
@@ -282,7 +282,7 @@ export const exsoluPosts: BlogPost[] = [
         ]
       },
       "it": {
-        "title": "NOVAMEDINTL ed EXSOLU: come sviluppiamo la skincare quotidiana",
+        "title": "EXSOLU: come sviluppiamo la skincare quotidiana",
         "excerpt": "Sviluppiamo formule cosmetiche, offriamo sviluppo OEM/ODM e seguiamo la qualità produttiva. La nostra linea EXSOLU Skincare comprende cinque prodotti: una maschera notte e quattro sieri.",
         "seoTitle": "NOVAMEDINTL ed EXSOLU: la nostra azienda e cinque prodotti skincare · Teranova",
         "seoDesc": "Il nostro lavoro su formule, OEM/ODM e qualità. I cinque prodotti EXSOLU Skincare, gli ingredienti e i formati.",
@@ -319,7 +319,7 @@ export const exsoluPosts: BlogPost[] = [
         ]
       },
       "es": {
-        "title": "NOVAMEDINTL y EXSOLU: cómo desarrollamos el cuidado diario de la piel",
+        "title": "EXSOLU: cómo desarrollamos el cuidado diario de la piel",
         "excerpt": "Desarrollamos fórmulas cosméticas, ofrecemos desarrollo OEM/ODM y supervisamos la calidad de producción. Nuestra línea EXSOLU Skincare incluye cinco productos: una mascarilla nocturna y cuatro sérums.",
         "seoTitle": "NOVAMEDINTL y EXSOLU: nuestra empresa y cinco productos de cuidado · Teranova",
         "seoDesc": "Nuestro trabajo con fórmulas, OEM/ODM y calidad. Los cinco productos EXSOLU Skincare, sus ingredientes y formatos.",
@@ -356,7 +356,7 @@ export const exsoluPosts: BlogPost[] = [
         ]
       },
       "pt": {
-        "title": "NOVAMEDINTL e EXSOLU: como desenvolvemos o cuidado diário da pele",
+        "title": "EXSOLU: como desenvolvemos o cuidado diário da pele",
         "excerpt": "Desenvolvemos fórmulas cosméticas, oferecemos desenvolvimento OEM/ODM e acompanhamos a qualidade da produção. Nossa linha EXSOLU Skincare reúne cinco produtos: uma máscara noturna e quatro séruns.",
         "seoTitle": "NOVAMEDINTL e EXSOLU: nossa empresa e cinco produtos de cuidado · Teranova",
         "seoDesc": "Nosso trabalho com fórmulas, OEM/ODM e qualidade. Os cinco produtos EXSOLU Skincare, seus ingredientes e formatos.",
@@ -393,7 +393,7 @@ export const exsoluPosts: BlogPost[] = [
         ]
       },
       "tr": {
-        "title": "NOVAMEDINTL ve EXSOLU: günlük cilt bakımını nasıl geliştiriyoruz?",
+        "title": "EXSOLU: günlük cilt bakımını nasıl geliştiriyoruz?",
         "excerpt": "Kozmetik formüller geliştiriyor, OEM/ODM geliştirme hizmeti sunuyor ve üretim kalitesini takip ediyoruz. EXSOLU Skincare serimiz bir gece maskesi ve dört serumdan oluşan beş ürün içeriyor.",
         "seoTitle": "NOVAMEDINTL ve EXSOLU: şirketimiz ve beş cilt bakım ürünü · Teranova",
         "seoDesc": "Formül, OEM/ODM ve kalite çalışmalarımız. EXSOLU Skincare serisindeki beş ürünün içerikleri ve boyutları.",
@@ -430,7 +430,7 @@ export const exsoluPosts: BlogPost[] = [
         ]
       },
       "ar": {
-        "title": "NOVAMEDINTL وEXSOLU: كيف نطوّر العناية اليومية بالبشرة",
+        "title": "EXSOLU: كيف نطوّر العناية اليومية بالبشرة",
         "excerpt": "نطوّر تركيبات تجميلية، ونقدّم خدمات تطوير OEM/ODM، ونتابع جودة الإنتاج. يضم خط EXSOLU Skincare لدينا خمسة منتجات: قناعًا ليليًا وأربعة أمصال.",
         "seoTitle": "NOVAMEDINTL وEXSOLU: شركتنا وخمسة منتجات للعناية بالبشرة · Teranova",
         "seoDesc": "عملنا في تطوير التركيبات وOEM/ODM والجودة. منتجات EXSOLU Skincare الخمسة ومكوّناتها وأحجامها.",
@@ -467,7 +467,7 @@ export const exsoluPosts: BlogPost[] = [
         ]
       },
       "he": {
-        "title": "NOVAMEDINTL ו-EXSOLU: כך אנחנו מפתחים טיפוח עור יומיומי",
+        "title": "EXSOLU: כך אנחנו מפתחים טיפוח עור יומיומי",
         "excerpt": "אנחנו מפתחים פורמולות קוסמטיות, מציעים פיתוח OEM/ODM ומפקחים על איכות הייצור. קו EXSOLU Skincare שלנו כולל חמישה מוצרים: מסכת לילה וארבעה סרומים.",
         "seoTitle": "NOVAMEDINTL ו-EXSOLU: החברה שלנו וחמישה מוצרי טיפוח · Teranova",
         "seoDesc": "העבודה שלנו על פורמולות, OEM/ODM ואיכות. חמשת מוצרי EXSOLU Skincare, המרכיבים והנפחים.",
@@ -504,7 +504,7 @@ export const exsoluPosts: BlogPost[] = [
         ]
       },
       "hi": {
-        "title": "NOVAMEDINTL और EXSOLU: हम रोज़मर्रा की त्वचा देखभाल के उत्पाद कैसे विकसित करते हैं",
+        "title": "EXSOLU: हम रोज़मर्रा की त्वचा देखभाल के उत्पाद कैसे विकसित करते हैं",
         "excerpt": "हम कॉस्मेटिक फ़ॉर्मूले विकसित करते हैं, OEM/ODM विकास की सुविधा देते हैं और उत्पादन की गुणवत्ता की निगरानी करते हैं। हमारी EXSOLU Skincare लाइन में एक नाइट मास्क और चार सीरम सहित पाँच उत्पाद हैं।",
         "seoTitle": "NOVAMEDINTL और EXSOLU: हमारी कंपनी और पाँच त्वचा देखभाल उत्पाद · Teranova",
         "seoDesc": "फ़ॉर्मूला, OEM/ODM और गुणवत्ता पर हमारा काम। EXSOLU Skincare के पाँच उत्पाद, उनके घटक और आकार।",

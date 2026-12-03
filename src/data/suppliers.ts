@@ -1211,7 +1211,7 @@ const santeRu: SupplierContent = {
   descriptor: 'Профессиональная эстетическая косметика из Кореи',
   origin: 'Корея',
   about: [
-    'SANTE COSMETICS (бренд Dr.SANTE) — корейский эстетический бренд с более чем 20-летней историей (с 2003 года). Компания разрабатывает и производит профессиональную уходовую косметику, сочетая многолетний практический опыт, профессиональные знания и внимание к здоровью кожи.',
+    'Dr.SANTE — корейский эстетический бренд с более чем 20-летней историей (с 2003 года). Компания разрабатывает и производит профессиональную уходовую косметику, сочетая многолетний практический опыт, профессиональные знания и внимание к здоровью кожи.',
     'Философия бренда — здоровье и красота кожи одновременно. Продукция создаётся для профессионального сегмента и ориентирована на чувствительную, сухую, раздражённую и возрастную кожу.',
   ],
   facts: ['С 2003 года', 'Собственная разработка и производство', 'Экспорт в 30+ стран', '8 000+ салонов и клиник', 'Профессиональный сегмент'],
@@ -1276,7 +1276,7 @@ const santeRu: SupplierContent = {
     'Уход для волос той же линии: гуайазулен и эко-керамидное масло смягчают волосы и облегчают расчёсывание. Флакон 500 мл и стики 5 мл.',
     'Парфюмированный крем для рук с пантенолом и гиалуроновой кислотой, аромат Rosewood Vanilla. Лёгкая текстура, быстро впитывается и не оставляет липкости. Объём 55 мл.',
   ],
-  seoTitle: 'SANTE COSMETICS (Dr.SANTE) — косметика из Кореи · Teranova',
+  seoTitle: 'Dr.SANTE — косметика из Кореи · Teranova',
   seoDesc: 'SANTE COSMETICS (Dr.SANTE) — профессиональная эстетическая косметика из Кореи. Линейки Azulene Soother, Artemisia AKA, Collagen Leader, Hyalquad Core для чувствительной и проблемной кожи. Поставки и сопровождение сделки через Teranova.',
   ui: {
     profile_sup: 'Профиль поставщика',
@@ -1380,7 +1380,7 @@ const dongdongguriRu: SupplierContent = {
   descriptor: 'Корейская косметическая компания: бренды LEBELAGE и HEEYUL',
   origin: 'Корея',
   about: [
-    'DONGDONGGURIMOO CO., LTD. — корейская косметическая компания из Сеула, владелец брендов LEBELAGE и HEEYUL. LEBELAGE — бренд ухода за кожей и декоративной косметики с акцентом на натуральные и функциональные составы. HEEYUL — специализированный бренд по уходу за волосами, включая линию против выпадения.',
+    'LEBELAGE и HEEYUL — два бренда корейской косметической компании из Сеула. LEBELAGE — бренд ухода за кожей и декоративной косметики с акцентом на натуральные и функциональные составы. HEEYUL — специализированный бренд по уходу за волосами, включая линию против выпадения.',
     'Ассортимент охватывает полный цикл ухода: очищение, тонеры, эссенции и ампулы, кремы и сыворотки, тканевые маски и патчи, солнцезащиту, уход за телом и руками, а также декоративную косметику и парфюмерию. Действующий прайс включает 351 товарную позицию в 30 категориях.',
     'Продукция поставляется на зарубежные рынки, включая Россию и страны Юго-Восточной Азии. Для части позиций указаны регистрационные номера MoCRA (США), CPNP (ЕС) и SCPN (Великобритания).',
   ],
@@ -1550,7 +1550,7 @@ const agingTargetRu: SupplierContent = {
   descriptor: 'Корейский разработчик низкомолекулярных кандидатов для атеросклероза и болезни Альцгеймера.',
   origin: 'Корея',
   about: [
-    'AgingTarget Inc. — корейская компания, разрабатывающая низкомолекулярные лекарственные кандидаты. На 05.10.2026 её две программы НИОКР посвящены «разработке принципиально новых антиатеросклеротических препаратов, воздействующих на старение сосудов» и «разработке мультитаргетного препарата против болезни Альцгеймера».',
+    'AgingTarget — корейская компания, разрабатывающая низкомолекулярные лекарственные кандидаты. На 05.10.2026 её две программы НИОКР посвящены «разработке принципиально новых антиатеросклеротических препаратов, воздействующих на старение сосудов» и «разработке мультитаргетного препарата против болезни Альцгеймера».',
     'Оба кандидата в настоящее время находятся на ранней стадии доклинических исследований.',
   ],
   facts: [
@@ -1585,7 +1585,7 @@ const agingTargetEn: SupplierContent = {
   tagline: 'Research programs for licensing',
   descriptor: 'Korean developer of small-molecule candidates for atherosclerosis and Alzheimer’s disease.',
   origin: 'Korea',
-  about: ['AgingTarget Inc. is a Korean company developing small-molecule drug candidates. As of 5 October 2026, its two R&D programs address "Development of novel anti-atherosclerotic drugs targeting vascular senescence" and "Development of multi-targeting anti-Alzheimer\'s drugs".', 'Both of these new drug candidates are currently in the early stages of preclinical trials.'],
+  about: ['AgingTarget is a Korean company developing small-molecule drug candidates. As of 5 October 2026, its two R&D programs address "Development of novel anti-atherosclerotic drugs targeting vascular senescence" and "Development of multi-targeting anti-Alzheimer\'s drugs".', 'Both of these new drug candidates are currently in the early stages of preclinical trials.'],
   facts: ['Two R&D programs: atherosclerosis and Alzheimer’s disease', 'Small-molecule candidates', 'Preclinical trial, as of 5 October 2026', 'Licensing-out after preclinical trial or phase 1 clinical trial'],
   channels: ['Pharmaceutical companies for licensing-in', 'Investors', 'Collaborative research partners', 'Technology-transfer and market-entry partners'],
   lines: [{ name: 'Atherosclerosis', note: 'Small-molecule research candidate associated with vascular ageing.' }, { name: 'Alzheimer’s disease', note: 'Small-molecule research candidate in the early stages of preclinical trials.' }],
