@@ -1737,7 +1737,7 @@ export const suppliers: SupplierProfile[] = [
     slug: 'dreamcos',
     category: 'cosmetics',
     name: 'DREAMCOS',
-    brand: 'Dreamcos Group',
+    brand: 'DREAMCOS',
     legalRole: 'owner',
     status: 'visited',
     visitDate: '2026-07-31',
