@@ -6,19 +6,19 @@
 // has no brand at all (R-087 needs a brand to show in h1/title/the catalog
 // card — there is nothing to disclose a footnote about without one).
 //
-// PDF text is extracted with poppler's `pdftotext` (T-20261201-080 review
-// round 2: this used to be an optional, manually-run extra — a leaked PDF
-// would not fail a plain `npm run build`. It is now mandatory: this check
-// refuses to report clean if the PDF corpus can't be read at all, rather
-// than silently skipping it). If `pdftotext` is missing from PATH, install
-// poppler-utils (`brew install poppler` / `apt-get install poppler-utils`)
-// — or, if that is genuinely unavailable in a given build environment, pass
-// a directory of pre-extracted `pdftotext -layout` .txt files as the third
-// argument instead.
+// PDF text is extracted with the pure-JS `pdf-parse` package, not a system
+// `pdftotext` binary (T-20261201-080 round 3: the earlier pdftotext-based
+// version passed locally but broke every Cloudflare Pages build, since
+// poppler-utils isn't installed there and the check could not fall back —
+// a mandatory check that only runs on one machine is not actually
+// mandatory). pdf-parse has no native/binary dependency, so it runs the
+// same way in any Node 22 environment, including the Cloudflare build
+// container. The pre-extracted-text-dir override (arg 3) is kept for the
+// rare case a PDF truly can't be parsed by it.
 import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import { resolve, join, extname } from 'node:path';
-import { execFileSync } from 'node:child_process';
 import { build } from 'esbuild';
+import pdfParse from 'pdf-parse';
 import { stripNonVisibleText } from './check-supplier-brand-disclosure.mjs';
 
 const dist = resolve(process.argv[2] ?? 'dist');
@@ -119,7 +119,7 @@ export function findContactLeaks(text) {
     { file, text }. Throws (never returns empty-and-silent) if the corpus
     can't be read, so a missing extractor or an empty docs folder can never
     masquerade as "clean" (T-20261201-080 review round 2). */
-function extractPdfTexts() {
+async function extractPdfTexts() {
   if (pdfTextDir) {
     const texts = walk(pdfTextDir, ['.txt']);
     if (!texts.length) {
@@ -134,18 +134,26 @@ function extractPdfTexts() {
   if (!pdfFiles.length) {
     throw new Error(`no PDFs found under ${PDF_DIR} — expected the supplier PDF corpus; refusing to pass a check with nothing checked`);
   }
-  return pdfFiles.map((file) => {
+  const out = [];
+  for (const file of pdfFiles) {
     let text;
     try {
-      text = execFileSync('pdftotext', ['-layout', file, '-'], { encoding: 'utf8', maxBuffer: 1024 * 1024 * 64 });
+      const data = await pdfParse(readFileSync(file));
+      // pdf-parse (pdfjs-dist) occasionally renders the "." in our own
+      // "teranovagroup.com" footer/credit line as a plain space depending
+      // on the font run (confirmed: poppler's pdftotext never does this,
+      // the same string elsewhere in the same PDF keeps its dot). That
+      // turns our own domain into a bogus "@teranovagroup" handle/leak
+      // finding. Restore the dot for this one known, our-own-domain-only
+      // artifact — it can never be used to hide a real supplier leak,
+      // since it only ever reconstructs OUR domain, never a supplier's.
+      text = data.text.replace(/teranovagroup\s+(com)\b/gi, 'teranovagroup.$1');
     } catch (err) {
-      throw new Error(
-        `pdftotext failed on ${file} — this mandatory PDF leak check needs poppler-utils' "pdftotext" on PATH ` +
-        `(brew install poppler / apt-get install poppler-utils), or pass a pre-extracted text dir as arg 3: ${err.message}`
-      );
+      throw new Error(`pdf-parse failed on ${file} — this mandatory PDF leak check could not read it, or pass a pre-extracted text dir as arg 3: ${err.message}`);
     }
-    return { file, text };
-  });
+    out.push({ file, text });
+  }
+  return out;
 }
 
 function walk(dir, exts) {
@@ -263,7 +271,7 @@ async function main() {
     for (const leak of findContactLeaks(visible)) fail.push(`${page.replace(dist + '/', '')}: ${leak}`);
   }
 
-  const pdfTexts = extractPdfTexts();
+  const pdfTexts = await extractPdfTexts();
   for (const { file, text } of pdfTexts) {
     for (const leak of findContactLeaks(text)) fail.push(`${file}: ${leak}`);
   }
