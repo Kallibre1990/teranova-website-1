@@ -71,7 +71,11 @@ function brandFromSite() {
 const SITE_BRAND = brandFromSite();
 // Use exactly the data resolved by the website, including inline Russian copy.
 const bundle = await build({
-  stdin: { contents: "export { suppliers, supplierContent } from './src/data/suppliers';", resolveDir: ROOT, loader: 'ts' },
+  stdin: {
+    contents: "export { suppliers, supplierContent } from './src/data/suppliers';"
+      + " export { compareByBrand } from './src/data/brandSort';",
+    resolveDir: ROOT, loader: 'ts',
+  },
   bundle: true, write: false, platform: 'node', format: 'esm', logLevel: 'silent',
 });
 const siteAPI = await import(`data:text/javascript;base64,${Buffer.from(bundle.outputFiles[0].text).toString('base64')}`);
@@ -1122,8 +1126,13 @@ async function toPDF(html, outfile) {
 function hash(s) { let h = 0; for (let i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) | 0; return h; }
 
 const only = process.argv[2]; // optional supplier id filter
-const targets = only ? SUPPLIERS.filter((s) => s.id === only) : SUPPLIERS;
+const targets = only ? SUPPLIERS.filter((s) => s.id === only) : SUPPLIERS.slice();
 if (only && targets.length === 0) { console.error(`Unknown supplier id: ${only}`); process.exit(1); }
+
+/* Same key as the storefront (compareByBrand, src/data/brandSort.ts,
+   R-085/086) — PDFs now generate in the site's brand order instead of
+   SUPPLIERS' manual listing order. */
+targets.sort((a, b) => siteAPI.compareByBrand(siteSupplier(a), siteSupplier(b)));
 
 let n = 0;
 for (const cfg of targets) {
