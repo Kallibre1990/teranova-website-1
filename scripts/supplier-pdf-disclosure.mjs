@@ -12,14 +12,19 @@ export function pdfOwnerNote(lang, brand, company) {
   return brandOwnerFootnote(lang, brand, company);
 }
 // Poppler can insert line wraps and directional isolates in multilingual PDFs.
-const normalize = (s) => s.normalize('NFKC').replace(/[​-‏‪-‮⁦-⁩]/g, '').replace(/\s+/g, '').toLowerCase();
+const stripInvisible = (s) => s.normalize('NFKC').replace(/[​-‏‪-‮⁦-⁩]/g, '');
+const normalize = (s) => stripInvisible(s).replace(/\s+/g, '').toLowerCase();
 // Chrome's print-to-PDF stores RTL (ar/he) paragraphs in visual glyph order, so poppler
 // can hand back a correctly placed Arabic/Hebrew footnote with its word blocks reshuffled
 // relative to how it was authored — exact substring matching then reports it as "missing"
 // or reports the company name as "leaked" out of its own (reordered) footnote text.
 // Individual words survive the reorder intact, so an order-independent word check is the
 // bidi-safe fallback for real cases (cellaheal/kift ar PDFs, T-20261203-022).
-const WORDS = (s) => s.normalize('NFKC').toLowerCase().match(/[\p{L}\p{N}]+/gu) || [];
+// Poppler's space-insertion heuristic can also drop the space at a Hebrew/Arabic-to-Latin
+// script boundary once isolates are stripped (e.g. "לחברת ESTC" extracts as "לחברתESTC") —
+// split on the boundary itself so the embedded Latin name still comes out as its own word.
+const scriptBoundary = (s) => s.replace(/([֐-׿؀-ۿיִ-﷿ﹰ-﻿ऀ-ॿ])(?=[A-Za-z0-9])|([A-Za-z0-9])(?=[֐-׿؀-ۿיִ-﷿ﹰ-﻿ऀ-ॿ])/gu, '$1$2 ');
+const WORDS = (s) => scriptBoundary(stripInvisible(s)).toLowerCase().match(/[\p{L}\p{N}]+/gu) || [];
 const wordSet = (s) => new Set(WORDS(s));
 const hasAllWords = (set, words) => words.length > 0 && words.every((w) => set.has(w));
 
