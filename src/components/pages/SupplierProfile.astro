@@ -1111,6 +1111,17 @@ function monogram(name: string): string {
   .sp[data-supplier='acfit'] .sp-visit__note { margin-top: 20px; }
   @media (max-width: 820px) { .sp-visit { grid-template-columns: repeat(2, 1fr); } }
   @media (max-width: 820px) { .sp[data-supplier='acfit'] .sp-visit { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; } }
+  /* NAAP: в галерее — длинные вертикальные инфографики марки (описание крема и
+     испытания). Превью показывают верх картинки в вертикальной рамке, а в
+     просмотрщике картинка идёт во всю ширину и прокручивается, иначе мелкий
+     текст инфографики не прочитать. */
+  .sp[data-supplier='naap'] .sp-visit { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .sp[data-supplier='naap'] .sp-visit__i { aspect-ratio: 3 / 4; background: #fff; }
+  .sp[data-supplier='naap'] .sp-visit__i img { object-position: top; }
+  .sp[data-supplier='naap'] .sp-lb { overflow-y: auto; place-items: start center; }
+  .sp[data-supplier='naap'] .sp-lb__fig { padding-block: 48px; }
+  .sp[data-supplier='naap'] .sp-lb__fig img { max-height: none; }
+  @media (max-width: 820px) { .sp[data-supplier='naap'] .sp-visit { gap: 8px; } }
 
   /* minmax(0,…) и min-width:0 обязательны: подставленный плеер имеет собственную
      ширину 1280 px, и без них колонка растягивается под неё, выламывая сетку. */

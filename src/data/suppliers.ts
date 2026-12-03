@@ -4230,10 +4230,24 @@ export const suppliers: SupplierProfile[] = [
        предложения (там уже есть поставщики бренда). CPNP указан только у
        Reti Core 2.0 и Reju Core 4.0 (номера из прайс-листа компании,
        раздел D). Цены и MOQ не публикуются. T-20261130-082
-       (из T-20261130-041). */
+       (из T-20261130-041).
+       02.12.2026 (msg 1a23446b85488432) Инна: страницу проверили, «все
+       верно»; эксклюзивные страны теперь Япония, Ближний Восток, Индия,
+       Мьянма, Россия, Узбекистан, Монголия, Турция — добавлены в пункт
+       «Территории» к Парагваю и Бразилии. По её просьбе добавлены три
+       картинки и видео по крему Layer Shield (оригиналы:
+       _MATERIALY_POSTAVSHCHIKOV/GNE_NAAP/2026-12-02_Инна_крем_видео/). */
     brandColors: { deep: '#2a2420', sky: '#E8DCC8', accent: '#B98A52', bg: '#FAF6EE' },
     logoUrl: '/img/suppliers/naap/logo.png',
     catalog: naapCatalog,
+    gallery: [
+      '/img/suppliers/naap/gallery/layer-shield-cream-overview.webp',
+      '/img/suppliers/naap/gallery/layer-shield-cream-tests.webp',
+      '/img/suppliers/naap/gallery/layer-shield-cream-before-after.webp',
+    ],
+    videos: [
+      { src: '/video/naap/layer-shield-moisture-test.mp4', poster: '/video/naap/layer-shield-moisture-test.jpg', name: 'Layer Shield Cream' },
+    ],
     certs: [],
     i18n: {
       ru: mk(naapRu as any), en: mk(naapEn as any), ko: mk(naapKo as any), zh: mk(naapZh as any), ja: mk(naapJa as any), it: mk(naapIt as any), de: mk(naapDe as any), fr: mk(naapFr as any), tr: mk(naapTr as any), es: mk(naapEs as any), pt: mk(naapPt as any), he: mk(naapHe as any), hi: mk(naapHi as any), ar: mk(naapAr as any),
