@@ -40,6 +40,13 @@ export function expectedSlugOrder() {
   return out;
 }
 
+/** Same order, but the brand text each card is expected to show in its
+    heading (R-087: only the brand, never the legal company name). */
+export function expectedBrandHeadingOrder() {
+  const slugToBrand = new Map(rows.map((r) => [r.e.slug, r.s.brand]));
+  return expectedSlugOrder().map((slug) => slugToBrand.get(slug));
+}
+
 export function pageDistPath(locale) {
   return locale === 'ru' ? 'catalog/hair-scalp/index.html' : `${locale}/catalog/hair-scalp/index.html`;
 }
@@ -62,31 +69,69 @@ export function swapFirstTwoScenes(html) {
   return html.slice(0, a.index) + `company-${b[1]}.webp` + html.slice(a.index + a[0].length, b.index) + `company-${a[1]}.webp` + html.slice(b.index + b[0].length);
 }
 
+const HEADING_RE = /<h2 class="hs-b__nm"[^>]*>([^<]*)<\/h2>/g;
+
+/** Ordered heading text as actually rendered — what the buyer reads as the
+    name of each card, in page order. */
+export function extractHeadingOrder(html) {
+  return [...html.matchAll(HEADING_RE)].map((m) => m[1].trim());
+}
+
+/** Self-test fixture: swap in a real company's legal name (not its brand) as
+    one card's heading text, proving the detector catches the regression this
+    task fixed (CAYCLLY CO., LTD. / DermaRegeon shown instead of the brand). */
+export function corruptOneHeadingWithLegalName(html) {
+  const headingMatches = [...html.matchAll(HEADING_RE)];
+  if (headingMatches.length < 1) throw new Error('self-test: no hs-b__nm heading found to corrupt');
+  const target = headingMatches[0];
+  const legalNameRow = rows.find((r) => r.s.name !== r.s.brand);
+  if (!legalNameRow) throw new Error('self-test: no company with name !== brand to use as a corruption fixture');
+  return html.slice(0, target.index) + `<h2 class="hs-b__nm">${legalNameRow.s.name}</h2>` + html.slice(target.index + target[0].length);
+}
+
 async function main() {
   const expected = expectedSlugOrder();
   if (expected.length < 3) throw new Error(`expected hair-scalp order has fewer than 3 slugs (${expected.length}) — fixture too small to prove anything`);
   const expectedJoined = expected.join(',');
+  const expectedHeadings = expectedBrandHeadingOrder();
   const fail = [];
   let checkedLocales = 0;
 
   for (const locale of publicLocaleCodes) {
     const path = resolve(dist, pageDistPath(locale));
     if (!existsSync(path)) { fail.push(`${locale}: hair-scalp page missing at ${path}`); continue; }
-    const actual = extractSlugOrder(readFileSync(path, 'utf8'));
+    const html = readFileSync(path, 'utf8');
+    const actual = extractSlugOrder(html);
     checkedLocales += 1;
     if (actual.join(',') !== expectedJoined) {
       fail.push(`${locale}: rendered hair-scalp order at ${path} does not match the per-tier English brand alphabet\n  expected: ${expectedJoined}\n  actual:   ${actual.join(',')}`);
     }
+    const headings = extractHeadingOrder(html);
+    if (headings.length !== expectedHeadings.length) {
+      fail.push(`${locale}: ${headings.length} hs-b__nm headings found, expected ${expectedHeadings.length}`);
+    } else {
+      headings.forEach((text, i) => {
+        if (text !== expectedHeadings[i]) {
+          fail.push(`${locale}: card ${i} heading is "${text}" (R-087 requires the brand "${expectedHeadings[i]}", never the legal company name)`);
+        }
+      });
+    }
   }
 
-  // Negative control: swap two real blocks on one real rendered page and
-  // confirm this detector actually catches it.
+  // Negative controls: swap two real blocks on one real rendered page, and
+  // separately corrupt one heading with a legal company name, confirming
+  // this detector actually catches both regressions.
   const controlLocale = publicLocaleCodes.includes('ko') ? 'ko' : publicLocaleCodes[0];
   const controlPath = resolve(dist, pageDistPath(controlLocale));
   if (!existsSync(controlPath)) throw new Error(`negative control skipped: ${controlPath} missing`);
-  const mutated = extractSlugOrder(swapFirstTwoScenes(readFileSync(controlPath, 'utf8')));
+  const controlHtml = readFileSync(controlPath, 'utf8');
+  const mutated = extractSlugOrder(swapFirstTwoScenes(controlHtml));
   if (mutated.join(',') === expectedJoined) {
     throw new Error(`negative control failed: swapping two company blocks on ${controlLocale} (${pageDistPath(controlLocale)}) was not caught`);
+  }
+  const corruptedHeadings = extractHeadingOrder(corruptOneHeadingWithLegalName(controlHtml));
+  if (corruptedHeadings.join('|') === expectedHeadings.join('|')) {
+    throw new Error(`negative control failed: replacing one heading with a legal company name on ${controlLocale} was not caught`);
   }
 
   if (fail.length) { console.error(fail.join('\n')); process.exit(1); }
