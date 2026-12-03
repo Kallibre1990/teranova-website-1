@@ -382,11 +382,20 @@ export function deckHTML(cfg, lang, d, t, cat, hero, logo) {
         (cfg.compactExport && first ? exportBlock : '') +
         (cfg.compactExport ? `<div class="lbl" style="margin-top:7mm">${esc(t.terms_h || 'Terms of cooperation')}</div>` : '') +
         `<div class="terms">${g.map((x) => `<div class="row"><div class="lab">${esc(x.label)}</div><div class="val">${esc(x.value)}</div></div>`).join('')}</div>` +
-        (last ? `<div class="disc">${esc(t.terms_disc)}</div>` : ''),
-        last ? `<div class="cta"><div class="h">${esc(u.cta_h || 'Interested in this supplier?')}</div>
-       <div class="d">${esc(u.cta_d || '')}</div>
-       <div class="d" style="font-weight:700">Teranova Group · info@teranovagroup.com · teranovagroup.com</div></div>${brandNote(cfg, lang)}` : ''));
+        (last ? `<div class="disc">${esc(t.terms_disc)}</div>` : '')));
     });
+    /* The CTA and the brand-owner footnote (R-087) always get a page of
+       their own now, instead of riding on the last terms-rows page: that
+       page is a fixed-height .page with overflow:hidden, and appending the
+       CTA/footnote there risked them being clipped below the bottom edge
+       whenever the rows above were tall enough — char-count budgeting
+       doesn't track the fixed per-row box height, so it judged the page as
+       having room when it didn't (T-20261203-022, cellaheal: the footnote
+       vanished from the output entirely). */
+    P.push(page(cfg, cfg.brand, u.cta_h || 'Interested in this supplier?',
+      `<div class="cta"><div class="d">${esc(u.cta_d || '')}</div>
+       <div class="d" style="font-weight:700">Teranova Group · info@teranovagroup.com · teranovagroup.com</div></div>`,
+      brandNote(cfg, lang)));
   }
 
   const dir = RTL_LANGS.has(lang) ? 'rtl' : 'ltr';

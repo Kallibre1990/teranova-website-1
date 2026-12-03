@@ -69,13 +69,25 @@ export function checkPdfText(text, { brandField, companyName, locale }) {
     above = above.split(normalize(brand)).join('');
   }
   const companyVariants = [...new Set([companyName, companyName.replace(/\s*\([^)]*\)\s*$/, ''), legalBase(companyName)])].filter(Boolean);
+  // A company-name "form" built entirely out of words the brand itself already
+  // contains (company "AgingTarget Inc." -> legalBase "agingtarget" vs. brand
+  // "AgingTarget (에이징타겟)") proves nothing on its own: that word is on every
+  // page legitimately as the brand, with or without a trailing legal suffix the
+  // substring mask above didn't happen to match (T-20261203-022 round 2).
+  const brandWords = new Set(WORDS(brandField));
   if (note) {
     for (const company of companyVariants) {
+      if (WORDS(company).every((w) => brandWords.has(w))) continue;
       if (above.includes(normalize(company))) issues.push(`company above footnote: ${company}`);
     }
     // Bidi-safe net: a reordered earlier page can hide a leak from the substring scan above.
+    // Same reasoning as above, plus: an unrelated word coincidentally sharing a page with
+    // a brand word (sante-en: brand word "sante" + the tagline's unrelated "cosmetics")
+    // must not read as a leak either — require at least two non-brand words so a single
+    // coincidental word match can't trigger this net.
     for (const company of companyVariants) {
-      const needle = WORDS(company);
+      const needle = WORDS(company).filter((w) => !brandWords.has(w));
+      if (needle.length < 2) continue;
       for (let i = 0; i < lastIdx; i++) if (hasAllWords(pageSets[i], needle)) issues.push(`company above footnote: ${company}`);
     }
   }
