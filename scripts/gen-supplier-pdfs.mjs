@@ -20,8 +20,9 @@ import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { spawn, spawnSync } from 'node:child_process';
+import { build } from 'esbuild';
+import { pdfOwnerNote } from './supplier-pdf-disclosure.mjs';
 import { deckHTML } from './pres-deck.mjs';
-import { brandOwnerFootnote } from '../src/i18n/brand-owner-footnote.mjs';
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
@@ -68,6 +69,19 @@ function brandFromSite() {
   return out;
 }
 const SITE_BRAND = brandFromSite();
+// Use exactly the data resolved by the website, including inline Russian copy.
+const bundle = await build({
+  stdin: { contents: "export { suppliers, supplierContent } from './src/data/suppliers';", resolveDir: ROOT, loader: 'ts' },
+  bundle: true, write: false, platform: 'node', format: 'esm', logLevel: 'silent',
+});
+const siteAPI = await import(`data:text/javascript;base64,${Buffer.from(bundle.outputFiles[0].text).toString('base64')}`);
+const siteSupplier = (cfg) => siteAPI.suppliers.find((s) => s.slug === cfg.id);
+const currentContent = (cfg, lang) => {
+  const supplier = siteSupplier(cfg);
+  if (!supplier?.i18n?.[lang]) throw new Error(`Missing canonical PDF content: ${cfg.id}/${lang}`);
+  return siteAPI.supplierContent(supplier, lang);
+};
+
 
 /* Русские подписи дека для поставщиков, у которых ru-копия лежит inline
    (sante, dreamcos) — в их ruPres.ui есть только заголовки разделов. */
@@ -734,11 +748,16 @@ const money = (v) => (/^\d+(\.\d+)?$/.test(String(v).trim())
   ? Number(String(v).trim()).toFixed(2)
   : String(v));
 
+function currentUI(cfg, lang) {
+  const file = path.join(DATA, `${cfg.json}.${lang}.json`);
+  if (fs.existsSync(file)) return JSON.parse(fs.readFileSync(file, 'utf8')).ui;
+  if (lang === 'ru') return { ...RU_UI, ...(cfg.ruPres?.ui || {}), ...(cfg.ruTerms || {}), certs_note: cfg.ruPres?.certs_note || '' };
+  throw new Error(`Missing PDF UI: ${cfg.id}/${lang}`);
+}
+
 function termsData(cfg, lang) {
-  /* Older suppliers keep their ru copy inline (ruTerms); newer ones ship a <slug>.ru.json
-     alongside the other locales, so every language reads the same way. */
-  if (lang === 'ru' && cfg.ruTerms) return cfg.ruTerms;
-  const j = JSON.parse(fs.readFileSync(path.join(DATA, `${cfg.json}.${lang}.json`), 'utf8'));
+  const c = currentContent(cfg, lang);
+  const j = { content: c, ui: currentUI(cfg, lang) };
   return {
     descriptor: j.content.descriptor,
     terms: j.content.terms || (j.content.lines || []).map((line) => ({ label: line.name, value: line.note })),
@@ -772,7 +791,7 @@ const baseCSS = (C) => `
    above the signature line. `safe` is whichever escaping the caller already
    uses (`esc` for plain Latin builders, `T`/`bidiSafe` where RTL is in play). */
 function brandNoteHTML(cfg, lang, safe) {
-  const note = brandOwnerFootnote(lang, cfg.brand, cfg.supplier);
+  const note = pdfOwnerNote(lang, cfg.brand, cfg.supplier);
   return note ? `<div class="brand-note">${safe(note)}</div>` : '';
 }
 
@@ -954,14 +973,7 @@ function linesWithPhotos(cfg, lines) {
 }
 
 function presData(cfg, lang) {
-  /* Дек берёт заголовки из ui целиком; у «старых» поставщиков ru лежит inline,
-     там certs_note хранится на верхнем уровне — доносим его в ui. */
-  if (lang === 'ru' && cfg.ruPres) {
-    const p = cfg.ruPres;
-    return { ...p, lines: linesWithPhotos(cfg, p.lines), certs: cfg.certs, ui: { ...RU_UI, ...(p.ui || {}), certs_note: p.certs_note } };
-  }
-  const j = JSON.parse(fs.readFileSync(path.join(DATA, `${cfg.json}.${lang}.json`), 'utf8'));
-  const c = j.content, u = j.ui;
+  const c = currentContent(cfg, lang), u = currentUI(cfg, lang);
   return {
     tagline: c.tagline, descriptor: c.descriptor, about: c.about, facts: c.facts, lines: linesWithPhotos(cfg, c.lines),
     tech: c.tech, formats: c.formats, exportNote: c.exportNote, certs: cfg.certs,
@@ -1116,6 +1128,9 @@ let n = 0;
 for (const cfg of targets) {
   /* Site palette and brand name win, so a change on the website reaches the
      PDFs too — same main brand everywhere (R-085/086, T-20261201-070). */
+  const canonical = siteSupplier(cfg);
+  if (!canonical) throw new Error(`Missing supplier: ${cfg.id}`);
+  cfg.supplier = canonical.name;
   const site = SITE_BRAND[cfg.id];
   if (site) {
     cfg.colors = { ...cfg.colors, deep: site.deep, sky: site.sky, accent: site.accent, bg: site.bg };
@@ -1153,7 +1168,7 @@ console.log(`\nГотово: ${n} PDF в ${path.relative(ROOT, OUT)}/`);
    прогон не двоит знак. */
 await new Promise((resolve, reject) => {
   const args = ['scripts/watermark_pdfs.py', ...(only ? [only] : [])];
-  const wm = spawn('python3', args, { cwd: ROOT, stdio: 'inherit' });
+  const wm = spawn(process.env.PDF_PYTHON || 'python3', args, { cwd: ROOT, stdio: 'inherit' });
   wm.on('exit', (code) => (code === 0
     ? resolve()
     : reject(new Error(`watermark_pdfs.py вышел с кодом ${code} — PDF остались без знака`))));
