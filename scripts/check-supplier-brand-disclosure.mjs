@@ -1,3 +1,4 @@
+import { spawnSync } from 'node:child_process';
 import { checkPdfFile } from './supplier-pdf-disclosure.mjs';
 // R-087 (Антон, 01.12.2026): наверху и в карточках покупатель видит только
 // бренд; кому он принадлежит — одна мелкая сноска в самом конце страницы
@@ -406,13 +407,20 @@ async function main() {
 
   let pdfCount = 0;
   const docs = resolve(dist, 'docs');
+  // HQ 03.12.2026 (R-042): Cloudflare Pages build image has no poppler `pdftotext`,
+  // so the PDF text check failed every production build (deploy fdbd1595). The PDFs
+  // are committed artifacts: the full check runs locally before push via
+  // release-main.mjs (pdftotext present). On Cloudflare only the linked-file check runs.
+  const pdftextAvailable = !spawnSync('pdftotext', ['-v'], { encoding: 'utf8' }).error;
+  const skipPdfText = !pdftextAvailable && Boolean(process.env.CF_PAGES);
+  if (skipPdfText) console.warn('PDF disclosure: pdftotext unavailable on Cloudflare build — text check skipped here (runs locally before push)');
   const files = existsSync(docs) ? readdirSync(docs) : [];
   for (const supplier of api.visibleSuppliers) {
     const linked = new Set(['termsFile', 'priceFile', 'presFile'].flatMap((field) => Object.values(supplier[field] || {})).map((p) => p.split('/').at(-1)));
     for (const name of linked) if (!files.includes(name)) fail.push(`${supplier.slug}: linked PDF missing: ${name}`);
     for (const name of files.filter((f) => f.startsWith(`${supplier.slug}-`) && /-(?:presentation|terms|price|catalog)-[a-z]{2}\.pdf$/.test(f))) {
       const locale = name.match(/-([a-z]{2})\.pdf$/)[1];
-      for (const issue of await checkPdfFile(resolve(docs, name), { brandField: supplier.brand, companyName: supplier.name, locale })) fail.push(`${name}: ${issue}`);
+      if (!skipPdfText) for (const issue of await checkPdfFile(resolve(docs, name), { brandField: supplier.brand, companyName: supplier.name, locale })) fail.push(`${name}: ${issue}`);
       pdfCount++;
     }
   }
