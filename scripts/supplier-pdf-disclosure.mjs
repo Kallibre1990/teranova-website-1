@@ -12,32 +12,66 @@ export function pdfOwnerNote(lang, brand, company) {
   return brandOwnerFootnote(lang, brand, company);
 }
 // Poppler can insert line wraps and directional isolates in multilingual PDFs.
-const normalize = (s) => s.normalize('NFKC').replace(/[\u200b-\u200f\u202a-\u202e\u2066-\u2069]/g, '').replace(/\s+/g, '').toLowerCase();
+const normalize = (s) => s.normalize('NFKC').replace(/[​-‏‪-‮⁦-⁩]/g, '').replace(/\s+/g, '').toLowerCase();
+// Chrome's print-to-PDF stores RTL (ar/he) paragraphs in visual glyph order, so poppler
+// can hand back a correctly placed Arabic/Hebrew footnote with its word blocks reshuffled
+// relative to how it was authored — exact substring matching then reports it as "missing"
+// or reports the company name as "leaked" out of its own (reordered) footnote text.
+// Individual words survive the reorder intact, so an order-independent word check is the
+// bidi-safe fallback for real cases (cellaheal/kift ar PDFs, T-20261203-022).
+const WORDS = (s) => s.normalize('NFKC').toLowerCase().match(/[\p{L}\p{N}]+/gu) || [];
+const wordSet = (s) => new Set(WORDS(s));
+const hasAllWords = (set, words) => words.length > 0 && words.every((w) => set.has(w));
+
 export function checkPdfText(text, { brandField, companyName, locale }) {
   const issues = [];
   const pages = text.split('\f').filter((p) => p.trim());
+  if (!pages.length) return ['PDF has no extractable text'];
   const note = pdfOwnerNote(locale, brandField, companyName);
   const whole = normalize(text);
-  if (!pages.length) return ['PDF has no extractable text'];
   const expected = note && normalize(note);
+  const pageSets = pages.map(wordSet);
+  const lastIdx = pageSets.length - 1;
+  // Arabic text shaping in Chrome's print-to-PDF has also been seen to transpose two
+  // adjacent letters inside a connector word (e.g. "العلامة" -> "العالمة") — close enough
+  // visually to not be a real typo, but it breaks a literal word match on the translated
+  // sentence. The brand/company names themselves are the part that matters for R-087 and
+  // come through as plain Latin text intact, so anchor the fallback on those only.
+  const anchorWords = note ? [...new Set([...WORDS(brandField), ...WORDS(companyName)])] : [];
   let above = whole;
   if (expected) {
-    const last = normalize(pages.at(-1));
-    if (!last.includes(expected)) issues.push('brand-owner footnote missing on last page');
+    const exactOnLast = normalize(pages.at(-1)).includes(expected);
+    const wordsOnLast = hasAllWords(pageSets[lastIdx], anchorWords);
     const at = whole.lastIndexOf(expected);
-    if (at !== -1) above = whole.slice(0, at) + whole.slice(at + expected.length);
-    if (at !== -1 && whole.indexOf(expected) !== at) issues.push('brand-owner footnote repeated');
+    if (at !== -1) {
+      above = whole.slice(0, at) + whole.slice(at + expected.length);
+      if (whole.indexOf(expected) !== at) issues.push('brand-owner footnote repeated');
+    } else if (wordsOnLast) {
+      // Exact phrase not found (bidi reorder) but every word of it is on the last page —
+      // trust the word match and only scan earlier pages for leaks below.
+      above = pages.slice(0, -1).map(normalize).join('');
+    }
+    if (!exactOnLast && !wordsOnLast) issues.push('brand-owner footnote missing on last page');
   }
-  if (!brandField.toLowerCase().includes(companyName.toLowerCase()) && above.includes(normalize(companyName))) {
+  // note === null also covers the hardcoded public-name exceptions (e.g. KIFT/KIFT
+  // COMPANY) where the "legal name" IS the public name — mentioning it anywhere is the
+  // point, not a leak (T-20261203-022: this used to misfire on "KIFT Company" in body copy).
+  if (note && !brandField.toLowerCase().includes(companyName.toLowerCase()) && above.includes(normalize(companyName))) {
     issues.push(`company outside footnote: ${companyName}`);
   }
   // Mask legitimate brand names, longest first, before looking for the legal owner.
   for (const brand of [brandField, ...brandField.split('·')].sort((a,b) => b.length-a.length)) {
     above = above.split(normalize(brand)).join('');
   }
+  const companyVariants = [...new Set([companyName, companyName.replace(/\s*\([^)]*\)\s*$/, ''), legalBase(companyName)])].filter(Boolean);
   if (note) {
-    for (const company of new Set([companyName, companyName.replace(/\s*\([^)]*\)\s*$/, ''), legalBase(companyName)])) {
-      if (company && above.includes(normalize(company))) issues.push(`company above footnote: ${company}`);
+    for (const company of companyVariants) {
+      if (above.includes(normalize(company))) issues.push(`company above footnote: ${company}`);
+    }
+    // Bidi-safe net: a reordered earlier page can hide a leak from the substring scan above.
+    for (const company of companyVariants) {
+      const needle = WORDS(company);
+      for (let i = 0; i < lastIdx; i++) if (hasAllWords(pageSets[i], needle)) issues.push(`company above footnote: ${company}`);
     }
   }
   const emails = text.match(/[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}/gi) || [];

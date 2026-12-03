@@ -1168,7 +1168,7 @@ console.log(`\nГотово: ${n} PDF в ${path.relative(ROOT, OUT)}/`);
    прогон не двоит знак. */
 await new Promise((resolve, reject) => {
   const args = ['scripts/watermark_pdfs.py', ...(only ? [only] : [])];
-  const wm = spawn('python3', args, { cwd: ROOT, stdio: 'inherit' });
+  const wm = spawn(process.env.PDF_PYTHON || 'python3', args, { cwd: ROOT, stdio: 'inherit' });
   wm.on('exit', (code) => (code === 0
     ? resolve()
     : reject(new Error(`watermark_pdfs.py вышел с кодом ${code} — PDF остались без знака`))));
