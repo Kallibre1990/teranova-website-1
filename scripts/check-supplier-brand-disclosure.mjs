@@ -5,10 +5,112 @@
 import { existsSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { build } from 'esbuild';
+import { publicLocaleCodes } from '../src/i18n/locale-policy.mjs';
 
-const args = process.argv.slice(2).filter((a) => a !== '--strict');
-const STRICT = process.argv.includes('--strict');
-const dist = resolve(args[0] ?? 'dist');
+const dist = resolve(process.argv[2] ?? 'dist');
+
+export function catalogDistPath(locale, slug) {
+  return locale === 'ru' ? `catalog/${slug}/index.html` : `${locale}/catalog/${slug}/index.html`;
+}
+
+function escapeRe(s) { return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); }
+
+/** Company-name "forms" to search for: the full legal name, and the same
+    name with a trailing parenthetical (translation/transliteration) and
+    common legal-entity suffixes stripped — minus any form that is itself
+    one of the brand's own "·"-separated segments (same exclusion rule
+    `brandOwnerFootnote()` uses: a company is not "disclosing" its own name). */
+function companyForms(brandField, companyName) {
+  const brandSegments = new Set(brandField.split('·').map((b) => b.trim().toLowerCase()).filter(Boolean));
+  const stripped = companyName
+    .replace(/\s*\([^)]*\)\s*$/, '')
+    .replace(/,?\s*(CO\.,?\s*LTD\.?|LTD\.?|INC\.?|CORP\.?|CORPORATION|COMPANY|GLOBAL CO\.,?\s*LTD\.?)\s*$/i, '')
+    .trim();
+  return [...new Set([companyName, stripped].filter(Boolean))]
+    .filter((f) => !brandSegments.has(f.toLowerCase()));
+}
+
+/** Strips every literal occurrence of the brand (the full field, and each
+    "·"-separated segment) out of a string before it is tested for a company
+    form. Needed because a stripped company form (e.g. legal suffix removed)
+    can coincide with a word that is legitimately *part of the brand's own
+    display name* — e.g. brand "Glow Pumpkin by FAU" vs. company "FAU CO.,
+    LTD." stripped to "FAU": every JSON-LD/breadcrumb/product-name field
+    legitimately repeats the brand (which contains "FAU") and must not be
+    flagged. Longest-first so a multi-segment brand field is removed whole
+    before its own sub-segments would otherwise re-match leftovers. */
+function maskBrand(text, brandField) {
+  const parts = [brandField, ...brandField.split('·').map((b) => b.trim())]
+    .filter(Boolean)
+    .sort((a, b) => b.length - a.length);
+  return parts.reduce((acc, part) => acc.split(part).join(''), text);
+}
+
+/** Structural JSON-LD check: the company's legal name may appear in exactly
+    one place in a supplier page's JSON-LD — `parentOrganization.name` — and
+    that `parentOrganization` object must carry no contact-style fields
+    (phone/email/address/contactPoint). Any other occurrence (as the primary
+    Organization name/description, inside a Product, etc.) is a violation.
+    Path-aware on purpose — review T-20261201-106 round 1 flagged the earlier
+    blind-substring prototype for wrongly treating the *allowed*
+    `parentOrganization.name` mention as a failure. */
+export function checkJsonLdDisclosure(jsonLdBlocks, { brandField, companyName }) {
+  const forms = companyForms(brandField, companyName);
+  if (!forms.length) return [];
+  const problems = [];
+  const CONTACT_KEYS = ['telephone', 'email', 'address', 'contactPoint', 'url', 'sameAs'];
+
+  const walk = (node, path) => {
+    if (node == null) return;
+    if (Array.isArray(node)) { node.forEach((v, i) => walk(v, `${path}[${i}]`)); return; }
+    if (typeof node === 'object') {
+      const isParentOrg = /\.parentOrganization$/.test(path) || path.endsWith('parentOrganization');
+      if (isParentOrg) {
+        for (const k of CONTACT_KEYS) {
+          if (node[k] !== undefined) problems.push(`${path}.${k}: parentOrganization carries a contact field, not just a name`);
+        }
+      }
+      for (const [k, v] of Object.entries(node)) walk(v, `${path}.${k}`);
+      return;
+    }
+    if (typeof node === 'string') {
+      const isAllowedSpot = /\.parentOrganization\.name$/.test(path);
+      if (!isAllowedSpot) {
+        const masked = maskBrand(node, brandField);
+        for (const form of forms) {
+          if (masked.includes(form)) problems.push(`${path}: contains company name "${form}" outside parentOrganization.name`);
+        }
+      }
+    }
+  };
+  jsonLdBlocks.forEach((block, i) => walk(block, `[${i}]`));
+  return problems;
+}
+
+/** Content-level check: title/meta description/OG description/visible text
+    before the brand-owner footnote never names the legal company. */
+export function checkContentDisclosure(html, { brandField, companyName, noteClass }) {
+  const forms = companyForms(brandField, companyName);
+  if (!forms.length) return [];
+  const problems = [];
+  const titleMatch = html.match(/<title>([\s\S]*?)<\/title>/);
+  const descMatch = html.match(/<meta name="description" content="([^"]*)"/);
+  const ogMatch = html.match(/<meta property="og:description" content="([^"]*)"/);
+  const noteIdx = html.indexOf(noteClass);
+  const footerIdx = html.indexOf('<footer');
+  const beforeFootnote = noteIdx === -1 ? html.slice(0, footerIdx === -1 ? html.length : footerIdx) : html.slice(0, noteIdx);
+  const visibleBefore = maskBrand(stripNonVisibleText(beforeFootnote).replace(/<[^>]+>/g, ' '), brandField);
+  const title = titleMatch ? maskBrand(titleMatch[1], brandField) : null;
+  const desc = descMatch ? maskBrand(descMatch[1], brandField) : null;
+  const og = ogMatch ? maskBrand(ogMatch[1], brandField) : null;
+  for (const form of forms) {
+    if (title && title.includes(form)) problems.push(`title contains company name "${form}"`);
+    if (desc && desc.includes(form)) problems.push(`meta description contains company name "${form}"`);
+    if (og && og.includes(form)) problems.push(`og:description contains company name "${form}"`);
+    if (visibleBefore.includes(form)) problems.push(`visible text above the footnote contains company name "${form}"`);
+  }
+  return problems;
+}
 
 export function stripNonVisibleText(html) {
   return html
@@ -32,18 +134,14 @@ function stripHiddenElements(html) {
 /** Structural check on one rendered profile/hub page: the profile has a
     brand at all (T-20261201-080 — without one there is nothing to show in
     h1/title/the catalog card, and nothing for the footnote to disclose),
-    h1 shows exactly the brand field (one brand, or several joined by "·"
+    h1 and title show the brand field (one brand, or several joined by "·"
     for a multi-brand company — never the legal entity), the legacy
     "role — legal name" line next to it is gone, the footnote appears
-    exactly when the rule requires it, and it sits after the page's main
-    content and before the site footer. Title-contains-brand and
-    company-name-above-the-footnote are checked too, but flagged as
-    `[warn]` (non-fatal unless run with `--strict`): the per-profile content
-    migration that clears these on the *current* 57 live profiles is
-    T-20261201-106's separate, actively-landing scope (title/meta/body-text
-    rewrites for 45 profiles × 14 languages) — making these fatal here today
-    would redden the production build before that migration lands. Re-run
-    with `--strict` once T-20261201-106 is done to promote them. */
+    exactly when the rule requires it, it sits after the page's main
+    content and before the site footer, and the company name does not
+    appear above it. Both fatal — T-20261201-106 migrated title/meta/body
+    text for all 45 brand-differs-from-company profiles across 14
+    languages, so there is nothing left to defer. */
 export function checkProfileDisclosure(html, { brandField, companyName, noteClass, legacyClasses }) {
   const problems = [];
   if (!brandField || !brandField.trim()) {
@@ -60,9 +158,9 @@ export function checkProfileDisclosure(html, { brandField, companyName, noteClas
   }
 
   const titleMatch = visible.match(/<title[^>]*>([^<]*)</);
-  if (!titleMatch) problems.push('[warn] title not found');
+  if (!titleMatch) problems.push('title not found');
   else if (!brands.some((b) => titleMatch[1].toLowerCase().includes(b.toLowerCase()))) {
-    problems.push(`[warn] title "${titleMatch[1].trim()}" does not contain the brand field "${brandField}"`);
+    problems.push(`title "${titleMatch[1].trim()}" does not contain the brand field "${brandField}"`);
   }
 
   const classToken = (cls) => new RegExp(`class="${cls}(?:"|\\s)`);
@@ -99,9 +197,12 @@ export function checkProfileDisclosure(html, { brandField, companyName, noteClas
     if (afterNote.replace(/<[^>]*>/g, ' ').trim()) {
       problems.push('another heading/section follows the footnote before the site footer');
     }
-    const beforeNote = visible.slice(0, noteIdx);
+    // Mask out the brand first: a multi-brand field (e.g. "ACFIT · V-SANG
+    // BETA-G") can have one segment literally equal the company name — that
+    // segment's legitimate appearance in h1 is not a disclosure leak.
+    const beforeNote = maskBrand(visible.slice(0, noteIdx), brandField);
     if (beforeNote.includes(companyName)) {
-      problems.push(`[warn] company name "${companyName}" appears above the footnote`);
+      problems.push(`company name "${companyName}" appears above the footnote`);
     }
   }
   return problems;
@@ -193,8 +294,8 @@ async function main() {
   }
 
   // T-20261201-080 review round 2: brand missing from <title>, and the
-  // legal name leaking above the footnote, must both be caught (as [warn]
-  // — see the function doc comment) — and stay quiet on clean fixtures.
+  // legal name leaking above the footnote, must both be caught — and stay
+  // quiet on clean fixtures.
   const titleMissing = '<title>Teranova catalog</title><h1 class="sp-name">Brand</h1><p class="sp-brand-note">note</p><footer>f</footer>';
   const titleMissingProblems = checkProfileDisclosure(titleMissing, {
     brandField: 'Brand', companyName: 'Legal Entity Co', noteClass: 'sp-brand-note', legacyClasses: ['sp-legal'],
@@ -233,21 +334,56 @@ async function main() {
     throw new Error(`negative control failed: brand === company wrongly flagged: ${brandIsCompanyProblems.join('; ')}`);
   }
 
+  // Negative control for the JSON-LD path-aware check: company name as the
+  // primary Organization name must be caught, but the same name sitting
+  // only in parentOrganization.name (with no contact fields) must not be.
+  const goodJsonLd = [{ '@type': 'Organization', name: 'Brand', parentOrganization: { '@type': 'Organization', name: 'Legal Entity Co' } }];
+  if (checkJsonLdDisclosure(goodJsonLd, { brandField: 'Brand', companyName: 'Legal Entity Co' }).length) {
+    throw new Error('negative control failed: allowed parentOrganization.name mention was wrongly flagged');
+  }
+  const badJsonLdPrimary = [{ '@type': 'Organization', name: 'Legal Entity Co' }];
+  if (!checkJsonLdDisclosure(badJsonLdPrimary, { brandField: 'Brand', companyName: 'Legal Entity Co' }).length) {
+    throw new Error('negative control failed: company name as primary Organization.name was not caught');
+  }
+  const badJsonLdContact = [{ '@type': 'Organization', name: 'Brand', parentOrganization: { '@type': 'Organization', name: 'Legal Entity Co', email: 'x@example.com' } }];
+  if (!checkJsonLdDisclosure(badJsonLdContact, { brandField: 'Brand', companyName: 'Legal Entity Co' }).length) {
+    throw new Error('negative control failed: contact field on parentOrganization was not caught');
+  }
+
+  // Negative control for the content-level check: a page with a correct h1
+  // and footnote must still fail if the company name leaks into title/meta/
+  // OG/visible body text above the footnote.
+  const badContent = '<html><head><title>Legal Entity Co</title><meta name="description" content="Legal Entity Co"><meta property="og:description" content="Legal Entity Co"></head><body><h1>Brand</h1><section>Legal Entity Co</section><p class="sp-brand-note">Legal Entity Co</p><footer>f</footer></body></html>';
+  if (!checkContentDisclosure(badContent, { brandField: 'Brand', companyName: 'Legal Entity Co', noteClass: 'sp-brand-note' }).length) {
+    throw new Error('negative control failed: company name in title/meta/OG/body was not caught');
+  }
+  const goodContent = '<html><head><title>Brand</title><meta name="description" content="Brand"><meta property="og:description" content="Brand"></head><body><h1>Brand</h1><section>Brand</section><p class="sp-brand-note">Legal Entity Co</p><footer>f</footer></body></html>';
+  if (checkContentDisclosure(goodContent, { brandField: 'Brand', companyName: 'Legal Entity Co', noteClass: 'sp-brand-note' }).length) {
+    throw new Error('negative control failed: clean content was wrongly flagged');
+  }
+
   const fail = [];
   const cosmetics = api.visibleSuppliers.filter((s) => s.category === 'cosmetics');
   let checked = 0;
   for (const s of cosmetics) {
-    const path = resolve(dist, `catalog/${s.slug}/index.html`);
-    if (!existsSync(path)) { fail.push(`${s.slug}: dist page missing at ${path}`); continue; }
-    const html = readFileSync(path, 'utf8');
-    const problems = checkProfileDisclosure(html, {
-      brandField: s.brand,
-      companyName: s.name,
-      noteClass: 'sp-brand-note',
-      legacyClasses: ['sp-legal'],
-    });
-    checked += 1;
-    for (const p of problems) fail.push(`${s.slug}: ${p}`);
+    for (const locale of publicLocaleCodes) {
+      const path = resolve(dist, catalogDistPath(locale, s.slug));
+      if (!existsSync(path)) { fail.push(`${s.slug} [${locale}]: dist page missing at ${path}`); continue; }
+      const html = readFileSync(path, 'utf8');
+      const problems = checkProfileDisclosure(html, {
+        brandField: s.brand,
+        companyName: s.name,
+        noteClass: 'sp-brand-note',
+        legacyClasses: ['sp-legal'],
+      });
+      const jsonLdBlocks = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)]
+        .map((m) => { try { return JSON.parse(m[1]); } catch { return null; } })
+        .filter(Boolean);
+      problems.push(...checkJsonLdDisclosure(jsonLdBlocks, { brandField: s.brand, companyName: s.name }));
+      problems.push(...checkContentDisclosure(html, { brandField: s.brand, companyName: s.name, noteClass: 'sp-brand-note' }));
+      checked += 1;
+      for (const p of problems) fail.push(`${s.slug} [${locale}]: ${p}`);
+    }
   }
 
   // Two Tigers hub uses its own component and class names.
@@ -267,16 +403,8 @@ async function main() {
     }
   }
 
-  const errors = fail.filter((f) => !f.includes('[warn]'));
-  const warnings = fail.filter((f) => f.includes('[warn]'));
-  if (warnings.length) {
-    console.error(`⚠ supplier brand disclosure: ${warnings.length} warning(s) (pre-R-087 title/body copy, migrated separately by T-20261201-106):\n${warnings.join('\n')}`);
-  }
-  if (errors.length || (STRICT && warnings.length)) {
-    console.error((errors.length ? errors : warnings).join('\n'));
-    process.exit(1);
-  }
-  console.log(`supplier brand disclosure OK: ${checked} cosmetics profile pages checked against dist (${warnings.length} warning(s)).`);
+  if (fail.length) { console.error(fail.join('\n')); process.exit(1); }
+  console.log(`supplier brand disclosure OK: ${checked} cosmetics profile pages checked across ${publicLocaleCodes.length} locales against dist, full content/JSON-LD check on every brand-differs-from-company slug, no exceptions.`);
 }
 
 await main();

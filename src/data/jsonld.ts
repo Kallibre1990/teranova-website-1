@@ -148,19 +148,24 @@ export function pageBreadcrumbJsonLd(lang: Lang, name: string, path: string) {
   };
 }
 
-/** Organization + product offers + BreadcrumbList for a supplier profile page. */
+/** Organization + product offers + BreadcrumbList for a supplier profile page.
+ *  Named after the brand, not the legal entity (R-087): a buyer searching for
+ *  "Dr.Papirub" must not see "Two Tigers Corp" as the primary subject. Where
+ *  the entity differs from the brand, it is disclosed only as
+ *  `parentOrganization` — one mention, no contact details — mirroring the
+ *  single footnote on the rendered page. */
 export function supplierJsonLd(lang: Lang, profile: SupplierProfile) {
   const base = site.domain;
   const t = ui[lang];
   const c = supplierContent(profile, lang);
   const url = base + localizePath(`/catalog/${profile.slug}`, lang);
   const catName = t.categories.groups.find((g) => g.key === profile.category)?.name ?? '';
+  const brandOwnsItself = profile.brand === profile.name;
   return [
     {
       '@context': 'https://schema.org',
       '@type': 'Organization',
-      name: profile.name,
-      alternateName: profile.brand,
+      name: profile.brand,
       url,
       inLanguage: t.htmlLang,
       description: `${c.descriptor.replace(/[.。]\s*$/, '')}. ${c.about[0] ?? ''}`,
@@ -168,7 +173,7 @@ export function supplierJsonLd(lang: Lang, profile: SupplierProfile) {
       // (cn, in) must not be published as Korean companies. Omitted means Korea.
       // Unconfirmed country — no address at all.
       ...(profile.countryUnconfirmed ? {} : { address: { '@type': 'PostalAddress', addressCountry: (profile.country ?? 'kr').toUpperCase() } }),
-      brand: { '@type': 'Brand', name: profile.brand },
+      ...(brandOwnsItself ? {} : { parentOrganization: { '@type': 'Organization', name: profile.name } }),
       makesOffer: c.lines.filter((l) => !l.planned).map((l) => ({
         '@type': 'Offer',
         itemOffered: { '@type': 'Product', name: l.name.startsWith(profile.brand) ? l.name : `${profile.brand} ${l.name}`, category: catName, description: l.note },
@@ -182,7 +187,7 @@ export function supplierJsonLd(lang: Lang, profile: SupplierProfile) {
         { name: 'Teranova Group', path: '/' },
         { name: t.nav.catalog, path: '/catalog' },
         { name: catName, path: `/catalog/${profile.category}` },
-        { name: `${profile.name} / ${profile.brand}`, path: `/catalog/${profile.slug}` },
+        { name: profile.brand, path: `/catalog/${profile.slug}` },
       ].map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, item: base + localizePath(c.path, lang) })),
     },
   ];
@@ -205,7 +210,7 @@ export function supplierLineJsonLd(lang: Lang, page: SupplierLinePage) {
         { name: 'Teranova Group', path: '/' },
         { name: t.nav.catalog, path: '/catalog' },
         { name: catName, path: `/catalog/${page.category}` },
-        { name: supplier ? `${supplier.name} / ${supplier.brand}` : page.supplierSlug, path: `/catalog/${page.supplierSlug}` },
+        { name: supplier ? supplier.brand : page.supplierSlug, path: `/catalog/${page.supplierSlug}` },
         { name: lineName, path: `/catalog/${page.supplierSlug}/${page.slug}` },
       ].map((cr, i) => ({ '@type': 'ListItem', position: i + 1, name: cr.name, item: base + localizePath(cr.path, lang) })),
     },

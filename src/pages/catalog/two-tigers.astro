@@ -16,9 +16,10 @@ const url = site.domain + localizePath(`/catalog/${profile.slug}`, lang);
 const jsonLd = [{
   '@context': 'https://schema.org',
   '@type': 'Organization',
-  name: profile.name,
+  name: profile.brand,
   url,
   description: c.descriptor,
+  ...(profile.brand === profile.name ? {} : { parentOrganization: { '@type': 'Organization', name: profile.name } }),
 }];
 ---
 
