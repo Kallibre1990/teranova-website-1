@@ -1,103 +1,131 @@
 {
   "content": {
-    "tagline": "Korean fragrance and personal-care brand DAILY COMMA",
-    "descriptor": "DAILY COMMA — Korean OEM/ODM fragrance and personal-care brand: perfume mists, eau de parfum, solid perfume, hair perfume, hand and body care, and home diffusers",
+    "tagline": "A fragrance that resembles nature and carries it within",
+    "descriptor": "DAILY COMMA — the Korean fragrance brand of its own manufacturer: perfume mists, solid perfume, hair perfume, eau de parfum, hand and body care, and home fragrance",
     "origin": "Korea",
     "about": [
-      "DAILY COMMA comes from a Korean OEM/ODM manufacturer of cosmetics and air fresheners that has made products for established South Korean brands for many years, with a research center that continues to develop eco-friendly formulas.",
-      "DAILY COMMA is its own fragrance and personal-care brand: perfume mists, two eau de parfum lines, hand and body wash and lotion, hand cream, solid perfume and perfume balm, hair perfume, a deodorant mist, and reed and gradient-bottle home diffusers.",
-      "The brand is led by CEO Semin Ahn and is registered in Korea under No. 214-86-62706, based in Paju, Gyeonggi-do."
+      "DAILY COMMA is the own brand of a Korean manufacturer of fragrances and cosmetics. Founded in July 2000 in Paju, Gyeonggi-do, the company develops and manufactures perfumes, hand and body care, diffusers, candles, room sprays and fabric fragrances on an OEM/ODM basis. Its clients include Daiso, Olive Young, E-mart, Lotte Mart, Homeplus, Amorepacific, LG H&H, Tamburins and Nonfiction.",
+      "The company's R&D department is recognised by Korea's Ministry of Science and ICT. It develops eco-friendly formulas and products built around each client's needs, and production is certified to ISO 9001, ISO 14001 and ISO 22716 (GMP).",
+      "Under the DAILY COMMA name come perfume mists, solid perfume, hair perfume, eau de parfum, hand and body care and home fragrance. The products are sold in Korea through the Daiso chain and abroad in Malaysia, Taiwan, Vietnam, Hong Kong, Argentina and Qatar. In 2018 DAILY COMMA took first place in Korea's Consumer Evaluation and Brand Preference rankings in the diffuser category.",
+      "The company is led by CEO Semin Ahn; its Korean registration number is 214-86-62706."
     ],
     "facts": [
-      "Based in Korea",
-      "Brand: DAILY COMMA",
-      "OEM/ODM cosmetics and air freshener manufacturer",
-      "Fragrance mists, eau de parfum, hand and body care, solid perfume, hair perfume, deodorant mist, home diffusers"
+      "Since 2000, Paju (Korea)",
+      "Own OEM/ODM production",
+      "ISO 9001 · ISO 14001 · ISO 22716 (GMP)",
+      "Sold at Daiso Korea",
+      "Malaysia, Taiwan, Vietnam, Hong Kong, Argentina, Qatar"
     ],
     "channels": [
-      "Importers and distributors of fragrance and personal-care products",
-      "Beauty, gift and lifestyle retailers",
-      "Marketplaces and e-commerce platforms"
+      "Importers and distributors of fragrance and personal care",
+      "Beauty and everyday-goods retail chains",
+      "Gift and home-goods stores",
+      "Marketplaces and e-commerce",
+      "Brands looking for fragrance OEM/ODM"
     ],
+    "spotlight": {
+      "label": "Retail · Korea",
+      "title": "DAILY COMMA at Daiso Korea",
+      "text": "The brand's products are sold through Korea's Daiso chain and abroad through Watsons, POYA, Cosmed, 7-Eleven and the Shopee marketplace. Here is what the range is made of.",
+      "cta": "Read about the lines",
+      "post": "daily-comma-product-range"
+    },
     "lines": [
       {
         "name": "Aroma Perfume Mist",
-        "note": "A portable 15 ml mist line offered in ten scents for everyday use."
-      },
-      {
-        "name": "Most Eau de Parfum",
-        "note": "A 30 ml eau de parfum with French essential oils, offered in six scents."
-      },
-      {
-        "name": "Eau de Parfum",
-        "note": "A 30 ml eau de parfum with French lavender essential oil, offered in six unisex scents."
-      },
-      {
-        "name": "Most Perfume Hand Cream",
-        "note": "A 50 ml hand cream with shea butter, in the same six scents as Most Eau de Parfum."
-      },
-      {
-        "name": "Bello de Perfume Hand Wash & Lotion",
-        "note": "A 300 ml pH-balanced hand wash and lotion pair with plant-derived oils and extracts."
-      },
-      {
-        "name": "Bello de Perfume Body Wash & Lotion",
-        "note": "A 500 ml body wash and lotion pair in a Delight Rose scent."
-      },
-      {
-        "name": "Bello de Perfume Hand Cream",
-        "note": "A 50 ml hand cream in the Bello de Perfume line."
-      },
-      {
-        "name": "Bello de Perfume Balm",
-        "note": "A 5.5 g solid balm perfume offered in four scents."
+        "note": "A compact 15 ml perfume mist in ten everyday scents."
       },
       {
         "name": "Bello de Solid Perfume",
-        "note": "A 4.7 g alcohol-free solid perfume, with four original scents and six additional scent variants."
-      },
-      {
-        "name": "Signature Perfume Discovery Set",
-        "note": "A 3.3 ml discovery set featuring four signature DAILY COMMA scents."
+        "note": "Alcohol-free solid perfume, 4.7 g: ten scents with a high fragrance concentration and a long-lasting trail. Rated \"Excellent\" by Germany's Dermatest."
       },
       {
         "name": "Most Hair Perfume",
-        "note": "A 30 ml portable hair perfume with plant extracts and protein ingredients, with original and additional scent sets."
+        "note": "A 30 ml hair perfume with plant extracts and proteins: eight scents in one line. NIROVE, VALREN, SEVRON and MERVOIR are seasonal packaging designs of the same product."
       },
       {
-        "name": "Perfume Deodorant Mist",
-        "note": "A 50 ml travel-size deodorant mist offered in a cooling type and a dry, powdery-finish type."
+        "name": "Most Eau de Parfum",
+        "note": "A 30 ml eau de parfum with French essential oils, in six scents."
+      },
+      {
+        "name": "Eau de Parfum",
+        "note": "A 30 ml eau de parfum with French lavender oil, in six unisex scents."
+      },
+      {
+        "name": "Signature Perfume Discovery Set",
+        "note": "A set of 3.3 ml minis with four signature DAILY COMMA scents."
+      },
+      {
+        "name": "Most Perfume Hand Cream",
+        "note": "A 50 ml hand cream with shea butter and three patented ingredients, in the same six scents as Most Eau de Parfum."
+      },
+      {
+        "name": "Bello de Perfume Hand Wash & Lotion",
+        "note": "A 300 ml hand wash and lotion, pH-balanced, with plant oils and extracts."
+      },
+      {
+        "name": "Bello de Perfume Body Wash & Lotion",
+        "note": "A 500 ml body wash and body lotion. Rated \"Excellent\" by Dermatest."
+      },
+      {
+        "name": "Bello de Perfume Hand Cream",
+        "note": "A 50 ml hand cream with patented ingredients. Rated \"Excellent\" by Dermatest."
+      },
+      {
+        "name": "Bello de Perfume Balm",
+        "note": "A 5.5 g solid perfume balm in four scents. Rated \"Excellent\" by Dermatest."
+      },
+      {
+        "name": "Home Fragrance Line",
+        "note": "A 250 ml room spray, a 200 ml pillow mist and an 80 ml fabric perfume, two scents each."
       },
       {
         "name": "Crystal Edition Diffuser",
-        "note": "A 100 ml decorative reed diffuser offered in several scents."
+        "note": "A 100 ml decorative reed diffuser in six scents."
       },
       {
         "name": "Aurora Diffuser",
-        "note": "A 200 ml gradient-bottle reed diffuser offered in Clean Cotton and Black Cherry scents."
+        "note": "A 200 ml diffuser in a gradient bottle, in Clean Cotton and Black Cherry."
       }
     ],
-    "tech": [],
+    "tech": [
+      {
+        "name": "Dermatest \"Excellent\"",
+        "note": "Bello de Solid Perfume, the perfume balm, and the Bello de Perfume hand cream and body care were rated \"Excellent\" by Germany's Dermatest institute. The solid perfume can be applied directly to the skin."
+      },
+      {
+        "name": "Patented ingredients in the hand cream",
+        "note": "In Most Perfume Hand Cream, shea butter works together with three patented ingredients: they moisturise and soothe the skin, protect it against oxidation and pollution, even out the tone and form a rich moisturising film."
+      },
+      {
+        "name": "Alcohol-free solid perfume",
+        "note": "Bello de Solid Perfume melts at body temperature without stickiness and blends with the skin's own scent. A high fragrance concentration gives a long-lasting trail. It is the brand's best-selling product, with enquiries from buyers in many countries."
+      },
+      {
+        "name": "Full-cycle OEM/ODM",
+        "note": "The manufacturer runs a project from consultation and bottle selection through the safety report and design to production and dispatch. On the line: weighing and mixing of ingredients, filling and capping, leak testing, labelling, inspection and packing."
+      }
+    ],
     "formats": [
       "15 ml perfume mist",
-      "30 ml eau de parfum",
-      "50 ml hand cream",
-      "300–500 ml hand/body wash and lotion",
       "4.7–5.5 g solid perfume and balm",
-      "3.3 ml discovery set",
       "30 ml hair perfume",
-      "50 ml deodorant mist",
-      "100–200 ml reed and gradient-bottle diffusers"
+      "30 ml eau de parfum",
+      "3.3 ml discovery set",
+      "50 ml hand cream",
+      "300–500 ml hand and body wash and lotion",
+      "Room spray, pillow mist, fabric perfume, 80–250 ml",
+      "100–200 ml diffusers"
     ],
-    "exportNote": "The wholesale price list and the full catalog are not published; specifications and requirements for a particular market are confirmed before an order.",
+    "exportNote": "DAILY COMMA is sold in Malaysia, Taiwan, Vietnam, Hong Kong, Argentina and the Middle East (Qatar). Offline the brand is carried by Watsons, POYA, Cosmed and 7-Eleven, online by the Shopee marketplace, and in Korea by the Daiso chain. Specifications and requirements for a particular market are confirmed before an order.",
     "terms": [
       {
         "label": "Cooperation formats",
-        "value": "Wholesale supply of finished DAILY COMMA products; OEM/ODM development and manufacturing."
+        "value": "Wholesale supply of finished DAILY COMMA products; OEM/ODM development and manufacturing at the manufacturer's own plant."
       },
       {
         "label": "Product range",
-        "value": "14 product lines — perfume mists, eau de parfum, hand and body care, solid perfume, hair perfume, a deodorant mist and home diffusers — in the volumes shown in the catalog."
+        "value": "14 lines: perfume mists, solid perfume, hair perfume, eau de parfum, hand and body care, home fragrance and diffusers, in the volumes shown in the catalog."
       },
       {
         "label": "How it works",
@@ -105,11 +133,11 @@
       },
       {
         "label": "Samples",
-        "value": "Discussed with the factory for a specific request."
+        "value": "Discussed with the manufacturer for a specific request."
       },
       {
         "label": "Documents",
-        "value": "Export documents are prepared on request for the target market."
+        "value": "ISO 9001, ISO 14001 and ISO 22716 certificates; export documents are prepared on request for the target market."
       },
       {
         "label": "Minimum order, lead time and price",
@@ -120,9 +148,83 @@
         "value": "Korean and English."
       }
     ],
-    "consentNote": "The brand and products are published with the consent of Rachel Lee (DAILY COMMA) given on 5 November 2026; the brand's wholesale price list is not published. The full catalog is not published either — only vetted, price-free pages.",
-    "seoTitle": "DAILY COMMA — Korean fragrance & personal care OEM/ODM · Teranova",
-    "seoDesc": "Profile of DAILY COMMA: perfume mists, eau de parfum, hand and body care, solid perfume, hair perfume, deodorant mist and home diffusers. Price on request. B2B through Teranova."
+    "consentNote": "The brand and products are published with the consent of Rachel Lee (DAILY COMMA) given on 5 November 2026; the company, retail and certification details were added from her letter of 2 December 2026. The brand's wholesale price list is not published.",
+    "catalog_notes": [
+      "Sweet fruity notes with elegant jasmine.",
+      "Fresh woody scent blending forest and earth.",
+      "Soft sweet peach with fresh white blossoms.",
+      "Rich lemon and lilac, like the first breath of spring.",
+      "Refreshing citrus opening into an exotic floral scent.",
+      "Sweet vanilla musk with a fresh touch.",
+      "Clean, fresh bergamot over soft musk.",
+      "Rich powdery scent, soft and relaxing.",
+      "Cool, fresh blend of lemon, mandarin and sweet fruit.",
+      "Fresh citrus woody scent of cool summer rain.",
+      "Floral bouquet of fresh pink roses and musk.",
+      "Autumn sweetness warmed with musk.",
+      "Sweet vanilla with jasmine petals and fragrant leaves.",
+      "Warm soft rose with a heavy woody green-citrus note.",
+      "Citrus musk with fresh eucalyptus and sweet muguet.",
+      "Powdery floral: jasmine and rose softened with vanilla.",
+      "Cozy sweet woody scent of coconut, vanilla, musk and sandalwood.",
+      "Bright citrus and orange softened by geranium and sandalwood.",
+      "Calm herbal woody scent: bergamot, pine, amber and musk.",
+      "Fruity floral: pear, orange blossom, freesia and rose over amber.",
+      "Floral musk with the fresh vibrance of orange.",
+      "Fresh, bright fruity scent.",
+      "Fruity floral with juicy freshness.",
+      "Fresh floral scent of elegant roses on a breeze.",
+      "Cool, fresh citrus like a sea breeze.",
+      "Floral scent with soft, clean rose notes.",
+      "Clear, light fruity woody scent.",
+      "Floral musk with clear, delicate floral notes.",
+      "Deep musk with the heavy warmth of a forest tree.",
+      "Lush green leaves with sweet fig.",
+      "Warm scent with soft orange.",
+      "Fresh berries with bay leaf.",
+      "Soft floral with a clean cotton-soap note.",
+      "Sweet, comfortable scent of soft vanilla.",
+      "Sweet fruity notes, smoky birch and warm amber.",
+      "Cool fresh grass with heavy deep-forest woods.",
+      "Soft sweet florals and musk, like a holiday morning.",
+      "Deep, calming scent of earth and bitter grass.",
+      "Cool, fresh and astringent, like wind off a blue sea.",
+      "Eau de parfum with French lavender essential oil.",
+      "Elegant floral of freshly bloomed flowers in sunlight.",
+      "Powdery musk with sweet vanilla.",
+      "Woody sandalwood with bergamot and fresh neroli.",
+      "Clean musk with white floral notes.",
+      "Deep musk with the heavy warmth of a forest tree.",
+      "Lush green leaves with sweet fig.",
+      "Warm scent with soft orange.",
+      "Fresh berries with bay leaf.",
+      "Soft floral with a clean cotton-soap note.",
+      "Sweet, comfortable scent of soft vanilla.",
+      "Light airy floral with gentle amber in a musk scent.",
+      "Fresh green grass with a rich scent of flowers in bloom.",
+      "Floral musk with subtle rose and woody bergamot.",
+      "Citrus with fresh fruit and grass on a cool breeze.",
+      "Feminine floral with a fragrant, refreshing feel.",
+      "Attractive musk that wraps you warmly, like a breeze.",
+      "Lively green grass with fresh blooming flowers.",
+      "Citrus musk with lily of the valley and delicate rose.",
+      "Soft citrus floral with lemon, bergamot and floral notes.",
+      "Soft citrus floral: fresh lemon and bergamot with elegant florals.",
+      "Oriental vanilla with juicy peach, pear and deep woods.",
+      "Sweet, refreshing cherry scent.",
+      "Captivating, clean and refreshing scent.",
+      "Freshly washed linen with a cool, elegant note.",
+      "Cool sweet pear with soft freesia.",
+      "Sweet, uplifting scent of a romantic date.",
+      "Delicate spring blossoms wrapped in cozy warmth.",
+      "Sweet, refreshing cherry that lifts your mood.",
+      "Freshly laundered linen with a warm, elegant finish.",
+      "Room fragrance spray; 2 scents to choose from.",
+      "Scented mist for pillows; 2 scents to choose from.",
+      "Fragrance for fabrics; 2 scents to choose from."
+    ],
+    "seoTitle": "DAILY COMMA — Korean fragrance brand & fragrance OEM/ODM · Teranova",
+    "seoDesc": "DAILY COMMA — a Korean fragrance brand from a manufacturer in business since 2000: perfume mists, solid perfume, hair perfume, eau de parfum, hand and body care, home fragrance. Sold at Daiso Korea. ISO 22716. B2B through Teranova."
   },
   "ui": {
     "profile_sup": "Supplier profile",
@@ -143,8 +245,9 @@
     "more": "Open profile →",
     "verified_suppliers": "Verified suppliers",
     "certs_h": "Certifications",
-    "certs_note": "",
+    "certs_note": "ISO 9001 and ISO 14001 have been held since 2018, with the current certificates valid until August 2027; ISO 22716 (GMP) is valid until October 2027. The certificates cover the development and manufacture of perfumes, diffusers, candles, and home and fabric fragrances.",
     "products_h": "Products",
-    "products_note": ""
+    "products_note": "",
+    "video_h": "Video"
   }
 }
