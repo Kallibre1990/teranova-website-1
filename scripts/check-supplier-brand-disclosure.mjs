@@ -13,22 +13,6 @@ export function catalogDistPath(locale, slug) {
   return locale === 'ru' ? `catalog/${slug}/index.html` : `${locale}/catalog/${slug}/index.html`;
 }
 
-/* T-20261201-106 (R-087, round 2): content-level remediation (title/meta/OG/
-   visible text before the footnote never naming the legal company) is a
-   ~2400-edit sweep across 46 slugs × 14 languages, done slug-by-slug across
-   several passes — not something that can land atomically. MIGRATED_SLUGS is
-   the ratchet: slugs already fully rewritten get the strict content check
-   below; everything else keeps the pre-existing h1/footnote structural check
-   so the build stays green while the remaining slugs are migrated. Grows
-   only as a slug's content is actually fixed and verified — never shrinks. */
-export const MIGRATED_SLUGS = new Set([
-  'abelty', 'kift', 'plu', 'oanic', 'doobom',
-  'skinroom', 'hanscos', 'missmore', 'aberede', 'aoi', 'loobee', 'dongdonggurimoo', 'chaewun',
-  'ck-regeon', 'rnh-bio', 'slow-lounge', 'fau', 'cubecap', 'cayclly',
-  'dreamcos', 'sante', 'desert-free', 'dr-papirub', 'wati-for-skin', 'cheon365',
-  'biopt', 'pineworld', 'sioris',
-]);
-
 function escapeRe(s) { return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); }
 
 /** Company-name "forms" to search for: the full legal name, and the same
@@ -103,9 +87,8 @@ export function checkJsonLdDisclosure(jsonLdBlocks, { brandField, companyName })
   return problems;
 }
 
-/** Content-level check (title/meta description/OG description/visible text
-    before the brand-owner footnote never names the legal company) — scoped
-    to `MIGRATED_SLUGS`, see the comment on that constant. */
+/** Content-level check: title/meta description/OG description/visible text
+    before the brand-owner footnote never names the legal company. */
 export function checkContentDisclosure(html, { brandField, companyName, noteClass }) {
   const forms = companyForms(brandField, companyName);
   if (!forms.length) return [];
@@ -254,20 +237,11 @@ async function main() {
         noteClass: 'sp-brand-note',
         legacyClasses: ['sp-legal'],
       });
-      // Both checks below are gated to MIGRATED_SLUGS: the JSON-LD
-      // `Organization.description` field is built from `descriptor` +
-      // `about[0]` (see supplierJsonLd() in src/data/jsonld.ts), so it still
-      // names the company for every slug whose content isn't rewritten yet
-      // — that's the same outstanding content debt, not a separate
-      // structural bug, and enforcing it before the content fix lands would
-      // just turn the whole build red.
-      if (MIGRATED_SLUGS.has(s.slug)) {
-        const jsonLdBlocks = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)]
-          .map((m) => { try { return JSON.parse(m[1]); } catch { return null; } })
-          .filter(Boolean);
-        problems.push(...checkJsonLdDisclosure(jsonLdBlocks, { brandField: s.brand, companyName: s.name }));
-        problems.push(...checkContentDisclosure(html, { brandField: s.brand, companyName: s.name, noteClass: 'sp-brand-note' }));
-      }
+      const jsonLdBlocks = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)]
+        .map((m) => { try { return JSON.parse(m[1]); } catch { return null; } })
+        .filter(Boolean);
+      problems.push(...checkJsonLdDisclosure(jsonLdBlocks, { brandField: s.brand, companyName: s.name }));
+      problems.push(...checkContentDisclosure(html, { brandField: s.brand, companyName: s.name, noteClass: 'sp-brand-note' }));
       checked += 1;
       for (const p of problems) fail.push(`${s.slug} [${locale}]: ${p}`);
     }
@@ -291,7 +265,7 @@ async function main() {
   }
 
   if (fail.length) { console.error(fail.join('\n')); process.exit(1); }
-  console.log(`supplier brand disclosure OK: ${checked} cosmetics profile pages checked across ${publicLocaleCodes.length} locales against dist (${MIGRATED_SLUGS.size} slugs under the full content check: ${[...MIGRATED_SLUGS].join(', ')}).`);
+  console.log(`supplier brand disclosure OK: ${checked} cosmetics profile pages checked across ${publicLocaleCodes.length} locales against dist, full content/JSON-LD check on every brand-differs-from-company slug, no exceptions.`);
 }
 
 await main();

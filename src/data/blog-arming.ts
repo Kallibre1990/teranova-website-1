@@ -770,7 +770,7 @@ export const armingPosts: BlogPost[] = [
   "hero": "/img/suppliers/arming/blog/haircare.jpg",
   "i18n": {
    "ru": {
-    "title": "Enveco Cosmetic: корейский OEM/ODM-производитель средств для волос и функциональной косметики",
+    "title": "Производитель ARMING: корейский OEM/ODM для средств для волос и функциональной косметики",
     "excerpt": "Собственный завод в Кимпхо, признанный исследовательский институт и опыт в функциональном уходе за волосами и кожей.",
     "seoTitle": "Enveco Cosmetic: корейский OEM/ODM для волос и функциональной косметики · Teranova",
     "seoDesc": "Enveco Cosmetic производит средства для волос и кожи головы, уход за кожей и функциональную косметику MFDS в Кимпхо (Корея) по стандарту ISO 22716 и разрабатывает продукты под марку партнёров.",
@@ -796,7 +796,7 @@ export const armingPosts: BlogPost[] = [
     ]
    },
    "en": {
-    "title": "Enveco Cosmetic: a Korean OEM/ODM manufacturer for hair care and functional cosmetics",
+    "title": "The manufacturer behind ARMING: a Korean OEM/ODM maker of hair care and functional cosmetics",
     "excerpt": "Own plant in Gimpo, a recognised research institute and experience in functional hair and skin care.",
     "seoTitle": "Enveco Cosmetic: Korean OEM/ODM for hair care and functional cosmetics · Teranova",
     "seoDesc": "Enveco Cosmetic manufactures hair care, scalp care, skincare and MFDS functional cosmetics in Gimpo, Korea, under ISO 22716 GMP, and develops private-label products for partner brands.",
@@ -822,7 +822,7 @@ export const armingPosts: BlogPost[] = [
     ]
    },
    "ko": {
-    "title": "엔베코코스메틱: 헤어케어와 기능성화장품에 강한 한국 OEM/ODM 제조사",
+    "title": "ARMING의 제조사: 헤어케어와 기능성화장품에 강한 한국 OEM/ODM 기업",
     "excerpt": "김포 자체 공장, 인정받은 기업부설연구소, 그리고 헤어·스킨 기능성 제품을 만들어 온 경험.",
     "seoTitle": "엔베코코스메틱: 헤어케어·기능성화장품 한국 OEM/ODM · Teranova",
     "seoDesc": "엔베코코스메틱은 경기도 김포에서 ISO 22716 GMP 기준으로 헤어케어, 두피케어, 스킨케어, 식약처 기능성화장품을 제조하고 파트너 브랜드의 프라이빗 라벨 제품을 개발합니다.",
@@ -848,7 +848,7 @@ export const armingPosts: BlogPost[] = [
     ]
    },
    "zh": {
-    "title": "Enveco Cosmetic：专注护发与功能性化妆品的韩国OEM/ODM制造商",
+    "title": "ARMING背后的制造商：专注护发与功能性化妆品的韩国OEM/ODM企业",
     "excerpt": "金浦自有工厂、获认定的研究所，以及在功能性护发和护肤领域的经验。",
     "seoTitle": "Enveco Cosmetic：韩国护发与功能性化妆品OEM/ODM · Teranova",
     "seoDesc": "Enveco Cosmetic在韩国金浦按ISO 22716 GMP标准生产护发、头皮护理、护肤及MFDS功能性化妆品，并为合作品牌开发贴牌产品。",
@@ -874,7 +874,7 @@ export const armingPosts: BlogPost[] = [
     ]
    },
    "ja": {
-    "title": "Enveco Cosmetic：ヘアケアと機能性化粧品に強い韓国のOEM/ODMメーカー",
+    "title": "ARMINGを手がける製造元：ヘアケアと機能性化粧品に強い韓国のOEM/ODMメーカー",
     "excerpt": "金浦の自社工場、認定を受けた研究所、ヘアとスキンの機能性製品で積み重ねた実績。",
     "seoTitle": "Enveco Cosmetic：ヘアケア・機能性化粧品の韓国OEM/ODM · Teranova",
     "seoDesc": "Enveco Cosmeticは韓国・金浦で、ISO 22716 GMPに基づきヘアケア、スカルプケア、スキンケア、MFDS機能性化粧品を製造し、パートナーブランドのPB製品を開発しています。",
@@ -900,7 +900,7 @@ export const armingPosts: BlogPost[] = [
     ]
    },
    "it": {
-    "title": "Enveco Cosmetic: un produttore OEM/ODM coreano di haircare e cosmetici funzionali",
+    "title": "Il produttore di ARMING: un OEM/ODM coreano di haircare e cosmetici funzionali",
     "excerpt": "Stabilimento proprio a Gimpo, un istituto di ricerca riconosciuto ed esperienza nella cura funzionale di capelli e pelle.",
     "seoTitle": "Enveco Cosmetic: OEM/ODM coreano per haircare e cosmetici funzionali · Teranova",
     "seoDesc": "Enveco Cosmetic produce a Gimpo (Corea), secondo le GMP ISO 22716, haircare, skincare e cosmetici funzionali MFDS, e sviluppa prodotti private label per marchi partner.",
@@ -926,7 +926,7 @@ export const armingPosts: BlogPost[] = [
     ]
    },
    "de": {
-    "title": "Enveco Cosmetic: koreanischer OEM/ODM-Hersteller für Haarpflege und funktionelle Kosmetik",
+    "title": "Der Hersteller hinter ARMING: koreanischer OEM/ODM-Hersteller für Haarpflege und funktionelle Kosmetik",
     "excerpt": "Eigenes Werk in Gimpo, ein anerkanntes Forschungsinstitut und Erfahrung mit funktioneller Haar- und Hautpflege.",
     "seoTitle": "Enveco Cosmetic: OEM/ODM aus Korea für Haarpflege und funktionelle Kosmetik · Teranova",
     "seoDesc": "Enveco Cosmetic fertigt in Gimpo (Korea) nach ISO 22716 GMP Haar-, Kopfhaut- und Hautpflege sowie funktionelle MFDS-Kosmetik und entwickelt Private-Label-Produkte für Partnermarken.",
@@ -952,7 +952,7 @@ export const armingPosts: BlogPost[] = [
     ]
    },
    "fr": {
-    "title": "Enveco Cosmetic : un fabricant OEM/ODM coréen de soins capillaires et de cosmétiques fonctionnels",
+    "title": "Le fabricant derrière ARMING : un OEM/ODM coréen de soins capillaires et de cosmétiques fonctionnels",
     "excerpt": "Une usine propre à Gimpo, un institut de recherche reconnu et une expérience des soins fonctionnels pour les cheveux et la peau.",
     "seoTitle": "Enveco Cosmetic : OEM/ODM coréen, soins capillaires et cosmétiques fonctionnels · Teranova",
     "seoDesc": "Enveco Cosmetic fabrique à Gimpo (Corée), selon les BPF ISO 22716, des soins capillaires et de la peau et des cosmétiques fonctionnels MFDS, et développe des marques de distributeur.",
@@ -978,7 +978,7 @@ export const armingPosts: BlogPost[] = [
     ]
    },
    "tr": {
-    "title": "Enveco Cosmetic: saç bakımı ve fonksiyonel kozmetikte Koreli OEM/ODM üreticisi",
+    "title": "ARMING'in üreticisi: saç bakımı ve fonksiyonel kozmetikte Koreli OEM/ODM üreticisi",
     "excerpt": "Gimpo'da kendi fabrikası, tanınmış bir araştırma enstitüsü ve fonksiyonel saç ve cilt bakımında deneyim.",
     "seoTitle": "Enveco Cosmetic: saç bakımı ve fonksiyonel kozmetikte Kore OEM/ODM · Teranova",
     "seoDesc": "Enveco Cosmetic, Gimpo'da ISO 22716 GMP'ye göre saç, saç derisi ve cilt bakımı ile MFDS fonksiyonel kozmetik üretir; markalara özel marka ürün geliştirir.",
@@ -1004,7 +1004,7 @@ export const armingPosts: BlogPost[] = [
     ]
    },
    "es": {
-    "title": "Enveco Cosmetic: un fabricante OEM/ODM coreano de cuidado capilar y cosmética funcional",
+    "title": "El fabricante detrás de ARMING: un OEM/ODM coreano de cuidado capilar y cosmética funcional",
     "excerpt": "Planta propia en Gimpo, un instituto de investigación reconocido y experiencia en cuidado funcional del cabello y de la piel.",
     "seoTitle": "Enveco Cosmetic: OEM/ODM coreano de cuidado capilar y cosmética funcional · Teranova",
     "seoDesc": "Enveco Cosmetic fabrica en Gimpo (Corea), bajo BPF ISO 22716, cuidado capilar y facial y cosmética funcional MFDS, y desarrolla productos de marca blanca para marcas asociadas.",
@@ -1030,7 +1030,7 @@ export const armingPosts: BlogPost[] = [
     ]
    },
    "pt": {
-    "title": "Enveco Cosmetic: uma fabricante OEM/ODM coreana de cuidados capilares e cosméticos funcionais",
+    "title": "A fabricante por trás da ARMING: uma OEM/ODM coreana de cuidados capilares e cosméticos funcionais",
     "excerpt": "Fábrica própria em Gimpo, um instituto de pesquisa reconhecido e experiência em cuidados funcionais para cabelo e pele.",
     "seoTitle": "Enveco Cosmetic: OEM/ODM coreano de cuidados capilares e cosméticos funcionais · Teranova",
     "seoDesc": "A Enveco Cosmetic fabrica em Gimpo (Coreia), sob BPF ISO 22716, cuidados capilares, skincare e cosméticos funcionais MFDS, e desenvolve private label para marcas parceiras.",
@@ -1056,7 +1056,7 @@ export const armingPosts: BlogPost[] = [
     ]
    },
    "he": {
-    "title": "Enveco Cosmetic: יצרנית OEM/ODM קוריאנית לטיפוח שיער ולקוסמטיקה פונקציונלית",
+    "title": "היצרנית מאחורי ARMING: יצרנית OEM/ODM קוריאנית לטיפוח שיער ולקוסמטיקה פונקציונלית",
     "excerpt": "מפעל משלה בגימפו, מכון מחקר מוכר וניסיון בטיפוח פונקציונלי לשיער ולעור.",
     "seoTitle": "Enveco Cosmetic: יצרנית OEM/ODM קוריאנית לטיפוח שיער ולקוסמטיקה פונקציונלית · Teranova",
     "seoDesc": "Enveco Cosmetic מייצרת בגימפו, לפי ISO 22716 GMP, מוצרי טיפוח לשיער, לקרקפת ולעור וקוסמטיקה פונקציונלית בסטטוס MFDS, ומפתחת מוצרי מותג פרטי למותגים שותפים.",
@@ -1082,7 +1082,7 @@ export const armingPosts: BlogPost[] = [
     ]
    },
    "hi": {
-    "title": "Enveco Cosmetic: हेयर केयर और फ़ंक्शनल कॉस्मेटिक्स के लिए कोरियाई OEM/ODM निर्माता",
+    "title": "ARMING की निर्माता कंपनी: हेयर केयर और फ़ंक्शनल कॉस्मेटिक्स के लिए कोरियाई OEM/ODM निर्माता",
     "excerpt": "गिम्पो में अपना संयंत्र, मान्यता प्राप्त अनुसंधान संस्थान और फ़ंक्शनल हेयर व स्किन केयर का अनुभव।",
     "seoTitle": "Enveco Cosmetic: हेयर केयर और फ़ंक्शनल कॉस्मेटिक्स के लिए कोरियाई OEM/ODM · Teranova",
     "seoDesc": "Enveco Cosmetic गिम्पो में ISO 22716 GMP के तहत हेयर, स्कैल्प और स्किनकेयर उत्पाद व MFDS फ़ंक्शनल कॉस्मेटिक्स बनाती है और प्राइवेट-लेबल उत्पाद विकसित करती है।",
@@ -1108,7 +1108,7 @@ export const armingPosts: BlogPost[] = [
     ]
    },
    "ar": {
-    "title": "Enveco Cosmetic: مصنّع كوري بنظام OEM/ODM للعناية بالشعر والمستحضرات التجميلية الوظيفية",
+    "title": "الشركة المصنّعة لـARMING: مصنّع كوري بنظام OEM/ODM للعناية بالشعر والمستحضرات التجميلية الوظيفية",
     "excerpt": "مصنع خاص في جيمبو، ومعهد بحث معتمَد، وخبرة في العناية الوظيفية بالشعر والبشرة.",
     "seoTitle": "Enveco Cosmetic: تصنيع كوري بنظام OEM/ODM للعناية بالشعر والمستحضرات الوظيفية · Teranova",
     "seoDesc": "تُصنّع Enveco Cosmetic منتجات العناية بالشعر وفروة الرأس والبشرة والمستحضرات الوظيفية المعتمَدة من MFDS في جيمبو بكوريا وفق معيار ISO 22716 لممارسات التصنيع الجيدة، وتطوّر منتجات بعلامة خاصة لعلامات شريكة.",
