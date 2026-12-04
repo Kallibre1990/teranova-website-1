@@ -1625,6 +1625,7 @@ export const suppliers: SupplierProfile[] = [
     brandColors: { deep: '#141414', sky: '#1A1A1A', accent: '#E3A62F', bg: '#FAFAFA' },
     voice: 'clinical',
     catalog: drPapirubCatalog as SupplierProfile['catalog'],
+    certs: ['FDA', 'MoCRA', 'CPNP', 'SCPN'],
     // Fixed Russian line keys bypass lossy ASCII matching in SupplierProfile.
     lineShots: {
       'Dr.Papirub Уход за кожей': '/img/suppliers/two-tigers/products/dr-12-1.webp',
@@ -1660,6 +1661,7 @@ export const suppliers: SupplierProfile[] = [
     brandColors: { deep: '#241B19', sky: '#C8433A', accent: '#C8433A', bg: '#FBF6F2' },
     voice: 'clinical',
     catalog: watiForSkinCatalog as SupplierProfile['catalog'],
+    certs: ['FDA', 'MoCRA', 'CPNP', 'SCPN'],
     // T-20261129-064: the Russian line summary groups several catalog groups under
     // one name ("Уход за телом, волосами и руками" = Hair Care + Body Lotion & Wash
     // + Hand & Foot Cream) or translates it ("Уход за губами" = Lip Care), so the
