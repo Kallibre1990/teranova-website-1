@@ -53,6 +53,20 @@ const brands = (['wati-for-skin', 'dr-papirub'] as const).map((slug) => {
     ))}
   </section>
 
+  {hc.terms && hc.terms.length > 0 && (
+    <section class="tt-terms wrap">
+      <span class="tt-terms__h">{hc.ui.terms_h}</span>
+      <dl class="tt-terms__list">
+        {hc.terms.map((row) => (
+          <div class="tt-terms__row">
+            <dt>{row.label}</dt>
+            <dd>{row.value}</dd>
+          </div>
+        ))}
+      </dl>
+    </section>
+  )}
+
   <p class="tt-brand-note tt-source-note wrap">{profileSourceNote(lang)}</p>
   {brandFootnote && <p class="tt-brand-note wrap">{brandFootnote}</p>}
 </article>
@@ -66,7 +80,13 @@ const brands = (['wati-for-skin', 'dr-papirub'] as const).map((slug) => {
   .tt-hero h1 { font-size: clamp(2rem, 4vw, 3.2rem); line-height: 1.1; letter-spacing: -.03em; font-weight: 650; }
   .tt-lead { margin-top: 20px; font-size: 1.15rem; font-weight: 600; color: var(--tt-accent); }
   .tt-about { margin-top: 16px; color: var(--tt-muted); max-width: 62ch; }
-  .tt-brands { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; padding-block: 0 72px; }
+  .tt-brands { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; padding-block: 0 56px; }
+  .tt-terms { padding-block: 0 56px; max-width: 70ch; }
+  .tt-terms__h { display: block; font-weight: 650; font-size: .95rem; letter-spacing: -.01em; margin-bottom: 14px; }
+  .tt-terms__list { margin: 0; display: grid; gap: 2px; }
+  .tt-terms__row { display: grid; gap: 4px; padding: 10px 0; border-bottom: 1px solid var(--tt-line); }
+  .tt-terms__row dt { margin: 0; font-weight: 650; }
+  .tt-terms__row dd { margin: 0; color: var(--tt-muted); }
   .tt-brand-note { font-size: 0.78rem; line-height: 1.6; color: var(--tt-muted); text-align: center; max-width: 70ch; margin: 0 auto 56px; }
   .tt-source-note { margin-bottom: 8px; }
   .tt-source-note:last-child { margin-bottom: 56px; }
