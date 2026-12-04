@@ -1,6 +1,12 @@
 [
   {
     "line": "Original Body Scrub",
+    "lineI18n": {
+      "ko": "오리지널 바디스크럽",
+      "ar": "مقشر الجسم الأصلي",
+      "he": "פילינג גוף מקורי",
+      "hi": "ओरिजिनल बॉडी स्क्रब"
+    },
     "items": [
       {
         "name": "PLU Original Body Scrub Berry Mix",
@@ -26,6 +32,12 @@
   },
   {
     "line": "Scrub Wash",
+    "lineI18n": {
+      "ko": "스크럽 워시",
+      "ar": "غسول مقشر",
+      "he": "פילינג לשטיפה",
+      "hi": "स्क्रब वॉश"
+    },
     "items": [
       {
         "name": "PLU Scrub Wash Lime Grape",
@@ -46,6 +58,12 @@
   },
   {
     "line": "Therapy Body Wash",
+    "lineI18n": {
+      "ko": "테라피 바디워시",
+      "ar": "غسول الجسم العلاجي",
+      "he": "תרחיץ גוף טיפולי",
+      "hi": "थेरपी बॉडी वॉश"
+    },
     "items": [
       {
         "name": "PLU Therapy Body Wash Basil Eucalyptus",
@@ -66,6 +84,12 @@
   },
   {
     "line": "Therapy Body Lotion",
+    "lineI18n": {
+      "ko": "테라피 바디로션",
+      "ar": "لوشن الجسم العلاجي",
+      "he": "תחליב גוף טיפולי",
+      "hi": "थेरपी बॉडी लोशन"
+    },
     "items": [
       {
         "name": "PLU Therapy Body Lotion Basil Eucalyptus",

@@ -88,11 +88,11 @@
       },
       {
         "label": "Fiyatlar",
-        "value": "Fiyatlar ve asgari miktarlar katalogdaki her ürün için yayımlanmıştır: belirtilen tutar, şirketin Ağustos 2026 tarihli fiyat listesine göre asgari sipariş miktarındaki FOB Kore birim fiyatıdır ve para birimi ABD dolarıdır. Kendi hizmet bedelimiz bu tutara dâhil değildir, ayrıca gösterilir."
+        "value": "Talep üzerine."
       },
       {
         "label": "Asgari sipariş",
-        "value": "Asgari miktar ürün bazında belirlenir ve koli olarak hesaplanır: maske ve sabunda 80 adetten, numune setinde 1.000 adetten başlar. Kesin miktar her ürün kartında yazılıdır."
+        "value": "Belirli bir alıcı için görüşülür."
       },
       {
         "label": "Belgeler",

@@ -1,0 +1,112 @@
+[
+  {
+    "line": "LovelyJoi Blossom Bubble",
+    "lineI18n": {
+      "ru": "Пенка для рук LovelyJoi Blossom Bubble",
+      "ko": "러블리조이 블라썸버블 핸드워시",
+      "zh": "LovelyJoi Blossom Bubble 泡沫洗手液",
+      "ja": "LovelyJoi ブラッサムバブル ハンドウォッシュ",
+      "it": "Sapone mani in schiuma LovelyJoi Blossom Bubble",
+      "de": "LovelyJoi Blossom Bubble Schaum-Handseife",
+      "fr": "Savon mousse pour les mains LovelyJoi Blossom Bubble",
+      "tr": "LovelyJoi Blossom Bubble köpük el yıkama",
+      "es": "Jabón de manos en espuma LovelyJoi Blossom Bubble",
+      "pt": "Sabonete de mãos em espuma LovelyJoi Blossom Bubble",
+      "he": "סבון ידיים מוקצף LovelyJoi Blossom Bubble",
+      "hi": "LovelyJoi Blossom Bubble फोम हैंड वॉश",
+      "ar": "غسول يدين رغوي LovelyJoi Blossom Bubble"
+    },
+    "items": [
+      {
+        "name": "LovelyJoi Blossom Bubble — Strawberry",
+        "img": "/img/suppliers/ugly-lab/products/bubble-hand-wash-strawberry.jpg",
+        "volume": "250 ml",
+        "volumeI18n": {
+          "ru": "250 мл", "ko": "250 ml", "zh": "250 毫升", "ja": "250 ml", "it": "250 ml",
+          "de": "250 ml", "fr": "250 ml", "tr": "250 ml", "es": "250 ml", "pt": "250 ml",
+          "he": "250 מ\"ל", "hi": "250 मिली", "ar": "250 مل"
+        }
+      },
+      {
+        "name": "LovelyJoi Blossom Bubble — Peach Blossom",
+        "img": "/img/suppliers/ugly-lab/products/bubble-hand-wash-peach-blossom.jpg",
+        "volume": "250 ml",
+        "volumeI18n": {
+          "ru": "250 мл", "ko": "250 ml", "zh": "250 毫升", "ja": "250 ml", "it": "250 ml",
+          "de": "250 ml", "fr": "250 ml", "tr": "250 ml", "es": "250 ml", "pt": "250 ml",
+          "he": "250 מ\"ל", "hi": "250 मिली", "ar": "250 مل"
+        }
+      },
+      {
+        "name": "LovelyJoi Blossom Bubble — Cherry Blossom",
+        "img": "/img/suppliers/ugly-lab/products/bubble-hand-wash-cherry-blossom.jpg",
+        "volume": "250 ml",
+        "volumeI18n": {
+          "ru": "250 мл", "ko": "250 ml", "zh": "250 毫升", "ja": "250 ml", "it": "250 ml",
+          "de": "250 ml", "fr": "250 ml", "tr": "250 ml", "es": "250 ml", "pt": "250 ml",
+          "he": "250 מ\"ל", "hi": "250 मिली", "ar": "250 مل"
+        }
+      }
+    ]
+  },
+  {
+    "line": "Yangban Gat-Cat",
+    "lineI18n": {
+      "ru": "Yangban Gat-Cat — уход для рук",
+      "ko": "양반갓냥이 핸드트리트먼트",
+      "zh": "Yangban Gat-Cat 护手霜",
+      "ja": "ヤンバン・ガッニャンイ ハンドトリートメント",
+      "it": "Trattamento mani Yangban Gat-Cat",
+      "de": "Yangban Gat-Cat Handpflege",
+      "fr": "Soin pour les mains Yangban Gat-Cat",
+      "tr": "Yangban Gat-Cat el bakımı",
+      "es": "Tratamiento de manos Yangban Gat-Cat",
+      "pt": "Tratamento para as mãos Yangban Gat-Cat",
+      "he": "טיפוח ידיים Yangban Gat-Cat",
+      "hi": "Yangban Gat-Cat हैंड ट्रीटमेंट",
+      "ar": "علاج اليدين Yangban Gat-Cat"
+    },
+    "items": [
+      {
+        "name": "Yangban Gat-Cat Butter Hand Treatment",
+        "img": "/img/suppliers/ugly-lab/products/gat-cat-butter-hand-treatment.jpg",
+        "volume": "30 g",
+        "volumeI18n": {
+          "ru": "30 г", "ko": "30 g", "zh": "30 克", "ja": "30 g", "it": "30 g",
+          "de": "30 g", "fr": "30 g", "tr": "30 g", "es": "30 g", "pt": "30 g",
+          "he": "30 גרם", "hi": "30 ग्राम", "ar": "30 غرام"
+        }
+      }
+    ]
+  },
+  {
+    "line": "Botanical Mela Spot Cream",
+    "lineI18n": {
+      "ru": "Botanical Mela Spot Cream",
+      "ko": "보타니컬 멜라 스팟 크림",
+      "zh": "Botanical Mela 亮肤精华霜",
+      "ja": "ボタニカル メラ スポット クリーム",
+      "it": "Crema viso Botanical Mela Spot Cream",
+      "de": "Botanical Mela Spot Cream Gesichtscreme",
+      "fr": "Crème visage Botanical Mela Spot Cream",
+      "tr": "Botanical Mela Spot Cream yüz kremi",
+      "es": "Crema facial Botanical Mela Spot Cream",
+      "pt": "Creme facial Botanical Mela Spot Cream",
+      "he": "קרם פנים Botanical Mela Spot Cream",
+      "hi": "Botanical Mela Spot Cream फेस क्रीम",
+      "ar": "كريم الوجه Botanical Mela Spot Cream"
+    },
+    "items": [
+      {
+        "name": "Botanical Mela Spot Cream",
+        "img": "/img/suppliers/ugly-lab/products/botanical-mela-spot-cream.jpg",
+        "volume": "40 g",
+        "volumeI18n": {
+          "ru": "40 г", "ko": "40 g", "zh": "40 克", "ja": "40 g", "it": "40 g",
+          "de": "40 g", "fr": "40 g", "tr": "40 g", "es": "40 g", "pt": "40 g",
+          "he": "40 גרם", "hi": "40 ग्राम", "ar": "40 غرام"
+        }
+      }
+    ]
+  }
+]

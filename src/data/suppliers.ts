@@ -1508,6 +1508,22 @@ import siorisHe from './suppliers-i18n/sioris.he.json';
 import siorisHi from './suppliers-i18n/sioris.hi.json';
 import siorisAr from './suppliers-i18n/sioris.ar.json';
 
+import uglyLabCatalog from './suppliers-i18n/ugly-lab.catalog.json';
+import uglyLabRu from './suppliers-i18n/ugly-lab.ru.json';
+import uglyLabEn from './suppliers-i18n/ugly-lab.en.json';
+import uglyLabKo from './suppliers-i18n/ugly-lab.ko.json';
+import uglyLabZh from './suppliers-i18n/ugly-lab.zh.json';
+import uglyLabJa from './suppliers-i18n/ugly-lab.ja.json';
+import uglyLabIt from './suppliers-i18n/ugly-lab.it.json';
+import uglyLabDe from './suppliers-i18n/ugly-lab.de.json';
+import uglyLabFr from './suppliers-i18n/ugly-lab.fr.json';
+import uglyLabTr from './suppliers-i18n/ugly-lab.tr.json';
+import uglyLabEs from './suppliers-i18n/ugly-lab.es.json';
+import uglyLabPt from './suppliers-i18n/ugly-lab.pt.json';
+import uglyLabHe from './suppliers-i18n/ugly-lab.he.json';
+import uglyLabHi from './suppliers-i18n/ugly-lab.hi.json';
+import uglyLabAr from './suppliers-i18n/ugly-lab.ar.json';
+
 /* Translator agents return { content: {...}, ui: {...} }; flatten to SupplierContent. */
 const mk = (j: { content: Record<string, unknown>; ui: SupplierUI }): SupplierContent => ({ ...(j.content as unknown as Omit<SupplierContent, 'ui'>), ui: j.ui });
 
@@ -4404,6 +4420,34 @@ export const suppliers: SupplierProfile[] = [
     certs: [],
     i18n: {
       ru: mk(missmoreRu as any), en: mk(missmoreEn as any), ko: mk(missmoreKo as any), zh: mk(missmoreZh as any), ja: mk(missmoreJa as any), it: mk(missmoreIt as any), de: mk(missmoreDe as any), fr: mk(missmoreFr as any), tr: mk(missmoreTr as any), es: mk(missmoreEs as any), pt: mk(missmorePt as any), he: mk(missmoreHe as any), hi: mk(missmoreHi as any), ar: mk(missmoreAr as any),
+    },
+  },
+
+  {
+    slug: 'ugly-lab', category: 'cosmetics', country: 'kr',
+    name: 'JBT International', brand: 'Ugly Lab',
+    status: 'provided', legalRole: 'owner',
+    /* Согласие на публикацию профиля — письмо 02.12.2026 («프로필 노출에 동의»).
+       Согласие на соцсети запрошено 03.12.2026, ответа нет — в соцсетях не
+       использовать. Бренд ведут Onggijonggi (주식회사 옹기종기) и JBT
+       International (제이비티인터내셔널), один владелец — Ким Эбун (JIN AIFEN,
+       Jennifer Kim), письмо 04.12.2026 (msg 1a23ea7e7139a5dc). Сайт марки
+       www.uglylab.co.kr; футер сайта называет JBT International 상호
+       (юрлицо-держатель). Сертификатов и регистраций в материалах нет;
+       оптовых цен и MOQ марка не публиковала. */
+    brandColors: { deep: '#3a2a28', sky: '#e8b9b0', accent: '#d8576a', bg: '#fdf6f3' },
+    voice: 'playful',
+    catalog: uglyLabCatalog as SupplierProfile['catalog'],
+    gallery: [
+      '/img/suppliers/ugly-lab/gallery/gat-cat-in-use.jpg',
+      '/img/suppliers/ugly-lab/gallery/gat-cat-lineup.jpg',
+      '/img/suppliers/ugly-lab/gallery/mela-texture.jpg',
+      '/img/suppliers/ugly-lab/gallery/peach-blossom-lifestyle.jpg',
+      '/img/suppliers/ugly-lab/gallery/bubble-hand-wash-lineup.jpg',
+    ],
+    certs: [],
+    i18n: {
+      ru: mk(uglyLabRu as any), en: mk(uglyLabEn as any), ko: mk(uglyLabKo as any), zh: mk(uglyLabZh as any), ja: mk(uglyLabJa as any), it: mk(uglyLabIt as any), de: mk(uglyLabDe as any), fr: mk(uglyLabFr as any), tr: mk(uglyLabTr as any), es: mk(uglyLabEs as any), pt: mk(uglyLabPt as any), he: mk(uglyLabHe as any), hi: mk(uglyLabHi as any), ar: mk(uglyLabAr as any),
     },
   },
 
