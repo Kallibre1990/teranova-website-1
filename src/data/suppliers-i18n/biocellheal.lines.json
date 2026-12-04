@@ -1,0 +1,92 @@
+[
+ {
+  "slug": "bluecpr",
+  "supplierSlug": "biocellheal",
+  "category": "cosmetics",
+  "lineName": "BLUECPR",
+  "items": [
+   {
+    "name": "Refresh Cleansing Pad",
+    "img": "/img/suppliers/biocellheal/products/bluecpr-refresh-cleansing-pad.jpg",
+    "volume": "70 pads / 200 ml"
+   },
+   {
+    "name": "Bubble Pore Booster Gel Cleanse",
+    "img": "/img/suppliers/biocellheal/products/bluecpr-bubble-pore-booster-gel-cleanse.jpg",
+    "volume": "200 ml"
+   },
+   {
+    "name": "Soothing Glow Cream",
+    "img": "/img/suppliers/biocellheal/products/bluecpr-soothing-glow-cream.jpg",
+    "volume": "40 ml"
+   },
+   {
+    "name": "Moisture Hand Cream",
+    "img": "/img/suppliers/biocellheal/products/bluecpr-moisture-hand-cream.jpg",
+    "volume": "45 ml"
+   },
+   {
+    "name": "Soother Gel",
+    "img": "/img/suppliers/biocellheal/products/bluecpr-soother-gel.jpg",
+    "volume": "150 ml"
+   },
+   {
+    "name": "Daily Clear Pad",
+    "img": "/img/suppliers/biocellheal/products/bluecpr-daily-clear-pad.jpg",
+    "volume": "70 pads / 200 ml"
+   }
+  ],
+  "i18n": {
+   "en": {
+    "seoTitle": "BLUECPR (BIOCELLHEAL) — post-procedure skincare · Teranova",
+    "seoDesc": "BLUECPR is BIOCELLHEAL's post-procedure and aftercare line developed with EGGCLINIC: cleansing pads, a gel-to-foam cleanser, a glow cream, a hand cream and a soothing gel, most built on the PDRNOLEN™ complex. Wholesale supply from Korea and deal support through Teranova.",
+    "tagline": "Post-procedure and aftercare skincare built on PDRNOLEN™",
+    "about": [
+     "BLUECPR is BIOCELLHEAL's post-procedure and aftercare line, developed with EGGCLINIC for the skin's recovery routine after in-clinic procedures. Most of the six products are built on the brand's PDRNOLEN™ soothing complex.",
+     "The range covers cleansing (two dual-texture pad formats and a gel-to-foam pore cleanser), moisture and glow care (a cream with chamomile flower water), a hand cream with shea butter and a Cicasome complex, and a mild soothing gel. BIOCELLHEAL reports a Dermatest (Germany) \"Excellent\" rating, a Clean Beauty / Allergen Free assessment and GMP / ISO 22716 manufacturing for the group."
+    ],
+    "itemNotes": [
+     "Dual-texture cleansing pad (textured side + soft side), 70 pads / 200 ml, with the brand's Panthezulene complex for soothing and moisture care.",
+     "Gel-to-foam pore cleanser developed with EGGCLINIC, 200 ml, with PDRNOLEN™ soothing care and a pore-control complex that purifies with natural enzymes.",
+     "Moisturizing and glow cream developed with EGGCLINIC, 40 ml, with PDRNOLEN™ and chamomile flower water.",
+     "Moisturizing hand cream, 45 ml, with PDRNOLEN™, panthenol, shea butter and a Cicasome complex.",
+     "Soft cream-type soothing gel developed with EGGCLINIC, 150 ml, with PDRNOLEN™ in a mild formula.",
+     "Dual-texture daily cleansing pad, 70 pads / 200 ml, with PDRNOLEN™ in a clean, mild formula for everyday use."
+    ]
+   }
+  }
+ },
+ {
+  "slug": "leedle-tox",
+  "supplierSlug": "biocellheal",
+  "category": "cosmetics",
+  "lineName": "LEEDLE-TOX",
+  "items": [
+   {
+    "name": "Core Ampoule",
+    "img": "/img/suppliers/biocellheal/products/leedletox-core-ampoule.jpg",
+    "volume": "15 ml"
+   },
+   {
+    "name": "2-Step Lifting Solution",
+    "img": "/img/suppliers/biocellheal/products/leedletox-2step-lifting-solution.jpg",
+    "volume": "4-count box"
+   }
+  ],
+  "i18n": {
+   "en": {
+    "seoTitle": "LEEDLE-TOX (BIOCELLHEAL) — lifting ampoules · Teranova",
+    "seoDesc": "LEEDLE-TOX is BIOCELLHEAL's lifting-ampoule line built on Tridecapeptide-1, delivered through a Skin-Tox-inspired bioactive-peptide system: a standalone Core Ampoule and a 2-Step Lifting Solution set. Wholesale supply from Korea and deal support through Teranova.",
+    "tagline": "Lifting ampoules built on Tridecapeptide-1",
+    "about": [
+     "LEEDLE-TOX is BIOCELLHEAL's lifting-ampoule line, built on Tridecapeptide-1 and delivered through the brand's Skin-Tox-inspired bioactive-peptide delivery system, marketed by the brand as a \"3,000Shot Next-Gen Tox-Like Spicule Delivery System.\" The brand describes Tridecapeptide-1 as a Botox-like peptide.",
+     "The line comes in two formats: a standalone Core Ampoule tube and a 2-Step Lifting Solution set, which pairs a single-use Core Ampoule (Bio Tox™) with a Lifting Banding Sheet built on a Lifting peptide and a Colla-Microsome complex. BIOCELLHEAL reports a Dermatest (Germany) \"Excellent\" rating and GMP / ISO 22716 manufacturing for the group."
+    ],
+    "itemNotes": [
+     "Standalone Core Ampoule tube built on Tridecapeptide-1, delivered through the brand's Skin-Tox-inspired bioactive-peptide system; 15 ml.",
+     "2-Step Lifting Solution set (4-count box): a single-use Core Ampoule (Bio Tox™) paired with a Lifting Banding Sheet (Lifting peptide & Colla-Microsome)."
+    ]
+   }
+  }
+ }
+]
