@@ -11,6 +11,21 @@
           "PDRN",
           "NMN"
         ],
+        "activesI18n": {
+          "ru": ["Madeca Exosome (100 млн)", "PDRN", "NMN"],
+          "ko": ["Madeca Exosome (1억 개)", "PDRN", "NMN"],
+          "zh": ["Madeca Exosome(1亿个)", "PDRN", "NMN"],
+          "ja": ["Madeca Exosome(1億個)", "PDRN", "NMN"],
+          "it": ["Madeca Exosome (100 milioni)", "PDRN", "NMN"],
+          "de": ["Madeca Exosome (100 Millionen)", "PDRN", "NMN"],
+          "fr": ["Madeca Exosome (100 millions)", "PDRN", "NMN"],
+          "tr": ["Madeca Exosome (100 milyon)", "PDRN", "NMN"],
+          "es": ["Madeca Exosome (100 millones)", "PDRN", "NMN"],
+          "pt": ["Madeca Exosome (100 milhões)", "PDRN", "NMN"],
+          "he": ["Madeca Exosome (100 מיליון)", "PDRN", "NMN"],
+          "hi": ["Madeca Exosome (10 करोड़)", "PDRN", "NMN"],
+          "ar": ["Madeca Exosome (100 مليون)", "PDRN", "NMN"]
+        },
         "certs": [
           "MoCRA"
         ]
@@ -24,6 +39,21 @@
           "Centella PDRN",
           "8 Growth Factors"
         ],
+        "activesI18n": {
+          "ru": ["Madeca Exosome (100 млн)", "Centella PDRN", "8 факторов роста"],
+          "ko": ["Madeca Exosome (1억 개)", "Centella PDRN", "8종 성장인자"],
+          "zh": ["Madeca Exosome(1亿个)", "Centella PDRN", "8种生长因子"],
+          "ja": ["Madeca Exosome(1億個)", "Centella PDRN", "成長因子8種"],
+          "it": ["Madeca Exosome (100 milioni)", "Centella PDRN", "8 fattori di crescita"],
+          "de": ["Madeca Exosome (100 Millionen)", "Centella PDRN", "8 Wachstumsfaktoren"],
+          "fr": ["Madeca Exosome (100 millions)", "Centella PDRN", "8 facteurs de croissance"],
+          "tr": ["Madeca Exosome (100 milyon)", "Centella PDRN", "8 büyüme faktörü"],
+          "es": ["Madeca Exosome (100 millones)", "Centella PDRN", "8 factores de crecimiento"],
+          "pt": ["Madeca Exosome (100 milhões)", "Centella PDRN", "8 fatores de crescimento"],
+          "he": ["Madeca Exosome (100 מיליון)", "Centella PDRN", "8 גורמי גדילה"],
+          "hi": ["Madeca Exosome (10 करोड़)", "Centella PDRN", "8 ग्रोथ फैक्टर"],
+          "ar": ["Madeca Exosome (100 مليون)", "Centella PDRN", "8 عوامل نمو"]
+        },
         "certs": [
           "MoCRA"
         ]
@@ -40,6 +70,21 @@
         "actives": [
           "Aqua Ceramide"
         ],
+        "activesI18n": {
+          "ru": ["Aqua Ceramide"],
+          "ko": ["Aqua Ceramide"],
+          "zh": ["Aqua Ceramide"],
+          "ja": ["Aqua Ceramide"],
+          "it": ["Aqua Ceramide"],
+          "de": ["Aqua Ceramide"],
+          "fr": ["Aqua Ceramide"],
+          "tr": ["Aqua Ceramide"],
+          "es": ["Aqua Ceramide"],
+          "pt": ["Aqua Ceramide"],
+          "he": ["Aqua Ceramide"],
+          "hi": ["Aqua Ceramide"],
+          "ar": ["Aqua Ceramide"]
+        },
         "certs": [
           "MoCRA"
         ]
