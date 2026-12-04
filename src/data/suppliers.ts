@@ -1106,7 +1106,9 @@ export interface SupplierContent {
   };
   /* Optional band under the hero: one dated fact about the brand (a retail
      launch, an award) plus the slug of the article that unpacks it. */
-  spotlight?: { label: string; title: string; text: string; cta: string; post: string };
+  /* `href` points to a third-party article when the piece lives on an
+     external outlet rather than our own blog cluster. */
+  spotlight?: { label: string; title: string; text: string; cta: string; post?: string; href?: string };
   /* Optional time-bound band under the hero: a promotion the supplier is running,
      named with its dates only. Volumes, percentages and any pricing stay off the
      page — a buyer who asks is given the terms directly, the same way price is.
