@@ -5,29 +5,21 @@
       {
         "name": "Principle Natural Rich Hydrated Toner",
         "img": "/img/suppliers/aberede/products/principle-toner.jpg",
-        "volume": "150 ml",
-        "price": "5.26",
-        "moq": 100
+        "volume": "150 ml"
       },
       {
         "name": "Principle Natural Rich Hydrated Serum",
         "img": "/img/suppliers/aberede/products/principle-serum.jpg",
-        "volume": "50 ml",
-        "price": "6.00",
-        "moq": 100
+        "volume": "50 ml"
       },
       {
         "name": "Principle Natural Rich Hydrated Cream",
         "img": "/img/suppliers/aberede/products/principle-cream.jpg",
-        "volume": "50 ml",
-        "price": "6.79",
-        "moq": 100
+        "volume": "50 ml"
       },
       {
         "name": "Principle Series Sachet Set",
-        "volume": "1.5 g × 3",
-        "price": "0.71",
-        "moq": 1000
+        "volume": "1.5 g × 3"
       }
     ]
   },
@@ -37,23 +29,17 @@
       {
         "name": "CicaPine Forest Needle Energy Serum",
         "img": "/img/suppliers/aberede/products/cicapine-serum.jpg",
-        "volume": "50 ml",
-        "price": "6.00",
-        "moq": 160
+        "volume": "50 ml"
       },
       {
         "name": "CicaPine Calming & Pore Repair Balancing Gel Cream",
         "img": "/img/suppliers/aberede/products/cicapine-cream.jpg",
-        "volume": "60 ml",
-        "price": "6.79",
-        "moq": 140
+        "volume": "60 ml"
       },
       {
         "name": "CicaPine Micellar Acne Foam Cleanser",
         "img": "/img/suppliers/aberede/products/cicapine-cleanser.jpg",
-        "volume": "120 ml",
-        "price": "3.21",
-        "moq": 100
+        "volume": "120 ml"
       }
     ]
   },
@@ -63,23 +49,17 @@
       {
         "name": "NIA 10% Gluta Blemish Ampoule",
         "img": "/img/suppliers/aberede/products/ampoule-nia-gluta.jpg",
-        "volume": "30 ml",
-        "price": "5.36",
-        "moq": 128
+        "volume": "30 ml"
       },
       {
         "name": "VOR Peptide Revervity Ampoule",
         "img": "/img/suppliers/aberede/products/ampoule-vor-peptide.jpg",
-        "volume": "30 ml",
-        "price": "5.36",
-        "moq": 128
+        "volume": "30 ml"
       },
       {
         "name": "HYA Vitamin E Antioxi Ampoule",
         "img": "/img/suppliers/aberede/products/ampoule-hya-vitamin-e.jpg",
-        "volume": "30 ml",
-        "price": "5.36",
-        "moq": 128
+        "volume": "30 ml"
       }
     ]
   },
@@ -89,30 +69,22 @@
       {
         "name": "COLLAGEN 70 Gluta Glow Peel-Off Mask",
         "img": "/img/suppliers/aberede/products/collagen70-mask.jpg",
-        "volume": "80 ml",
-        "price": "6.07",
-        "moq": 80
+        "volume": "80 ml"
       },
       {
         "name": "PCL NMN Lifting Eye Cream",
         "img": "/img/suppliers/aberede/products/pcl-nmn-eye-cream.jpg",
-        "volume": "15 ml",
-        "price": "12.86",
-        "moq": 200
+        "volume": "15 ml"
       },
       {
         "name": "NAD PDRN Jelly Lip Mask",
         "img": "/img/suppliers/aberede/products/nad-pdrn-lip-mask.jpg",
-        "volume": "11 g",
-        "price": "4.29",
-        "moq": 200
+        "volume": "11 g"
       },
       {
         "name": "PDRN Dark Spot Gel",
         "img": "/img/suppliers/aberede/products/pdrn-dark-spot-gel.jpg",
-        "volume": "100 ml",
-        "price": "8.57",
-        "moq": 100
+        "volume": "100 ml"
       },
       {
         "name": "White Vita Aqua Shield Sun Screen",
@@ -120,16 +92,12 @@
         "volume": "50 ml",
         "certs": [
           "SPF50 PA++++"
-        ],
-        "price": "5.00",
-        "moq": 99
+        ]
       },
       {
         "name": "Black Oat Gold Hydrogel Cleansing Soap",
         "img": "/img/suppliers/aberede/products/black-oat-cleansing-soap.jpg",
-        "volume": "40 g / 110 g",
-        "price": "7.86",
-        "moq": 80
+        "volume": "40 g / 110 g"
       }
     ]
   }
