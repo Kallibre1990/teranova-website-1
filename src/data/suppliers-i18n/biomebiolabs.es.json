@@ -24,12 +24,12 @@
       "Distribuidores e importadores de cosmética coreana"
     ],
     "lines": [
-      { "name": "Lactocell Glossy Coating Mist", "note": "Bruma facial de 120 ml a base de lisado de fermento de Lactococcus con niacinamida y adenosina. Deja un acabado hidratante ligero para usar sobre el maquillaje o la piel sin maquillar." },
-      { "name": "Lactocell Essence Ampoule", "note": "Ampolla de 100 ml con la misma base de lisado de fermento de Lactococcus, niacinamida y adenosina. Está formulada para la hidratación diaria y el apoyo a la barrera cutánea." },
-      { "name": "Lactocell Nourishing Cream", "note": "Crema de 60 g con lisado de fermento de Lactococcus, aceite de semilla de macadamia y manteca de karité. Está formulada para nutrir y reforzar la barrera cutánea." },
-      { "name": "Dr.Lactocell Scalp Tonic Serum (Gua Sha)", "note": "Sérum para el cuero cabelludo de 120 ml con un cabezal aplicador de gua sha incorporado, sobre un complejo PTC Lactobacillus con L-mentol, ácido salicílico y dexpantenol. Está diseñado para el masaje del cuero cabelludo y un efecto refrescante y de confort." },
-      { "name": "Dr.Lactocell Scalp Tonic Spray", "note": "Versión en espray con bomba de 120 ml de la misma fórmula con complejo PTC Lactobacillus, para una aplicación rápida en todo el cuero cabelludo." },
-      { "name": "Dr.Lactocell Scalp Tonic Roller", "note": "Sérum de 20 ml con cabezal roller y los mismos activos, pensado para el cuidado puntual del cuero cabelludo en cualquier momento." }
+      { "name": "Lactocell Biome Glossy Coating Mist", "note": "Bruma facial de 120 ml a base de lisado de fermento de Lactococcus con niacinamida y adenosina. Deja un acabado hidratante ligero para usar sobre el maquillaje o la piel sin maquillar." },
+      { "name": "Lactocell Biome Essence Ampoule", "note": "Ampolla de 100 ml con la misma base de lisado de fermento de Lactococcus, niacinamida y adenosina. Está formulada para la hidratación diaria y el apoyo a la barrera cutánea." },
+      { "name": "Lactocell Biome Nourishing Cream", "note": "Crema de 60 g con lisado de fermento de Lactococcus, aceite de semilla de macadamia y manteca de karité. Está formulada para nutrir y reforzar la barrera cutánea." },
+      { "name": "Dr.Lactocell Microbiome Scalp Tonic Serum (Guasha)", "note": "Sérum para el cuero cabelludo de 120 ml con un cabezal aplicador de gua sha incorporado, sobre un complejo PTC Lactobacillus con L-mentol, ácido salicílico y dexpantenol. Está diseñado para el masaje del cuero cabelludo y un efecto refrescante y de confort." },
+      { "name": "Dr.Lactocell Microbiome Scalp Tonic Serum (Spray)", "note": "Versión en espray con bomba de 120 ml de la misma fórmula con complejo PTC Lactobacillus, para una aplicación rápida en todo el cuero cabelludo." },
+      { "name": "Dr.Lactocell Microbiome Scalp Tonic Serum (Rolling)", "note": "Sérum de 20 ml con cabezal roller y los mismos activos, pensado para el cuidado puntual del cuero cabelludo en cualquier momento." }
     ],
     "tech": [
       { "name": "Plataforma de fermentación de cuatro cepas", "note": "Su I+D se basa en cuatro cepas de fermento —Lactobacillus, Bifida, Galactomyces y Saccharomyces— utilizadas como fuente del lisado de fermento de Lactococcus y del complejo PTC Lactobacillus presentes en ambas marcas." },
@@ -72,7 +72,7 @@
     "catalog_h": "Catálogo de productos",
     "tech_h": "Formulación y pruebas",
     "products_h": "Productos",
-    "products_note": "6 referencias de los propios catálogos de BiomeBioLabs: Lactocell Glossy Coating Mist, Essence Ampoule y Nourishing Cream, y Dr.Lactocell Scalp Tonic Serum (gua sha), Spray y Roller.",
+    "products_note": "6 referencias de los propios catálogos de BiomeBioLabs: Lactocell Biome Glossy Coating Mist, Essence Ampoule y Nourishing Cream, y Dr.Lactocell Microbiome Scalp Tonic Serum (Guasha), Spray y Rolling.",
     "formats_h": "Formatos de producto",
     "export_h": "Exportación y mercados",
     "terms_h": "Condiciones de cooperación",

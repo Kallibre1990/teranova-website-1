@@ -24,12 +24,12 @@
       "韩妆经销商与进口商"
     ],
     "lines": [
-      { "name": "Lactocell Glossy Coating Mist", "note": "120毫升面部喷雾,以乳球菌发酵裂解物为基础,搭配烟酰胺与腺苷。可在妆前妆后或裸肌状态下使用,留下轻盈保湿的光泽感。" },
-      { "name": "Lactocell Essence Ampoule", "note": "100毫升安瓶精华,采用相同的乳球菌发酵裂解物、烟酰胺与腺苷基底。配方专为日常保湿与肌肤屏障护理而设计。" },
-      { "name": "Lactocell Nourishing Cream", "note": "60克面霜,含乳球菌发酵裂解物、澳洲坚果籽油与乳木果油。配方旨在滋养并强化肌肤屏障。" },
-      { "name": "Dr.Lactocell Scalp Tonic Serum (Gua Sha)", "note": "120毫升头皮精华,内置刮痧按摩头,采用PTC乳杆菌复合物搭配L-薄荷醇、水杨酸与泛醇。专为头皮按摩及清凉舒适感而设计。" },
-      { "name": "Dr.Lactocell Scalp Tonic Spray", "note": "同款PTC乳杆菌复合物配方的120毫升泵雾版本,可快速涂抹于整个头皮。" },
-      { "name": "Dr.Lactocell Scalp Tonic Roller", "note": "20毫升滚珠精华,含相同活性成分,小巧便携,适合随身重点护理。" }
+      { "name": "Lactocell Biome Glossy Coating Mist", "note": "120毫升面部喷雾,以乳球菌发酵裂解物为基础,搭配烟酰胺与腺苷。可在妆前妆后或裸肌状态下使用,留下轻盈保湿的光泽感。" },
+      { "name": "Lactocell Biome Essence Ampoule", "note": "100毫升安瓶精华,采用相同的乳球菌发酵裂解物、烟酰胺与腺苷基底。配方专为日常保湿与肌肤屏障护理而设计。" },
+      { "name": "Lactocell Biome Nourishing Cream", "note": "60克面霜,含乳球菌发酵裂解物、澳洲坚果籽油与乳木果油。配方旨在滋养并强化肌肤屏障。" },
+      { "name": "Dr.Lactocell Microbiome Scalp Tonic Serum (Guasha)", "note": "120毫升头皮精华,内置刮痧按摩头,采用PTC乳杆菌复合物搭配L-薄荷醇、水杨酸与泛醇。专为头皮按摩及清凉舒适感而设计。" },
+      { "name": "Dr.Lactocell Microbiome Scalp Tonic Serum (Spray)", "note": "同款PTC乳杆菌复合物配方的120毫升泵雾版本,可快速涂抹于整个头皮。" },
+      { "name": "Dr.Lactocell Microbiome Scalp Tonic Serum (Rolling)", "note": "20毫升滚珠精华,含相同活性成分,小巧便携,适合随身重点护理。" }
     ],
     "tech": [
       { "name": "四菌株发酵技术平台", "note": "公司的研发以Lactobacillus、Bifida、Galactomyces和Saccharomyces四种发酵菌株为基础,是贯穿两个品牌的乳球菌发酵裂解物与PTC乳杆菌复合物的来源。" },
@@ -72,7 +72,7 @@
     "catalog_h": "产品目录",
     "tech_h": "成分与技术",
     "products_h": "产品",
-    "products_note": "来自BiomeBioLabs自有产品目录的6款产品:Lactocell Glossy Coating Mist、Essence Ampoule、Nourishing Cream,以及Dr.Lactocell Scalp Tonic Serum(刮痧款)、Spray、Roller。",
+    "products_note": "来自BiomeBioLabs自有产品目录的6款产品:Lactocell Biome Glossy Coating Mist、Essence Ampoule、Nourishing Cream,以及Dr.Lactocell Microbiome Scalp Tonic Serum(Guasha)、Spray、Rolling。",
     "formats_h": "产品形态",
     "export_h": "出口与市场",
     "terms_h": "合作条件",

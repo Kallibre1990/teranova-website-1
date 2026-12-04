@@ -24,12 +24,12 @@
       "Kore kozmetiği distribütörleri ve ithalatçıları"
     ],
     "lines": [
-      { "name": "Lactocell Glossy Coating Mist", "note": "Niasinamid ve adenozinle birlikte Lactococcus fermenti lizatı üzerine kurulu 120 ml'lik yüz mistı. Makyaj üzerinde veya çıplak ciltte kullanım için hafif, nemlendirici bir kaplama bırakır." },
-      { "name": "Lactocell Essence Ampoule", "note": "Aynı Lactococcus fermenti lizatı, niasinamid ve adenozin bazlı 100 ml'lik ampul. Günlük nemlendirme ve cilt bariyeri desteği için formüle edilmiştir." },
-      { "name": "Lactocell Nourishing Cream", "note": "Lactococcus fermenti lizatı, makadamya tohumu yağı ve şea yağı içeren 60 g'lık krem. Cildi beslemek ve bariyerini güçlendirmek için formüle edilmiştir." },
-      { "name": "Dr.Lactocell Scalp Tonic Serum (Gua Sha)", "note": "L-mentol, salisilik asit ve dekspantenol içeren PTC Lactobacillus kompleksi bazlı, gömülü gua-sha aplikatör başlıklı 120 ml'lik saç derisi serumu. Saç derisi masajı ve serinletici bir konfor etkisi için tasarlanmıştır." },
-      { "name": "Dr.Lactocell Scalp Tonic Spray", "note": "Aynı PTC Lactobacillus kompleksi formülünün pompalı sprey versiyonu, saç derisinin tamamına hızlı uygulama için 120 ml." },
-      { "name": "Dr.Lactocell Scalp Tonic Roller", "note": "Aynı aktif maddeleri içeren, hedefe yönelik ve hareket halinde saç derisi bakımı için boyutlandırılmış 20 ml'lik roller uçlu serum." }
+      { "name": "Lactocell Biome Glossy Coating Mist", "note": "Niasinamid ve adenozinle birlikte Lactococcus fermenti lizatı üzerine kurulu 120 ml'lik yüz mistı. Makyaj üzerinde veya çıplak ciltte kullanım için hafif, nemlendirici bir kaplama bırakır." },
+      { "name": "Lactocell Biome Essence Ampoule", "note": "Aynı Lactococcus fermenti lizatı, niasinamid ve adenozin bazlı 100 ml'lik ampul. Günlük nemlendirme ve cilt bariyeri desteği için formüle edilmiştir." },
+      { "name": "Lactocell Biome Nourishing Cream", "note": "Lactococcus fermenti lizatı, makadamya tohumu yağı ve şea yağı içeren 60 g'lık krem. Cildi beslemek ve bariyerini güçlendirmek için formüle edilmiştir." },
+      { "name": "Dr.Lactocell Microbiome Scalp Tonic Serum (Guasha)", "note": "L-mentol, salisilik asit ve dekspantenol içeren PTC Lactobacillus kompleksi bazlı, gömülü gua-sha aplikatör başlıklı 120 ml'lik saç derisi serumu. Saç derisi masajı ve serinletici bir konfor etkisi için tasarlanmıştır." },
+      { "name": "Dr.Lactocell Microbiome Scalp Tonic Serum (Spray)", "note": "Aynı PTC Lactobacillus kompleksi formülünün pompalı sprey versiyonu, saç derisinin tamamına hızlı uygulama için 120 ml." },
+      { "name": "Dr.Lactocell Microbiome Scalp Tonic Serum (Rolling)", "note": "Aynı aktif maddeleri içeren, hedefe yönelik ve hareket halinde saç derisi bakımı için boyutlandırılmış 20 ml'lik roller uçlu serum." }
     ],
     "tech": [
       { "name": "Dört suşlu fermantasyon platformu", "note": "Ar-Ge çalışmaları dört fermantasyon suşu — Lactobacillus, Bifida, Galactomyces ve Saccharomyces — etrafında kuruludur; bunlar her iki markada da kullanılan Lactococcus fermenti lizatı ve PTC Lactobacillus kompleksinin kaynağıdır." },
@@ -72,7 +72,7 @@
     "catalog_h": "Ürün kataloğu",
     "tech_h": "Formülasyon ve testler",
     "products_h": "Ürünler",
-    "products_note": "BiomeBioLabs'ın kendi kataloglarından 6 ürün: Lactocell Glossy Coating Mist, Essence Ampoule ve Nourishing Cream, ayrıca Dr.Lactocell Scalp Tonic Serum (gua sha), Spray ve Roller.",
+    "products_note": "BiomeBioLabs'ın kendi kataloglarından 6 ürün: Lactocell Biome Glossy Coating Mist, Essence Ampoule ve Nourishing Cream, ayrıca Dr.Lactocell Microbiome Scalp Tonic Serum (Guasha), Spray ve Rolling.",
     "formats_h": "Ürün formatları",
     "export_h": "İhracat ve pazarlar",
     "terms_h": "İş birliği koşulları",

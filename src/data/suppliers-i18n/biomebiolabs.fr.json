@@ -24,12 +24,12 @@
       "Distributeurs et importateurs de cosmétiques coréens"
     ],
     "lines": [
-      { "name": "Lactocell Glossy Coating Mist", "note": "Un mist visage de 120 ml à base de lysat de ferment de Lactococcus avec niacinamide et adénosine. Il laisse un fini hydratant léger, utilisable sur le maquillage ou peau nue." },
-      { "name": "Lactocell Essence Ampoule", "note": "Une ampoule de 100 ml sur la même base de lysat de ferment de Lactococcus, niacinamide et adénosine. Elle est formulée pour l'hydratation quotidienne et le soutien de la barrière cutanée." },
-      { "name": "Lactocell Nourishing Cream", "note": "Une crème de 60 g au lysat de ferment de Lactococcus, huile de graines de macadamia et beurre de karité. Elle est formulée pour nourrir et renforcer la barrière cutanée." },
-      { "name": "Dr.Lactocell Scalp Tonic Serum (Gua Sha)", "note": "Un sérum pour le cuir chevelu de 120 ml avec embout applicateur gua sha intégré, à base d'un complexe PTC Lactobacillus avec L-menthol, acide salicylique et dexpanthénol. Il est conçu pour le massage du cuir chevelu et un effet rafraîchissant et confortable." },
-      { "name": "Dr.Lactocell Scalp Tonic Spray", "note": "Une version spray pompe de 120 ml de la même formule à base de complexe PTC Lactobacillus, pour une application rapide sur l'ensemble du cuir chevelu." },
-      { "name": "Dr.Lactocell Scalp Tonic Roller", "note": "Un sérum roll-on de 20 ml avec les mêmes actifs, dans un format compact pour un soin ciblé et nomade." }
+      { "name": "Lactocell Biome Glossy Coating Mist", "note": "Un mist visage de 120 ml à base de lysat de ferment de Lactococcus avec niacinamide et adénosine. Il laisse un fini hydratant léger, utilisable sur le maquillage ou peau nue." },
+      { "name": "Lactocell Biome Essence Ampoule", "note": "Une ampoule de 100 ml sur la même base de lysat de ferment de Lactococcus, niacinamide et adénosine. Elle est formulée pour l'hydratation quotidienne et le soutien de la barrière cutanée." },
+      { "name": "Lactocell Biome Nourishing Cream", "note": "Une crème de 60 g au lysat de ferment de Lactococcus, huile de graines de macadamia et beurre de karité. Elle est formulée pour nourrir et renforcer la barrière cutanée." },
+      { "name": "Dr.Lactocell Microbiome Scalp Tonic Serum (Guasha)", "note": "Un sérum pour le cuir chevelu de 120 ml avec embout applicateur gua sha intégré, à base d'un complexe PTC Lactobacillus avec L-menthol, acide salicylique et dexpanthénol. Il est conçu pour le massage du cuir chevelu et un effet rafraîchissant et confortable." },
+      { "name": "Dr.Lactocell Microbiome Scalp Tonic Serum (Spray)", "note": "Une version spray pompe de 120 ml de la même formule à base de complexe PTC Lactobacillus, pour une application rapide sur l'ensemble du cuir chevelu." },
+      { "name": "Dr.Lactocell Microbiome Scalp Tonic Serum (Rolling)", "note": "Un sérum roll-on de 20 ml avec les mêmes actifs, dans un format compact pour un soin ciblé et nomade." }
     ],
     "tech": [
       { "name": "Plateforme de fermentation à quatre souches", "note": "Sa R&D repose sur quatre souches de fermentation — Lactobacillus, Bifida, Galactomyces et Saccharomyces — utilisées comme source du lysat de ferment de Lactococcus et du complexe PTC Lactobacillus présents dans les deux marques." },
@@ -72,7 +72,7 @@
     "catalog_h": "Catalogue produits",
     "tech_h": "Formulation et tests",
     "products_h": "Produits",
-    "products_note": "6 références issues des catalogues propres de BiomeBioLabs : le mist Glossy Coating, l'ampoule Essence et la crème Nourishing de Lactocell, ainsi que le sérum Scalp Tonic (gua sha), le spray et le roller de Dr.Lactocell.",
+    "products_note": "6 références issues des catalogues propres de BiomeBioLabs : le mist Glossy Coating, l'ampoule Essence et la crème Nourishing de Lactocell, ainsi que le sérum Microbiome Scalp Tonic (Guasha), le spray et le roller de Dr.Lactocell.",
     "formats_h": "Formats de produits",
     "export_h": "Export et marchés",
     "terms_h": "Conditions de coopération",

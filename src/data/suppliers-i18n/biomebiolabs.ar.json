@@ -24,12 +24,12 @@
       "موزّعون ومستوردو مستحضرات التجميل الكورية"
     ],
     "lines": [
-      { "name": "Lactocell Glossy Coating Mist", "note": "رذاذ للوجه بحجم 120 مل قائم على محلل تخمر Lactococcus مع النياسيناميد والأدينوزين. يترك طبقة مرطّبة خفيفة، يُستخدم فوق المكياج أو على بشرة نظيفة." },
-      { "name": "Lactocell Essence Ampoule", "note": "أمبولة بحجم 100 مل من القاعدة نفسها — محلل تخمر Lactococcus والنياسيناميد والأدينوزين. صُمّمت للترطيب اليومي ودعم حاجز البشرة." },
-      { "name": "Lactocell Nourishing Cream", "note": "كريم بحجم 60 غ يحتوي على محلل تخمر Lactococcus وزيت بذور المكاديميا وزبدة الشيا. صُمّمت تركيبته لتغذية حاجز البشرة وتقويته." },
-      { "name": "Dr.Lactocell Scalp Tonic Serum (Gua Sha)", "note": "سيروم لفروة الرأس بحجم 120 مل مزوّد برأس تدليك جوا شا مدمج، على أساس مركّب PTC لاكتوباسيلوس مع إل-مينثول وحمض الساليسيليك والديكسبانثينول. صُمّم لتدليك فروة الرأس وتأثير منعش ومريح." },
-      { "name": "Dr.Lactocell Scalp Tonic Spray", "note": "نسخة رذاذ بمضخة بحجم 120 مل من التركيبة نفسها القائمة على مركّب PTC لاكتوباسيلوس، للتطبيق السريع على فروة الرأس بالكامل." },
-      { "name": "Dr.Lactocell Scalp Tonic Roller", "note": "سيروم برأس دحرجة بحجم 20 مل يحتوي المكوّنات الفعّالة نفسها، بحجم مدمج للعناية الموضعية أثناء التنقّل." }
+      { "name": "Lactocell Biome Glossy Coating Mist", "note": "رذاذ للوجه بحجم 120 مل قائم على محلل تخمر Lactococcus مع النياسيناميد والأدينوزين. يترك طبقة مرطّبة خفيفة، يُستخدم فوق المكياج أو على بشرة نظيفة." },
+      { "name": "Lactocell Biome Essence Ampoule", "note": "أمبولة بحجم 100 مل من القاعدة نفسها — محلل تخمر Lactococcus والنياسيناميد والأدينوزين. صُمّمت للترطيب اليومي ودعم حاجز البشرة." },
+      { "name": "Lactocell Biome Nourishing Cream", "note": "كريم بحجم 60 غ يحتوي على محلل تخمر Lactococcus وزيت بذور المكاديميا وزبدة الشيا. صُمّمت تركيبته لتغذية حاجز البشرة وتقويته." },
+      { "name": "Dr.Lactocell Microbiome Scalp Tonic Serum (Guasha)", "note": "سيروم لفروة الرأس بحجم 120 مل مزوّد برأس تدليك جوا شا مدمج، على أساس مركّب PTC لاكتوباسيلوس مع إل-مينثول وحمض الساليسيليك والديكسبانثينول. صُمّم لتدليك فروة الرأس وتأثير منعش ومريح." },
+      { "name": "Dr.Lactocell Microbiome Scalp Tonic Serum (Spray)", "note": "نسخة رذاذ بمضخة بحجم 120 مل من التركيبة نفسها القائمة على مركّب PTC لاكتوباسيلوس، للتطبيق السريع على فروة الرأس بالكامل." },
+      { "name": "Dr.Lactocell Microbiome Scalp Tonic Serum (Rolling)", "note": "سيروم برأس دحرجة بحجم 20 مل يحتوي المكوّنات الفعّالة نفسها، بحجم مدمج للعناية الموضعية أثناء التنقّل." }
     ],
     "tech": [
       { "name": "منصة تخمّر رباعية السلالات", "note": "يقوم البحث والتطوير لديها على أربع سلالات تخمّر — Lactobacillus وBifida وGalactomyces وSaccharomyces — تُستخدم كمصدر لمحلل تخمر Lactococcus ومركّب PTC لاكتوباسيلوس المستخدمَين في العلامتين." },
@@ -72,7 +72,7 @@
     "catalog_h": "كتالوج المنتجات",
     "tech_h": "التركيبة والتقنية",
     "products_h": "المنتجات",
-    "products_note": "6 منتجات من كتالوجات BiomeBioLabs الخاصة: رذاذ Glossy Coating وأمبولة Essence وكريم Nourishing من Lactocell، وسيروم Scalp Tonic (جوا شا) ورذاذ ورولر من Dr.Lactocell.",
+    "products_note": "6 منتجات من كتالوجات BiomeBioLabs الخاصة: رذاذ Glossy Coating وأمبولة Essence وكريم Nourishing من Lactocell، وسيروم Microbiome Scalp Tonic (جوا شا) ورذاذ ورولر من Dr.Lactocell.",
     "formats_h": "أشكال المنتجات",
     "export_h": "التصدير والأسواق",
     "terms_h": "شروط التعاون",

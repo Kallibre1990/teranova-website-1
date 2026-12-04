@@ -24,12 +24,12 @@
       "कोरियाई कॉस्मेटिक्स के वितरक और आयातक"
     ],
     "lines": [
-      { "name": "Lactocell Glossy Coating Mist", "note": "नियासिनामाइड और एडेनोसिन के साथ Lactococcus फर्मेंट लाइसेट पर आधारित 120 मिली फेशियल मिस्ट। यह मेकअप पर या साफ़ त्वचा पर लगाने के लिए एक हल्की, नमी देने वाली कोटिंग छोड़ता है।" },
-      { "name": "Lactocell Essence Ampoule", "note": "उसी Lactococcus फर्मेंट लाइसेट, नियासिनामाइड और एडेनोसिन आधार पर 100 मिली एम्पुल। यह रोज़ाना नमी और त्वचा बैरियर सपोर्ट के लिए तैयार किया गया है।" },
-      { "name": "Lactocell Nourishing Cream", "note": "Lactococcus फर्मेंट लाइसेट, मैकाडामिया बीज तेल और शिया बटर युक्त 60 ग्राम क्रीम। यह त्वचा को पोषण देने और उसके बैरियर को मज़बूत करने के लिए तैयार किया गया है।" },
-      { "name": "Dr.Lactocell Scalp Tonic Serum (Gua Sha)", "note": "एल-मेंथॉल, सैलिसिलिक एसिड और डेक्सपैंथेनॉल युक्त PTC Lactobacillus कॉम्प्लेक्स पर आधारित, बिल्ट-इन गुआ-शा एप्लिकेटर हेड वाला 120 मिली स्कैल्प सीरम। यह स्कैल्प मसाज और ठंडक देने वाले आरामदायक प्रभाव के लिए डिज़ाइन किया गया है।" },
-      { "name": "Dr.Lactocell Scalp Tonic Spray", "note": "उसी PTC Lactobacillus कॉम्प्लेक्स फ़ॉर्मूले का पंप-स्प्रे संस्करण, पूरे स्कैल्प पर तेज़ी से लगाने के लिए, 120 मिली।" },
-      { "name": "Dr.Lactocell Scalp Tonic Roller", "note": "उन्हीं सक्रिय तत्वों वाला 20 मिली रोलर-टिप सीरम, लक्षित और कहीं भी आसानी से इस्तेमाल होने वाली स्कैल्प देखभाल के लिए आकार में बनाया गया।" }
+      { "name": "Lactocell Biome Glossy Coating Mist", "note": "नियासिनामाइड और एडेनोसिन के साथ Lactococcus फर्मेंट लाइसेट पर आधारित 120 मिली फेशियल मिस्ट। यह मेकअप पर या साफ़ त्वचा पर लगाने के लिए एक हल्की, नमी देने वाली कोटिंग छोड़ता है।" },
+      { "name": "Lactocell Biome Essence Ampoule", "note": "उसी Lactococcus फर्मेंट लाइसेट, नियासिनामाइड और एडेनोसिन आधार पर 100 मिली एम्पुल। यह रोज़ाना नमी और त्वचा बैरियर सपोर्ट के लिए तैयार किया गया है।" },
+      { "name": "Lactocell Biome Nourishing Cream", "note": "Lactococcus फर्मेंट लाइसेट, मैकाडामिया बीज तेल और शिया बटर युक्त 60 ग्राम क्रीम। यह त्वचा को पोषण देने और उसके बैरियर को मज़बूत करने के लिए तैयार किया गया है।" },
+      { "name": "Dr.Lactocell Microbiome Scalp Tonic Serum (Guasha)", "note": "एल-मेंथॉल, सैलिसिलिक एसिड और डेक्सपैंथेनॉल युक्त PTC Lactobacillus कॉम्प्लेक्स पर आधारित, बिल्ट-इन गुआ-शा एप्लिकेटर हेड वाला 120 मिली स्कैल्प सीरम। यह स्कैल्प मसाज और ठंडक देने वाले आरामदायक प्रभाव के लिए डिज़ाइन किया गया है।" },
+      { "name": "Dr.Lactocell Microbiome Scalp Tonic Serum (Spray)", "note": "उसी PTC Lactobacillus कॉम्प्लेक्स फ़ॉर्मूले का पंप-स्प्रे संस्करण, पूरे स्कैल्प पर तेज़ी से लगाने के लिए, 120 मिली।" },
+      { "name": "Dr.Lactocell Microbiome Scalp Tonic Serum (Rolling)", "note": "उन्हीं सक्रिय तत्वों वाला 20 मिली रोलर-टिप सीरम, लक्षित और कहीं भी आसानी से इस्तेमाल होने वाली स्कैल्प देखभाल के लिए आकार में बनाया गया।" }
     ],
     "tech": [
       { "name": "चार-स्ट्रेन किण्वन प्लेटफ़ॉर्म", "note": "इसका अनुसंधान एवं विकास चार किण्वन स्ट्रेन — Lactobacillus, Bifida, Galactomyces और Saccharomyces — के इर्द-गिर्द बना है, जो दोनों ब्रांडों में इस्तेमाल होने वाले Lactococcus फर्मेंट लाइसेट और PTC Lactobacillus कॉम्प्लेक्स का स्रोत हैं।" },
@@ -72,7 +72,7 @@
     "catalog_h": "उत्पाद कैटलॉग",
     "tech_h": "संरचना और तकनीक",
     "products_h": "उत्पाद",
-    "products_note": "BiomeBioLabs के अपने कैटलॉग से 6 उत्पाद: Lactocell Glossy Coating Mist, Essence Ampoule और Nourishing Cream, तथा Dr.Lactocell Scalp Tonic Serum (गुआ शा), Spray और Roller।",
+    "products_note": "BiomeBioLabs के अपने कैटलॉग से 6 उत्पाद: Lactocell Biome Glossy Coating Mist, Essence Ampoule और Nourishing Cream, तथा Dr.Lactocell Microbiome Scalp Tonic Serum (Guasha), Spray और Rolling।",
     "formats_h": "उत्पाद के प्रारूप",
     "export_h": "निर्यात और बाज़ार",
     "terms_h": "सहयोग की शर्तें",
