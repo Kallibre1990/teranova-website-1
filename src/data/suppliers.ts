@@ -898,6 +898,22 @@ import feelodyFr from './suppliers-i18n/feelody.fr.json';
 import feelodyTr from './suppliers-i18n/feelody.tr.json';
 import feelodyEs from './suppliers-i18n/feelody.es.json';
 import feelodyPt from './suppliers-i18n/feelody.pt.json';
+import biocellhealCatalog from './suppliers-i18n/biocellheal.catalog.json';
+import biocellhealLines from './suppliers-i18n/biocellheal.lines.json';
+import biocellhealRu from './suppliers-i18n/biocellheal.ru.json';
+import biocellhealEn from './suppliers-i18n/biocellheal.en.json';
+import biocellhealKo from './suppliers-i18n/biocellheal.ko.json';
+import biocellhealZh from './suppliers-i18n/biocellheal.zh.json';
+import biocellhealJa from './suppliers-i18n/biocellheal.ja.json';
+import biocellhealHe from './suppliers-i18n/biocellheal.he.json';
+import biocellhealAr from './suppliers-i18n/biocellheal.ar.json';
+import biocellhealHi from './suppliers-i18n/biocellheal.hi.json';
+import biocellhealIt from './suppliers-i18n/biocellheal.it.json';
+import biocellhealDe from './suppliers-i18n/biocellheal.de.json';
+import biocellhealFr from './suppliers-i18n/biocellheal.fr.json';
+import biocellhealTr from './suppliers-i18n/biocellheal.tr.json';
+import biocellhealEs from './suppliers-i18n/biocellheal.es.json';
+import biocellhealPt from './suppliers-i18n/biocellheal.pt.json';
 import artfaceCatalog from './suppliers-i18n/artface.catalog.json';
 import artfaceRu from './suppliers-i18n/artface.ru.json';
 import artfaceEn from './suppliers-i18n/artface.en.json';
@@ -1922,6 +1938,36 @@ export const suppliers: SupplierProfile[] = [
       ja: mk(feelodyJa), he: mk(feelodyHe), hi: mk(feelodyHi), ar: mk(feelodyAr),
       it: mk(feelodyIt), de: mk(feelodyDe), fr: mk(feelodyFr),
       tr: mk(feelodyTr), es: mk(feelodyEs), pt: mk(feelodyPt),
+    },
+  },
+  {
+    /* BIOCELLHEAL — Korean skincare group with two brands: BLUECPR (post-procedure
+       aftercare, developed with EGGCLINIC) and LEEDLE-TOX (lifting ampoules on
+       Tridecapeptide-1). Published with the company's written consent (3 December
+       2026) to publish BLUECPR/LEEDLE-TOX brand and product information; pricing
+       and social-media promotion are explicitly out of scope for this stage — no
+       priceFile, no price fields in catalog/lines. Source: the brand's own PDF
+       deck and official product pages (bluecpr.com), cross-checked per the review
+       in AI_COORDINATION/Codex/PROPOSALS_TO_CLAUDE/T-20261204-034-owner-and-result-routing.md
+       (T-20261204-039): the 2-Step Lifting Solution 4-count set pairs a 1 ml Core
+       Ampoule with a 32 ml Lifting Banding Sheet per set; the standalone Core
+       Ampoule (15 ml) is a separate product card. */
+    slug: 'biocellheal',
+    category: 'cosmetics',
+    name: 'BIOCELLHEAL',
+    brand: 'BIOCELLHEAL',
+    status: 'provided',
+    brandColors: { deep: '#1a4d6e', sky: '#6fb8d6', accent: '#e8537a', bg: '#f2f8fb' },
+    voice: 'clinical',
+    catalog: biocellhealCatalog as { line: string; items: { name: string; img: string }[] }[],
+    /* Declared by the brand across both product lines; no registration numbers, company's
+       word only, not independently verified. */
+    certs: ['Dermatest (Germany) — Excellent', 'Clean Beauty / Allergen Free', 'Skin Research Center / OATC tested', 'GMP', 'ISO 22716'],
+    i18n: {
+      ru: mk(biocellhealRu), en: mk(biocellhealEn), ko: mk(biocellhealKo), zh: mk(biocellhealZh),
+      ja: mk(biocellhealJa), he: mk(biocellhealHe), hi: mk(biocellhealHi), ar: mk(biocellhealAr),
+      it: mk(biocellhealIt), de: mk(biocellhealDe), fr: mk(biocellhealFr),
+      tr: mk(biocellhealTr), es: mk(biocellhealEs), pt: mk(biocellhealPt),
     },
   },
   {
@@ -4497,6 +4543,7 @@ export const linePages: SupplierLinePage[] = [
   ...oanicLines,
   ...santeLines, ...dongdonggurimooLines, ...pineworldLines, ...dreamcosLines,
   ...(feelodyLines as SupplierLinePage[]),
+  ...(biocellhealLines as SupplierLinePage[]),
   ...jetsglobalLines, ...kiftLines, ...ckRegeonLines, ...(btfLines as SupplierLinePage[]),
   ...(desertFreeLines as SupplierLinePage[]),
   ...(veganNatureLines as SupplierLinePage[]),
