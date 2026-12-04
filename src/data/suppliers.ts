@@ -762,6 +762,7 @@ import chaewunHi from './suppliers-i18n/chaewun.hi.json';
 import chaewunAr from './suppliers-i18n/chaewun.ar.json';
 import chaewunCatalog from './suppliers-i18n/chaewun.catalog.json';
 import chaewunLines from './suppliers-i18n/chaewun.lines.json';
+import koyLines from './suppliers-i18n/koy.lines.json';
 import glowPumpkinRu from './suppliers-i18n/glow-pumpkin.ru.json';
 import glowPumpkinEn from './suppliers-i18n/glow-pumpkin.en.json';
 import glowPumpkinKo from './suppliers-i18n/glow-pumpkin.ko.json';
@@ -4549,6 +4550,7 @@ export const linePages: SupplierLinePage[] = [
   ...(veganNatureLines as SupplierLinePage[]),
   ...(chaewunLines as SupplierLinePage[]),
   ...(jellykoLines as SupplierLinePage[]),
+  ...(koyLines as SupplierLinePage[]),
 ] as SupplierLinePage[];
 /** Lines of one supplier, in catalog order — used to link them from the profile. */
 export const linePagesBySupplier = (slug: string): SupplierLinePage[] =>
