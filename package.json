@@ -13,6 +13,8 @@
     "check:profile-hedges": "node scripts/check-profile-hedges.mjs",
     "check:supplier-contacts": "node scripts/check-supplier-contact-leak.mjs",
     "check:i18n-dist": "node scripts/verify-i18n-dist.mjs",
+    "check:product-photo-size": "node scripts/check-product-photo-size.mjs",
+    "test:product-photo-size": "node scripts/test-check-product-photo-size.mjs",
     "test:i18n": "node scripts/test-locale-policy.mjs && node scripts/test-dist-verifier.mjs && node scripts/test-home-locale.mjs && node scripts/test-catalog-copy.mjs && node scripts/test-compare-locale-opis.mjs",
     "check:home-locale": "node scripts/verify-home-locale.mjs",
     "release:main": "node scripts/release-main.mjs",
