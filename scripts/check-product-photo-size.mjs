@@ -9,8 +9,15 @@
  * и профильных модулях): { [sku]: 'причина, почему лучшего источника нет' }.
  * sku — имя файла без расширения, общее для products/ и cutout/.
  *
- *   node scripts/check-product-photo-size.mjs                   # порог 800, код 1 при недомерках
- *   node scripts/check-product-photo-size.mjs --threshold=700    # свой порог
+ * С --base-url=<URL> снимки не читаются с локального диска, а СКАЧИВАЮТСЯ по
+ * HTTP с этого адреса (read-back: проверяем то, что реально отдаёт сайт, а не
+ * то, что лежит в рабочей копии) — список slug/kind/файл всё равно берётся из
+ * public/img/suppliers, потому что это тот же набор файлов, который деплоится
+ * без изменений (identical copy, см. docs/IMAGERY.md).
+ *
+ *   node scripts/check-product-photo-size.mjs                                  # локально, порог 800
+ *   node scripts/check-product-photo-size.mjs --threshold=700                  # свой порог
+ *   node scripts/check-product-photo-size.mjs --base-url=https://teranovagroup.com   # read-back с боевого сайта
  */
 import { existsSync, readdirSync, statSync } from 'node:fs';
 import { basename, extname, join, relative, resolve } from 'node:path';
@@ -22,11 +29,27 @@ export const DEFAULT_THRESHOLD = 800;
 const EXT_RE = /\.(jpe?g|png|webp)$/i;
 const KINDS = ['products', 'cutout'];
 
+/* Скачивает снимок по HTTP (read-back) и отдаёт его sharp-метаданные.
+ * Ошибка сети или не-200 — тоже недомерок: если снимок не отдаётся, значит
+ * он де-факто меньше порога (нет снимка, который можно показать покупателю). */
+async function fetchMetadata(url, fetchImpl) {
+  const res = await fetchImpl(url);
+  if (!res.ok) return { width: 0, height: 0, error: `HTTP ${res.status}` };
+  const buffer = Buffer.from(await res.arrayBuffer());
+  const meta = await sharp(buffer).metadata();
+  return { width: meta.width || 0, height: meta.height || 0 };
+}
+
 /* Считает все снимки под <suppliersRoot>/<slug>/{products,cutout} и делит их
  * на недомерков без исключения (findings) и пропущенных по исключению
  * (skipped). Чистая функция — без чтения TS-данных и без process.exit, чтобы
- * тесты могли дать свою фикстуру и свой exceptionsBySlug без esbuild. */
-export async function checkPhotoSizes({ suppliersRoot, threshold = DEFAULT_THRESHOLD, exceptionsBySlug = {} }) {
+ * тесты могли дать свою фикстуру и свой exceptionsBySlug без esbuild.
+ *
+ * baseUrl — включает read-back: список файлов берётся из локального
+ * suppliersRoot (это и есть то, что деплоится без изменений), а сами байты
+ * для измерения скачиваются по `${baseUrl}/img/suppliers/<slug>/<kind>/<file>`
+ * вместо чтения с диска. */
+export async function checkPhotoSizes({ suppliersRoot, threshold = DEFAULT_THRESHOLD, exceptionsBySlug = {}, baseUrl, fetchImpl = fetch }) {
   const findings = [];
   const skipped = [];
   if (!existsSync(suppliersRoot)) return { findings, skipped };
@@ -40,10 +63,13 @@ export async function checkPhotoSizes({ suppliersRoot, threshold = DEFAULT_THRES
       for (const file of files) {
         const sku = basename(file, extname(file));
         const full = join(dir, file);
-        const meta = await sharp(full).metadata();
+        const relPath = relative(suppliersRoot, full);
+        const meta = baseUrl
+          ? await fetchMetadata(`${baseUrl}/img/suppliers/${slug}/${kind}/${file}`, fetchImpl)
+          : await sharp(full).metadata();
         const longSide = Math.max(meta.width || 0, meta.height || 0);
-        if (longSide >= threshold) continue;
-        const rec = { slug, sku, kind, file: relative(suppliersRoot, full), width: meta.width || 0, height: meta.height || 0, longSide };
+        if (!meta.error && longSide >= threshold) continue;
+        const rec = { slug, sku, kind, file: relPath, width: meta.width || 0, height: meta.height || 0, longSide, error: meta.error };
         if (exceptions[sku]) skipped.push({ ...rec, reason: exceptions[sku] });
         else findings.push(rec);
       }
@@ -83,13 +109,17 @@ export async function loadExceptionsBySlug(root) {
   return bySlug;
 }
 
-function report(findings, skipped, threshold) {
+function report(findings, skipped, threshold, baseUrl) {
   for (const s of skipped) console.error(`⚠ исключение ${s.slug}/${s.sku} (${s.kind}, ${s.longSide}px) — ${s.reason}`);
   if (findings.length) {
-    for (const f of findings) console.error(`✗ ${f.file} — ${f.width}×${f.height}, длинная сторона ${f.longSide} < ${threshold}`);
-    console.error(`✗ недомерков: ${findings.length} (порог ${threshold}px). Исключение — photoSizeExceptions в данных профиля (src/data/suppliers.ts и профильные модули).`);
+    for (const f of findings) {
+      console.error(f.error
+        ? `✗ ${f.file} — не скачан (${f.error})`
+        : `✗ ${f.file} — ${f.width}×${f.height}, длинная сторона ${f.longSide} < ${threshold}`);
+    }
+    console.error(`✗ недомерков: ${findings.length} (порог ${threshold}px${baseUrl ? `, read-back с ${baseUrl}` : ''}). Исключение — photoSizeExceptions в данных профиля (src/data/suppliers.ts и профильные модули).`);
   } else {
-    console.error(`✓ все снимки products/cutout ≥ ${threshold}px по длинной стороне (пропущено по исключению: ${skipped.length})`);
+    console.error(`✓ все снимки products/cutout ≥ ${threshold}px по длинной стороне${baseUrl ? ` (read-back с ${baseUrl})` : ''} (пропущено по исключению: ${skipped.length})`);
   }
 }
 
@@ -100,11 +130,13 @@ export async function main(argv, deps = {}) {
   const thresholdArg = argv.find((a) => a.startsWith('--threshold='));
   const threshold = thresholdArg ? Number(thresholdArg.slice('--threshold='.length)) : DEFAULT_THRESHOLD;
   if (!Number.isFinite(threshold) || threshold <= 0) { console.error('✗ некорректный --threshold'); return 64; }
+  const baseUrlArg = argv.find((a) => a.startsWith('--base-url='));
+  const baseUrl = deps.baseUrl ?? (baseUrlArg ? baseUrlArg.slice('--base-url='.length).replace(/\/$/, '') : undefined);
   const root = deps.root || process.cwd();
   const exceptionsBySlug = deps.exceptionsBySlug ?? await loadExceptionsBySlug(root);
   const suppliersRoot = deps.suppliersRoot || join(root, 'public/img/suppliers');
-  const { findings, skipped } = await checkPhotoSizes({ suppliersRoot, threshold, exceptionsBySlug });
-  report(findings, skipped, threshold);
+  const { findings, skipped } = await checkPhotoSizes({ suppliersRoot, threshold, exceptionsBySlug, baseUrl, fetchImpl: deps.fetchImpl });
+  report(findings, skipped, threshold, baseUrl);
   return findings.length ? 1 : 0;
 }
 

@@ -2,7 +2,8 @@
 // T-20261205-126 — фикстуры создаём во временной директории, настоящий
 // public/img/suppliers не трогаем.
 import assert from 'node:assert/strict';
-import { mkdirSync, mkdtempSync, rmSync } from 'node:fs';
+import { createReadStream, existsSync, mkdirSync, mkdtempSync, rmSync } from 'node:fs';
+import { createServer } from 'node:http';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import sharp from 'sharp';
@@ -91,6 +92,54 @@ async function run() {
 
     const badArg = await main(['--threshold=0'], { suppliersRoot, exceptionsBySlug: {} });
     assert.equal(badArg, 64, 'некорректный --threshold должен вернуть код ошибки аргументов');
+  }
+
+  // 5. Read-back: --base-url скачивает снимки по HTTP вместо чтения с диска.
+  // Поднимаем тестовый http-сервер, отдающий файлы из suppliersRoot по тому же
+  // пути /img/suppliers/<slug>/<kind>/<file>, что и боевой сайт.
+  {
+    const server = createServer((req, res) => {
+      const path = join(suppliersRoot, req.url.replace(/^\/img\/suppliers\//, ''));
+      if (!existsSync(path)) { res.writeHead(404); res.end(); return; }
+      res.writeHead(200);
+      createReadStream(path).pipe(res);
+    });
+    await new Promise((done) => server.listen(0, '127.0.0.1', done));
+    const { port } = server.address();
+    const baseUrl = `http://127.0.0.1:${port}`;
+
+    try {
+      // 440px обнаруживается, 800px и больше — проходит, как и при локальном чтении.
+      const { findings } = await checkPhotoSizes({ suppliersRoot, baseUrl });
+      const bySku = Object.fromEntries(findings.map((f) => [`${f.sku}:${f.kind}`, f]));
+      assert.ok(bySku['small-sku:products'], 'read-back: 440px products должен попасть в список');
+      assert.equal(bySku['big-sku:products'], undefined, 'read-back: 800px не должен попасть в список');
+
+      // Исключение читается из данных и отмечается в отчёте и при read-back.
+      const exceptionsBySlug = { acme: { 'excepted-sku': 'нет источника крупнее 300px (тест)' } };
+      const { findings: withExceptions, skipped } = await checkPhotoSizes({ suppliersRoot, baseUrl, exceptionsBySlug });
+      assert.equal(withExceptions.some((f) => f.sku === 'excepted-sku'), false, 'read-back: исключённый SKU не попадает в недомерки');
+      assert.ok(skipped.find((s) => s.sku === 'excepted-sku'), 'read-back: исключённый SKU отмечен в skipped');
+
+      // Код возврата CLI: 1 при недомерках, 0 без них, оба через HTTP.
+      const withUndersized = await main(['--base-url=' + baseUrl], { suppliersRoot, exceptionsBySlug: {} });
+      assert.equal(withUndersized, 1, 'read-back: есть недомерок без исключения — код 1');
+      const allExcepted = await main(['--base-url=' + baseUrl], {
+        suppliersRoot, exceptionsBySlug: { acme: { 'small-sku': 'тест', 'excepted-sku': 'тест' } },
+      });
+      assert.equal(allExcepted, 0, 'read-back: все недомерки с исключением — код 0');
+
+      // Снимок, который сервер не отдаёт (404), — тоже недомерок: нет снимка,
+      // который можно показать покупателю. Файл есть локально (его видит
+      // enumeration), но на сервере (он отдаёт из суppliersRoot) его нет.
+      const missingRoot = join(tmp, 'suppliers-missing');
+      mkdirSync(join(missingRoot, 'acme', 'products'), { recursive: true });
+      await makeImage(join(missingRoot, 'acme', 'products', 'ghost-sku.jpg'), 900);
+      const { findings: missing } = await checkPhotoSizes({ suppliersRoot: missingRoot, baseUrl });
+      assert.ok(missing.some((f) => f.sku === 'ghost-sku' && f.error), 'read-back: файл, которого нет на сервере, должен попасть в недомерки с error');
+    } finally {
+      await new Promise((done) => server.close(done));
+    }
   }
 
   rmSync(tmp, { recursive: true, force: true });
