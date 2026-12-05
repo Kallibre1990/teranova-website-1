@@ -1,5 +1,6 @@
 import { brandOwnerFootnote } from '../src/i18n/brand-owner-footnote.mjs';
 import { spawnSync } from 'node:child_process';
+import { cachedPdfText } from './pdf-text-cache.mjs';
 
 const legalBase = (s) => s.trim().toLowerCase()
   .replace(/\s*\([^)]*\)\s*$/, '')
@@ -97,8 +98,29 @@ export function checkPdfText(text, { brandField, companyName, locale }) {
   for (const url of urls) if (!/^https?:\/\/(?:www\.)?teranovagroup\.com(?:\/|$)/i.test(url) && !/^www\.teranovagroup\.com(?:\/|$)/i.test(url)) issues.push(`supplier URL: ${url}`);
   return [...new Set(issues)];
 }
-export async function checkPdfFile(file, metadata) {
+// Версия pdftotext — часть ключа кэша текста (scripts/pdf-text-cache.mjs):
+// другой poppler может извлечь текст иначе, и тогда кэш не используется.
+let pdftotextId;
+function pdftotextExtractor() {
+  if (pdftotextId === undefined) {
+    const v = spawnSync('pdftotext', ['-v'], { encoding: 'utf8' });
+    const version = v.error ? '' : `${v.stderr}${v.stdout}`.match(/version\s+([0-9][0-9A-Za-z.]*)/)?.[1] || '';
+    pdftotextId = version ? `pdftotext-enc-utf8-${version}` : null;
+  }
+  return pdftotextId;
+}
+function pdftotext(file) {
   const result = spawnSync('pdftotext', ['-enc', 'UTF-8', file, '-'], { encoding: 'utf8', maxBuffer: 16 * 1024 * 1024 });
-  if (result.error || result.status !== 0) return [`pdftotext failed: ${result.error?.message || result.stderr}`];
-  return checkPdfText(result.stdout, metadata);
+  if (result.error || result.status !== 0) throw new Error(`pdftotext failed: ${result.error?.message || result.stderr}`);
+  return result.stdout;
+}
+export async function checkPdfFile(file, metadata) {
+  let text;
+  try {
+    const id = pdftotextExtractor();
+    text = id ? await cachedPdfText(file, id, () => pdftotext(file)) : pdftotext(file);
+  } catch (err) {
+    return [err.message];
+  }
+  return checkPdfText(text, metadata);
 }

@@ -37,6 +37,7 @@ function harness({ fail = {}, deployments = [[dep('success')]] } = {}) {
     if (line === 'git rev-parse HEAD') return { status: 0, stdout: `${SHA}\n`, stderr: '' };
     if (line.startsWith('git status')) return { status: 0, stdout: '', stderr: '' };
     if (line.includes('check-new-locales')) return { status: fail.locales ? 1 : 0, stdout: '', stderr: '' };
+    if (line.includes('check-translator-notes')) return { status: 0, stdout: '', stderr: '' };
     if (line === 'npm run build') return { status: fail.build ? 1 : 0, stdout: '', stderr: '' };
     if (cmd === 'git' && args[0] === 'push') return { status: 0, stdout: '', stderr: '' };
     throw new Error(`unexpected command ${line}`);
@@ -160,6 +161,7 @@ const args = ['--cloudflare-env', envFile];
   chmodSync(join(work, '.githooks/pre-push'), 0o755);
   writeFileSync(join(work, 'scripts/check-new-locales.mjs'),
     "import { existsSync } from 'node:fs';\nif (existsSync('locales.bad')) { console.error('he/hi: 3 missing leaves'); process.exit(1); }\n");
+  writeFileSync(join(work, 'scripts/check-translator-notes.mjs'), '// заглушка: в этом тесте заметок переводчика нет\n');
   writeFileSync(join(work, 'package.json'), JSON.stringify({ name: 't', private: true, scripts: {
     build: "node -e \"process.exit(require('fs').existsSync('build.bad') ? 1 : 0)\"" } }));
   writeFileSync(join(work, '.gitignore'), 'node_modules/\n');

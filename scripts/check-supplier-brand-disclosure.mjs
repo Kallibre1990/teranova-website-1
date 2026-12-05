@@ -5,7 +5,7 @@ import { checkPdfFile } from './supplier-pdf-disclosure.mjs';
 // профиля. Постбилд-проверка читает реальный dist, а не логику сортировки
 // (ту проверяет check-supplier-brand-order.mjs).
 import { readdirSync, existsSync, readFileSync } from 'node:fs';
-import { resolve } from 'node:path';
+import { basename, resolve } from 'node:path';
 import { build } from 'esbuild';
 import { publicLocaleCodes } from '../src/i18n/locale-policy.mjs';
 
@@ -430,4 +430,8 @@ async function main() {
   console.log(`supplier brand disclosure OK: ${checked} cosmetics profile pages checked across ${publicLocaleCodes.length} locales against dist, full content/JSON-LD check on every brand-differs-from-company slug, no exceptions.`);
 }
 
-await main();
+// check-supplier-contact-leak.mjs подключает отсюда stripNonVisibleText; раньше
+// при этом вся проверка (включая текст 1770 PDF) выполнялась второй раз внутри
+// него при каждой сборке. Пропуск — только для этого одного известного случая:
+// при любом другом запуске или сомнении проверка выполняется.
+if (basename(process.argv[1] ?? '') !== 'check-supplier-contact-leak.mjs') await main();

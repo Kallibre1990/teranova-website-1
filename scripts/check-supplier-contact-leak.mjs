@@ -19,11 +19,14 @@ import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import { resolve, join, extname } from 'node:path';
 import { build } from 'esbuild';
 import pdfParse from 'pdf-parse';
+import { cachedPdfText } from './pdf-text-cache.mjs';
 import { stripNonVisibleText } from './check-supplier-brand-disclosure.mjs';
 
 const dist = resolve(process.argv[2] ?? 'dist');
 const pdfTextDir = process.argv[3] ? resolve(process.argv[3]) : null;
 const PDF_DIR = resolve('public/docs');
+// Имя и версия извлекателя — часть ключа кэша текста PDF (scripts/pdf-text-cache.mjs).
+const PDF_PARSE_ID = `pdf-parse-${JSON.parse(readFileSync(resolve('node_modules/pdf-parse/package.json'), 'utf8')).version}`;
 
 const TERANOVA_DOMAIN = 'teranovagroup.com';
 // Real-world mail providers (gmail.com and friends) are NOT placeholders —
@@ -139,7 +142,7 @@ async function extractPdfTexts() {
   for (const file of pdfFiles) {
     let text;
     try {
-      const data = await pdfParse(readFileSync(file));
+      const raw = await cachedPdfText(file, PDF_PARSE_ID, async (bytes) => (await pdfParse(bytes)).text);
       // pdf-parse (pdfjs-dist) occasionally renders the "." in our own
       // "teranovagroup.com" footer/credit line as a plain space depending
       // on the font run (confirmed: poppler's pdftotext never does this,
@@ -148,7 +151,7 @@ async function extractPdfTexts() {
       // finding. Restore the dot for this one known, our-own-domain-only
       // artifact — it can never be used to hide a real supplier leak,
       // since it only ever reconstructs OUR domain, never a supplier's.
-      text = data.text.replace(/teranovagroup\s+(com)\b/gi, 'teranovagroup.$1');
+      text = raw.replace(/teranovagroup\s+(com)\b/gi, 'teranovagroup.$1');
     } catch (err) {
       throw new Error(`pdf-parse failed on ${file} — this mandatory PDF leak check could not read it, or pass a pre-extracted text dir as arg 3: ${err.message}`);
     }
