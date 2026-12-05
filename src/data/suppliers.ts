@@ -3951,14 +3951,14 @@ export const suppliers: SupplierProfile[] = [
        catalogue remains below; this gallery gives the profile a visual read
        before the visitor reaches the product grid. */
     gallery: [
-      '/img/suppliers/koy/products/image12.png',
-      '/img/suppliers/koy/products/image15.png',
-      '/img/suppliers/koy/products/image21.png',
-      '/img/suppliers/koy/products/image29.png',
-      '/img/suppliers/koy/products/image34.png',
-      '/img/suppliers/koy/products/image38.png',
-      '/img/suppliers/koy/products/image42.png',
-      '/img/suppliers/koy/products/image45.png',
+      '/img/suppliers/koy/products/solid-volume-ampoule-mask.png',
+      '/img/suppliers/koy/products/jewel-massage-ball.png',
+      '/img/suppliers/koy/products/flow-lifting-eye-serum.png',
+      '/img/suppliers/koy/products/flow-cell-code-cryo-cream.png',
+      '/img/suppliers/koy/products/flow-soft-cotton-peel-pad.png',
+      '/img/suppliers/koy/products/flow-intensive-rich-ampoule.png',
+      '/img/suppliers/koy/products/bloom-glow-radiance-cream.png',
+      '/img/suppliers/koy/products/solid-platinum-nmn-youth-renewal-cream.png',
     ],
     catalog: koyCatalog,
     termsFile: { ru: '/docs/koy-terms-ru.pdf', en: '/docs/koy-terms-en.pdf', ko: '/docs/koy-terms-ko.pdf', zh: '/docs/koy-terms-zh.pdf', ja: '/docs/koy-terms-ja.pdf', it: '/docs/koy-terms-it.pdf', de: '/docs/koy-terms-de.pdf', fr: '/docs/koy-terms-fr.pdf', tr: '/docs/koy-terms-tr.pdf', es: '/docs/koy-terms-es.pdf', pt: '/docs/koy-terms-pt.pdf' },
