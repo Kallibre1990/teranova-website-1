@@ -1,7 +1,7 @@
 // Тесты scripts/pdf-text-cache.mjs: из кэша приходит только текст, уже
 // извлечённый тем же извлекателем из тех же байтов.
 import assert from 'node:assert/strict';
-import { mkdtempSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
+import { mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { cachedPdfText } from './pdf-text-cache.mjs';
@@ -31,6 +31,41 @@ try {
     'ошибка извлечения не кэшируется');
   await assert.rejects(() => cachedPdfText(file, 'bad-2', () => undefined), /returned no text/);
   assert.ok(!readdirSync(cache).includes('bad-2') || !readdirSync(join(cache, 'bad-2')).length, 'пустой результат не записан');
+
+  // Испорченная запись кэша не может выдать «чистый» текст вместо настоящего:
+  // PDF с утечкой контакта обязан остаться с утечкой и после порчи кэша.
+  const leaky = join(tmp, 'leak.pdf');
+  writeFileSync(leaky, 'leak');
+  let leakCalls = 0;
+  const leakExtract = () => { leakCalls++; return 'reach us at sales@factory.example.com'; };
+  await cachedPdfText(leaky, 'y-1', leakExtract);
+  const entryDir = join(cache, 'y-1');
+  const entryFile = join(entryDir, readdirSync(entryDir)[0]);
+  const good = readFileSync(entryFile, 'utf8');
+  const damaged = {
+    'обнулённая': '',
+    'обрезанная': good.slice(0, Math.floor(good.length / 2)),
+    'не JSON': 'clean text with no contacts',
+    'подменённый текст': JSON.stringify({ ...JSON.parse(good), text: '' }),
+    'без хэша': JSON.stringify({ v: 1, text: '' }),
+  };
+  for (const [name, body] of Object.entries(damaged)) {
+    writeFileSync(entryFile, body);
+    const before = leakCalls;
+    assert.equal(await cachedPdfText(leaky, 'y-1', leakExtract), 'reach us at sales@factory.example.com', `${name} запись кэша`);
+    assert.equal(leakCalls, before + 1, `${name} запись кэша — текст извлечён заново`);
+    assert.equal(readFileSync(entryFile, 'utf8'), good, `${name} запись кэша — перезаписана исправной`);
+  }
+  const settled = leakCalls;
+  await cachedPdfText(leaky, 'y-1', leakExtract);
+  assert.equal(leakCalls, settled, 'исправная запись снова читается из кэша');
+
+  // Пустой текст — законный результат (PDF из одних картинок) и кэшируется как есть.
+  const blank = join(tmp, 'blank.pdf');
+  writeFileSync(blank, 'blank');
+  let blankCalls = 0;
+  for (let i = 0; i < 2; i++) assert.equal(await cachedPdfText(blank, 'y-1', () => { blankCalls++; return ''; }), '');
+  assert.equal(blankCalls, 1);
 
   process.env.TERANOVA_PDF_TEXT_CACHE = '0';
   const before = calls;
