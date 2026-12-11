@@ -41,7 +41,7 @@ const PLACEHOLDER_EMAIL_DOMAINS = new Set(['example.com', 'example.org', 'email.
 // (studies, third-party media coverage — not a supplier's own site/social
 // channel) — a separate, explicit allowlist so a real supplier domain can
 // never hide behind "it looks like a citation".
-const CITATION_DOMAINS = new Set(['pubmed.ncbi.nlm.nih.gov', 'pmc.ncbi.nlm.nih.gov', 'ncbi.nlm.nih.gov', 'mdpi.com', 'wiley.com', 'doi.org', 'theravenreports.com']);
+const CITATION_DOMAINS = new Set(['pubmed.ncbi.nlm.nih.gov', 'pmc.ncbi.nlm.nih.gov', 'ncbi.nlm.nih.gov', 'mdpi.com', 'wiley.com', 'doi.org', 'theravenreports.com', 'thepowernews.co.kr']);
 // Standard XML/markup namespace URIs that every page's inline SVG carries
 // (xmlns="http://www.w3.org/2000/svg") — a protocol identifier, not a
 // contact channel. Discovered by T-20261201-080 review round 2's broader,
