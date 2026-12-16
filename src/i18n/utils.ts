@@ -84,7 +84,7 @@ export function getAlternates(path: string) {
  * file and the link is marked with its real language instead of passing it
  * off as a translation.
  */
-const docFallback: Partial<Record<Lang, Lang>> = { he: 'en', hi: 'en' };
+const docFallback: Partial<Record<Lang, Lang>> = { he: 'en', hi: 'en', ar: 'en' };
 export function pickDoc(
   files: Partial<Record<Lang, string>> | undefined,
   lang: Lang,
