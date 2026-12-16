@@ -278,7 +278,19 @@ def footer_readable(path, page_count):
     переставляет местами '©' и '· Teranova Group' вокруг домена
     (bidi-переупорядочивание смешанного RTL/LTR рана), поэтому полная строка
     там не совпадёт буква в букву — но сам символ '©' бидиперестановка не
-    трогает и не роняет, считать его отдельно безопасно для всех языков."""
+    трогает и не роняет, считать его отдельно безопасно для всех языков.
+
+    Мало одного '©' на страницу (round 2, T-20261128-007): символ может уцелеть,
+    а слова 'Teranova'/'Group' рядом с ним — потеряться, если контент страницы
+    (не сам знак) физически заходит в полосу подвала и pdftotext перемешивает
+    слова двух визуально наложенных строк. Найдено на agerin-presentation-it.pdf
+    (последний пункт списка на странице 2 в итальянской версии упирается в
+    нижний край и буквально накладывается на подвал — не дефект watermark_pdfs.py,
+    SIGN и сам знак вшиты верно, но внешний потребитель читает мешанину).
+    Поэтому проверяем не глобальный счётчик '©', а что КАЖДАЯ строка с '©'
+    также содержит токены 'Teranova' и 'Group' (порядок не важен: для 'ar'
+    bidi переставляет сегменты внутри той же строки, но не разносит их по
+    разным строкам — проверено на живом abelty-presentation-ar.pdf)."""
     try:
         out = subprocess.run(['pdftotext', '-layout', path, '-'],
                               capture_output=True, text=True, timeout=60)
@@ -293,7 +305,11 @@ def footer_readable(path, page_count):
     text = out.stdout.translate({cp: None for cp in
                                   (0x200E, 0x200F, 0x202A, 0x202B, 0x202C,
                                    0x202D, 0x202E, 0x2066, 0x2067, 0x2068, 0x2069)})
-    return text.count('©') >= page_count
+    lines_with_sign = sum(
+        1 for line in text.split('\n')
+        if '©' in line and 'Teranova' in line and 'Group' in line
+    )
+    return lines_with_sign >= page_count
 
 
 def process(path):

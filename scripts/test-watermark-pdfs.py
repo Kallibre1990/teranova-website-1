@@ -32,6 +32,15 @@
    garbage=4 на такой странице изредка зануляет ссылку на свежевшитый AUni
    (найдено на cheon365-terms-zh.pdf при аудите T-20261128-007, 17.12.2026),
    process() обязан сам откатиться на garbage=3 и не сдаться ОШИБКОЙ.
+7. Реальная страница agerin-presentation-it.pdf (стр. 2), где контент самой
+   страницы (не знак) упирается в нижний край и физически накладывается на
+   полосу подвала: footer_readable() обязан отклонить такой файл (слова
+   'Teranova'/'Group' у pdftotext уезжают на соседнюю, визуально наложенную
+   строку), хотя символ '©' формально уцелел и наивная проверка "только по
+   © на странице" приняла бы его (найдено ревью T-20261128-007, round 2,
+   17.12.2026 — SIGN и сам знак вшиты верно, это не D-9644-корректность
+   подписи, а коллизия вёрстки, которую process() обязан явно отвергнуть,
+   а не тихо пропустить).
 """
 import importlib.util
 import os
@@ -252,6 +261,41 @@ def main():
         pc = fitz.open(cjk_path).page_count
         assert module.footer_readable(cjk_path, pc), 'после process() подвал CJK-фикстуры всё равно не читается'
         print('OK: process() подписывает CJK-страницу с десятками Type3-шрифтов через ретрай garbage=4→3')
+
+        # --- Проверка 7: реальная коллизия тела страницы с полосой подвала
+        # (agerin-presentation-it.pdf, стр. 2) — footer_readable() не должен
+        # путать уцелевший '©' с действительно читаемым подвалом ---
+        collision_fixture = os.path.join(ROOT, 'scripts', 'test-fixtures', 'agerin-collision-unstamped.pdf')
+        collision_path = os.path.join(proj, 'public', 'docs', 'collisiontest-presentation-it.pdf')
+
+        # Санити по той же схеме, что и в проверке 6: подписываем фикстуру
+        # напрямую (без ретрая) и проверяем, что символ '©' на странице
+        # формально присутствует (наивная проверка приняла бы файл), но
+        # module.footer_readable() — текущая, исправленная — его отклоняет.
+        shutil.copy(collision_fixture, collision_path)
+        sanity_doc = fitz.open(collision_path)
+        module.strip_old(sanity_doc)
+        module.stamp(sanity_doc, 'it')
+        sanity_pc = sanity_doc.page_count
+        sanity_doc.save(collision_path + '.tmp', garbage=4, deflate=True, clean=False)
+        sanity_doc.close()
+        sanity_text = subprocess.run(['pdftotext', '-layout', collision_path + '.tmp', '-'],
+                                      capture_output=True, text=True, timeout=30).stdout
+        assert sanity_text.count('©') >= sanity_pc, \
+            'фикстура больше не воспроизводит коллизию: символ © сам по себе пропал — пересобрать фикстуру'
+        assert not module.footer_readable(collision_path + '.tmp', sanity_pc), \
+            'footer_readable() принял страницу, где тело накладывается на подвал (© уцелел, но "Teranova"/"Group" уехали на соседнюю строку)'
+        os.remove(collision_path + '.tmp')
+
+        # process() на этом же файле обязан явно отказать, а не пропустить
+        # накладывающийся подвал как рабочий.
+        original_collision_bytes = open(collision_path, 'rb').read()
+        result = module.process(collision_path)
+        assert result.startswith('ОШИБКА'), f'process() не отверг коллизию тела страницы с подвалом: {result!r}'
+        assert not os.path.exists(collision_path + '.tmp'), 'process() оставил временный файл после отказа на коллизии'
+        assert open(collision_path, 'rb').read() == original_collision_bytes, \
+            'process() тронул файл, хотя подвал читается с коллизией'
+        print('OK: footer_readable()/process() отклоняют реальную коллизию тела страницы с полосой подвала (agerin)')
 
         print('Все проверки watermark_pdfs.py пройдены.')
     finally:
