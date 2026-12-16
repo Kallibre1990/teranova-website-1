@@ -257,7 +257,7 @@ for _lang, _v in ORIGINAL.items():
         OWN.update(_v[::-1].split())
 
 
-FOOTER_MARK = '© Teranova Group · teranovagroup.com'
+FOOTER_MARK = 'teranovagroup.com'
 
 
 def footer_readable(path, page_count):
@@ -268,7 +268,14 @@ def footer_readable(path, page_count):
     во вшитом шрифте после сохранения — ровно поэтому T-20261107-034/D-9644
     годами проходили мимо внутренних проверок скрипта. pdftotext читает
     готовый файл как внешний потребитель (ровно как покупатель открывший
-    PDF) и находит tofu-подвал пустым — так дефект и был пойман вручную."""
+    PDF) и находит tofu-подвал пустым — так дефект и был пойман вручную.
+
+    Якорь — только 'teranovagroup.com', не весь текст подвала целиком: для
+    'ar' insert_htmlbox(dir="rtl") заставляет pdftotext переставлять местами
+    '©' и '· Teranova Group' вокруг этого домена (bidi-переупорядочивание
+    смешанного RTL/LTR рана) — полная строка там никогда не совпадёт буква
+    в букву, хотя подвал читается нормально. Сам домен — непрерывный
+    латинский токен, который bidi-перестановка не трогает ни в одном языке."""
     try:
         out = subprocess.run(['pdftotext', '-layout', path, '-'],
                               capture_output=True, text=True, timeout=60)
@@ -276,7 +283,14 @@ def footer_readable(path, page_count):
         raise RuntimeError('pdftotext не найден (poppler) — проверка подвала невозможна, прогон остановлен')
     if out.returncode != 0:
         return False
-    return out.stdout.count(FOOTER_MARK) >= page_count
+    # pdftotext иногда вставляет невидимые bidi-управляющие символы
+    # (U+200E/F, U+202A-E, U+2066-9) рядом с RTL-фрагментами — на всякий
+    # случай убираем их перед сравнением, хотя сам домен (FOOTER_MARK) их
+    # внутри себя не содержит ни для одного языка.
+    text = out.stdout.translate({cp: None for cp in
+                                  (0x200E, 0x200F, 0x202A, 0x202B, 0x202C,
+                                   0x202D, 0x202E, 0x2066, 0x2067, 0x2068, 0x2069)})
+    return text.count(FOOTER_MARK) >= page_count
 
 
 def process(path):

@@ -15,6 +15,11 @@
    по slug'у) не стирает подвал — идемпотентность, которую скрипт обещает
    в своём докстринге, но ломал на деле (корень — переиспользование уже
    урезанного subset_fonts() шрифта 'AUni' при повторном stamp()).
+3. 'ar' проходит ту же пересборку и ту же внутреннюю проверку footer_readable()
+   без ложного ОШИБКА: pdftotext переставляет '©'/'·'/'Teranova Group' вокруг
+   домена из-за bidi-переупорядочивания insert_htmlbox(dir="rtl") — при первой
+   версии фикса (до ревью этой карточки) это ломало пересборку каждого
+   арабского PDF, хотя подвал на деле читался нормально.
 """
 import os
 import shutil
@@ -30,6 +35,7 @@ import fitz  # PyMuPDF — тот же движок, что и у самого w
 SENTENCES = {
     'en': 'This is the original terms document for the test supplier.',
     'de': 'Dies ist das ursprüngliche Bedingungsdokument für den Testlieferanten.',
+    'ar': 'This is a clean synthetic terms document for the test supplier.',
 }
 
 
@@ -60,8 +66,11 @@ def run_watermark(proj, args, env_extra=None):
 
 
 def footer_present(path):
+    # Якорь — тот же 'teranovagroup.com', что и в watermark_pdfs.py: для 'ar'
+    # pdftotext переставляет '©'/'·'/'Teranova Group' вокруг домена из-за
+    # bidi-переупорядочивания, полная строка там не совпадёт буква в букву.
     out = subprocess.run(['pdftotext', '-layout', path, '-'], capture_output=True, text=True, timeout=30)
-    return '© Teranova Group · teranovagroup.com' in out.stdout
+    return 'teranovagroup.com' in out.stdout
 
 
 def main():
@@ -73,15 +82,19 @@ def main():
 
         en_path = os.path.join(proj, 'public', 'docs', 'testsup-terms-en.pdf')
         de_path = os.path.join(proj, 'public', 'docs', 'testsup-terms-de.pdf')
+        ar_path = os.path.join(proj, 'public', 'docs', 'testsup-terms-ar.pdf')
         make_source_pdf(en_path, SENTENCES['en'])
         make_source_pdf(de_path, SENTENCES['de'])
+        make_source_pdf(ar_path, SENTENCES['ar'])
 
-        # Первая полная пересборка (как в обычном пайплайне): оба языка.
+        # Первая полная пересборка (как в обычном пайплайне): все языки.
         res = run_watermark(proj, ['testsup'])
         assert res.returncode == 0, f'первый прогон упал: {res.stdout}\n{res.stderr}'
+        assert 'ОШИБКА' not in res.stdout, f'первый прогон сообщил об ошибке: {res.stdout}'
         assert footer_present(en_path), 'подвал отсутствует после первой подписи (en)'
         assert footer_present(de_path), 'подвал отсутствует после первой подписи (de)'
-        print('OK: первая подпись — оба языка с подвалом')
+        assert footer_present(ar_path), 'подвал отсутствует после первой подписи (ar) — footer_readable() ложно считает его нечитаемым'
+        print('OK: первая подпись — en/de/ar с подвалом')
 
         # --- Проверка 1: PDF_LANGS не трогает чужой язык ---
         de_bytes_before = open(de_path, 'rb').read()
