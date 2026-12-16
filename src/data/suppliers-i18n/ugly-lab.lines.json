@@ -1,0 +1,622 @@
+[
+ {
+  "slug": "lovelyjoi-blossom-bubble",
+  "supplierSlug": "ugly-lab",
+  "category": "cosmetics",
+  "lineName": "LovelyJoi Blossom Bubble",
+  "items": [
+   {
+    "name": "LovelyJoi Blossom Bubble — Strawberry",
+    "img": "/img/suppliers/ugly-lab/products/bubble-hand-wash-strawberry.jpg",
+    "volume": "250 ml",
+    "volumeI18n": {
+     "ru": "250 мл",
+     "ko": "250 ml",
+     "zh": "250 毫升",
+     "ja": "250 ml",
+     "it": "250 ml",
+     "de": "250 ml",
+     "fr": "250 ml",
+     "tr": "250 ml",
+     "es": "250 ml",
+     "pt": "250 ml",
+     "he": "250 מ\"ל",
+     "hi": "250 मिली",
+     "ar": "250 مل"
+    }
+   },
+   {
+    "name": "LovelyJoi Blossom Bubble — Peach Blossom",
+    "img": "/img/suppliers/ugly-lab/products/bubble-hand-wash-peach-blossom.jpg",
+    "volume": "250 ml",
+    "volumeI18n": {
+     "ru": "250 мл",
+     "ko": "250 ml",
+     "zh": "250 毫升",
+     "ja": "250 ml",
+     "it": "250 ml",
+     "de": "250 ml",
+     "fr": "250 ml",
+     "tr": "250 ml",
+     "es": "250 ml",
+     "pt": "250 ml",
+     "he": "250 מ\"ל",
+     "hi": "250 मिली",
+     "ar": "250 مل"
+    }
+   },
+   {
+    "name": "LovelyJoi Blossom Bubble — Cherry Blossom",
+    "img": "/img/suppliers/ugly-lab/products/bubble-hand-wash-cherry-blossom.jpg",
+    "volume": "250 ml",
+    "volumeI18n": {
+     "ru": "250 мл",
+     "ko": "250 ml",
+     "zh": "250 毫升",
+     "ja": "250 ml",
+     "it": "250 ml",
+     "de": "250 ml",
+     "fr": "250 ml",
+     "tr": "250 ml",
+     "es": "250 ml",
+     "pt": "250 ml",
+     "he": "250 מ\"ל",
+     "hi": "250 मिली",
+     "ar": "250 مل"
+    }
+   }
+  ],
+  "i18n": {
+   "ru": {
+    "seoTitle": "LovelyJoi Blossom Bubble — Ugly Lab · Teranova",
+    "seoDesc": "Пенящееся средство для мытья рук, 250 мл. Помпа формирует на ладони пену в форме цветка. Ароматы: клубника, персиковый цвет, сакура, детская пудра; есть формат рефилла.",
+    "tagline": "Пенящееся средство для мытья рук, 250 мл.",
+    "about": [
+     "Пенящееся средство для мытья рук, 250 мл. Помпа формирует на ладони пену в форме цветка. Ароматы: клубника, персиковый цвет, сакура, детская пудра; есть формат рефилла."
+    ],
+    "itemNotes": [
+     "LovelyJoi Blossom Bubble, аромат клубники — пенящееся средство для мытья рук 250 мл с цветочным штампом на ладони.",
+     "LovelyJoi Blossom Bubble, аромат персикового цвета — тот же пенящийся формат 250 мл.",
+     "LovelyJoi Blossom Bubble, аромат сакуры — та же линейка, 250 мл."
+    ]
+   },
+   "en": {
+    "seoTitle": "LovelyJoi Blossom Bubble — Ugly Lab · Teranova",
+    "seoDesc": "Foaming hand wash, 250 ml. The pump shapes the foam into a flower on the hand. Scents: strawberry, peach blossom, cherry blossom, baby powder; a refill format is also available.",
+    "tagline": "Foaming hand wash, 250 ml.",
+    "about": [
+     "Foaming hand wash, 250 ml. The pump shapes the foam into a flower on the hand. Scents: strawberry, peach blossom, cherry blossom, baby powder; a refill format is also available."
+    ],
+    "itemNotes": [
+     "LovelyJoi Blossom Bubble, strawberry scent — a foaming hand wash, 250 ml, with a flower stamp on the hand.",
+     "LovelyJoi Blossom Bubble, peach blossom scent — the same foaming format, 250 ml.",
+     "LovelyJoi Blossom Bubble, cherry blossom scent — the same line, 250 ml."
+    ]
+   },
+   "ko": {
+    "seoTitle": "LovelyJoi Blossom Bubble — Ugly Lab · Teranova",
+    "seoDesc": "250ml 폼 핸드워시. 펌프를 누르면 거품이 손 위에서 꽃 모양으로 만들어집니다. 향: 딸기, 복숭아꽃, 체리블로섬, 베이비파우더. 리필 제품도 있습니다.",
+    "tagline": "250ml 폼 핸드워시.",
+    "about": [
+     "250ml 폼 핸드워시. 펌프를 누르면 거품이 손 위에서 꽃 모양으로 만들어집니다. 향: 딸기, 복숭아꽃, 체리블로섬, 베이비파우더. 리필 제품도 있습니다."
+    ],
+    "itemNotes": [
+     "LovelyJoi Blossom Bubble, 딸기 향 — 250ml 폼 핸드워시로, 손 위에 꽃 모양 거품이 만들어집니다.",
+     "LovelyJoi Blossom Bubble, 복숭아꽃 향 — 동일한 250ml 폼 포맷입니다.",
+     "LovelyJoi Blossom Bubble, 체리블로섬 향 — 동일한 라인의 250ml 제품입니다."
+    ]
+   },
+   "zh": {
+    "seoTitle": "LovelyJoi Blossom Bubble — Ugly Lab · Teranova",
+    "seoDesc": "250毫升泡沫洗手液。泵头会把泡沫打成手上的花朵形状。香型：草莓、桃花、樱花、婴儿爽身粉；另提供补充装。",
+    "tagline": "250毫升泡沫洗手液。",
+    "about": [
+     "250毫升泡沫洗手液。泵头会把泡沫打成手上的花朵形状。香型：草莓、桃花、樱花、婴儿爽身粉；另提供补充装。"
+    ],
+    "itemNotes": [
+     "LovelyJoi Blossom Bubble，草莓香型——250毫升泡沫洗手液，手上会出现花朵形状的泡沫。",
+     "LovelyJoi Blossom Bubble，桃花香型——同系列250毫升泡沫装。",
+     "LovelyJoi Blossom Bubble，樱花香型——同系列250毫升产品。"
+    ]
+   },
+   "ja": {
+    "seoTitle": "LovelyJoi Blossom Bubble — Ugly Lab · Teranova",
+    "seoDesc": "泡状ハンドウォッシュ、250ml。ポンプを押すと泡が手の上で花の形になります。香り：いちご、桃の花、さくら、ベビーパウダー。リフィルタイプもあります。",
+    "tagline": "泡状ハンドウォッシュ、250ml。",
+    "about": [
+     "泡状ハンドウォッシュ、250ml。ポンプを押すと泡が手の上で花の形になります。香り：いちご、桃の花、さくら、ベビーパウダー。リフィルタイプもあります。"
+    ],
+    "itemNotes": [
+     "LovelyJoi Blossom Bubble、いちごの香り — 泡状ハンドウォッシュ、250ml。手の上に花の形の泡が咲きます。",
+     "LovelyJoi Blossom Bubble、桃の花の香り — 同じ泡状フォーマット、250ml。",
+     "LovelyJoi Blossom Bubble、さくらの香り — 同じライン、250ml。"
+    ]
+   },
+   "it": {
+    "seoTitle": "LovelyJoi Blossom Bubble — Ugly Lab · Teranova",
+    "seoDesc": "Sapone mani in schiuma, 250 ml. Il dosatore trasforma la schiuma in un fiore sulla mano. Fragranze: fragola, fiore di pesco, fiore di ciliegio, borotalco; disponibile anche in formato ricarica.",
+    "tagline": "Sapone mani in schiuma, 250 ml.",
+    "about": [
+     "Sapone mani in schiuma, 250 ml. Il dosatore trasforma la schiuma in un fiore sulla mano. Fragranze: fragola, fiore di pesco, fiore di ciliegio, borotalco; disponibile anche in formato ricarica."
+    ],
+    "itemNotes": [
+     "LovelyJoi Blossom Bubble, fragranza fragola — un sapone mani in schiuma, 250 ml, con effetto fiore sulla mano.",
+     "LovelyJoi Blossom Bubble, fragranza fiore di pesco — lo stesso formato in schiuma, 250 ml.",
+     "LovelyJoi Blossom Bubble, fragranza fiore di ciliegio — la stessa linea, 250 ml."
+    ]
+   },
+   "de": {
+    "seoTitle": "LovelyJoi Blossom Bubble — Ugly Lab · Teranova",
+    "seoDesc": "Hand-Schaumseife, 250 ml. Die Pumpe formt den Schaum auf der Hand zu einer Blüte. Düfte: Erdbeere, Pfirsichblüte, Kirschblüte, Babypuder; auch als Nachfüllformat erhältlich.",
+    "tagline": "Hand-Schaumseife, 250 ml.",
+    "about": [
+     "Hand-Schaumseife, 250 ml. Die Pumpe formt den Schaum auf der Hand zu einer Blüte. Düfte: Erdbeere, Pfirsichblüte, Kirschblüte, Babypuder; auch als Nachfüllformat erhältlich."
+    ],
+    "itemNotes": [
+     "LovelyJoi Blossom Bubble, Duft Erdbeere — eine Hand-Schaumseife, 250 ml, mit Blütenstempel-Effekt auf der Hand.",
+     "LovelyJoi Blossom Bubble, Duft Pfirsichblüte — dasselbe Schaumformat, 250 ml.",
+     "LovelyJoi Blossom Bubble, Duft Kirschblüte — dieselbe Linie, 250 ml."
+    ]
+   },
+   "fr": {
+    "seoTitle": "LovelyJoi Blossom Bubble — Ugly Lab · Teranova",
+    "seoDesc": "Savon moussant pour les mains, 250 ml. La pompe forme la mousse en fleur sur la main. Parfums : fraise, fleur de pêcher, fleur de cerisier, poudre pour bébé ; également disponible en format recharge.",
+    "tagline": "Savon moussant pour les mains, 250 ml.",
+    "about": [
+     "Savon moussant pour les mains, 250 ml. La pompe forme la mousse en fleur sur la main. Parfums : fraise, fleur de pêcher, fleur de cerisier, poudre pour bébé ; également disponible en format recharge."
+    ],
+    "itemNotes": [
+     "LovelyJoi Blossom Bubble, parfum fraise — un savon moussant pour les mains, 250 ml, avec empreinte florale sur la main.",
+     "LovelyJoi Blossom Bubble, parfum fleur de pêcher — le même format moussant, 250 ml.",
+     "LovelyJoi Blossom Bubble, parfum fleur de cerisier — la même gamme, 250 ml."
+    ]
+   },
+   "tr": {
+    "seoTitle": "LovelyJoi Blossom Bubble — Ugly Lab · Teranova",
+    "seoDesc": "Köpüklü el sabunu, 250 ml. Pompa, köpüğü elde bir çiçek şekline sokar. Kokular: çilek, şeftali çiçeği, kiraz çiçeği, bebek pudrası; bir yedek (refill) formatı da mevcuttur.",
+    "tagline": "Köpüklü el sabunu, 250 ml.",
+    "about": [
+     "Köpüklü el sabunu, 250 ml. Pompa, köpüğü elde bir çiçek şekline sokar. Kokular: çilek, şeftali çiçeği, kiraz çiçeği, bebek pudrası; bir yedek (refill) formatı da mevcuttur."
+    ],
+    "itemNotes": [
+     "LovelyJoi Blossom Bubble, çilek kokusu — elde çiçek baskısı bırakan, 250 ml'lik köpüklü bir el sabunu.",
+     "LovelyJoi Blossom Bubble, şeftali çiçeği kokusu — aynı köpüklü format, 250 ml.",
+     "LovelyJoi Blossom Bubble, kiraz çiçeği kokusu — aynı seri, 250 ml."
+    ]
+   },
+   "es": {
+    "seoTitle": "LovelyJoi Blossom Bubble — Ugly Lab · Teranova",
+    "seoDesc": "Jabón de manos en espuma, 250 ml. La bomba da a la espuma forma de flor sobre la mano. Aromas: fresa, flor de durazno, flor de cerezo, talco para bebé; también disponible en formato de recarga.",
+    "tagline": "Jabón de manos en espuma, 250 ml.",
+    "about": [
+     "Jabón de manos en espuma, 250 ml. La bomba da a la espuma forma de flor sobre la mano. Aromas: fresa, flor de durazno, flor de cerezo, talco para bebé; también disponible en formato de recarga."
+    ],
+    "itemNotes": [
+     "LovelyJoi Blossom Bubble, aroma de fresa — jabón de manos en espuma, 250 ml, con sello de flor en la mano.",
+     "LovelyJoi Blossom Bubble, aroma de flor de durazno — el mismo formato en espuma, 250 ml.",
+     "LovelyJoi Blossom Bubble, aroma de flor de cerezo — la misma línea, 250 ml."
+    ]
+   },
+   "pt": {
+    "seoTitle": "LovelyJoi Blossom Bubble — Ugly Lab · Teranova",
+    "seoDesc": "Sabonete líquido em espuma, 250 ml. A bomba dá à espuma a forma de uma flor sobre a mão. Aromas: morango, flor de pessegueiro, flor de cerejeira, talco de bebé; também disponível em formato de recarga.",
+    "tagline": "Sabonete líquido em espuma, 250 ml.",
+    "about": [
+     "Sabonete líquido em espuma, 250 ml. A bomba dá à espuma a forma de uma flor sobre a mão. Aromas: morango, flor de pessegueiro, flor de cerejeira, talco de bebé; também disponível em formato de recarga."
+    ],
+    "itemNotes": [
+     "LovelyJoi Blossom Bubble, aroma de morango — sabonete líquido em espuma, 250 ml, com selo de flor na mão.",
+     "LovelyJoi Blossom Bubble, aroma de flor de pessegueiro — o mesmo formato em espuma, 250 ml.",
+     "LovelyJoi Blossom Bubble, aroma de flor de cerejeira — a mesma linha, 250 ml."
+    ]
+   },
+   "he": {
+    "seoTitle": "LovelyJoi Blossom Bubble — Ugly Lab · Teranova",
+    "seoDesc": "קצף לשטיפת ידיים, 250 מ\"ל. המשאבה מעצבת את הקצף לפרח על כף היד. ניחוחות: תות, פריחת אפרסק, פריחת דובדבן, טלק לתינוקות; קיים גם פורמט מילוי חוזר.",
+    "tagline": "קצף לשטיפת ידיים, 250 מ\"ל.",
+    "about": [
+     "קצף לשטיפת ידיים, 250 מ\"ל. המשאבה מעצבת את הקצף לפרח על כף היד. ניחוחות: תות, פריחת אפרסק, פריחת דובדבן, טלק לתינוקות; קיים גם פורמט מילוי חוזר."
+    ],
+    "itemNotes": [
+     "LovelyJoi Blossom Bubble, ניחוח תות — קצף לשטיפת ידיים, 250 מ\"ל, עם חותמת פרח על כף היד.",
+     "LovelyJoi Blossom Bubble, ניחוח פריחת אפרסק — אותו פורמט קצף, 250 מ\"ל.",
+     "LovelyJoi Blossom Bubble, ניחוח פריחת דובדבן — אותו קו, 250 מ\"ל."
+    ]
+   },
+   "hi": {
+    "seoTitle": "LovelyJoi Blossom Bubble — Ugly Lab · Teranova",
+    "seoDesc": "फोमिंग हैंड वॉश, 250 मिली। पंप फोम को हाथ पर फूल के आकार में ढालता है। खुशबुएं: स्ट्रॉबेरी, पीच ब्लॉसम, चेरी ब्लॉसम, बेबी पाउडर; एक रीफिल प्रारूप भी उपलब्ध है।",
+    "tagline": "फोमिंग हैंड वॉश, 250 मिली।",
+    "about": [
+     "फोमिंग हैंड वॉश, 250 मिली। पंप फोम को हाथ पर फूल के आकार में ढालता है। खुशबुएं: स्ट्रॉबेरी, पीच ब्लॉसम, चेरी ब्लॉसम, बेबी पाउडर; एक रीफिल प्रारूप भी उपलब्ध है।"
+    ],
+    "itemNotes": [
+     "LovelyJoi Blossom Bubble, स्ट्रॉबेरी खुशबू — फोमिंग हैंड वॉश, 250 मिली, हाथ पर फूल की छाप के साथ।",
+     "LovelyJoi Blossom Bubble, पीच ब्लॉसम खुशबू — वही फोमिंग प्रारूप, 250 मिली।",
+     "LovelyJoi Blossom Bubble, चेरी ब्लॉसम खुशबू — वही श्रृंखला, 250 मिली।"
+    ]
+   },
+   "ar": {
+    "seoTitle": "LovelyJoi Blossom Bubble — Ugly Lab · Teranova",
+    "seoDesc": "غسول رغوي لليدين، 250 مل. تُشكِّل المضخة الرغوة في هيئة زهرة على اليد. النكهات: الفراولة، زهر الخوخ، زهر الكرز، بودرة الأطفال؛ وتتوفر أيضًا عبوة تعبئة بديلة.",
+    "tagline": "غسول رغوي لليدين، 250 مل.",
+    "about": [
+     "غسول رغوي لليدين، 250 مل. تُشكِّل المضخة الرغوة في هيئة زهرة على اليد. النكهات: الفراولة، زهر الخوخ، زهر الكرز، بودرة الأطفال؛ وتتوفر أيضًا عبوة تعبئة بديلة."
+    ],
+    "itemNotes": [
+     "LovelyJoi Blossom Bubble، برائحة الفراولة — غسول رغوي لليدين، 250 مل، بختم زهرة على اليد.",
+     "LovelyJoi Blossom Bubble، برائحة زهر الخوخ — نفس الشكل الرغوي، 250 مل.",
+     "LovelyJoi Blossom Bubble، برائحة زهر الكرز — نفس الخط، 250 مل."
+    ]
+   }
+  }
+ },
+ {
+  "slug": "yangban-gat-cat",
+  "supplierSlug": "ugly-lab",
+  "category": "cosmetics",
+  "lineName": "Yangban Gat-Cat",
+  "items": [
+   {
+    "name": "Yangban Gat-Cat Butter Hand Treatment",
+    "img": "/img/suppliers/ugly-lab/products/gat-cat-butter-hand-treatment.jpg",
+    "volume": "30 g",
+    "volumeI18n": {
+     "ru": "30 г",
+     "ko": "30 g",
+     "zh": "30 克",
+     "ja": "30 g",
+     "it": "30 g",
+     "de": "30 g",
+     "fr": "30 g",
+     "tr": "30 g",
+     "es": "30 g",
+     "pt": "30 g",
+     "he": "30 גרם",
+     "hi": "30 ग्राम",
+     "ar": "30 غرام"
+    }
+   }
+  ],
+  "i18n": {
+   "ru": {
+    "seoTitle": "Yangban Gat-Cat — Ugly Lab · Teranova",
+    "seoDesc": "Веганский смываемый уход для рук (Wash Off Hand Treatment), 30 г, аромат нектарина и кедра. Компактный дорожный тюбик с подвеской-брелоком в виде кота в традиционной корейской шляпе гат.",
+    "tagline": "Веганский смываемый уход для рук (Wash Off Hand Treatment), 30 г, аромат нектарина и кедра.",
+    "about": [
+     "Веганский смываемый уход для рук (Wash Off Hand Treatment), 30 г, аромат нектарина и кедра. Компактный дорожный тюбик с подвеской-брелоком в виде кота в традиционной корейской шляпе гат."
+    ],
+    "itemNotes": [
+     "Yangban Gat-Cat Butter Hand Treatment — веганский смываемый уход для рук 30 г в дорожном формате с котом-брелоком, аромат нектарина и кедра."
+    ]
+   },
+   "en": {
+    "seoTitle": "Yangban Gat-Cat — Ugly Lab · Teranova",
+    "seoDesc": "Vegan Wash Off Hand Treatment, 30 g, nectarine and cedarwood scent. A compact travel tube with a cat-shaped keyring charm wearing a traditional Korean gat hat.",
+    "tagline": "Vegan Wash Off Hand Treatment, 30 g, nectarine and cedarwood scent.",
+    "about": [
+     "Vegan Wash Off Hand Treatment, 30 g, nectarine and cedarwood scent. A compact travel tube with a cat-shaped keyring charm wearing a traditional Korean gat hat."
+    ],
+    "itemNotes": [
+     "Yangban Gat-Cat Butter Hand Treatment — a vegan wash-off hand treatment, 30 g, in a travel format with a cat keyring charm, nectarine and cedarwood scent."
+    ]
+   },
+   "ko": {
+    "seoTitle": "Yangban Gat-Cat — Ugly Lab · Teranova",
+    "seoDesc": "30g 비건 워시오프 핸드트리트먼트, 천도복숭아와 시더우드 향. 전통 갓을 쓴 고양이 모양 키링 장식이 달린 휴대용 미니 튜브에 담겨 있습니다.",
+    "tagline": "30g 비건 워시오프 핸드트리트먼트, 천도복숭아와 시더우드 향.",
+    "about": [
+     "30g 비건 워시오프 핸드트리트먼트, 천도복숭아와 시더우드 향. 전통 갓을 쓴 고양이 모양 키링 장식이 달린 휴대용 미니 튜브에 담겨 있습니다."
+    ],
+    "itemNotes": [
+     "Yangban Gat-Cat 버터 핸드트리트먼트 — 30g 비건 워시오프 핸드트리트먼트로, 고양이 키링 장식이 달린 휴대용 포맷이며 향은 천도복숭아와 시더우드입니다."
+    ]
+   },
+   "zh": {
+    "seoTitle": "Yangban Gat-Cat — Ugly Lab · Teranova",
+    "seoDesc": "30克纯素免洗护手霜，油桃与雪松木香型。便携旅行装软管，附猫形钥匙挂饰，猫戴着传统韩式笠帽。",
+    "tagline": "30克纯素免洗护手霜，油桃与雪松木香型。",
+    "about": [
+     "30克纯素免洗护手霜，油桃与雪松木香型。便携旅行装软管，附猫形钥匙挂饰，猫戴着传统韩式笠帽。"
+    ],
+    "itemNotes": [
+     "Yangban Gat-Cat 黄油护手霜——30克纯素免洗护手霜，便携装附猫形钥匙挂饰，香型为油桃与雪松木。"
+    ]
+   },
+   "ja": {
+    "seoTitle": "Yangban Gat-Cat — Ugly Lab · Teranova",
+    "seoDesc": "ヴィーガン洗い流しハンドトリートメント、30g、ネクタリンとシダーウッドの香り。伝統的な韓国の笠をかぶった猫の形のキーリングチャーム付き、コンパクトな携帯用チューブです。",
+    "tagline": "ヴィーガン洗い流しハンドトリートメント、30g、ネクタリンとシダーウッドの香り。",
+    "about": [
+     "ヴィーガン洗い流しハンドトリートメント、30g、ネクタリンとシダーウッドの香り。伝統的な韓国の笠をかぶった猫の形のキーリングチャーム付き、コンパクトな携帯用チューブです。"
+    ],
+    "itemNotes": [
+     "Yangban Gat-Cat バターハンドトリートメント — ヴィーガン洗い流しハンドトリートメント、30g。猫のキーリングチャーム付き携帯用フォーマットで、香りはネクタリンとシダーウッドです。"
+    ]
+   },
+   "it": {
+    "seoTitle": "Yangban Gat-Cat — Ugly Lab · Teranova",
+    "seoDesc": "Trattamento mani vegano da sciacquare, 30 g, fragranza pesca noce e legno di cedro. Un tubetto da viaggio compatto con un portachiavi a forma di gatto che indossa il tradizionale cappello coreano gat.",
+    "tagline": "Trattamento mani vegano da sciacquare, 30 g, fragranza pesca noce e legno di cedro.",
+    "about": [
+     "Trattamento mani vegano da sciacquare, 30 g, fragranza pesca noce e legno di cedro. Un tubetto da viaggio compatto con un portachiavi a forma di gatto che indossa il tradizionale cappello coreano gat."
+    ],
+    "itemNotes": [
+     "Yangban Gat-Cat Butter Hand Treatment — un trattamento mani vegano da sciacquare, 30 g, in formato da viaggio con un portachiavi a forma di gatto, fragranza pesca noce e legno di cedro."
+    ]
+   },
+   "de": {
+    "seoTitle": "Yangban Gat-Cat — Ugly Lab · Teranova",
+    "seoDesc": "Vegane abwaschbare Handpflege, 30 g, Duft Nektarine und Zedernholz. Eine kompakte Reisetube mit einem katzenförmigen Schlüsselanhänger, der einen traditionellen koreanischen Gat-Hut trägt.",
+    "tagline": "Vegane abwaschbare Handpflege, 30 g, Duft Nektarine und Zedernholz.",
+    "about": [
+     "Vegane abwaschbare Handpflege, 30 g, Duft Nektarine und Zedernholz. Eine kompakte Reisetube mit einem katzenförmigen Schlüsselanhänger, der einen traditionellen koreanischen Gat-Hut trägt."
+    ],
+    "itemNotes": [
+     "Yangban Gat-Cat Butter Hand Treatment — eine vegane, abwaschbare Handpflege, 30 g, im Reiseformat mit einem katzenförmigen Schlüsselanhänger, Duft Nektarine und Zedernholz."
+    ]
+   },
+   "fr": {
+    "seoTitle": "Yangban Gat-Cat — Ugly Lab · Teranova",
+    "seoDesc": "Soin des mains vegan à rincer, 30 g, parfum nectarine et bois de cèdre. Un tube de voyage compact avec un porte-clés en forme de chat portant le chapeau traditionnel coréen gat.",
+    "tagline": "Soin des mains vegan à rincer, 30 g, parfum nectarine et bois de cèdre.",
+    "about": [
+     "Soin des mains vegan à rincer, 30 g, parfum nectarine et bois de cèdre. Un tube de voyage compact avec un porte-clés en forme de chat portant le chapeau traditionnel coréen gat."
+    ],
+    "itemNotes": [
+     "Yangban Gat-Cat Butter Hand Treatment — un soin des mains vegan à rincer, 30 g, en format voyage avec un porte-clés en forme de chat, parfum nectarine et bois de cèdre."
+    ]
+   },
+   "tr": {
+    "seoTitle": "Yangban Gat-Cat — Ugly Lab · Teranova",
+    "seoDesc": "Vegan durulanan el bakım ürünü (Wash Off Hand Treatment), 30 g, nektarin ve sedir ağacı kokusu. Geleneksel Kore gat şapkası takan kedi şeklinde anahtarlık figürlü, kompakt bir seyahat tüpü.",
+    "tagline": "Vegan durulanan el bakım ürünü (Wash Off Hand Treatment), 30 g, nektarin ve sedir ağacı kokusu.",
+    "about": [
+     "Vegan durulanan el bakım ürünü (Wash Off Hand Treatment), 30 g, nektarin ve sedir ağacı kokusu. Geleneksel Kore gat şapkası takan kedi şeklinde anahtarlık figürlü, kompakt bir seyahat tüpü."
+    ],
+    "itemNotes": [
+     "Yangban Gat-Cat Butter Hand Treatment — kedi şeklinde anahtarlıklı seyahat formatında, nektarin ve sedir ağacı kokulu, 30 g'lık vegan durulanan bir el bakım ürünü."
+    ]
+   },
+   "es": {
+    "seoTitle": "Yangban Gat-Cat — Ugly Lab · Teranova",
+    "seoDesc": "Tratamiento de manos vegano para aclarar con agua (Wash Off Hand Treatment), 30 g, aroma de nectarina y cedro. Tubo de viaje compacto con un llavero en forma de gato que lleva un sombrero tradicional coreano gat.",
+    "tagline": "Tratamiento de manos vegano para aclarar con agua (Wash Off Hand Treatment), 30 g, aroma de nectarina y cedro.",
+    "about": [
+     "Tratamiento de manos vegano para aclarar con agua (Wash Off Hand Treatment), 30 g, aroma de nectarina y cedro. Tubo de viaje compacto con un llavero en forma de gato que lleva un sombrero tradicional coreano gat."
+    ],
+    "itemNotes": [
+     "Yangban Gat-Cat Butter Hand Treatment — tratamiento de manos vegano para aclarar con agua, 30 g, en formato de viaje con llavero en forma de gato, aroma de nectarina y cedro."
+    ]
+   },
+   "pt": {
+    "seoTitle": "Yangban Gat-Cat — Ugly Lab · Teranova",
+    "seoDesc": "Tratamento de mãos vegano para enxaguar (Wash Off Hand Treatment), 30 g, aroma de nectarina e cedro. Tubo de viagem compacto com um chaveiro em forma de gato que usa um chapéu tradicional coreano gat.",
+    "tagline": "Tratamento de mãos vegano para enxaguar (Wash Off Hand Treatment), 30 g, aroma de nectarina e cedro.",
+    "about": [
+     "Tratamento de mãos vegano para enxaguar (Wash Off Hand Treatment), 30 g, aroma de nectarina e cedro. Tubo de viagem compacto com um chaveiro em forma de gato que usa um chapéu tradicional coreano gat."
+    ],
+    "itemNotes": [
+     "Yangban Gat-Cat Butter Hand Treatment — tratamento de mãos vegano para enxaguar, 30 g, em formato de viagem com chaveiro em forma de gato, aroma de nectarina e cedro."
+    ]
+   },
+   "he": {
+    "seoTitle": "Yangban Gat-Cat — Ugly Lab · Teranova",
+    "seoDesc": "טיפול ידיים טבעוני בשטיפה, 30 גרם, בניחוח נקטרינה ועץ ארז. שפופרת נסיעות קומפקטית עם תליון מחזיק מפתחות בצורת חתול החובש כובע גאט קוריאני מסורתי.",
+    "tagline": "טיפול ידיים טבעוני בשטיפה, 30 גרם, בניחוח נקטרינה ועץ ארז.",
+    "about": [
+     "טיפול ידיים טבעוני בשטיפה, 30 גרם, בניחוח נקטרינה ועץ ארז. שפופרת נסיעות קומפקטית עם תליון מחזיק מפתחות בצורת חתול החובש כובע גאט קוריאני מסורתי."
+    ],
+    "itemNotes": [
+     "Yangban Gat-Cat Butter Hand Treatment — טיפול ידיים טבעוני בשטיפה, 30 גרם, בפורמט נסיעות עם תליון מחזיק מפתחות בצורת חתול, בניחוח נקטרינה ועץ ארז."
+    ]
+   },
+   "hi": {
+    "seoTitle": "Yangban Gat-Cat — Ugly Lab · Teranova",
+    "seoDesc": "वीगन Wash Off Hand Treatment, 30 ग्राम, नेक्टरीन और सीडरवुड खुशबू। परंपरागत कोरियाई गैट टोपी पहने बिल्ली के आकार की कीरिंग चार्म के साथ एक कॉम्पैक्ट ट्रैवल ट्यूब।",
+    "tagline": "वीगन Wash Off Hand Treatment, 30 ग्राम, नेक्टरीन और सीडरवुड खुशबू।",
+    "about": [
+     "वीगन Wash Off Hand Treatment, 30 ग्राम, नेक्टरीन और सीडरवुड खुशबू। परंपरागत कोरियाई गैट टोपी पहने बिल्ली के आकार की कीरिंग चार्म के साथ एक कॉम्पैक्ट ट्रैवल ट्यूब।"
+    ],
+    "itemNotes": [
+     "Yangban Gat-Cat Butter Hand Treatment — वीगन वॉश-ऑफ हैंड ट्रीटमेंट, 30 ग्राम, बिल्ली के आकार की कीरिंग चार्म वाले ट्रैवल प्रारूप में, नेक्टरीन और सीडरवुड खुशबू के साथ।"
+    ]
+   },
+   "ar": {
+    "seoTitle": "Yangban Gat-Cat — Ugly Lab · Teranova",
+    "seoDesc": "علاج يدين نباتي (فيغان) يُشطَف بالماء، 30 غ، برائحة النكتارين وخشب الأرز. أنبوب سفر مضغوط مع دلّاية حلقة مفاتيح على شكل قطة ترتدي قبّعة \"غات\" الكورية التقليدية.",
+    "tagline": "علاج يدين نباتي (فيغان) يُشطَف بالماء، 30 غ، برائحة النكتارين وخشب الأرز.",
+    "about": [
+     "علاج يدين نباتي (فيغان) يُشطَف بالماء، 30 غ، برائحة النكتارين وخشب الأرز. أنبوب سفر مضغوط مع دلّاية حلقة مفاتيح على شكل قطة ترتدي قبّعة \"غات\" الكورية التقليدية."
+    ],
+    "itemNotes": [
+     "Yangban Gat-Cat Butter Hand Treatment — علاج يدين نباتي (فيغان) يُشطَف بالماء، 30 غ، بتصميم سفر مع دلّاية حلقة مفاتيح على شكل قطة، برائحة النكتارين وخشب الأرز."
+    ]
+   }
+  }
+ },
+ {
+  "slug": "botanical-mela-spot-cream",
+  "supplierSlug": "ugly-lab",
+  "category": "cosmetics",
+  "lineName": "Botanical Mela Spot Cream",
+  "items": [
+   {
+    "name": "Botanical Mela Spot Cream",
+    "img": "/img/suppliers/ugly-lab/products/botanical-mela-spot-cream.jpg",
+    "volume": "40 g",
+    "volumeI18n": {
+     "ru": "40 г",
+     "ko": "40 g",
+     "zh": "40 克",
+     "ja": "40 g",
+     "it": "40 g",
+     "de": "40 g",
+     "fr": "40 g",
+     "tr": "40 g",
+     "es": "40 g",
+     "pt": "40 g",
+     "he": "40 גרם",
+     "hi": "40 ग्राम",
+     "ar": "40 غرام"
+    }
+   }
+  ],
+  "i18n": {
+   "ru": {
+    "seoTitle": "Botanical Mela Spot Cream — Ugly Lab · Teranova",
+    "seoDesc": "Крем для лица, 40 г, для выравнивания тона и ухода за морщинами. Активные компоненты: ниацинамид, Purple Complex H, JEJU 4 Complex.",
+    "tagline": "Крем для лица, 40 г, для выравнивания тона и ухода за морщинами.",
+    "about": [
+     "Крем для лица, 40 г, для выравнивания тона и ухода за морщинами. Активные компоненты: ниацинамид, Purple Complex H, JEJU 4 Complex."
+    ],
+    "itemNotes": [
+     "Botanical Mela Spot Cream — крем для лица для выравнивания тона и ухода за морщинами, 40 г: ниацинамид, Purple Complex H, JEJU 4 Complex."
+    ]
+   },
+   "en": {
+    "seoTitle": "Botanical Mela Spot Cream — Ugly Lab · Teranova",
+    "seoDesc": "Face cream, 40 g, for tone evening and wrinkle care. Active ingredients: niacinamide, Purple Complex H, JEJU 4 Complex.",
+    "tagline": "Face cream, 40 g, for tone evening and wrinkle care.",
+    "about": [
+     "Face cream, 40 g, for tone evening and wrinkle care. Active ingredients: niacinamide, Purple Complex H, JEJU 4 Complex."
+    ],
+    "itemNotes": [
+     "Botanical Mela Spot Cream — a face cream for tone evening and wrinkle care, 40 g: niacinamide, Purple Complex H, JEJU 4 Complex."
+    ]
+   },
+   "ko": {
+    "seoTitle": "Botanical Mela Spot Cream — Ugly Lab · Teranova",
+    "seoDesc": "톤 개선과 주름 관리를 위한 40g 페이스크림입니다. 주요 성분: 나이아신아마이드, Purple Complex H, JEJU 4 Complex.",
+    "tagline": "톤 개선과 주름 관리를 위한 40g 페이스크림입니다.",
+    "about": [
+     "톤 개선과 주름 관리를 위한 40g 페이스크림입니다. 주요 성분: 나이아신아마이드, Purple Complex H, JEJU 4 Complex."
+    ],
+    "itemNotes": [
+     "Botanical Mela Spot Cream — 톤 개선과 주름 관리를 위한 40g 페이스크림입니다: 나이아신아마이드, Purple Complex H, JEJU 4 Complex."
+    ]
+   },
+   "zh": {
+    "seoTitle": "Botanical Mela Spot Cream — Ugly Lab · Teranova",
+    "seoDesc": "40克面霜，用于改善肤色不均与抗皱护理。活性成分：烟酰胺、Purple Complex H、JEJU 4 Complex。",
+    "tagline": "40克面霜，用于改善肤色不均与抗皱护理。",
+    "about": [
+     "40克面霜，用于改善肤色不均与抗皱护理。活性成分：烟酰胺、Purple Complex H、JEJU 4 Complex。"
+    ],
+    "itemNotes": [
+     "Botanical Mela Spot Cream——用于改善肤色不均与抗皱护理的40克面霜：烟酰胺、Purple Complex H、JEJU 4 Complex。"
+    ]
+   },
+   "ja": {
+    "seoTitle": "Botanical Mela Spot Cream — Ugly Lab · Teranova",
+    "seoDesc": "フェイスクリーム、40g。トーンアップとシワケア用です。有効成分：ナイアシンアミド、Purple Complex H、JEJU 4 Complex。",
+    "tagline": "フェイスクリーム、40g。",
+    "about": [
+     "フェイスクリーム、40g。トーンアップとシワケア用です。有効成分：ナイアシンアミド、Purple Complex H、JEJU 4 Complex。"
+    ],
+    "itemNotes": [
+     "Botanical Mela Spot Cream — トーンアップとシワケアのためのフェイスクリーム、40g：ナイアシンアミド、Purple Complex H、JEJU 4 Complex。"
+    ]
+   },
+   "it": {
+    "seoTitle": "Botanical Mela Spot Cream — Ugly Lab · Teranova",
+    "seoDesc": "Crema viso, 40 g, per l'uniformità del tono e la cura delle rughe. Principi attivi: niacinamide, Purple Complex H, JEJU 4 Complex.",
+    "tagline": "Crema viso, 40 g, per l'uniformità del tono e la cura delle rughe.",
+    "about": [
+     "Crema viso, 40 g, per l'uniformità del tono e la cura delle rughe. Principi attivi: niacinamide, Purple Complex H, JEJU 4 Complex."
+    ],
+    "itemNotes": [
+     "Botanical Mela Spot Cream — una crema viso per l'uniformità del tono e la cura delle rughe, 40 g: niacinamide, Purple Complex H, JEJU 4 Complex."
+    ]
+   },
+   "de": {
+    "seoTitle": "Botanical Mela Spot Cream — Ugly Lab · Teranova",
+    "seoDesc": "Gesichtscreme, 40 g, zum Ausgleich des Teints und zur Faltenpflege. Wirkstoffe: Niacinamid, Purple Complex H, JEJU 4 Complex.",
+    "tagline": "Gesichtscreme, 40 g, zum Ausgleich des Teints und zur Faltenpflege.",
+    "about": [
+     "Gesichtscreme, 40 g, zum Ausgleich des Teints und zur Faltenpflege. Wirkstoffe: Niacinamid, Purple Complex H, JEJU 4 Complex."
+    ],
+    "itemNotes": [
+     "Botanical Mela Spot Cream — eine Gesichtscreme zum Ausgleich des Teints und zur Faltenpflege, 40 g: Niacinamid, Purple Complex H, JEJU 4 Complex."
+    ]
+   },
+   "fr": {
+    "seoTitle": "Botanical Mela Spot Cream — Ugly Lab · Teranova",
+    "seoDesc": "Crème visage, 40 g, pour uniformiser le teint et soigner les rides. Ingrédients actifs : niacinamide, Purple Complex H, JEJU 4 Complex.",
+    "tagline": "Crème visage, 40 g, pour uniformiser le teint et soigner les rides.",
+    "about": [
+     "Crème visage, 40 g, pour uniformiser le teint et soigner les rides. Ingrédients actifs : niacinamide, Purple Complex H, JEJU 4 Complex."
+    ],
+    "itemNotes": [
+     "Botanical Mela Spot Cream — une crème visage pour uniformiser le teint et soigner les rides, 40 g : niacinamide, Purple Complex H, JEJU 4 Complex."
+    ]
+   },
+   "tr": {
+    "seoTitle": "Botanical Mela Spot Cream — Ugly Lab · Teranova",
+    "seoDesc": "Ton eşitleme ve kırışıklık bakımı için 40 g'lık yüz kremi. Etken bileşenler: niasinamid, Purple Complex H, JEJU 4 Complex.",
+    "tagline": "Ton eşitleme ve kırışıklık bakımı için 40 g'lık yüz kremi.",
+    "about": [
+     "Ton eşitleme ve kırışıklık bakımı için 40 g'lık yüz kremi. Etken bileşenler: niasinamid, Purple Complex H, JEJU 4 Complex."
+    ],
+    "itemNotes": [
+     "Botanical Mela Spot Cream — ton eşitleme ve kırışıklık bakımı için 40 g'lık yüz kremi: niasinamid, Purple Complex H, JEJU 4 Complex."
+    ]
+   },
+   "es": {
+    "seoTitle": "Botanical Mela Spot Cream — Ugly Lab · Teranova",
+    "seoDesc": "Crema facial de 40 g para uniformar el tono y cuidar las arrugas. Ingredientes activos: niacinamida, Purple Complex H, JEJU 4 Complex.",
+    "tagline": "Crema facial de 40 g para uniformar el tono y cuidar las arrugas.",
+    "about": [
+     "Crema facial de 40 g para uniformar el tono y cuidar las arrugas. Ingredientes activos: niacinamida, Purple Complex H, JEJU 4 Complex."
+    ],
+    "itemNotes": [
+     "Botanical Mela Spot Cream — crema facial para uniformar el tono y cuidar las arrugas, 40 g: niacinamida, Purple Complex H, JEJU 4 Complex."
+    ]
+   },
+   "pt": {
+    "seoTitle": "Botanical Mela Spot Cream — Ugly Lab · Teranova",
+    "seoDesc": "Creme facial de 40 g para uniformizar o tom da pele e cuidar das rugas. Ingredientes ativos: niacinamida, Purple Complex H, JEJU 4 Complex.",
+    "tagline": "Creme facial de 40 g para uniformizar o tom da pele e cuidar das rugas.",
+    "about": [
+     "Creme facial de 40 g para uniformizar o tom da pele e cuidar das rugas. Ingredientes ativos: niacinamida, Purple Complex H, JEJU 4 Complex."
+    ],
+    "itemNotes": [
+     "Botanical Mela Spot Cream — creme facial para uniformizar o tom da pele e cuidar das rugas, 40 g: niacinamida, Purple Complex H, JEJU 4 Complex."
+    ]
+   },
+   "he": {
+    "seoTitle": "Botanical Mela Spot Cream — Ugly Lab · Teranova",
+    "seoDesc": "קרם פנים, 40 גרם, להבהרת הטון וטיפול בקמטים. מרכיבים פעילים: ניאצינאמיד, Purple Complex H, JEJU 4 Complex.",
+    "tagline": "קרם פנים, 40 גרם, להבהרת הטון וטיפול בקמטים.",
+    "about": [
+     "קרם פנים, 40 גרם, להבהרת הטון וטיפול בקמטים. מרכיבים פעילים: ניאצינאמיד, Purple Complex H, JEJU 4 Complex."
+    ],
+    "itemNotes": [
+     "Botanical Mela Spot Cream — קרם פנים להבהרת הטון וטיפול בקמטים, 40 גרם: ניאצינאמיד, Purple Complex H, JEJU 4 Complex."
+    ]
+   },
+   "hi": {
+    "seoTitle": "Botanical Mela Spot Cream — Ugly Lab · Teranova",
+    "seoDesc": "फेस क्रीम, 40 ग्राम, टोन निखारने और झुर्रियों की देखभाल के लिए। सक्रिय तत्व: नियासिनामाइड, Purple Complex H, JEJU 4 Complex।",
+    "tagline": "फेस क्रीम, 40 ग्राम, टोन निखारने और झुर्रियों की देखभाल के लिए।",
+    "about": [
+     "फेस क्रीम, 40 ग्राम, टोन निखारने और झुर्रियों की देखभाल के लिए। सक्रिय तत्व: नियासिनामाइड, Purple Complex H, JEJU 4 Complex।"
+    ],
+    "itemNotes": [
+     "Botanical Mela Spot Cream — टोन निखारने और झुर्रियों की देखभाल के लिए फेस क्रीम, 40 ग्राम: नियासिनामाइड, Purple Complex H, JEJU 4 Complex।"
+    ]
+   },
+   "ar": {
+    "seoTitle": "Botanical Mela Spot Cream — Ugly Lab · Teranova",
+    "seoDesc": "كريم وجه، 40 غ، لتوحيد لون البشرة والعناية بالتجاعيد. المكوّنات الفعّالة: النياسيناميد، Purple Complex H، JEJU 4 Complex.",
+    "tagline": "كريم وجه، 40 غ، لتوحيد لون البشرة والعناية بالتجاعيد.",
+    "about": [
+     "كريم وجه، 40 غ، لتوحيد لون البشرة والعناية بالتجاعيد. المكوّنات الفعّالة: النياسيناميد، Purple Complex H، JEJU 4 Complex."
+    ],
+    "itemNotes": [
+     "Botanical Mela Spot Cream — كريم وجه لتوحيد لون البشرة والعناية بالتجاعيد، 40 غ: النياسيناميد، Purple Complex H، JEJU 4 Complex."
+    ]
+   }
+  }
+ }
+]
