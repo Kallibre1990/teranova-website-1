@@ -257,9 +257,6 @@ for _lang, _v in ORIGINAL.items():
         OWN.update(_v[::-1].split())
 
 
-FOOTER_MARK = 'teranovagroup.com'
-
-
 def footer_readable(path, page_count):
     """Внешняя проверка подвала тем же инструментом, что ловит дефект на практике.
 
@@ -270,12 +267,18 @@ def footer_readable(path, page_count):
     готовый файл как внешний потребитель (ровно как покупатель открывший
     PDF) и находит tofu-подвал пустым — так дефект и был пойман вручную.
 
-    Якорь — только 'teranovagroup.com', не весь текст подвала целиком: для
-    'ar' insert_htmlbox(dir="rtl") заставляет pdftotext переставлять местами
-    '©' и '· Teranova Group' вокруг этого домена (bidi-переупорядочивание
-    смешанного RTL/LTR рана) — полная строка там никогда не совпадёт буква
-    в букву, хотя подвал читается нормально. Сам домен — непрерывный
-    латинский токен, который bidi-перестановка не трогает ни в одном языке."""
+    Якорь — символ '©', а не домен teranovagroup.com: SIGN
+    ('Teranova Group · info@teranovagroup.com · teranovagroup.com · 2026')
+    вшит в контент КАЖДОГО PDF (terms/price/catalog/presentation,
+    gen-supplier-pdfs.mjs) и сам по себе даёт 2 совпадения домена на
+    страницу — проверка на домене проходила независимо от того, встал ли
+    штамп вообще, и ничего не ловила (найдено на cheon365/kift/oanic,
+    T-20261217-030). '©' же, по инварианту process() (см. ниже), существует
+    в документе только внутри самого знака. Для 'ar' insert_htmlbox(dir="rtl")
+    переставляет местами '©' и '· Teranova Group' вокруг домена
+    (bidi-переупорядочивание смешанного RTL/LTR рана), поэтому полная строка
+    там не совпадёт буква в букву — но сам символ '©' бидиперестановка не
+    трогает и не роняет, считать его отдельно безопасно для всех языков."""
     try:
         out = subprocess.run(['pdftotext', '-layout', path, '-'],
                               capture_output=True, text=True, timeout=60)
@@ -285,12 +288,12 @@ def footer_readable(path, page_count):
         return False
     # pdftotext иногда вставляет невидимые bidi-управляющие символы
     # (U+200E/F, U+202A-E, U+2066-9) рядом с RTL-фрагментами — на всякий
-    # случай убираем их перед сравнением, хотя сам домен (FOOTER_MARK) их
-    # внутри себя не содержит ни для одного языка.
+    # случай убираем их перед сравнением, хотя символ '©' внутри себя их
+    # не содержит ни для одного языка.
     text = out.stdout.translate({cp: None for cp in
                                   (0x200E, 0x200F, 0x202A, 0x202B, 0x202C,
                                    0x202D, 0x202E, 0x2066, 0x2067, 0x2068, 0x2069)})
-    return text.count(FOOTER_MARK) >= page_count
+    return text.count('©') >= page_count
 
 
 def process(path):
@@ -315,25 +318,35 @@ def process(path):
     if '©' in after_strip:
         doc.close()
         return 'ПРОПУЩЕН (старый знак слился с текстом — пересобрать PDF из чистого источника)'
-    stamp(doc, lang_of(path))
-    clean_meta(doc, path)
-    page_count = doc.page_count
+    doc.close()
     # Полное пересохранение со сборкой мусора и сжатием: после урезания шрифтов
     # инкрементальная запись только добавила бы объём.
     # clean=False: иначе PyMuPDF сливает знак и содержимое страницы в один
     # поток, и strip_old на следующем прогоне больше не находит отдельный
     # маленький поток знака — тот же документ удваивал знак при каждом новом
     # прогоне скрипта (T-20261106-097).
-    doc.save(path + '.tmp', garbage=4, deflate=True, clean=False)
-    doc.close()
-    stable_id(path + '.tmp')
-    # Проверка перед заменой боевого файла: не читается подвал — выходной файл
-    # отбрасывается, исходный остаётся нетронутым (D-9644, п.2 проверки).
-    if not footer_readable(path + '.tmp', page_count):
+    # garbage=4 изредка (CJK-страница с сотнями Type3-шрифтов на один глиф —
+    # нашлось на cheon365/kift/oanic, T-20261217-030) глубокая дедупликация
+    # потоков стирает только что вшитый AUni целиком: страница сохраняется
+    # валидной, но без текстового подвала (рецидив D-9644). Воспроизводится
+    # только при пересборке с нуля — переиспользование уже сохранённого doc
+    # не лечит, поэтому retry открывает документ заново на каждом уровне.
+    for level in (4, 3):
+        doc = fitz.open(path)
+        strip_old(doc)
+        stamp(doc, lang_of(path))
+        clean_meta(doc, path)
+        page_count = doc.page_count
+        doc.save(path + '.tmp', garbage=level, deflate=True, clean=False)
+        doc.close()
+        stable_id(path + '.tmp')
+        # Проверка перед заменой боевого файла: не читается подвал — выходной
+        # файл отбрасывается, исходный остаётся нетронутым (D-9644, п.2 проверки).
+        if footer_readable(path + '.tmp', page_count):
+            os.replace(path + '.tmp', path)
+            return 'ok'
         os.remove(path + '.tmp')
-        return 'ОШИБКА (подвал не читается после подписи — файл не изменён)'
-    os.replace(path + '.tmp', path)
-    return 'ok'
+    return 'ОШИБКА (подвал не читается после подписи — файл не изменён)'
 
 
 def main():
