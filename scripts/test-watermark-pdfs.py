@@ -1,26 +1,39 @@
 #!/usr/bin/env python3
 """Регрессия для watermark_pdfs.py (D-9644).
 
-Не трогает public/docs: строит свой supplier 'testsup' из двух синтетических
-'Chrome-style' PDF (en, de) в одноразовом temp-дереве scripts/+public/docs/,
+Не трогает public/docs: строит свой supplier 'testsup' из синтетических
+'Chrome-style' PDF (en, de, ar) в одноразовом temp-дереве scripts/+public/docs/,
 копией настоящего watermark_pdfs.py, и гоняет его subprocess'ом — так же,
 как его вызывает gen-supplier-pdfs.mjs.
 
     python3 scripts/test-watermark-pdfs.py
 
-Проверяет оба пункта карточки T-20261128-007:
-1. PDF_LANGS сужает набор файлов по языку — подпись одного языка не трогает
-   (ни байта, ни mtime) уже существующие PDF других языков того же slug'а.
+Проверяет пункты карточки T-20261128-007:
+1. PDF_LANGS сужает набор файлов по языку — подпись одного языка (en, затем
+   отдельно ar) не трогает (ни байта, ни mtime) уже существующие PDF других
+   языков того же slug'а.
 2. Повторная пересборка (без PDF_LANGS, как раньше делал gen-supplier-pdfs.mjs
    по slug'у) не стирает подвал — идемпотентность, которую скрипт обещает
    в своём докстринге, но ломал на деле (корень — переиспользование уже
    урезанного subset_fonts() шрифта 'AUni' при повторном stamp()).
 3. 'ar' проходит ту же пересборку и ту же внутреннюю проверку footer_readable()
-   без ложного ОШИБКА: pdftotext переставляет '©'/'·'/'Teranova Group' вокруг
-   домена из-за bidi-переупорядочивания insert_htmlbox(dir="rtl") — при первой
-   версии фикса (до ревью этой карточки) это ломало пересборку каждого
-   арабского PDF, хотя подвал на деле читался нормально.
+   без ложного ОШИБКА: pdftotext переставляет '©' относительно остального
+   подвала из-за bidi-переупорядочивания insert_htmlbox(dir="rtl") — при
+   первой версии фикса это ломало пересборку каждого арабского PDF, хотя
+   подвал на деле читался нормально.
+4. footer_readable() не принимает файл, где в тексте просто упоминается домен
+   без настоящего подвала (ревью T-20261128-007, 17.12.2026: исходный якорь
+   'teranovagroup.com' без привязки к '© Teranova Group' проходил на теле
+   документа, где этот домен уже встречается сам по себе).
+5. process() на файле с намеренно испорченным (без copyright) результатом
+   stamp() возвращает явную ОШИБКУ, не трогая исходные байты боевого файла.
+6. Реальная CJK-страница с десятками Type3-шрифтов (так Chrome печатает
+   сложные китайские/корейские страницы) подписывается с первого раза:
+   garbage=4 на такой странице изредка зануляет ссылку на свежевшитый AUni
+   (найдено на cheon365-terms-zh.pdf при аудите T-20261128-007, 17.12.2026),
+   process() обязан сам откатиться на garbage=3 и не сдаться ОШИБКОЙ.
 """
+import importlib.util
 import os
 import shutil
 import subprocess
@@ -31,6 +44,16 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REAL_SCRIPT = os.path.join(ROOT, 'scripts', 'watermark_pdfs.py')
 
 import fitz  # PyMuPDF — тот же движок, что и у самого watermark_pdfs.py
+
+
+def load_module(path):
+    """Импортировать watermark_pdfs.py по пути как обычный модуль Python —
+    для проверок, которым нужен прямой доступ к footer_readable()/process(),
+    а не только к его поведению через subprocess main()."""
+    spec = importlib.util.spec_from_file_location('watermark_pdfs_under_test', path)
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
 
 SENTENCES = {
     'en': 'This is the original terms document for the test supplier.',
@@ -66,11 +89,16 @@ def run_watermark(proj, args, env_extra=None):
 
 
 def footer_present(path):
-    # Якорь — тот же 'teranovagroup.com', что и в watermark_pdfs.py: для 'ar'
-    # pdftotext переставляет '©'/'·'/'Teranova Group' вокруг домена из-за
-    # bidi-переупорядочивания, полная строка там не совпадёт буква в букву.
+    """Та же проверка, что footer_readable() в watermark_pdfs.py, но реализована
+    заново в тесте (не импортом той же функции): если саму footer_readable()
+    снова ослабят до одного якоря, этот тест должен не полагаться на её текущий
+    код, а перепроверить тем же независимым способом."""
+    import re
     out = subprocess.run(['pdftotext', '-layout', path, '-'], capture_output=True, text=True, timeout=30)
-    return 'teranovagroup.com' in out.stdout
+    text = out.stdout.translate({cp: None for cp in
+                                  (0x200E, 0x200F, 0x202A, 0x202B, 0x202C,
+                                   0x202D, 0x202E, 0x2066, 0x2067, 0x2068, 0x2069)})
+    return '©' in text and re.search(r'Teranova Group\s*·\s*teranovagroup\.com', text) is not None
 
 
 def main():
@@ -110,6 +138,28 @@ def main():
         assert footer_present(de_path), 'подвал de-файла пропал после точечного прогона по en'
         print('OK: PDF_LANGS=en не тронул ни байта, ни mtime de-файла того же поставщика')
 
+        # --- Проверка 1б: та же изоляция для PDF_LANGS=ar, с контролем en И de ---
+        # Отдельно от предыдущей проверки: там ar не трогали вовсе, здесь ar —
+        # сам целевой язык пересборки, en/de — оба контроля одновременно
+        # (замечание ревью: наличия ar в первой общей подписи недостаточно,
+        # нужна отдельная точечная пересборка именно ar с проверкой обоих
+        # остальных языков).
+        en_bytes_before = open(en_path, 'rb').read()
+        en_mtime_before = os.path.getmtime(en_path)
+        de_bytes_before = open(de_path, 'rb').read()
+        de_mtime_before = os.path.getmtime(de_path)
+
+        res = run_watermark(proj, ['testsup'], env_extra={'PDF_LANGS': 'ar'})
+        assert res.returncode == 0, f'точечный прогон (PDF_LANGS=ar) упал: {res.stdout}\n{res.stderr}'
+        assert 'ОШИБКА' not in res.stdout, f'точечный прогон (PDF_LANGS=ar) сообщил об ошибке: {res.stdout}'
+
+        assert open(en_path, 'rb').read() == en_bytes_before, 'PDF_LANGS=ar изменил байты en-файла — изоляция по языку не работает'
+        assert os.path.getmtime(en_path) == en_mtime_before, 'PDF_LANGS=ar тронул mtime en-файла, хотя байты не менялись'
+        assert open(de_path, 'rb').read() == de_bytes_before, 'PDF_LANGS=ar изменил байты de-файла — изоляция по языку не работает'
+        assert os.path.getmtime(de_path) == de_mtime_before, 'PDF_LANGS=ar тронул mtime de-файла, хотя байты не менялись'
+        assert footer_present(ar_path), 'подвал ar-файла пропал после точечного прогона по ar'
+        print('OK: PDF_LANGS=ar не тронул ни байта, ни mtime en- и de-файлов того же поставщика')
+
         # --- Проверка 2: повторный прогон по slug'у (старое поведение) не рвёт подвал ---
         for i in range(3):
             res = run_watermark(proj, ['testsup'])
@@ -118,6 +168,90 @@ def main():
             assert footer_present(en_path), f'подвал en пропал на повторном прогоне #{i + 1} (D-9644)'
             assert footer_present(de_path), f'подвал de пропал на повторном прогоне #{i + 1} (D-9644)'
         print('OK: 3 повторных прогона по slug\'у подряд — подвал цел на обоих языках (идемпотентность)')
+
+        # --- Проверка 4: footer_readable() не путает упоминание домена в теле
+        # письма с настоящим подвалом (ревью 17.12.2026) ---
+        module = load_module(REAL_SCRIPT)
+
+        no_footer_path = os.path.join(proj, 'public', 'docs', 'no-footer.pdf')
+        doc = fitz.open()
+        page = doc.new_page()
+        page.insert_textbox(fitz.Rect(50, 50, 500, 100),
+                             'Body reference: teranovagroup.com', fontsize=11, fontname='helv')
+        doc.save(no_footer_path)
+        doc.close()
+        assert module.footer_readable(no_footer_path, 1) is False, \
+            'footer_readable() принял страницу, где домен упомянут в теле, но нет "© Teranova Group"'
+        print('OK: footer_readable() отклоняет упоминание домена без настоящего подвала')
+
+        with_footer_path = os.path.join(proj, 'public', 'docs', 'with-footer.pdf')
+        doc = fitz.open()
+        page = doc.new_page()
+        page.insert_textbox(fitz.Rect(50, 50, 500, 100),
+                             '© Teranova Group · teranovagroup.com · original document',
+                             fontsize=11, fontname='helv')
+        doc.save(with_footer_path)
+        doc.close()
+        assert module.footer_readable(with_footer_path, 1) is True, \
+            'footer_readable() не принял страницу с настоящим подвалом (ложноположительный негативный контроль)'
+        print('OK: footer_readable() принимает настоящий подвал (контроль самого негативного теста)')
+
+        # --- Проверка 5: process() на заведомо испорченном stamp() не трогает
+        # боевой файл, возвращает явную ошибку (ревью 17.12.2026, п.1) ---
+        broken_path = os.path.join(proj, 'public', 'docs', 'testsup2-terms-en.pdf')
+        make_source_pdf(broken_path, SENTENCES['en'])
+        original_bytes = open(broken_path, 'rb').read()
+
+        def broken_stamp(doc, lang):
+            # Подделка дефекта D-9644: подвал пишется без '©', как битый
+            # tofu-подвал, где сам домен всё ещё читается, а copyright — нет.
+            for page in doc:
+                r = page.rect
+                page.insert_textbox(
+                    fitz.Rect(r.x0, r.y1 - 26, r.x1, r.y1 - 8),
+                    'teranovagroup.com', fontsize=7, fontname='helv', overlay=False,
+                )
+
+        real_stamp = module.stamp
+        module.stamp = broken_stamp
+        try:
+            result = module.process(broken_path)
+        finally:
+            module.stamp = real_stamp
+
+        assert result.startswith('ОШИБКА'), f'process() не сообщил об ошибке на испорченном подвале: {result!r}'
+        assert not os.path.exists(broken_path + '.tmp'), 'process() оставил временный файл после отказа'
+        assert open(broken_path, 'rb').read() == original_bytes, 'process() изменил боевой файл, хотя подвал не читается'
+        print('OK: process() на испорченном подвале отказывает явной ошибкой и не трогает исходный файл')
+
+        # --- Проверка 6: настоящая CJK-страница с десятками Type3-шрифтов
+        # (фикстура, см. scripts/test-fixtures/cjk-heavy-unstamped.pdf) —
+        # garbage=4 на первой же подписи зануляет ссылку на AUni, process()
+        # обязан откатиться на garbage=3 сам, без внешнего вмешательства ---
+        fixture = os.path.join(ROOT, 'scripts', 'test-fixtures', 'cjk-heavy-unstamped.pdf')
+        cjk_path = os.path.join(proj, 'public', 'docs', 'cjktest-terms-zh.pdf')
+
+        # Санити-проверка самой фикстуры: один проход garbage=4 (без ретрая)
+        # теми же кирпичиками, что и process(), обязан воспроизвести баг —
+        # иначе фикстура протухла и тест ничего не доказывает.
+        shutil.copy(fixture, cjk_path)
+        sanity_doc = fitz.open(cjk_path)
+        module.strip_old(sanity_doc)
+        module.stamp(sanity_doc, module.lang_of(cjk_path))
+        module.clean_meta(sanity_doc, cjk_path)
+        sanity_pc = sanity_doc.page_count
+        sanity_doc.save(cjk_path + '.tmp', garbage=4, deflate=True, clean=False)
+        sanity_doc.close()
+        module.stable_id(cjk_path + '.tmp')
+        assert not module.footer_readable(cjk_path + '.tmp', sanity_pc), \
+            'фикстура больше не воспроизводит баг garbage=4 — пересобрать фикстуру или удалить этот тест'
+        os.remove(cjk_path + '.tmp')
+
+        shutil.copy(fixture, cjk_path)
+        assert module.process(cjk_path) == 'ok', 'process() не справился с CJK-фикстурой даже с ретраем на garbage=3'
+        pc = fitz.open(cjk_path).page_count
+        assert module.footer_readable(cjk_path, pc), 'после process() подвал CJK-фикстуры всё равно не читается'
+        print('OK: process() подписывает CJK-страницу с десятками Type3-шрифтов через ретрай garbage=4→3')
 
         print('Все проверки watermark_pdfs.py пройдены.')
     finally:
