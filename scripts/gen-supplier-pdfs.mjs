@@ -687,6 +687,20 @@ const SUPPLIERS = [
     catalogPhotos: true,
     certs: ['EU CPNP', 'FDA MoCRA', 'KR Patent 10-2991658'],
   },
+  {
+    /* Ugly Lab (Onggijonggi / JBT International): письменное согласие на
+       публикацию профиля от 02.12.2026. Оптовых цен и MOQ марка не
+       публиковала — прайс-PDF не собираем (T-20261216-027). Явных
+       commercial-terms данных нет (content.terms не передан); termsData()
+       честно откатывается на content.lines и подписывает документ "Линейки
+       продукции", а не выдуманными "условиями" — та же логика no-fabrication,
+       что и для прайса. */
+    id: 'ugly-lab', json: 'ugly-lab', supplier: 'JBT International', brand: 'Ugly Lab',
+    basis: '', noPrice: true,
+    colors: { deep: '#3a2a28', sky: '#e8b9b0', accent: '#d8576a', bg: '#fdf6f3' },
+    pres: true,
+    certs: [],
+  },
 ];
 
 /* Price-sheet headings per language. 9 langs are the exact strings from the existing
