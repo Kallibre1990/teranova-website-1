@@ -29,10 +29,25 @@ const WORDS = (s) => scriptBoundary(stripInvisible(s)).toLowerCase().match(/[\p{
 const wordSet = (s) => new Set(WORDS(s));
 const hasAllWords = (set, words) => words.length > 0 && words.every((w) => set.has(w));
 
+/* R-087's "legal name only in the footnote" rule targets the cosmetics brand/
+   reseller pattern, where the storefront hides the manufacturer by design
+   (check-supplier-brand-disclosure.mjs scopes its HTML/JSON-LD checks to
+   `category === 'cosmetics'` for the same reason). This PDF check has no such
+   category scoping and applies to every supplier, so it misreads a *different*
+   and already-consented pattern as a leak: ingredient/chemical suppliers whose
+   profile names the manufacturer in the body on purpose, for buyer traceability
+   (suppliers.ts: "VEO Biotech / Helio PDRN: письменное согласие 22.09.2026").
+   That body mention is already live on the HTML profile (outside this script's
+   cosmetics-only reach) — the footnote itself still renders and is still
+   checked for presence below; only the "stay out of the body" checks are
+   skipped for these names (T-20261216-018). */
+const BODY_DISCLOSED_COMPANIES = new Set(['VEO Biotech (为邑生物)']);
+
 export function checkPdfText(text, { brandField, companyName, locale }) {
   const issues = [];
   const pages = text.split('\f').filter((p) => p.trim());
   if (!pages.length) return ['PDF has no extractable text'];
+  const bodyDisclosed = BODY_DISCLOSED_COMPANIES.has(companyName);
   const note = pdfOwnerNote(locale, brandField, companyName);
   const whole = normalize(text);
   const expected = note && normalize(note);
@@ -62,7 +77,7 @@ export function checkPdfText(text, { brandField, companyName, locale }) {
   // note === null also covers the hardcoded public-name exceptions (e.g. KIFT/KIFT
   // COMPANY) where the "legal name" IS the public name — mentioning it anywhere is the
   // point, not a leak (T-20261203-022: this used to misfire on "KIFT Company" in body copy).
-  if (note && !brandField.toLowerCase().includes(companyName.toLowerCase()) && above.includes(normalize(companyName))) {
+  if (note && !bodyDisclosed && !brandField.toLowerCase().includes(companyName.toLowerCase()) && above.includes(normalize(companyName))) {
     issues.push(`company outside footnote: ${companyName}`);
   }
   // Mask legitimate brand names, longest first, before looking for the legal owner.
@@ -76,7 +91,7 @@ export function checkPdfText(text, { brandField, companyName, locale }) {
   // page legitimately as the brand, with or without a trailing legal suffix the
   // substring mask above didn't happen to match (T-20261203-022 round 2).
   const brandWords = new Set(WORDS(brandField));
-  if (note) {
+  if (note && !bodyDisclosed) {
     for (const company of companyVariants) {
       if (WORDS(company).every((w) => brandWords.has(w))) continue;
       if (above.includes(normalize(company))) issues.push(`company above footnote: ${company}`);

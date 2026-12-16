@@ -49,4 +49,21 @@ try {
   const arLeak = checkPdfText(`Legal: ESTC INTERNATIONAL\x0cBrand footer\n${scrambledNote}`, arMeta);
   assert.ok(arLeak.length > 0, 'ar leak on earlier page should still be caught');
   console.log('bidi-reorder (ar) footnote match: accepted when correct, rejected when leaked');
+
+  // T-20261216-018: VEO Biotech is the one consented exception (written
+  // consent on file, suppliers.ts) where the manufacturer is named in the
+  // body on purpose — the leak checks must stay off for it, but the
+  // footnote itself must still be required and other suppliers must still
+  // be caught normally for the same shape of leak.
+  const veoMeta = { brandField: 'Helio PDRN', companyName: 'VEO Biotech (为邑生物)', locale: 'en' };
+  const veoNote = pdfOwnerNote('en', veoMeta.brandField, veoMeta.companyName);
+  const veoBodyNamed = checkPdfText(`VEO Biotech manufactures Helio PDRN.\x0cFooter\n${veoNote}`, veoMeta);
+  assert.equal(veoBodyNamed.length, 0, `veo body-disclosed: ${veoBodyNamed.join('; ')}`);
+  const veoMissingNote = checkPdfText('VEO Biotech manufactures Helio PDRN.', veoMeta);
+  assert.ok(veoMissingNote.length > 0, 'veo missing footnote should still be caught');
+  const otherMeta = { brandField: 'Helio PDRN', companyName: 'Other Legal Co., Ltd.', locale: 'en' };
+  const otherNote = pdfOwnerNote('en', otherMeta.brandField, otherMeta.companyName);
+  const otherBodyNamed = checkPdfText(`Other Legal Co., Ltd. manufactures Helio PDRN.\x0cFooter\n${otherNote}`, otherMeta);
+  assert.ok(otherBodyNamed.length > 0, 'unrelated supplier with the same shape of leak must still be caught');
+  console.log('veo-biotech body-disclosure exception: scoped to its own company name only');
 } finally { rmSync(dir, {recursive:true, force:true}); }
