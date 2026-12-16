@@ -155,11 +155,17 @@ const termsDoc = pickDoc(profile.termsFile, lang);
 const priceDoc = pickDoc(profile.priceFile, lang);
 const presDoc = pickDoc(profile.presFile, lang);
 /* Research profiles can publish documents without commercial terms. Their
-   already-localised program lines are the accurate, price-free summary. */
-const profileTerms = c.terms?.length ? c.terms : ((termsDoc || priceDoc || presDoc)
+   already-localised program lines are the accurate, price-free summary.
+   When that fallback is what's actually in the document, the heading and
+   button must say "lines", not "terms" (T-20261216-027, Codex review) — a
+   buyer clicking "Download terms" expects commercial terms, not a product
+   catalogue, and the downloaded PDF itself is titled from ui.lines_h. */
+const usingLinesFallback = !c.terms?.length && Boolean(termsDoc || priceDoc || presDoc);
+const profileTerms = c.terms?.length ? c.terms : (usingLinesFallback
   ? c.lines.map((line) => ({ label: line.name, value: line.note })) : []);
-const termsTitle = c.ui.terms_h || c.ui.export_h;
-const documentLabel = c.ui.download_btn || t.supplierDocs.download_terms;
+const termsTitle = c.ui.terms_h || (usingLinesFallback ? c.ui.lines_h : c.ui.export_h);
+const documentLabel = c.ui.download_btn
+  || (usingLinesFallback ? `${c.ui.lines_h} (PDF)` : t.supplierDocs.download_terms);
 const presentationLabel = c.ui.pres_btn || t.supplierDocs.download_presentation;
 const priceLabel = c.ui.price_btn ?? ((profile.slug === 'cheon365' || profile.slug === 'koy' || profile.slug === 'acfit' || profile.slug === 'agingtarget' || profile.slug === 'ooznary' || profile.slug === 'plk-lift' || profile.slug === 'dailycomma' || profile.slug === 'cellaheal') ? `${c.ui.catalog_h} (PDF)` : undefined);
 /* AgingTarget's documents are the useful evidence here. Keep the closing
