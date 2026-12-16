@@ -1209,6 +1209,14 @@ export interface SupplierProfile {
   /* img необязателен: у поставщика сырья товар — порошок или масло, и снимка
      позиции может не быть вовсе. Карточка тогда показывает монограмму. */
   catalog?: { line: string; lineI18n?: Partial<Record<Lang, string>>; items: { name: string; brand?: string; manifestId?: string; nameI18n?: Partial<Record<Lang, string>>; img?: string; volume?: string; volumeI18n?: Partial<Record<Lang, string>>; price?: string; moq?: number; certs?: string[]; actives?: string[]; activesI18n?: Partial<Record<Lang, string[]>> }[] }[];
+  /* scripts/check-product-photo-size.mjs требует ≥800px по длинной стороне у
+     каждого снимка в public/img/suppliers/<slug>/{products,cutout}. Когда у
+     поставщика нет источника крупнее (брошюра/сайт не дают больше — пример:
+     T-20261205-020, 13 SKU KOY без источника), это осознанное исключение
+     записывается сюда, а не замалчивается провалом сборки. Ключ — имя файла
+     без расширения (SKU, общее для products/ и cutout/), значение — короткая
+     причина отсутствия лучшего источника. */
+  photoSizeExceptions?: Record<string, string>;
   /* Certifications/registrations declared by the company (shown with a caveat). */
   certs?: string[];
   /* Downloadable terms sheet (per language, path under /public). */
