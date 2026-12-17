@@ -5,13 +5,13 @@
     "origin": "Kore",
     "about": [
       "DermaRegeon, 2016 yılında Seul'de (Yonsei Engineering Research Park) kurulmuş ve rejeneratif bilimde yirmi yılı aşkın deneyime sahip Wnt sinyal yolağı araştırmacısı Profesör Kang-Yell Choi tarafından yönetilen Koreli bir biyoteknoloji şirketinin kozmetik markasıdır. Marka, profesyonel kanal için HAIRREGEON ve günlük ev bakımı için HERIBON olmak üzere iki seriden oluşur.",
-      "Her iki serinin arkasında on yıllık Wnt sinyal araştırması, ABD, AB, Kore ve Çin'de beş patent ve dokuz ülkede alınmış düzenleyici bildirimler bulunuyor. «WNT ON» teknolojisi CXXC5 proteini üzerinden çalışır: PTD-DBM ve KY19382, bu proteinin Dishevelled ile bağlanmasını engelleyerek saç derisi hücrelerinde baskılanmış Wnt/β-katenin sinyalini yeniden kurar. Mekanizma hakemli dergilerde tanımlanmıştır: Journal of Investigative Dermatology (2017), British Journal of Pharmacology (2020 ve 2021), Cells (2023) ve Journal of Experimental Medicine (2015).",
+      "Her iki serinin arkasında 20 yıllık Wnt sinyal araştırması, ABD, AB, Kore ve Çin'de beş patent ve dokuz ülkede alınmış düzenleyici bildirimler bulunuyor. «WNT ON» teknolojisi hedef protein CXXC5 üzerinden çalışır: PTD-DBM ve KY19382, bu proteinin Dishevelled proteini ile bağlanmasını engelleyerek saç dökülmesi yaşanan saç derisi hücrelerinde baskılanmış Wnt/β-katenin sinyalini yeniden kurar. Mekanizma hakemli dergilerde tanımlanmıştır: Journal of Investigative Dermatology (2017), British Journal of Pharmacology (2020 ve 2021), BMB Reports (2022), Cells (2023) ve Journal of Experimental Medicine (2015).",
       "HAIRREGEON ve HERIBON tıbbi cihaz olarak değil kozmetik ürün olarak üretilir ve satılır, alopesi tedavisi olarak konumlandırılmaz."
     ],
     "facts": [
       "Biyoteknoloji şirketi, 2016 kuruluşu",
-      "5 patent: ABD, AB, Kore, Çin",
-      "JID, BJP, Cells ve JEM yayınları",
+      "4 bölgede patent: ABD, AB, Kore, Çin",
+      "Önde gelen dergilerde yayınlar: JID, BJP, Cells, BMB Reports ve JEM",
       "9 ülkede kayıt ve bildirim",
       "İki marka: HAIRREGEON ve HERIBON"
     ],
@@ -34,26 +34,26 @@
     "tech": [
       {
         "name": "«WNT ON» teknolojisi",
-        "note": "Şirketin kendi geliştirmesi. PTD-DBM ve KY19382, saç dökülmesinin temel etkeni olan CXXC5'i baskılar ve saç derisi hücrelerinde bastırılmış Wnt/β-katenin sinyalini yeniden kurarak yolağı «WNT OFF» durumundan «WNT ON» durumuna geçirir."
+        "note": "Şirketin kendi geliştirmesi. PTD-DBM ve KY19382, saç dökülmesinin temel etkeni olan CXXC5'in işlevini baskılar ve saç derisi hücrelerinde bastırılmış Wnt/β-katenin sinyalini yeniden kurarak yolağı «WNT OFF» durumundan «WNT ON» durumuna geçirir."
       },
       {
         "name": "PTD-DBM peptidi",
-        "note": "Profesyonel HAIRREGEON serisinin etkin bileşeni. CXXC5'e rekabetçi bağlanma mekanizması Journal of Investigative Dermatology (2017) yayınında klinik öncesi düzeyde tanımlanmıştır."
+        "note": "Profesyonel HAIRREGEON serisinin etkin bileşeni. CXXC5 ile Dishevelled arasındaki etkileşimi engelleyerek CXXC5'in işlevini baskılama mekanizması, Journal of Investigative Dermatology (2017) dergisinde klinik öncesi düzeyde tanımlanmıştır."
       },
       {
         "name": "MetaAct ve KY19382",
-        "note": "PKM2 aktivatörü MetaAct, HAIRREGEON içinde PTD-DBM ile birlikte çalışarak Wnt yolağının aktivasyonunu güçlendirir. KY19382, HERIBON'un etkin bileşenidir; ABD, AB, Kore ve Çin'de patentlidir. HERIBON ürünlerindeki kırmızımsı ton renklendiriciden değil, doğrudan KY19382'den gelir."
+        "note": "PKM2 aktivatörü MetaAct, HAIRREGEON içinde PTD-DBM ile birlikte çalışarak Wnt/β-katenin yolağının aktivasyonunu güçlendirir. KY19382, HERIBON'un etkin bileşenidir; ABD, AB, Kore ve Çin'de patentlidir. HERIBON ürünlerindeki kırmızımsı ton renklendiriciden değil, doğrudan KY19382'den gelir."
       },
       {
         "name": "Patentler ve yayınlar",
-        "note": "ABD, AB, Kore ve Çin'de tescilli beş patent — WNT Hair bileşimini ve PTD-DBM peptidinin kendisini kapsar. Mekanizma dört hakemli dergide tanımlanmıştır: Journal of Investigative Dermatology (2017), British Journal of Pharmacology (2020 ve 2021), Cells (2023) ve Journal of Experimental Medicine (2015)."
+        "note": "ABD, AB, Kore ve Çin'de tescilli patentler — WNT Hair bileşimini ve PTD-DBM peptidinin kendisini kapsar. Mekanizma dört hakemli dergide tanımlanmıştır: Journal of Investigative Dermatology (2017), British Journal of Pharmacology (2020 ve 2021), Cells (2023) ve Journal of Experimental Medicine (2015)."
       }
     ],
     "formats": [
       "Ampuller ve boosterlar",
       "Şampuanlar",
       "Saç derisi peeling ürünleri",
-      "Saç maskeleri ve bakım ürünleri",
+      "Saç bakım maskeleri",
       "Saç derisi tonikleri"
     ],
     "exportNote": "Şirketin kozmetik markaları 2025'te piyasaya çıktı; şirket uluslararası sektör fuarlarına katılıyor ve dağıtımını genişletiyor. Güneydoğu Asya, Avrupa ve BDT'de şirketin münhasır ve koşullu münhasır anlaşmalar kapsamında halihazırda iş ortakları var. Bölgeler ve pazara özgü koşullar Teranova üzerinden talep aşamasında teyit edilir.",
@@ -77,13 +77,13 @@
     ],
     "consentNote": "Veriler ve materyaller CK Regeon Inc. tarafından sağlanmış olup, özgün içerik korunarak şirketin yazılı onayıyla yayımlanmaktadır. Fiyat listesi yayımlanmaz. Üreticinin doğrudan iletişim bilgileri paylaşılmaz. Teranova işlemi koordine eder ve baştan sona destekler.",
     "seoTitle": "DermaRegeon — Kore saç derisi bakımı · Teranova",
-    "seoDesc": "DermaRegeon — HAIRREGEON ve HERIBON serilerini kapsayan Koreli kozmetik markası: WNT ON teknolojisi, ABD, AB, Kore ve Çin'de beş patent, MoCRA, CPNP.",
+    "seoDesc": "DermaRegeon — HAIRREGEON ve HERIBON serilerini kapsayan Koreli kozmetik markası: WNT ON teknolojisi, ABD, AB, Kore ve Çin'de patentler, MoCRA, CPNP.",
     "catalog_notes": [
       "Yoğun saç derisi bakımı için profesyonel iki bileşenli set: 200 mg liyofilize PTD-DBM tozu içeren flakon ve 5 ml çözücü flakon. İkinci flakonun içeriği seanstan hemen önce birinciye aktarılır ve tamamen çözülür. Klinikte standart doz seans başına yaklaşık 5 ml mezoterapidir; yaygın ya da bölgesel dökülmeye ve saç derisi hassasiyetine göre ayarlanır. Kontrendikasyonlar: bileşenlere alerji; saç derisinde aktif enfeksiyon, sedef, egzama veya açık yara; önlem olarak gebelik ve emzirme. 5 setlik paket.",
       "Günlük «WNT ON» şampuanı — peelingden sonra dört adımlı bakımın ikinci basamağı. Saç derisini ve saçı nazikçe temizler, temiz ve hafif bir his bırakır. Paraben, sülfat ve yapay renklendirici içermez. 500 ml.",
       "Saç derisi peelingi ilk adımdır: 2–3 dakika masaj yapılır ve durulanır; asıl bakımdan önce ölü hücreleri ve fazla sebumu temizler. 300 ml.",
       "«WNT ON» saç bakım maskesi üçüncü adımdır: yumuşatır, nemlendirir, taranmayı kolaylaştırır ve saça daha dolgun bir his verir. 250 ml.",
-      "Durulanmayan saç derisi toniği bakımın son adımıdır, haftada 2–3 kez kullanılır. Eşit şekilde uygulanır, durulanmaz ve yapışkanlık bırakmaz. 50 ml."
+      "Durulanmayan saç derisi toniği «WNT ON» bakımın son adımıdır, haftada 2–3 kez kullanılır. Eşit şekilde uygulanır, durulanmaz ve yapışkanlık bırakmaz. 50 ml. Kullanmadan önce iyice çalkalayın."
     ]
   },
   "ui": {
