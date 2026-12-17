@@ -5,13 +5,13 @@
     "origin": "Coreia",
     "about": [
       "A DermaRegeon é a marca cosmética de uma empresa de biotecnologia coreana fundada em 2016 em Seul (Yonsei Engineering Research Park) e dirigida pelo professor Kang-Yell Choi, pesquisador da via de sinalização Wnt com mais de vinte anos de experiência em ciência regenerativa. A marca é formada por duas linhas: HAIRREGEON para o canal profissional e HERIBON para o cuidado diário em casa.",
-      "Por trás das duas linhas estão dez anos de pesquisa sobre a sinalização Wnt, cinco patentes nos Estados Unidos, na União Europeia, na Coreia e na China e notificações regulatórias obtidas em nove países. A tecnologia «WNT ON» atua por meio da proteína CXXC5: PTD-DBM e KY19382 interferem em sua ligação com a Dishevelled e restauram a sinalização Wnt/β-catenina suprimida nas células do couro cabeludo. O mecanismo está descrito em revistas com revisão por pares: Journal of Investigative Dermatology (2017), British Journal of Pharmacology (2020 e 2021), Cells (2023) e Journal of Experimental Medicine (2015).",
+      "Por trás das duas linhas estão 20 anos de pesquisa sobre a sinalização Wnt, cinco patentes nos Estados Unidos, na União Europeia, na Coreia e na China e notificações regulatórias obtidas em nove países. A tecnologia «WNT ON» atua por meio da proteína-alvo CXXC5: PTD-DBM e KY19382 interferem em sua ligação com a proteína Dishevelled e restauram a sinalização Wnt/β-catenina suprimida nas células do couro cabeludo com queda de cabelo. O mecanismo está descrito em revistas com revisão por pares: Journal of Investigative Dermatology (2017), British Journal of Pharmacology (2020 e 2021), BMB Reports (2022), Cells (2023) e Journal of Experimental Medicine (2015).",
       "HAIRREGEON e HERIBON são fabricados e vendidos como cosméticos, não como dispositivos médicos, e não são apresentados como tratamento da alopecia."
     ],
     "facts": [
       "Empresa de biotecnologia, fundada em 2016",
-      "5 patentes: EUA, UE, Coreia, China",
-      "Publicações em JID, BJP, Cells e JEM",
+      "Patentes em 4 regiões: EUA, UE, Coreia, China",
+      "Publicações em revistas de referência: JID, BJP, Cells, BMB Reports e JEM",
       "Registros e notificações em 9 países",
       "Duas marcas: HAIRREGEON e HERIBON"
     ],
@@ -34,26 +34,26 @@
     "tech": [
       {
         "name": "Tecnologia «WNT ON»",
-        "note": "Desenvolvimento próprio da empresa. PTD-DBM e KY19382 inibem a CXXC5, fator central da queda de cabelo, e restauram a sinalização Wnt/β-catenina suprimida nas células do couro cabeludo, levando a via de «WNT OFF» para «WNT ON»."
+        "note": "Desenvolvimento próprio da empresa. PTD-DBM e KY19382 inibem a função da CXXC5, fator central da queda de cabelo, e restauram a sinalização Wnt/β-catenina suprimida nas células do couro cabeludo, levando a via do estado «WNT OFF» para o estado «WNT ON»."
       },
       {
         "name": "Peptídeo PTD-DBM",
-        "note": "Componente ativo da linha profissional HAIRREGEON. Seu mecanismo de ligação competitiva à CXXC5 está descrito em nível pré-clínico em publicação do Journal of Investigative Dermatology (2017)."
+        "note": "Componente ativo da linha profissional HAIRREGEON. Seu mecanismo, que inibe a função da CXXC5 bloqueando a interação entre CXXC5 e Dishevelled, está descrito em nível pré-clínico no Journal of Investigative Dermatology (2017)."
       },
       {
         "name": "MetaAct e KY19382",
-        "note": "O MetaAct, ativador da PKM2, atua no HAIRREGEON ao lado do PTD-DBM e amplifica a ativação da via Wnt. O KY19382 é o componente ativo do HERIBON, patenteado nos EUA, na UE, na Coreia e na China; o tom avermelhado dos produtos HERIBON vem do próprio KY19382, e não de corante."
+        "note": "O MetaAct, ativador da PKM2, atua no HAIRREGEON ao lado do PTD-DBM e amplifica a ativação da via Wnt/β-catenina. O KY19382 é o componente ativo do HERIBON, patenteado nos EUA, na UE, na Coreia e na China; o tom avermelhado dos produtos HERIBON vem do próprio KY19382, e não de corante."
       },
       {
         "name": "Patentes e publicações",
-        "note": "Cinco patentes registradas nos EUA, na UE, na Coreia e na China, cobrindo a composição WNT Hair e o próprio peptídeo PTD-DBM. O mecanismo está descrito em quatro revistas com revisão por pares: Journal of Investigative Dermatology (2017), British Journal of Pharmacology (2020 e 2021), Cells (2023) e Journal of Experimental Medicine (2015)."
+        "note": "Patentes registradas nos EUA, na UE, na Coreia e na China, cobrindo a composição WNT Hair e o próprio peptídeo PTD-DBM. O mecanismo está descrito em quatro revistas com revisão por pares: Journal of Investigative Dermatology (2017), British Journal of Pharmacology (2020 e 2021), Cells (2023) e Journal of Experimental Medicine (2015)."
       }
     ],
     "formats": [
       "Ampolas e boosters",
       "Shampoos",
       "Esfoliantes para couro cabeludo (peeling)",
-      "Máscaras e tratamentos capilares",
+      "Máscaras de tratamento capilar",
       "Tônicos para couro cabeludo"
     ],
     "exportNote": "As marcas cosméticas da empresa foram lançadas em 2025; a companhia participa de feiras internacionais do setor e amplia sua distribuição. No Sudeste Asiático, na Europa e na CEI a empresa já tem parceiros em acordos exclusivos e de exclusividade condicionada. Os territórios e as condições por mercado são confirmados na fase de consulta, por meio da Teranova.",
@@ -77,13 +77,13 @@
     ],
     "consentNote": "Os dados e materiais foram fornecidos pela CK Regeon Inc. e são publicados com seu consentimento por escrito, preservando o conteúdo original. A tabela de preços não é publicada. Os contatos diretos do fabricante não são divulgados. A Teranova coordena e acompanha a operação.",
     "seoTitle": "DermaRegeon — cuidado do couro cabeludo da Coreia · Teranova",
-    "seoDesc": "DermaRegeon — marca de cosmética coreana com as linhas HAIRREGEON e HERIBON: tecnologia WNT ON, cinco patentes nos EUA, UE, Coreia e China, registros MoCRA.",
+    "seoDesc": "DermaRegeon — marca de cosmética coreana com as linhas HAIRREGEON e HERIBON: tecnologia WNT ON, patentes nos EUA, UE, Coreia e China, registros MoCRA.",
     "catalog_notes": [
       "Conjunto profissional de dois componentes para o cuidado intensivo do couro cabeludo: um frasco com 200 mg de pó liofilizado de PTD-DBM e um frasco de diluente de 5 ml. O conteúdo do segundo frasco é transferido para o primeiro e dissolvido por completo imediatamente antes da sessão. A dose padrão em cabine é de cerca de 5 ml por sessão por mesoterapia, ajustada conforme a queda difusa ou localizada e a sensibilidade do couro cabeludo. Contraindicações: alergia conhecida aos componentes; infecção ativa do couro cabeludo, psoríase, eczema ou feridas abertas; gravidez e amamentação por precaução. Caixa com 5 conjuntos.",
       "Shampoo diário «WNT ON» — segunda etapa da rotina de quatro passos, após o esfoliante. Limpa suavemente o couro cabeludo e os fios, deixando uma sensação limpa e leve. Sem parabenos, sulfatos e corantes artificiais. 500 ml.",
       "O esfoliante para o couro cabeludo é a primeira etapa: massageia-se por 2 a 3 minutos e enxágua, removendo células mortas e excesso de sebo antes do cuidado principal. 300 ml.",
       "Máscara-tratamento «WNT ON» — terceira etapa: amacia, hidrata, facilita o pentear e dá aos fios uma sensação mais encorpada. 250 ml.",
-      "Tônico capilar sem enxágue — etapa final da rotina, usado 2 a 3 vezes por semana. Aplica-se de modo uniforme, não se enxágua e não deixa sensação pegajosa. 50 ml."
+      "Tônico capilar sem enxágue «WNT ON» — etapa final da rotina, usado 2 a 3 vezes por semana. Aplica-se de modo uniforme, não se enxágua e não deixa sensação pegajosa. 50 ml. Agite bem antes de usar."
     ]
   },
   "ui": {
