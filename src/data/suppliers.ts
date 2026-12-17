@@ -480,6 +480,21 @@ import koyHe from './suppliers-i18n/koy.he.json';
 import koyHi from './suppliers-i18n/koy.hi.json';
 import koyAr from './suppliers-i18n/koy.ar.json';
 import koyCatalog from './suppliers-i18n/koy.catalog.json';
+import doctorsSecretRu from './suppliers-i18n/doctors-secret.ru.json';
+import doctorsSecretEn from './suppliers-i18n/doctors-secret.en.json';
+import doctorsSecretKo from './suppliers-i18n/doctors-secret.ko.json';
+import doctorsSecretZh from './suppliers-i18n/doctors-secret.zh.json';
+import doctorsSecretJa from './suppliers-i18n/doctors-secret.ja.json';
+import doctorsSecretIt from './suppliers-i18n/doctors-secret.it.json';
+import doctorsSecretDe from './suppliers-i18n/doctors-secret.de.json';
+import doctorsSecretFr from './suppliers-i18n/doctors-secret.fr.json';
+import doctorsSecretTr from './suppliers-i18n/doctors-secret.tr.json';
+import doctorsSecretEs from './suppliers-i18n/doctors-secret.es.json';
+import doctorsSecretPt from './suppliers-i18n/doctors-secret.pt.json';
+import doctorsSecretHe from './suppliers-i18n/doctors-secret.he.json';
+import doctorsSecretHi from './suppliers-i18n/doctors-secret.hi.json';
+import doctorsSecretAr from './suppliers-i18n/doctors-secret.ar.json';
+import doctorsSecretCatalog from './suppliers-i18n/doctors-secret.catalog.json';
 import jellykoRu from './suppliers-i18n/jellyko.ru.json';
 import jellykoEn from './suppliers-i18n/jellyko.en.json';
 import jellykoKo from './suppliers-i18n/jellyko.ko.json';
@@ -763,6 +778,7 @@ import chaewunAr from './suppliers-i18n/chaewun.ar.json';
 import chaewunCatalog from './suppliers-i18n/chaewun.catalog.json';
 import chaewunLines from './suppliers-i18n/chaewun.lines.json';
 import koyLines from './suppliers-i18n/koy.lines.json';
+import doctorsSecretLines from './suppliers-i18n/doctors-secret.lines.json';
 import glowPumpkinRu from './suppliers-i18n/glow-pumpkin.ru.json';
 import glowPumpkinEn from './suppliers-i18n/glow-pumpkin.en.json';
 import glowPumpkinKo from './suppliers-i18n/glow-pumpkin.ko.json';
@@ -3992,6 +4008,44 @@ export const suppliers: SupplierProfile[] = [
     },
   },
   {
+    slug: 'doctors-secret',
+    category: 'cosmetics',
+    country: 'kr',
+    name: 'Yuhwa Bio Cosmetic Co., Ltd.',
+    brand: 'Doctor’s Secret',
+    status: 'provided',
+    legalRole: 'owner',
+    /* OEM-производство под собственным брендом подтверждено самой компанией
+       письмом 07.12.2026 ("생산 방식: OEM (위탁 생산)"). */
+    /* Тёмно-синий градиент и чёрные флаконы — по обложке каталога бренда
+       (Doctor's Secret Product Guide) и фото товаров; акцент — пудрово-розовый
+       с этикеток флаконов. */
+    brandColors: { deep: '#153650', sky: '#5fa0c9', accent: '#b98a7e', bg: '#eef5fa' },
+    voice: 'clinical',
+    /* Согласие отдела зарубежных продаж (주)유화바이오코스메틱 (Yuhwa Bio Cosmetic
+       Co., Ltd.) на публикацию профиля и использование материалов в соцканалах
+       Teranova — письмо sales@yuhwa.co.kr от 07.12.2026 14:51 ("웹사이트 프로필
+       게재 및 소셜 채널 홍보 자료 활용에 동의하며..."), подтверждено повторно
+       14.12.2026 09:30 с единственной оговоркой: цены в профиле не публиковать
+       ("저희 프로필상의 단가는 비공개로 처리해 주시기를 부탁드립니다"). Источник —
+       _MAIL_CRM/contacts/yuhwa-co-kr/КАРТОЧКА.md (TN-0403). Сверка материалов
+       против эталона — T-20261216-021 (_MATERIALY_POSTAVSHCHIKOV/Yuhwa/2026-12-17/
+       SVERKA_T-20261216-021.md). Цены и MOQ не публикуются ни на одном языке.
+       Логотип отдельным ассетом поставщик не присылал — вырезан из обложки
+       YUHWA_Product_Catalog_V8.pdf (официальный материал бренда). Один из 11
+       присланных packshot-ов (общий кадр Hot Solution Cream) снят на сером
+       студийном фоне, не на белом, и не использован в каталоге — товар показан
+       без фото, как и PGA Glitter Perm, на который фото не присылали. */
+    logoUrl: '/img/suppliers/doctors-secret/brand/logo.png',
+    catalog: doctorsSecretCatalog,
+    termsFile: { ru: '/docs/doctors-secret-terms-ru.pdf', en: '/docs/doctors-secret-terms-en.pdf', ko: '/docs/doctors-secret-terms-ko.pdf', zh: '/docs/doctors-secret-terms-zh.pdf', ja: '/docs/doctors-secret-terms-ja.pdf', it: '/docs/doctors-secret-terms-it.pdf', de: '/docs/doctors-secret-terms-de.pdf', fr: '/docs/doctors-secret-terms-fr.pdf', tr: '/docs/doctors-secret-terms-tr.pdf', es: '/docs/doctors-secret-terms-es.pdf', pt: '/docs/doctors-secret-terms-pt.pdf', he: '/docs/doctors-secret-terms-he.pdf', hi: '/docs/doctors-secret-terms-hi.pdf', ar: '/docs/doctors-secret-terms-ar.pdf' },
+    presFile: { ru: '/docs/doctors-secret-presentation-ru.pdf', en: '/docs/doctors-secret-presentation-en.pdf', ko: '/docs/doctors-secret-presentation-ko.pdf', zh: '/docs/doctors-secret-presentation-zh.pdf', ja: '/docs/doctors-secret-presentation-ja.pdf', it: '/docs/doctors-secret-presentation-it.pdf', de: '/docs/doctors-secret-presentation-de.pdf', fr: '/docs/doctors-secret-presentation-fr.pdf', tr: '/docs/doctors-secret-presentation-tr.pdf', es: '/docs/doctors-secret-presentation-es.pdf', pt: '/docs/doctors-secret-presentation-pt.pdf', he: '/docs/doctors-secret-presentation-he.pdf', hi: '/docs/doctors-secret-presentation-hi.pdf', ar: '/docs/doctors-secret-presentation-ar.pdf' },
+    certs: ['FDA (USA)', 'PIF (EU)', 'BPOM (Indonesia)', 'MFDS-certified PGA ingredient (Korea)'],
+    i18n: {
+      ru: mk(doctorsSecretRu as any), en: mk(doctorsSecretEn as any), ko: mk(doctorsSecretKo as any), zh: mk(doctorsSecretZh as any), ja: mk(doctorsSecretJa as any), it: mk(doctorsSecretIt as any), de: mk(doctorsSecretDe as any), fr: mk(doctorsSecretFr as any), tr: mk(doctorsSecretTr as any), es: mk(doctorsSecretEs as any), pt: mk(doctorsSecretPt as any), he: mk(doctorsSecretHe as any), hi: mk(doctorsSecretHi as any), ar: mk(doctorsSecretAr as any),
+    },
+  },
+  {
     slug: 'jellyko',
     category: 'cosmetics',
     country: 'kr',
@@ -4573,6 +4627,7 @@ export const linePages: SupplierLinePage[] = [
   ...(chaewunLines as SupplierLinePage[]),
   ...(jellykoLines as SupplierLinePage[]),
   ...(koyLines as SupplierLinePage[]),
+  ...(doctorsSecretLines as SupplierLinePage[]),
 ] as SupplierLinePage[];
 /** Lines of one supplier, in catalog order — used to link them from the profile. */
 export const linePagesBySupplier = (slug: string): SupplierLinePage[] =>

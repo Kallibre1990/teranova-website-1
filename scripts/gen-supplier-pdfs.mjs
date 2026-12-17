@@ -626,6 +626,16 @@ const SUPPLIERS = [
     certs: [],
   },
   {
+    /* Yuhwa Bio Cosmetic agreed to publication 07.12.2026 and asked 14.12.2026
+       that prices not be published in the profile — public documents stay a
+       price-free catalog, terms and presentation, same as koy/jellyko. */
+    id: 'doctors-secret', json: 'doctors-secret', supplier: 'Yuhwa Bio Cosmetic Co., Ltd.', brand: 'Doctor’s Secret',
+    basis: 'B2B · terms on request', noPrice: true, catalogOnly: true,
+    colors: { deep: '#153650', sky: '#5FA0C9', bg: '#EEF5FA', line: '#D9E6EC' },
+    pres: true,
+    certs: ['FDA (USA)', 'PIF (EU)', 'BPOM (Indonesia)', 'MFDS-certified PGA ingredient (Korea)'],
+  },
+  {
     /* Jelly Ko: written consent from Lauren Lee, 24.11.2026. The wholesale price
        list and MOQ are Teranova-internal only (same letter) — public documents
        stay a price-free catalog, terms and presentation, same as koy/cellaheal. */

@@ -156,6 +156,7 @@ const SUPPLIERS = {
   toptrend: { eyebrow: 'Supplier profile', title: 'Toptrend Packaging — company profile', accent: '#5E6F7C' },
   'moz-science': { eyebrow: 'Supplier profile', title: 'Moz Science — Korean distributor of laboratory equipment', accent: '#4F6E8C' },
   cheon365: { eyebrow: 'Supplier profile', title: 'Scott Hamish (Cheon365) — Korean men’s grooming care brand', accent: '#2B4C7E' },
+  'doctors-secret': { eyebrow: 'Supplier profile', title: 'Doctor’s Secret by Yuhwa Bio Cosmetic — Korean patented PGA scalp & hair care', accent: '#153650' },
 };
 
 const blog = await loadAllPosts();
