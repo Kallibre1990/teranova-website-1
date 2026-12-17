@@ -5,13 +5,13 @@
     "origin": "韩国",
     "about": [
       "DermaRegeon 是一家韩国生物技术公司旗下的化妆品品牌，该公司 2016 年成立于首尔延世工学院，由 Wnt 信号通路研究者、拥有二十余年再生科学经验的崔康烈教授领导。品牌下设两条产品线：面向专业渠道的 HAIRREGEON 和面向日常居家护理的 HERIBON。",
-      "这两条产品线的背后，是十年的 Wnt 信号通路研究、在美国、欧盟、韩国和中国的 5 项专利，以及在 9 个国家完成的法规备案。「WNT ON」技术通过 CXXC5 蛋白发挥作用：PTD-DBM 与 KY19382 干扰 CXXC5 与 Dishevelled 的结合，恢复头皮细胞中被抑制的 Wnt/β-catenin 信号。该机制已发表于同行评审期刊：Journal of Investigative Dermatology（2017）、British Journal of Pharmacology（2020、2021）、Cells（2023）与 Journal of Experimental Medicine（2015）。",
+      "这两条产品线的背后，是20 年的 Wnt 信号通路研究、在美国、欧盟、韩国和中国的 5 项专利，以及在 9 个国家完成的法规备案。「WNT ON」技术通过靶蛋白 CXXC5 发挥作用：PTD-DBM 与 KY19382 干扰 CXXC5 与 Dishevelled 蛋白的结合，恢复脱发头皮细胞中被抑制的 Wnt/β-catenin 信号。该机制已发表于同行评审期刊：Journal of Investigative Dermatology（2017）、British Journal of Pharmacology（2020、2021）、BMB Reports（2022）、Cells（2023）与 Journal of Experimental Medicine（2015）。",
       "HAIRREGEON 与 HERIBON 按化妆品而非医疗器械生产和销售，也不作为脱发治疗手段进行宣传。"
     ],
     "facts": [
       "生物技术公司，2016 年成立",
-      "5 项专利：美国、欧盟、韩国、中国",
-      "发表于 JID、BJP、Cells 与 JEM",
+      "4 个地区专利：美国、欧盟、韩国、中国",
+      "发表于主要期刊：JID、BJP、Cells、BMB Reports 与 JEM",
       "9 个国家的注册与备案",
       "两个品牌：HAIRREGEON 与 HERIBON"
     ],
@@ -34,26 +34,26 @@
     "tech": [
       {
         "name": "「WNT ON」技术",
-        "note": "公司自主研发。PTD-DBM 与 KY19382 抑制脱发的关键因子 CXXC5，恢复头皮细胞中被抑制的 Wnt/β-catenin 信号，使通路从「WNT OFF」转为「WNT ON」。"
+        "note": "公司自主研发。PTD-DBM 与 KY19382 抑制脱发关键因子 CXXC5 的功能，恢复头皮细胞中被抑制的 Wnt/β-catenin 信号，使通路从「WNT OFF」状态转为「WNT ON」状态。"
       },
       {
         "name": "PTD-DBM 多肽",
-        "note": "专业线 HAIRREGEON 的活性成分。其竞争性结合 CXXC5 的机制在 Journal of Investigative Dermatology（2017）论文中以临床前水平进行了描述。"
+        "note": "专业线 HAIRREGEON 的活性成分。通过阻断 CXXC5 与 Dishevelled 的相互作用来抑制 CXXC5 功能的机制，已在 Journal of Investigative Dermatology（2017）中以临床前水平进行了描述。"
       },
       {
         "name": "MetaAct 与 KY19382",
-        "note": "MetaAct 是 PKM2 激活剂，在 HAIRREGEON 中与 PTD-DBM 协同，增强 Wnt 通路的激活。KY19382 是 HERIBON 的活性成分，已在美国、欧盟、韩国与中国获得专利；HERIBON 产品的红色调来自 KY19382 本身，而非色素。"
+        "note": "MetaAct 是 PKM2 激活剂，在 HAIRREGEON 中与 PTD-DBM 协同，增强 Wnt/β-catenin 通路的激活。KY19382 是 HERIBON 的活性成分，已在美国、欧盟、韩国与中国获得专利；HERIBON 产品的红色调来自 KY19382 本身，而非色素。"
       },
       {
         "name": "专利与论文",
-        "note": "在美国、欧盟、韩国与中国注册的 5 项专利，涵盖 WNT Hair 组合物与 PTD-DBM 多肽本身。机制见于四本同行评审期刊：Journal of Investigative Dermatology（2017）、British Journal of Pharmacology（2020、2021）、Cells（2023）与 Journal of Experimental Medicine（2015）。"
+        "note": "在美国、欧盟、韩国与中国注册的专利，涵盖 WNT Hair 组合物与 PTD-DBM 多肽本身。机制见于四本同行评审期刊：Journal of Investigative Dermatology（2017）、British Journal of Pharmacology（2020、2021）、Cells（2023）与 Journal of Experimental Medicine（2015）。"
       }
     ],
     "formats": [
       "安瓶与强化精华",
       "洗发水",
       "头皮去角质产品(头皮焕肤)",
-      "护发膜与护发产品",
+      "护发发膜",
       "头皮精华水"
     ],
     "exportNote": "公司化妆品品牌于 2025 年推出，参加国际行业展会并持续拓展分销。在东南亚、欧洲与独联体，公司已有独家及有条件独家协议下的合作伙伴。区域与具体市场条件在询价阶段通过 Teranova 确认。",
@@ -77,13 +77,13 @@
     ],
     "consentNote": "本页信息与素材由 CK Regeon Inc. 提供，并经其书面同意在保留原始内容的前提下发布。价格表不予公开。不公开制造商的直接联系方式。Teranova 负责协调并全程支持交易。",
     "seoTitle": "DermaRegeon — 韩国头皮护理 · Teranova",
-    "seoDesc": "DermaRegeon — 拥有 HAIRREGEON 与 HERIBON 两条产品线的韩国美妆品牌：WNT ON 技术，美国、欧盟、韩国与中国 5 项专利，MoCRA、CPNP、SCPN 与 Dermatest 注册。通过 Teranova 进行批发供应与交易支持。",
+    "seoDesc": "DermaRegeon — 拥有 HAIRREGEON 与 HERIBON 两条产品线的韩国美妆品牌：WNT ON 技术，美国、欧盟、韩国与中国专利，MoCRA、CPNP、SCPN 与 Dermatest 注册。通过 Teranova 进行批发供应与交易支持。",
     "catalog_notes": [
       "用于强效头皮护理的专业双剂型套装：一瓶 200 mg 冻干 PTD-DBM 粉末与一瓶 5 mL 溶解液。使用前将第二瓶内容物移入第一瓶并完全溶解。院内标准用量为每次中胚层疗法约 5 mL，并根据弥漫性或局部脱发及头皮敏感度调整。禁忌包括：成分过敏；头皮活动性感染、银屑病、湿疹或开放性创口；以及作为预防措施的妊娠与哺乳期。每盒 5 套。",
       "「WNT ON」日常洗发水，是去角质之后四步护理的第二步。温和清洁头皮与头发，留下清爽轻盈的感受。不含对羟基苯甲酸酯、硫酸盐与人工色素。500 mL。",
       "头皮去角质是第一步：按摩 2–3 分钟后冲洗，在主要护理之前清除头皮角质与多余油脂。300 mL。",
       "「WNT ON」护发膜为第三步：柔顺、补水、易于梳理，令头发更显丰盈。250 mL。",
-      "免洗头皮精华为护理的最后一步，每周使用 2–3 次。均匀涂抹、无需冲洗，不留黏腻感。50 mL。"
+      "「WNT ON」免洗头皮精华为护理的最后一步，每周使用 2–3 次。均匀涂抹、无需冲洗，不留黏腻感。50 mL。使用前请充分摇匀。"
     ]
   },
   "ui": {
