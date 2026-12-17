@@ -270,16 +270,53 @@ export function deckHTML(cfg, lang, d, t, cat, hero, logo) {
 
   /* 2. О компании. cfg.compactTech folds a short Technology section into this
      page instead of giving it a near-empty page of its own (D-1000-class fix:
-     a brand with 2-3 approach bullets left a ~30%-filled page). */
-  const aboutBody = (d.about || []).map((p) => `<p>${esc(p)}</p>`).join('') +
-    `<div class="chips">${chips(d.facts)}</div>`;
+     a brand with 2-3 approach bullets left a ~30%-filled page).
+
+     About + facts is split by content volume, same chunkBy pattern as
+     lines/tech/terms below — otherwise a long translated about-text plus a
+     dense facts list silently overflows this fixed-height page: the page has
+     no scroll, so overflowing content doesn't move to a new page, it just
+     runs into the bottom margin. Found on agerin-presentation-it/ru.pdf
+     (D-9644, round 3): the translated text ran long enough that the last
+     fact chip physically reached the page's bottom few millimetres — exactly
+     where watermark_pdfs.py draws its footer band — and pdftotext then read
+     the two overlapping lines as one, losing the footer text it was looking
+     for. Byte length (not character count) is the weight: Cyrillic/Arabic/
+     Hebrew render noticeably wider per character than Latin in this font, so
+     a character-count budget let the Russian about-text (fewer characters,
+     more bytes) through while flagging shorter Latin text — reproduced by
+     comparing agerin's it/ru/en about+facts text directly. */
+  const aboutItems = [
+    ...(d.about || []).map((text) => ({ kind: 'p', text })),
+    ...(d.facts || []).map((text) => ({ kind: 'f', text })),
+  ];
+  const aboutGroups = aboutItems.length
+    ? chunkBy(aboutItems, 2800, 40, (it) => Buffer.byteLength(it.text || '', 'utf8'))
+    : [[]];
+  const renderAboutGroup = (g) => {
+    let html = '', i = 0;
+    while (i < g.length) {
+      const kind = g[i].kind;
+      const run = [];
+      while (i < g.length && g[i].kind === kind) { run.push(g[i].text); i++; }
+      html += kind === 'p' ? run.map((p) => `<p>${esc(p)}</p>`).join('')
+        : `<div class="chips">${chips(run)}</div>`;
+    }
+    return html;
+  };
   const techRowsHTML = (items) => `<div class="rows">${items.map((x) => `<div class="row"><div class="n">${esc(x.name)}</div><div class="d">${esc(x.note)}</div></div>`).join('')}</div>`;
-  if (cfg.compactTech && (d.tech || []).length) {
-    P.push(page(cfg, u.profile_sup || 'Supplier profile', u.about_h || 'About the company',
-      aboutBody + `<div class="lbl" style="margin-top:7mm">${esc(u.tech_h || 'Technology')}</div>` + techRowsHTML(d.tech)));
-  } else {
-    P.push(page(cfg, u.profile_sup || 'Supplier profile', u.about_h || 'About the company', aboutBody));
-  }
+  // Tech only folds into the About page when that page fits on its own
+  // (aboutGroups.length === 1) — folding it in would only push an
+  // already-tight page further over budget.
+  const foldTech = cfg.compactTech && aboutGroups.length === 1 && (d.tech || []).length;
+  aboutGroups.forEach((g, i) => {
+    const last = i === aboutGroups.length - 1;
+    P.push(page(cfg, u.profile_sup || 'Supplier profile',
+      (u.about_h || 'About the company') + (aboutGroups.length > 1 ? ` (${i + 1}/${aboutGroups.length})` : ''),
+      renderAboutGroup(g) + (foldTech && last
+        ? `<div class="lbl" style="margin-top:7mm">${esc(u.tech_h || 'Technology')}</div>` + techRowsHTML(d.tech)
+        : '')));
+  });
 
   /* 3. Линейки — при большом объёме разносятся на несколько страниц.
      Карточка несёт фото товара линейки, когда каталог содержит позицию
@@ -293,8 +330,9 @@ export function deckHTML(cfg, lang, d, t, cat, hero, logo) {
   }
 
   /* 4. Подход и производство — то же разбиение по объёму; пропускается,
-     когда раздел уже ушёл на страницу «О компании» (cfg.compactTech). */
-  if (!cfg.compactTech && (d.tech || []).length) {
+     когда раздел уже ушёл на страницу «О компании» (foldTech: compactTech
+     AND the About page fit in one group — see там же). */
+  if (!foldTech && (d.tech || []).length) {
     const groups = chunkBy(d.tech, 1250, 5, (x) => (x.name || '').length + (x.note || '').length);
     groups.forEach((g, i) => P.push(page(cfg, cfg.brand,
       (u.tech_h || 'Approach and manufacturing') + (groups.length > 1 ? ` (${i + 1}/${groups.length})` : ''),

@@ -41,6 +41,9 @@
    17.12.2026 — SIGN и сам знак вшиты верно, это не D-9644-корректность
    подписи, а коллизия вёрстки, которую process() обязан явно отвергнуть,
    а не тихо пропустить).
+8. footer_readable() проверяет подвал постранично, а не суммой по всему
+   документу (ревью T-20261128-007, round 3, 17.12.2026): два подвала на
+   одной странице не должны маскировать отсутствие подвала на другой.
 """
 import importlib.util
 import os
@@ -296,6 +299,29 @@ def main():
         assert open(collision_path, 'rb').read() == original_collision_bytes, \
             'process() тронул файл, хотя подвал читается с коллизией'
         print('OK: footer_readable()/process() отклоняют реальную коллизию тела страницы с полосой подвала (agerin)')
+
+        # --- Проверка 8: footer_readable() не должен считать подвал по всему
+        # документу разом (ревью 17.12.2026, round 3, п.1) — два настоящих
+        # подвала на первой странице не компенсируют отсутствие подвала на
+        # второй: sum(lines_with_sign) >= page_count проходило бы (2 >= 2),
+        # хотя вторая страница реально без подвала ---
+        missing_page_path = os.path.join(proj, 'public', 'docs', 'missing-page-footer.pdf')
+        doc = fitz.open()
+        page1 = doc.new_page()
+        page1.insert_textbox(fitz.Rect(50, 50, 500, 70),
+                              '© Teranova Group · teranovagroup.com · original document',
+                              fontsize=11, fontname='helv')
+        page1.insert_textbox(fitz.Rect(50, 90, 500, 110),
+                              '© Teranova Group · teranovagroup.com · original document',
+                              fontsize=11, fontname='helv')
+        page2 = doc.new_page()
+        page2.insert_textbox(fitz.Rect(50, 50, 500, 70),
+                              'Page two without a footer at all', fontsize=11, fontname='helv')
+        doc.save(missing_page_path)
+        doc.close()
+        assert module.footer_readable(missing_page_path, 2) is False, \
+            'footer_readable() посчитал суммарно по документу: два подвала на стр.1 замаскировали отсутствие подвала на стр.2'
+        print('OK: footer_readable() проверяет подвал на каждой странице отдельно, а не суммой по документу')
 
         print('Все проверки watermark_pdfs.py пройдены.')
     finally:

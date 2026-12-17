@@ -290,7 +290,14 @@ def footer_readable(path, page_count):
     Поэтому проверяем не глобальный счётчик '©', а что КАЖДАЯ строка с '©'
     также содержит токены 'Teranova' и 'Group' (порядок не важен: для 'ar'
     bidi переставляет сегменты внутри той же строки, но не разносит их по
-    разным строкам — проверено на живом abelty-presentation-ar.pdf)."""
+    разным строкам — проверено на живом abelty-presentation-ar.pdf).
+
+    Мало и построчной проверки без привязки к странице (round 3,
+    T-20261128-007): round 2 сравнивал суммарное число подходящих строк по
+    ВСЕМУ документу с page_count — две корректные строки на одной странице
+    маскировали отсутствие подвала на другой (count >= page_count проходит,
+    хотя конкретная страница пустая). pdftotext -layout разделяет страницы
+    символом form feed ('\\f') — проверяем КАЖДУЮ страницу отдельно."""
     try:
         out = subprocess.run(['pdftotext', '-layout', path, '-'],
                               capture_output=True, text=True, timeout=60)
@@ -305,11 +312,16 @@ def footer_readable(path, page_count):
     text = out.stdout.translate({cp: None for cp in
                                   (0x200E, 0x200F, 0x202A, 0x202B, 0x202C,
                                    0x202D, 0x202E, 0x2066, 0x2067, 0x2068, 0x2069)})
-    lines_with_sign = sum(
-        1 for line in text.split('\n')
-        if '©' in line and 'Teranova' in line and 'Group' in line
+    pages = text.split('\x0c')
+    if pages and pages[-1].strip() == '':
+        pages = pages[:-1]  # pdftotext добавляет form feed и после последней страницы
+    if len(pages) != page_count:
+        return False
+    return all(
+        any('©' in line and 'Teranova' in line and 'Group' in line
+            for line in page_text.split('\n'))
+        for page_text in pages
     )
-    return lines_with_sign >= page_count
 
 
 def process(path):
