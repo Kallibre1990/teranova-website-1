@@ -5,13 +5,13 @@
     "origin": "韓国",
     "about": [
       "DermaRegeonは、2016年にソウルの延世工学院で設立され、Wntシグナル伝達を20年以上研究してきたチェ・カンヨル教授が率いる韓国のバイオテック企業の化粧品ブランドです。専門チャネル向けのHAIRREGEONと、日常のホームケア向けのHERIBONという2つのラインで構成されています。",
-      "両ラインの背景には、10年にわたる Wnt シグナル研究、米国・EU・韓国・中国での5件の特許、そして9か国で取得した規制当局への届出があります。「WNT ON」技術は CXXC5 タンパク質を介して働きます。PTD-DBM と KY19382 が CXXC5 と Dishevelled の結合を妨げ、頭皮細胞で抑制された Wnt/β-catenin シグナルを回復させます。この機序は査読誌 Journal of Investigative Dermatology（2017）、British Journal of Pharmacology（2020・2021）、Cells（2023）、Journal of Experimental Medicine（2015）に記載されています。",
+      "両ラインの背景には、20年にわたる Wnt シグナル研究、米国・EU・韓国・中国での5件の特許、そして9か国で取得した規制当局への届出があります。「WNT ON」技術は標的タンパク質 CXXC5 を介して働きます。PTD-DBM と KY19382 が CXXC5 と Dishevelled タンパク質の結合を妨げ、脱毛した頭皮細胞で抑制された Wnt/β-catenin シグナルを回復させます。この機序は査読誌 Journal of Investigative Dermatology（2017）、British Journal of Pharmacology（2020・2021）、BMB Reports（2022）、Cells（2023）、Journal of Experimental Medicine（2015）に記載されています。",
       "HAIRREGEON と HERIBON は医療機器ではなく化粧品として製造・販売され、脱毛症の治療として位置づけてはいません。"
     ],
     "facts": [
       "2016年設立のバイオテック企業",
-      "特許5件：米国・EU・韓国・中国",
-      "JID、BJP、Cells、JEM に掲載",
+      "4地域で特許：米国・EU・韓国・中国",
+      "主要学術誌に掲載：JID、BJP、Cells、BMB Reports、JEM",
       "9か国での登録・届出",
       "2ブランド：HAIRREGEON と HERIBON"
     ],
@@ -34,26 +34,26 @@
     "tech": [
       {
         "name": "「WNT ON」技術",
-        "note": "同社の独自開発です。PTD-DBM と KY19382 が、脱毛の主要因である CXXC5 を阻害し、頭皮細胞で抑制された Wnt/β-catenin シグナルを回復させ、経路を「WNT OFF」から「WNT ON」へ切り替えます。"
+        "note": "同社の独自開発です。PTD-DBM と KY19382 が、脱毛の主要因である CXXC5 の機能を阻害し、頭皮細胞で抑制された Wnt/β-catenin シグナルを回復させ、経路を「WNT OFF」状態から「WNT ON」状態へ切り替えます。"
       },
       {
         "name": "PTD-DBM ペプチド",
-        "note": "専門家用 HAIRREGEON ラインの有効成分です。CXXC5 への競合的結合機序は Journal of Investigative Dermatology（2017）の論文に前臨床レベルで記載されています。"
+        "note": "専門家用 HAIRREGEON ラインの有効成分です。CXXC5 と Dishevelled の相互作用を遮断して CXXC5 の機能を抑える機序は、Journal of Investigative Dermatology（2017）に前臨床レベルで記載されています。"
       },
       {
         "name": "MetaAct と KY19382",
-        "note": "PKM2 活性化剤である MetaAct は、HAIRREGEON で PTD-DBM と組み合わさり Wnt 経路の活性化を高めます。KY19382 は HERIBON の有効成分で、米国・EU・韓国・中国で特許を取得しています。HERIBON 製品の赤みは着色料ではなく KY19382 そのものに由来します。"
+        "note": "PKM2 活性化剤である MetaAct は、HAIRREGEON で PTD-DBM と組み合わさり Wnt/β-catenin 経路の活性化を高めます。KY19382 は HERIBON の有効成分で、米国・EU・韓国・中国で特許を取得しています。HERIBON 製品の赤みは着色料ではなく KY19382 そのものに由来します。"
       },
       {
         "name": "特許と論文",
-        "note": "米国・EU・韓国・中国で登録された5件の特許があり、WNT Hair 組成物と PTD-DBM ペプチド自体を対象としています。機序は4誌の査読論文に記載されています：Journal of Investigative Dermatology（2017）、British Journal of Pharmacology（2020・2021）、Cells（2023）、Journal of Experimental Medicine（2015）。"
+        "note": "米国・EU・韓国・中国で登録された特許があり、WNT Hair 組成物と PTD-DBM ペプチド自体を対象としています。機序は4誌の査読論文に記載されています：Journal of Investigative Dermatology（2017）、British Journal of Pharmacology（2020・2021）、Cells（2023）、Journal of Experimental Medicine（2015）。"
       }
     ],
     "formats": [
       "アンプル・ブースター",
       "シャンプー",
       "スカルプスケーラー(頭皮ピーリング)",
-      "ヘアマスク・ヘアケア",
+      "ヘアトリートメントマスク",
       "スカルプトニック"
     ],
     "exportNote": "同社の化粧品ブランドは2025年に立ち上がり、国際的な業界見本市に参加しながら販路を広げています。東南アジア、欧州、CIS では、すでに独占および条件付き独占契約を結んだパートナーがいます。地域と市場ごとの条件は、Teranova を通じて問い合わせ段階で確認されます。",
@@ -77,13 +77,13 @@
     ],
     "consentNote": "本ページの情報と資料は CK Regeon Inc. から提供され、原文の内容を保ったうえで書面による同意を得て掲載しています。価格表は公開していません。メーカーの直接の連絡先は公開しません。Teranova が取引を調整し、伴走します。",
     "seoTitle": "DermaRegeon — 韓国のスカルプケア · Teranova",
-    "seoDesc": "DermaRegeon — HAIRREGEON と HERIBON の2ラインを持つ韓国のコスメブランド。WNT ON 技術、米国・EU・韓国・中国での特許5件、MoCRA・CPNP・SCPN・Dermatest 登録。Teranova を通じた卸供給と取引サポート。",
+    "seoDesc": "DermaRegeon — HAIRREGEON と HERIBON の2ラインを持つ韓国のコスメブランド。WNT ON 技術、米国・EU・韓国・中国での特許、MoCRA・CPNP・SCPN・Dermatest 登録。Teranova を通じた卸供給と取引サポート。",
     "catalog_notes": [
       "集中頭皮ケアのための専門家用2剤式セット。凍結乾燥 PTD-DBM 粉末200 mg のバイアルと5 mL の溶解液バイアルで構成されます。施術直前に2本目の中身を1本目へ移し、完全に溶かして使用します。施術室での標準用量は1回あたりメソセラピーで約5 mL、びまん性か局所性か、頭皮の敏感さに応じて調整します。禁忌は、成分へのアレルギー、頭皮の活動性感染・乾癬・湿疹・開放創、および予防措置としての妊娠・授乳期です。5セット入り。",
       "「WNT ON」デイリーシャンプー。スケーラーに続く4ステップケアの2番目です。頭皮と髪をやさしく洗い上げ、清潔で軽い使用感を残します。パラベン、硫酸系界面活性剤、人工着色料は不使用。500 mL。",
       "スカルプスケーラーは最初のステップです。2〜3分マッサージして洗い流し、本格的なケアの前に頭皮の古い角質と余分な皮脂を取り除きます。300 mL。",
       "「WNT ON」ヘアトリートメントマスクは3番目のステップ。髪をやわらかくうるおし、指通りを助け、豊かな質感を与えます。250 mL。",
-      "洗い流さないスカルプトニックはケアの仕上げで、週2〜3回使用します。均一に塗布し、すすがず、べたつきを残しません。50 mL。"
+      "洗い流さないスカルプトニック「WNT ON」はケアの仕上げで、週2〜3回使用します。均一に塗布し、すすがず、べたつきを残しません。50 mL。使用前によく振ってください。"
     ]
   },
   "ui": {
