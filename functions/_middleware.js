@@ -13,6 +13,14 @@
 const CANONICAL_HOST = 'teranovagroup.com';
 const WWW_HOST = `www.${CANONICAL_HOST}`;
 
+// T-20261223-005: профиль TONEVER на ru (без префикса) и ja снят из сборки,
+// но край Cloudflare продолжал отдавать старый HTML из edge-кэша (200,
+// s-maxage=604800) по прямому GET без query ещё долго после выпуска.
+// Pages-кэш переживает деплой без явной очистки, а purge_cache агентам
+// недоступен (T-20261129-061) — поэтому эти два пути и их потомков режем
+// здесь, до context.next(), отдельно от канонического редиректа выше.
+const RETIRED_TONEVER_PATH = /^\/(ja\/)?catalog\/tonever(\/|$)/;
+
 export async function onRequest(context) {
   try {
     const url = new URL(context.request.url);
@@ -23,6 +31,13 @@ export async function onRequest(context) {
       // а не через второй редирект «http → https» на краю Cloudflare.
       url.protocol = 'https:';
       return Response.redirect(url.toString(), 301);
+    }
+
+    if (RETIRED_TONEVER_PATH.test(url.pathname)) {
+      return new Response('Not found', {
+        status: 404,
+        headers: { 'Cache-Control': 'no-store' },
+      });
     }
   } catch {
     // Слой редиректа стоит перед всем сайтом. Любая его ошибка не должна
