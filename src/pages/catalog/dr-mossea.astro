@@ -1,0 +1,20 @@
+---
+/* Supplier profile: dr-mossea (default locale, ru).
+   Internal draft (T-20261223-016): not published, pending NOVAGELAB's own
+   brand materials and explicit publication confirmation. */
+import Base from '../../layouts/Base.astro';
+import SupplierProfile from '../../components/pages/SupplierProfile.astro';
+import { supplierBySlug, supplierContent } from '../../data/suppliers';
+import { supplierJsonLd } from '../../data/jsonld';
+
+const lang = 'ru' as const;
+const profile = supplierBySlug('dr-mossea')!;
+const c = supplierContent(profile, lang);
+const title = c.seoTitle;
+const description = c.seoDesc;
+const jsonLd = supplierJsonLd(lang, profile);
+---
+
+<Base lang={lang} path={`/catalog/${profile.slug}`} title={title} description={description} image={`/brand/og-${profile.slug}.png`} jsonLd={jsonLd}>
+  <SupplierProfile lang={lang} profile={profile} />
+</Base>

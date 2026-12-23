@@ -1,18 +1,18 @@
 {
   "content": {
     "tagline": "Hassas ciltler için vegan, nazik K-beauty — iyileştirme ve yatıştırıcı bakım üzerine kurulu bir ev-estetiği markası",
-    "descriptor": "LICORNE Cosmetics, bir Kore vegan cilt bakımı markası: 29 SKU boyunca nemlendirme, aydınlatma, PDRN esinli onarım ve yatıştırıcı derma bakımı",
+    "descriptor": "LICORNE Cosmetics, bir Kore vegan cilt bakımı markası: 26 SKU boyunca nemlendirme, aydınlatma ve PDRN esinli onarım",
     "origin": "Kore",
     "about": [
       "LICORNE, Gyeonggi Eyaleti Suwon merkezli bir Kore vegan cilt bakımı markasıdır. LICORNE adı Fransızca'da \"tek boynuzlu at\" anlamına gelir; tek boynuzlu atın boynuzunun iyileştirme gücüne sahip olduğu efsanesinden ilham alan marka, iyileştirme ve yatıştırıcı bakımı felsefesinin merkezine yerleştirir — dış ve çevresel stres altında hassaslaşan cildi sakinleştirip onarmayı amaçlar.",
       "“Cilde özel kişisel bir reçete” fikrinden yola çıkan LICORNE bir ev-estetiği markasıdır: evde günlük kullanım için tasarlanmış profesyonel tarzda bakım. Formülleri nazik ve vegandır — bitki bazlı bileşenler üzerine kurulu, hassas ciltlere uygun ve hafif, düşük tahrişli günlük bakım için formüle edilmiştir.",
-      "Ürün yelpazesi birkaç yönü kapsar: vegan nemlendirme (Vegan Cactus ve Vegan Rice), aydınlatma (Vegan Jeju Matcha), PDRN esinli onarım (Salmon DNA serisi), yatıştırıcı derma bakımı (Dr. MOSSEA Jinjung serisi) ve hedefe yönelik premium bakım (Intensive Repair, Collagen Snail, Vitafill ve Hyaluronic Microshot Patch). Ürünler vegan sertifikasına sahiptir ve CGMP / ISO 22716 kalite sistemleri kapsamında üretilmektedir; ayrıca çeşitli ihracat pazarlarında tescilleri bulunmaktadır."
+      "Ürün yelpazesi birkaç yönü kapsar: vegan nemlendirme (Vegan Cactus ve Vegan Rice), aydınlatma (Vegan Jeju Matcha), PDRN esinli onarım (Salmon DNA serisi) ve hedefe yönelik premium bakım (Intensive Repair, Collagen Snail, Vitafill ve Hyaluronic Microshot Patch). Ürünler vegan sertifikasına sahiptir ve CGMP / ISO 22716 kalite sistemleri kapsamında üretilmektedir; ayrıca çeşitli ihracat pazarlarında tescilleri bulunmaktadır."
     ],
     "facts": [
       "Kore vegan cilt bakımı markası LICORNE; ev-estetiği konumlandırması",
       "Hassas ciltler için nazik, bitki bazlı vegan formüller ve bir vegan sertifikası",
       "Ürün alıcıya göre uyarlanıyor: ambalaj, şişe ve formüldeki tek tek bileşenlerin konsantrasyonu",
-      "Nemlendirme, aydınlatma, PDRN esinli onarım ve yatıştırıcı derma bakımı serilerinde 29 SKU",
+      "Nemlendirme, aydınlatma ve PDRN esinli onarım serilerinde 26 SKU",
       "CGMP / ISO 22716 kapsamında üretim (partner tesislerinde)",
       "İhracat pazarlarında tescilleri — US MoCRA, EU CPNP, Japan PMDA, Malaysia NPRA, Russia EAC, China NMPA ve Thailand TFDA"
     ],
@@ -34,10 +34,6 @@
       {
         "name": "Salmon DNA — PDRN esinli onarım",
         "note": "PDRN esinli bir onarım serisi (somon kaynaklı konsept): sıkılık ve canlılık bakımı için fluid güneş ürünü, water essence, toning pad ve ampul. Tıbbi bir ürün değil, kozmetik bakımdır."
-      },
-      {
-        "name": "Dr. MOSSEA Jinjung — yatıştırıcı derma bakımı",
-        "note": "Yatıştırıcı bir derma bakımı alt serisi: hassas, reaktif cildi sakinleştirmek için köpük temizleyici, balance tonik ve balance krem."
       },
       {
         "name": "Hedefe yönelik ve premium bakım",
@@ -142,9 +138,6 @@
       "Vitamin açısından zengin günlük tonlama için Vitafill toning pad'ler.",
       "Konsantre bir vitamin desteği için bir Vitafill ampulü.",
       "Intensive Repair Double Effector — premium hedefe yönelik yaşlanma karşıtı bakım.",
-      "Nazik, yatıştırıcı temizlik için bir Jinjung köpük temizleyici.",
-      "Hassas cildi sakinleştirip yeniden dengelemek için bir Jinjung balance tonik.",
-      "Yatıştırıcı günlük nem için bir Jinjung balance krem.",
       "Hedefe yönelik, yoğun nemlendirme için bir hyaluronic microshot patch."
     ],
     "spotlight": {
@@ -163,7 +156,7 @@
     "catalog_h": "Ürün kataloğu",
     "tech_h": "Yaklaşım ve üretim",
     "products_h": "Ürünler",
-    "products_note": "Vegan Cactus, Vegan Rice, Vegan Jeju Matcha, Salmon DNA, Dr. MOSSEA Jinjung ve premium serilerinde vegan K-beauty cilt bakımı: mistler, tonikler, serumlar, ampuller, kremler, toning pad'ler, temizleyiciler ve hidrojel patch'ler — hassas ciltler için nazik, bitki bazlı bakım.",
+    "products_note": "Vegan Cactus, Vegan Rice, Vegan Jeju Matcha, Salmon DNA ve premium serilerinde vegan K-beauty cilt bakımı: mistler, tonikler, serumlar, ampuller, kremler, toning pad'ler, temizleyiciler ve hidrojel patch'ler — hassas ciltler için nazik, bitki bazlı bakım.",
     "formats_h": "Ürün formatları",
     "export_h": "İhracat ve pazarlar",
     "terms_h": "İşbirliği koşulları",

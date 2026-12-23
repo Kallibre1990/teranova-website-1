@@ -1056,6 +1056,21 @@ import licornePt from './suppliers-i18n/licorne.pt.json';
 import licorneHe from './suppliers-i18n/licorne.he.json';
 import licorneHi from './suppliers-i18n/licorne.hi.json';
 import licorneAr from './suppliers-i18n/licorne.ar.json';
+import drMosseaCatalog from './suppliers-i18n/dr-mossea.catalog.json';
+import drMosseaRu from './suppliers-i18n/dr-mossea.ru.json';
+import drMosseaEn from './suppliers-i18n/dr-mossea.en.json';
+import drMosseaKo from './suppliers-i18n/dr-mossea.ko.json';
+import drMosseaZh from './suppliers-i18n/dr-mossea.zh.json';
+import drMosseaJa from './suppliers-i18n/dr-mossea.ja.json';
+import drMosseaIt from './suppliers-i18n/dr-mossea.it.json';
+import drMosseaDe from './suppliers-i18n/dr-mossea.de.json';
+import drMosseaFr from './suppliers-i18n/dr-mossea.fr.json';
+import drMosseaTr from './suppliers-i18n/dr-mossea.tr.json';
+import drMosseaEs from './suppliers-i18n/dr-mossea.es.json';
+import drMosseaPt from './suppliers-i18n/dr-mossea.pt.json';
+import drMosseaHe from './suppliers-i18n/dr-mossea.he.json';
+import drMosseaHi from './suppliers-i18n/dr-mossea.hi.json';
+import drMosseaAr from './suppliers-i18n/dr-mossea.ar.json';
 import agingTargetKo from './suppliers-i18n/agingtarget.ko.json';
 import agingTargetZh from './suppliers-i18n/agingtarget.zh.json';
 import agingTargetJa from './suppliers-i18n/agingtarget.ja.json';
@@ -2482,6 +2497,33 @@ export const suppliers: SupplierProfile[] = [
       tr: mk(licorneTr as any),
       es: mk(licorneEs as any),
       pt: mk(licornePt as any), he: mk(licorneHe as any), hi: mk(licorneHi as any), ar: mk(licorneAr as any),
+    },
+  },
+  {
+    slug: 'dr-mossea',
+    category: 'cosmetics',
+    country: 'kr',
+    name: 'NOVAGELAB Co., Ltd.',
+    brand: 'DR. MOSSEA',
+    status: 'provided',
+    legalRole: 'owner',
+    /* Спокойная клиническая сине-зелёная гамма — отличается от зелёного LICORNE,
+       соответствует позиционированию dermacare. */
+    brandColors: { deep: '#2d4a5c', sky: '#aecbd6', accent: '#4a90a4', bg: '#eef5f7' },
+    voice: 'clinical',
+    catalog: drMosseaCatalog as { line: string; items: { name: string; img: string; volume?: string; certs?: string[] }[] }[],
+    i18n: {
+      ru: mk(drMosseaRu as any),
+      en: mk(drMosseaEn as any),
+      ko: mk(drMosseaKo as any),
+      zh: mk(drMosseaZh as any),
+      ja: mk(drMosseaJa as any),
+      it: mk(drMosseaIt as any),
+      de: mk(drMosseaDe as any),
+      fr: mk(drMosseaFr as any),
+      tr: mk(drMosseaTr as any),
+      es: mk(drMosseaEs as any),
+      pt: mk(drMosseaPt as any), he: mk(drMosseaHe as any), hi: mk(drMosseaHi as any), ar: mk(drMosseaAr as any),
     },
   },
   {

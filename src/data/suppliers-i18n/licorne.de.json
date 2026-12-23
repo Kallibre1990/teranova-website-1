@@ -1,18 +1,18 @@
 {
   "content": {
     "tagline": "Vegane, sanfte K-Beauty für empfindliche Haut — eine Home-Aesthetic-Marke, aufgebaut auf regenerierender und beruhigender Pflege",
-    "descriptor": "LICORNE Cosmetics, eine koreanische vegane Skincare-Marke: Feuchtigkeit, Aufhellung, PDRN-inspirierte Regeneration und beruhigende Dermacare über 29 SKUs",
+    "descriptor": "LICORNE Cosmetics, eine koreanische vegane Skincare-Marke: Feuchtigkeit, Aufhellung und PDRN-inspirierte Regeneration über 26 SKUs",
     "origin": "Korea",
     "about": [
       "LICORNE ist eine koreanische vegane Skincare-Marke mit Sitz in Suwon, Provinz Gyeonggi. Der Name LICORNE bedeutet auf Französisch „Einhorn\"; inspiriert von der Legende, dass das Horn eines Einhorns heilen kann, stellt die Marke regenerierende und beruhigende Pflege in den Mittelpunkt ihrer Philosophie — sie beruhigt und regeneriert Haut, die unter äußerem und umweltbedingtem Stress empfindlich geworden ist.",
       "Geleitet von der Idee einer „persönlichen Verordnung für die eigene Haut“ ist LICORNE eine Home-Aesthetic-Marke: Pflege im professionellen Stil, konzipiert für den täglichen Gebrauch zu Hause. Ihre Formeln sind sanft und vegan — aufgebaut auf pflanzlichen Inhaltsstoffen, geeignet für empfindliche Haut und formuliert für milde, reizarme tägliche Pflege.",
-      "Das Sortiment umfasst mehrere Richtungen: vegane Feuchtigkeitspflege (Vegan Cactus und Vegan Rice), Aufhellung (Vegan Jeju Matcha), PDRN-inspirierte Regeneration (die Salmon DNA-Linie), beruhigende Dermacare (die Dr. MOSSEA Jinjung-Linie) und gezielte Premium-Pflege (Intensive Repair, Collagen Snail, Vitafill und der Hyaluronic Microshot Patch). Die Produkte tragen eine vegane Zertifizierung und werden nach den Qualitätssystemen CGMP / ISO 22716 gefertigt, mit Registrierungen in einer Reihe von Exportmärkten."
+      "Das Sortiment umfasst mehrere Richtungen: vegane Feuchtigkeitspflege (Vegan Cactus und Vegan Rice), Aufhellung (Vegan Jeju Matcha), PDRN-inspirierte Regeneration (die Salmon DNA-Linie) und gezielte Premium-Pflege (Intensive Repair, Collagen Snail, Vitafill und der Hyaluronic Microshot Patch). Die Produkte tragen eine vegane Zertifizierung und werden nach den Qualitätssystemen CGMP / ISO 22716 gefertigt, mit Registrierungen in einer Reihe von Exportmärkten."
     ],
     "facts": [
       "Koreanische vegane Skincare-Marke LICORNE; Home-Aesthetic-Positionierung",
       "Sanfte, pflanzenbasierte vegane Formeln für empfindliche Haut, mit einer veganen Zertifizierung",
       "Das Produkt wird an den Käufer angepasst: Verpackung, Behälter und Konzentration einzelner Inhaltsstoffe in der Rezeptur",
-      "29 SKUs über die Linien Feuchtigkeit, Aufhellung, PDRN-inspirierte Regeneration und beruhigende Dermacare",
+      "26 SKUs über die Linien Feuchtigkeit, Aufhellung und PDRN-inspirierte Regeneration",
       "Fertigung nach CGMP / ISO 22716 (über Partnerstandorte)",
       "Registrierungen in Exportmärkten: US MoCRA, EU CPNP, Japan PMDA, Malaysia NPRA, Russia EAC, China NMPA und Thailand TFDA"
     ],
@@ -34,10 +34,6 @@
       {
         "name": "Salmon DNA — PDRN-inspirierte Regeneration",
         "note": "Eine PDRN-inspirierte Regenerationslinie (aus Lachs abgeleitetes Konzept): Fluid Sun, Water Essence, Toning Pad und Ampulle für Festigkeits- und Vitalitätspflege. Es ist kosmetische Pflege, kein Medizinprodukt."
-      },
-      {
-        "name": "Dr. MOSSEA Jinjung — beruhigende Dermacare",
-        "note": "Eine beruhigende Dermacare-Sublinie: Foaming Cleanser, Balance Toner und Balance Cream zur Beruhigung empfindlicher, reaktiver Haut."
       },
       {
         "name": "Gezielte & Premium-Pflege",
@@ -142,9 +138,6 @@
       "Vitafill Toning Pads für vitaminreiches tägliches Toning.",
       "Eine Vitafill-Ampulle für einen konzentrierten Vitamin-Boost.",
       "Der Intensive Repair Double Effector — gezielte Premium-Anti-Aging-Pflege.",
-      "Ein Jinjung Foaming Cleanser für sanfte, beruhigende Reinigung.",
-      "Ein Jinjung Balance Toner zur Beruhigung und Rebalancierung empfindlicher Haut.",
-      "Eine Jinjung Balance Cream für beruhigende tägliche Feuchtigkeit.",
       "Ein Hyaluronic Microshot Patch für gezielte, intensive Feuchtigkeit."
     ],
     "spotlight": {
@@ -163,7 +156,7 @@
     "catalog_h": "Produktkatalog",
     "tech_h": "Ansatz und Fertigung",
     "products_h": "Produkte",
-    "products_note": "Vegane K-Beauty-Skincare über die Linien Vegan Cactus, Vegan Rice, Vegan Jeju Matcha, Salmon DNA, Dr. MOSSEA Jinjung und Premium: Mists, Toner, Seren, Ampullen, Cremes, Toning Pads, Reiniger und Hydrogel-Patches — sanfte, pflanzenbasierte Pflege für empfindliche Haut.",
+    "products_note": "Vegane K-Beauty-Skincare über die Linien Vegan Cactus, Vegan Rice, Vegan Jeju Matcha, Salmon DNA und Premium: Mists, Toner, Seren, Ampullen, Cremes, Toning Pads, Reiniger und Hydrogel-Patches — sanfte, pflanzenbasierte Pflege für empfindliche Haut.",
     "formats_h": "Produktformate",
     "export_h": "Export und Märkte",
     "terms_h": "Kooperationsbedingungen",

@@ -1,18 +1,18 @@
 {
   "content": {
     "tagline": "面向敏感肌的纯素温和韩妆——一个以修护与舒缓为核心、专为居家护理打造的家用美容品牌",
-    "descriptor": "LICORNE Cosmetics，一个韩国纯素护肤品牌：补水、提亮、PDRN 灵感修护与舒缓护肤，覆盖 29 款单品",
+    "descriptor": "LICORNE Cosmetics，一个韩国纯素护肤品牌：补水、提亮与 PDRN 灵感修护，覆盖 26 款单品",
     "origin": "韩国",
     "about": [
       "LICORNE 是韩国纯素护肤品牌，总部位于京畿道水原。LICORNE 一词在法语中意为「独角兽」；品牌灵感源自独角兽之角能够治愈的传说，将修护与舒缓护理置于其理念的核心——为在外界与环境压力下变得敏感的肌肤带来镇静与修复。",
       "在「为自己的肌肤量身定制」这一理念的引导下，LICORNE 是一个家用美容品牌：以专业级护理为设计理念、适合日常居家使用。其配方温和且纯素——以植物来源成分为基础，适合敏感肌，专为温和、低刺激的日常护理而配制。",
-      "产品系列涵盖多个方向：纯素补水（Vegan Cactus 与 Vegan Rice）、提亮（Vegan Jeju Matcha）、PDRN 灵感修护（Salmon DNA 系列）、舒缓护肤（Dr. MOSSEA Jinjung 系列）以及靶向高端护理（Intensive Repair、Collagen Snail、Vitafill 与 Hyaluronic Microshot Patch）。产品拥有纯素认证，并在 CGMP / ISO 22716 质量体系下生产，注册覆盖多个出口市场。"
+      "产品系列涵盖多个方向：纯素补水（Vegan Cactus 与 Vegan Rice）、提亮（Vegan Jeju Matcha）、PDRN 灵感修护（Salmon DNA 系列）以及靶向高端护理（Intensive Repair、Collagen Snail、Vitafill 与 Hyaluronic Microshot Patch）。产品拥有纯素认证，并在 CGMP / ISO 22716 质量体系下生产，注册覆盖多个出口市场。"
     ],
     "facts": [
       "韩国纯素护肤品牌 LICORNE；家用美容定位",
       "温和、以植物为基础的纯素配方，适合敏感肌，并拥有纯素认证",
       "产品可按买家需求调整：包装、容器以及配方中个别成分的含量",
-      "29 款单品，覆盖补水、提亮、PDRN 灵感修护与舒缓护肤等品牌线",
+      "26 款单品，覆盖补水、提亮与 PDRN 灵感修护等品牌线",
       "在 CGMP / ISO 22716 体系下生产（覆盖合作方厂区）",
       "注册覆盖多个出口市场——美国 MoCRA、欧盟 CPNP、日本 PMDA、马来西亚 NPRA、俄罗斯 EAC、中国 NMPA 与泰国 TFDA"
     ],
@@ -34,10 +34,6 @@
       {
         "name": "Salmon DNA — PDRN 灵感修护",
         "note": "一条 PDRN 灵感修护品牌线（源自鲑鱼的理念）：流体防晒、水润精华、爽肤棉片与安瓶，用于紧致与活力护理。这是化妆品护理，而非医疗产品。"
-      },
-      {
-        "name": "Dr. MOSSEA Jinjung — 舒缓护肤",
-        "note": "一条舒缓护肤子系列：泡沫洁面、平衡爽肤水与平衡面霜，用于镇静敏感、易泛红的肌肤。"
       },
       {
         "name": "靶向与高端护理",
@@ -142,9 +138,6 @@
       "Vitafill 爽肤棉片，用于富含维生素的日常爽肤。",
       "一款 Vitafill 安瓶，用于高浓度维生素焕活。",
       "Intensive Repair Double Effector——高端靶向抗龄护理。",
-      "一款 Jinjung 泡沫洁面，用于温和、舒缓的清洁。",
-      "一款 Jinjung 平衡爽肤水，用于镇静并重新平衡敏感肌。",
-      "一款 Jinjung 平衡面霜，用于舒缓的日常保湿。",
       "一款玻尿酸 microshot 贴片，用于靶向、强效的补水。"
     ],
     "spotlight": {
@@ -163,7 +156,7 @@
     "catalog_h": "产品目录",
     "tech_h": "方法与生产",
     "products_h": "产品",
-    "products_note": "覆盖 Vegan Cactus、Vegan Rice、Vegan Jeju Matcha、Salmon DNA、Dr. MOSSEA Jinjung 与高端品牌线的纯素韩妆护肤：喷雾、爽肤水、精华、安瓶、面霜、爽肤棉片、洁面产品与水凝胶贴片——温和、以植物为基础、面向敏感肌的护理。",
+    "products_note": "覆盖 Vegan Cactus、Vegan Rice、Vegan Jeju Matcha、Salmon DNA 与高端品牌线的纯素韩妆护肤：喷雾、爽肤水、精华、安瓶、面霜、爽肤棉片、洁面产品与水凝胶贴片——温和、以植物为基础、面向敏感肌的护理。",
     "formats_h": "产品规格",
     "export_h": "出口与市场",
     "terms_h": "合作条款",
