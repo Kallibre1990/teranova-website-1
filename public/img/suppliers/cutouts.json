@@ -66,9 +66,6 @@
    "hyaluronic-microshot-patch.webp",
    "intensive-repair-double-effector.webp",
    "jeju-matcha-wash-off-pack.webp",
-   "jinjung-balance-cream.webp",
-   "jinjung-balance-toner.webp",
-   "jinjung-foaming-cleanser.webp",
    "vegan-rice-sun-essence.webp",
    "vitafill-ampoule.webp"
   ],
@@ -82,9 +79,6 @@
    "jeju-matcha-brightening-cream.jpg",
    "jeju-matcha-tone-up-cream.jpg",
    "jeju-matcha-wash-off-pack.jpg",
-   "jinjung-balance-cream.jpg",
-   "jinjung-balance-toner.jpg",
-   "jinjung-foaming-cleanser.jpg",
    "salmon-dna-ampoule.jpg",
    "salmon-dna-fluid-sun.jpg",
    "salmon-dna-toning-pad.jpg",
@@ -592,6 +586,18 @@
    "hair-scalp-wipes.jpg",
    "scalp-shampoo.jpg",
    "scalp-tonic.jpg"
+  ]
+ },
+ "dr-mossea": {
+  "clean": [
+   "jinjung-balance-cream.webp",
+   "jinjung-balance-toner.webp",
+   "jinjung-foaming-cleanser.webp"
+  ],
+  "all": [
+   "jinjung-balance-cream.jpg",
+   "jinjung-balance-toner.jpg",
+   "jinjung-foaming-cleanser.jpg"
   ]
  }
 }
