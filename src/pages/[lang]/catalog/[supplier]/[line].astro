@@ -5,11 +5,14 @@ import SupplierLinePage from '../../../../components/pages/SupplierLinePage.astr
 import { linePages, linePageContent, type SupplierLinePage as SLP } from '../../../../data/suppliers';
 import { supplierLineJsonLd } from '../../../../data/jsonld';
 import { defaultLang, languages, type Lang } from '../../../../i18n/ui';
+import { supplierHiddenLocales } from '../../../../i18n/locale-policy.mjs';
 
 export function getStaticPaths() {
   return (Object.keys(languages) as Lang[])
     .filter((l) => l !== defaultLang)
-    .flatMap((lang) => linePages.map((p) => ({ params: { lang, supplier: p.supplierSlug, line: p.slug }, props: { lang, page: p } })));
+    .flatMap((lang) => linePages
+      .filter((p) => !(supplierHiddenLocales[p.supplierSlug] ?? []).includes(lang))
+      .map((p) => ({ params: { lang, supplier: p.supplierSlug, line: p.slug }, props: { lang, page: p } })));
 }
 
 const { lang, page } = Astro.props as { lang: Lang; page: SLP };

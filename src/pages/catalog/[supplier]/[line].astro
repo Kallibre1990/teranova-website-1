@@ -4,9 +4,12 @@ import Base from '../../../layouts/Base.astro';
 import SupplierLinePage from '../../../components/pages/SupplierLinePage.astro';
 import { linePages, linePageContent, type SupplierLinePage as SLP } from '../../../data/suppliers';
 import { supplierLineJsonLd } from '../../../data/jsonld';
+import { supplierHiddenLocales } from '../../../i18n/locale-policy.mjs';
 
 export function getStaticPaths() {
-  return linePages.map((p) => ({ params: { supplier: p.supplierSlug, line: p.slug }, props: { page: p } }));
+  return linePages
+    .filter((p) => !(supplierHiddenLocales[p.supplierSlug] ?? []).includes('ru'))
+    .map((p) => ({ params: { supplier: p.supplierSlug, line: p.slug }, props: { page: p } }));
 }
 
 const lang = 'ru' as const;

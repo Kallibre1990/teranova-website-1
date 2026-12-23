@@ -36,11 +36,24 @@ const fullLocaleExsoluArticles = new Set([
   '/blog/exsolu-skincare-pdrn-chitosan-ginseng',
   '/blog/exsolu-exosomes-extracellular-vesicles-cosmetics',
 ]);
+/** T-20261223-005 (R-046, Ирина через Codex 2026-12-23): TONEVER снят только
+ * с русской и японской версии сайта по её прямому поручению — остальные
+ * языки и остальные поставщики не затронуты. Один список управляет профилем,
+ * его страницами линий, hreflang/sitemap и карточками каталога, чтобы снятие
+ * не разъехалось по файлам. */
+export const supplierHiddenLocales = {
+  tonever: ['ru', 'ja'],
+};
+
 export function pageLocaleCodes(path) {
   const clean = '/' + path.replace(/^\/+|\/+$/g, '');
-  return /^\/blog\/exsolu-/.test(clean) && !fullLocaleExsoluArticles.has(clean)
-    ? publicLocaleCodes.filter(code => code !== 'he' && code !== 'hi')
-    : publicLocaleCodes;
+  if (/^\/blog\/exsolu-/.test(clean) && !fullLocaleExsoluArticles.has(clean)) {
+    return publicLocaleCodes.filter(code => code !== 'he' && code !== 'hi');
+  }
+  const supplierSlug = clean.match(/^\/catalog\/([a-z0-9-]+)(?:\/|$)/)?.[1];
+  const hidden = supplierSlug && supplierHiddenLocales[supplierSlug];
+  if (hidden) return publicLocaleCodes.filter(code => !hidden.includes(code));
+  return publicLocaleCodes;
 }
 
 /** Sections that follow the home page's English-root exception: the printed
