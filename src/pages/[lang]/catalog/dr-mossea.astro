@@ -20,6 +20,6 @@ const c = supplierContent(profile, lang);
 const jsonLd = supplierJsonLd(lang, profile);
 ---
 
-<Base lang={lang} path={`/catalog/${profile.slug}`} title={c.seoTitle} description={c.seoDesc} image={`/brand/og-${profile.slug}.png`} jsonLd={jsonLd}>
+<Base lang={lang} path={`/catalog/${profile.slug}`} title={c.seoTitle} description={c.seoDesc} image="/img/suppliers/dr-mossea/products/jinjung-foaming-cleanser.jpg" jsonLd={jsonLd}>
   <SupplierProfile lang={lang} profile={profile} />
 </Base>

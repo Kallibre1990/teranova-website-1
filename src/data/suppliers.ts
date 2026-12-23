@@ -2473,15 +2473,9 @@ export const suppliers: SupplierProfile[] = [
       'Targeted & premium care': '/img/suppliers/licorne/products/vitafill-ampoule.jpg',
     },
     catalog: licorneCatalog as { line: string; items: { name: string; img: string }[] }[],
-    termsFile: {
-      ru: '/docs/licorne-terms-ru.pdf', en: '/docs/licorne-terms-en.pdf', ko: '/docs/licorne-terms-ko.pdf', zh: '/docs/licorne-terms-zh.pdf', ja: '/docs/licorne-terms-ja.pdf', it: '/docs/licorne-terms-it.pdf', de: '/docs/licorne-terms-de.pdf', fr: '/docs/licorne-terms-fr.pdf', tr: '/docs/licorne-terms-tr.pdf', es: '/docs/licorne-terms-es.pdf', pt: '/docs/licorne-terms-pt.pdf',
-    },
     /* Прайс снят с публикации: 01.09.2026 Oh MiHyeon (Limetree Co., Ltd.)
        письменно попросила убрать прайс-лист из открытого доступа и выдавать
        цены только по запросу покупателя. */
-    presFile: {
-      ru: '/docs/licorne-presentation-ru.pdf', en: '/docs/licorne-presentation-en.pdf', ko: '/docs/licorne-presentation-ko.pdf', zh: '/docs/licorne-presentation-zh.pdf', ja: '/docs/licorne-presentation-ja.pdf', it: '/docs/licorne-presentation-it.pdf', de: '/docs/licorne-presentation-de.pdf', fr: '/docs/licorne-presentation-fr.pdf', tr: '/docs/licorne-presentation-tr.pdf', es: '/docs/licorne-presentation-es.pdf', pt: '/docs/licorne-presentation-pt.pdf',
-    },
     /* Markets where copies of the registration documents are on file with us
        (handed over by Limetree in August 2026), newest archive first. */
     certs: ['EU CPNP', 'EU CPSR', 'MoCRA', 'PMDA', 'NMPA', 'HSA', 'NPRA', 'TFDA', 'EAC'],
@@ -2506,7 +2500,7 @@ export const suppliers: SupplierProfile[] = [
     name: 'NOVAGELAB Co., Ltd.',
     brand: 'DR. MOSSEA',
     status: 'provided',
-    legalRole: 'owner',
+    legalRole: 'manufacturer',
     /* Спокойная клиническая сине-зелёная гамма — отличается от зелёного LICORNE,
        соответствует позиционированию dermacare. */
     brandColors: { deep: '#2d4a5c', sky: '#aecbd6', accent: '#4a90a4', bg: '#eef5f7' },

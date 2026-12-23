@@ -210,7 +210,9 @@ const ruLines = supplierContent(profile, 'ru').lines ?? [];
    end of the page content, right before the site footer — never near the
    H1/title/catalog card (R-087). See brandFootnote below. */
 const h1Name = profile.brand;
-const brandFootnote = brandOwnerFootnote(lang, profile.brand, profile.name);
+const brandFootnote = profile.slug === 'dr-mossea' && profile.legalRole === 'manufacturer'
+  ? `${t.verify.role_manufacturer} — ${profile.name}`
+  : brandOwnerFootnote(lang, profile.brand, profile.name);
 
 /* --ds-ink-auto: читаемый на белом и на фоне марки оттенок sky (T-20261201-132);
    совпадает с sky, если тот и так читается. Цвет текста везде берётся из --ds-ink. */
