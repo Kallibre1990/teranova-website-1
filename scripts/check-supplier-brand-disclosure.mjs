@@ -7,7 +7,7 @@ import { checkPdfFile } from './supplier-pdf-disclosure.mjs';
 import { readdirSync, existsSync, readFileSync } from 'node:fs';
 import { basename, resolve } from 'node:path';
 import { build } from 'esbuild';
-import { publicLocaleCodes } from '../src/i18n/locale-policy.mjs';
+import { publicLocaleCodes, supplierHiddenLocales } from '../src/i18n/locale-policy.mjs';
 
 const dist = resolve(process.argv[2] ?? 'dist');
 
@@ -369,6 +369,9 @@ async function main() {
   let checked = 0;
   for (const s of cosmetics) {
     for (const locale of publicLocaleCodes) {
+      // T-20261223-005: снятая языковая версия (supplierHiddenLocales) не
+      // отдаёт страницу вовсе — это ожидаемо, не дефект сборки.
+      if ((supplierHiddenLocales[s.slug] ?? []).includes(locale)) continue;
       const path = resolve(dist, catalogDistPath(locale, s.slug));
       if (!existsSync(path)) { fail.push(`${s.slug} [${locale}]: dist page missing at ${path}`); continue; }
       const html = readFileSync(path, 'utf8');

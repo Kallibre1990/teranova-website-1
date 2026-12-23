@@ -86,9 +86,17 @@ export function logicalPath(pathname) {
 
 export function languageAlternates(path, site) {
   const clean = cleanPath(path);
-  const xDefaultLocale = (clean === '/' || rootEnglishPaths.includes(clean)) ? homeDefaultLocale : sectionDefaultLocale;
+  const codes = pageLocaleCodes(path);
+  const preferredXDefault = (clean === '/' || rootEnglishPaths.includes(clean)) ? homeDefaultLocale : sectionDefaultLocale;
+  /* T-20261223-005: a hidden supplier locale (supplierHiddenLocales) can be
+     the usual x-default (sectionDefaultLocale = ru) — pointing x-default at
+     a page that no longer exists. Fall back to a locale this page actually
+     has. */
+  const xDefaultLocale = codes.includes(preferredXDefault) ? preferredXDefault
+    : codes.includes(homeDefaultLocale) ? homeDefaultLocale
+    : codes[0];
   return [
-    ...pageLocaleCodes(path).map((lang) => ({ lang, url: new URL(localizedPath(path, lang), site).href })),
+    ...codes.map((lang) => ({ lang, url: new URL(localizedPath(path, lang), site).href })),
     { lang: 'x-default', url: new URL(localizedPath(path, xDefaultLocale), site).href },
   ];
 }

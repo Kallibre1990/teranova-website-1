@@ -1,7 +1,7 @@
 ---
 import { localizePath, getAlternates } from '../i18n/utils';
 import { defaultLang, homeDefaultLang, type Lang } from '../i18n/ui';
-import { localeDefinitions, isRootEnglishPath } from '../i18n/locale-policy.mjs';
+import { localeDefinitions, isRootEnglishPath, pageLocaleCodes } from '../i18n/locale-policy.mjs';
 
 interface Props {
   lang: Lang;
@@ -38,7 +38,17 @@ const alternates = getAlternates(path).map((a) => ({ ...a, abs: siteUrl + a.href
 // historic Russian x-default so this homepage-only migration does not move the
 // indexed section hierarchy. /catalog/medical and /catalog/agingtarget follow
 // the same English-root exception as home (T-20261016-054).
-const xDefault = siteUrl + localizePath(path, (path === '/' || isRootEnglishPath(path)) ? homeDefaultLang : defaultLang);
+const preferredXDefaultLang = (path === '/' || isRootEnglishPath(path)) ? homeDefaultLang : defaultLang;
+// T-20261223-005: a hidden supplier locale (supplierHiddenLocales) can be the
+// usual x-default (ru) — that would point x-default at a page that no longer
+// exists. Fall back to a locale this page actually has.
+const availableLangCodes = pageLocaleCodes(path);
+const xDefaultLang = availableLangCodes.includes(preferredXDefaultLang)
+  ? preferredXDefaultLang
+  : availableLangCodes.includes(homeDefaultLang)
+    ? homeDefaultLang
+    : availableLangCodes[0];
+const xDefault = siteUrl + localizePath(path, xDefaultLang);
 const ogImage = image.startsWith('http') ? image : siteUrl + image;
 const jsonLdList = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
 // Keep meta descriptions to ~155 chars (clean word boundary) for SERP snippets.

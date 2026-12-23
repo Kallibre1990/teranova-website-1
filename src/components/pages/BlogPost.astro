@@ -9,6 +9,7 @@ import BlogHeroArt from '../visual/BlogHeroArt.astro';
 import BrandCover from '../visual/BrandCover.astro';
 import { coverPlan } from '../../data/cutouts';
 import blogArt from '../../data/blog-art.json';
+import { supplierHiddenLocales } from '../../i18n/locale-policy.mjs';
 interface Props {
   lang: Lang;
   post: BlogPost;
@@ -59,8 +60,13 @@ for (const s of suppliers) {
       label: s.brand || s.name,
     };
 }
-const rels = post.related.map((r) => REL[r]).filter(Boolean);
-if (post.supplier) for (const product of post.productLinks ?? []) {
+/* T-20261223-005: профиль/линии снятого на этом языке поставщика не отдаются
+   (supplierHiddenLocales, src/i18n/locale-policy.mjs) — ссылка на них вела бы
+   в 404, поэтому такие цели пропускаем здесь так же, как и уже снятого с
+   публикации поставщика ниже. */
+const hiddenHere = (slug: string) => (supplierHiddenLocales[slug] ?? []).includes(lang);
+const rels = post.related.filter((r) => !hiddenHere(r)).map((r) => REL[r]).filter(Boolean);
+if (post.supplier && !hiddenHere(post.supplier)) for (const product of post.productLinks ?? []) {
   rels.push({ href: localizePath(`/catalog/${post.supplier}/${product.slug}`, lang), label: product.name });
 }
 /* Supplier-tied articles also link straight to that supplier's own PDF
@@ -71,11 +77,12 @@ if (supPdf && sup) {
   rels.push({ href: supPdf.href, label: supplierContent(sup, lang).ui.pres_btn || 'PDF' });
 }
 /* «Где это применяется» — компании и их позиции с этим веществом. Поставщика,
-   снятого с публикации, пропускаем: ссылка вела бы в никуда. */
+   снятого с публикации (или с этой языковой версии), пропускаем: ссылка вела
+   бы в никуда. */
 const uses = (post.uses ?? [])
   .map((u) => {
     const sp = suppliers.find((x) => x.slug === u.supplier);
-    return sp ? { slug: sp.slug, label: sp.brand || sp.name, items: u.items } : null;
+    return sp && !hiddenHere(sp.slug) ? { slug: sp.slug, label: sp.brand || sp.name, items: u.items } : null;
   })
   .filter((u): u is { slug: string; label: string; items: string[] } => Boolean(u));
 const catLabel = post.category === 'guide' ? p.cat_guide : p.cat_overview;

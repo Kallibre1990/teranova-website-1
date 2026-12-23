@@ -12,6 +12,7 @@ import { donggukContent } from '../../data/dongguk';
 import { exsoluContent, exsoluDraftLocales, type ExsoluLocale } from '../../data/exsolu';
 import { visibleSuppliers as realSuppliers, beautySuppliers, supplierContent, showcaseImages, showcaseFacts } from '../../data/suppliers';
 import { compareByBrand } from '../../data/brandSort';
+import { supplierHiddenLocales } from '../../i18n/locale-policy.mjs';
 interface Props {
   lang: Lang;
   groupKey: CategoryKey;
@@ -45,6 +46,10 @@ const CROSS_CATEGORY_SLUGS: Partial<Record<CategoryKey, string[]>> = {
   research: ['agingtarget'],
 };
 const realForCat = (groupKey === 'cosmetics' ? beautySuppliers : realSuppliers.filter((s) => s.category === groupKey || CROSS_CATEGORY_SLUGS[groupKey]?.includes(s.slug)))
+  /* T-20261223-005: карточка каталога не должна вести на снятую языковую
+     версию профиля — supplierHiddenLocales держит это в одном месте с
+     маршрутами и hreflang (src/i18n/locale-policy.mjs). */
+  .filter((s) => !(supplierHiddenLocales[s.slug] ?? []).includes(lang))
   .slice()
   .sort(compareByBrand);
 // EXSOLU has a dedicated profile renderer, rather than SupplierProfile data.

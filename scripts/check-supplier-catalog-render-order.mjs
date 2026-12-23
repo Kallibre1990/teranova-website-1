@@ -6,7 +6,7 @@
 // покупатель, — для всех публичных языков.
 import { existsSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
-import { publicLocaleCodes } from '../src/i18n/locale-policy.mjs';
+import { publicLocaleCodes, supplierHiddenLocales } from '../src/i18n/locale-policy.mjs';
 
 const dist = resolve(process.argv[2] ?? 'dist');
 const collator = new Intl.Collator('en', { sensitivity: 'base', numeric: true });
@@ -75,12 +75,15 @@ async function main() {
   }
 
   // The brand field is not translated — every locale must list the same
-  // brands in the same order as the first one checked.
+  // brands in the same order as the first one checked, minus whatever this
+  // locale legitimately has hidden (supplierHiddenLocales, T-20261223-005):
+  // comparing raw sequences would wrongly flag ru/ja as "missing" tonever.
   const locales = Object.keys(byLocale);
   const reference = locales[0];
+  const visibleOn = (entries, locale) => entries.filter((e) => !(supplierHiddenLocales[e.slug] ?? []).includes(locale));
   for (const locale of locales.slice(1)) {
-    const refSeq = byLocale[reference].map((e) => e.slug).join(',');
-    const seq = byLocale[locale].map((e) => e.slug).join(',');
+    const refSeq = visibleOn(byLocale[reference], locale).map((e) => e.slug).join(',');
+    const seq = visibleOn(byLocale[locale], reference).map((e) => e.slug).join(',');
     if (seq !== refSeq) fail.push(`${locale}: catalog order at ${pageDistPath(locale)} differs from ${reference}`);
   }
 
