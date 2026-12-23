@@ -775,8 +775,10 @@ function monogram(name: string): string {
         <p class="sp-cta__d">{c.ui.cta_d}</p>
         <a class="btn btn--primary btn--lg" href={anchorHref('ondemand', lang)}>{c.ui.cta_btn}</a>
       </div>
-      {/* Один общий ярлычок вместо сноски из данных профиля (Антон, 01.12.2026). */}
-      <p class="sp-consent sp-source-note">{profileSourceNote(lang)}</p>
+      {/* Один общий ярлычок вместо сноски из данных профиля (Антон, 01.12.2026).
+         Кроме неопубликованного черновика DR. MOSSEA: согласие компании не
+         подтверждено, заявлять его нельзя (T-20261223-018). */}
+      {profile.slug !== 'dr-mossea' && <p class="sp-consent sp-source-note">{profileSourceNote(lang)}</p>}
     </div>
   </section>
 
