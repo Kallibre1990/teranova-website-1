@@ -9,12 +9,12 @@
     ],
     "facts": [
       "Séoul, Corée : lieu de naissance de la marque SIORIS",
-      "Certifiée COSMOS ORGANIC depuis 2026",
-      "Enregistrée auprès de The Vegan Society : aucun ingrédient d’origine animale, aucun test sur les animaux",
+      "Certifiée COSMOS : ORGANIC ou NATURAL selon le produit, valable jusqu’en mai 2027",
+      "Le label The Vegan Society ne concerne qu’une partie de la gamme ; les crèmes contenant de la cire d’abeille ne sont pas certifiées vegan",
       "Membre de 1% For The Planet : chaque année, 1 % du chiffre d’affaires est reversé à des organisations environnementales",
       "Enregistrements : CPNP, SCPN, MoCRA",
       "Ingrédients achetés auprès de fermes bio depuis 2017",
-      "Plus de 20 % d’ingrédients bio et plus de 95 % de matières premières d’origine naturelle"
+      "La part d’ingrédients biologiques certifiés COSMOS varie de 3 % à 95 % selon le produit ; plus de 95 % des matières premières sont globalement d’origine naturelle"
     ],
     "channels": [
       "Importateurs et distributeurs",
@@ -93,8 +93,8 @@
     "cta_btn": "Contacter via Teranova",
     "more": "Ouvrir le profil →",
     "verified_suppliers": "Fournisseurs vérifiés",
-    "certs_h": "Certifications",
-    "certs_note": "",
+    "certs_h": "Certifications et enregistrements",
+    "certs_note": "COSMOS et The Vegan Society s’appliquent à des produits spécifiques de la gamme, pas à l’ensemble de la marque. CPNP, SCPN et MoCRA sont des enregistrements, pas des certifications.",
     "products_h": "Produits",
     "products_note": ""
   }

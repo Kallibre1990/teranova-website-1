@@ -9,12 +9,12 @@
     ],
     "facts": [
       "韩国首尔——SIORIS品牌的发源地",
-      "自2026年起持有COSMOS ORGANIC认证",
-      "已在The Vegan Society注册：不含动物源成分，不做动物实验",
+      "COSMOS认证：根据产品不同为ORGANIC或NATURAL，有效期至2027年5月",
+      "The Vegan Society标志仅适用于部分产品；含蜂蜡的面霜未获素食认证",
       "1% For The Planet成员：每年将1%的销售额捐给环保组织",
       "注册：CPNP、SCPN、MoCRA",
       "自2017年起从有机农场采购原料",
-      "有机成分超过20%，天然来源原料超过95%"
+      "按COSMOS认证，有机成分比例因产品而异，为3%至95%；整体天然来源原料超过95%"
     ],
     "channels": [
       "进口商与经销商",
@@ -93,8 +93,8 @@
     "cta_btn": "通过 Teranova 联系",
     "more": "查看档案 →",
     "verified_suppliers": "已核实供应商",
-    "certs_h": "认证",
-    "certs_note": "",
+    "certs_h": "认证与注册",
+    "certs_note": "COSMOS和The Vegan Society仅适用于系列中的特定产品，并非整个品牌。CPNP、SCPN和MoCRA是注册，而非认证。",
     "products_h": "产品",
     "products_note": ""
   }

@@ -9,12 +9,12 @@
     ],
     "facts": [
       "Seul, Kore: SIORIS markasının doğduğu şehir",
-      "2026’dan beri COSMOS ORGANIC sertifikalı",
-      "The Vegan Society kayıtlı: hayvansal kökenli içerik yok, hayvan testi yok",
+      "COSMOS sertifikalı: ürüne göre ORGANIC veya NATURAL, Mayıs 2027’ye kadar geçerli",
+      "The Vegan Society işareti sadece ürün yelpazesinin bir kısmı için geçerlidir; arı balmumu içeren kremler vegan sertifikalı değildir",
       "1% For The Planet üyesi: her yıl cironun %1’i çevre kuruluşlarına bağışlanır",
       "Kayıtlar: CPNP, SCPN, MoCRA",
       "İçerikler 2017’den beri organik çiftliklerden satın alınıyor",
-      "%20’nin üzerinde organik içerik ve %95’in üzerinde doğal kökenli hammadde"
+      "COSMOS sertifikalı organik içerik oranı ürüne göre %3 ile %95 arasında değişir; hammaddelerin genelinde %95’in üzerinde doğal kökenlidir"
     ],
     "channels": [
       "İthalatçılar ve distribütörler",
@@ -93,8 +93,8 @@
     "cta_btn": "Teranova üzerinden iletişime geçin",
     "more": "Profili aç →",
     "verified_suppliers": "Doğrulanmış tedarikçiler",
-    "certs_h": "Sertifikalar",
-    "certs_note": "",
+    "certs_h": "Sertifikalar ve kayıtlar",
+    "certs_note": "COSMOS ve The Vegan Society markanın tamamı için değil, ürün yelpazesindeki belirli ürünler için geçerlidir. CPNP, SCPN ve MoCRA sertifika değil, kayıttır.",
     "products_h": "Ürünler",
     "products_note": ""
   }

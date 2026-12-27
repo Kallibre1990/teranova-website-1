@@ -4551,7 +4551,7 @@ export const suppliers: SupplierProfile[] = [
     // publication and use of materials in social media allowed; wholesale
     // prices must not be listed. No prices, MOQ or direct contacts here.
     slug: 'sioris', category: 'cosmetics', country: 'kr',
-    name: 'Zenkos Cosmetics Co., Ltd.', brand: 'SIORIS',
+    name: 'ZENKOSMETIKOS Co., Ltd.', brand: 'SIORIS',
     status: 'provided', legalRole: 'owner',
     brandColors: { deep: '#2b2a26', sky: '#d9d2c0', accent: '#8a7f5f', bg: '#f7f5ef' },
     voice: 'minimal',

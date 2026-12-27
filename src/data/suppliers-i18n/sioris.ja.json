@@ -9,12 +9,12 @@
     ],
     "facts": [
       "韓国・ソウル：SIORISブランドの発祥地",
-      "2026年からCOSMOS ORGANIC認証を受けています",
-      "The Vegan Society登録：動物由来成分なし、動物実験なし",
+      "COSMOS認証：製品によってORGANICまたはNATURAL、2027年5月まで有効",
+      "The Vegan Societyのマークは一部の製品のみに適用：蜜蝋を含むクリームはヴィーガン認証の対象外",
       "1% For The Planet会員：毎年売上の1%を環境団体に寄付",
       "登録：CPNP、SCPN、MoCRA",
       "2017年からオーガニック農場より原料を調達",
-      "オーガニック成分は20%超、天然由来原料は95%超"
+      "COSMOS認証によるオーガニック成分の割合は製品により3%〜95%、天然由来原料全体では95%超"
     ],
     "channels": [
       "輸入業者・ディストリビューター",
@@ -93,8 +93,8 @@
     "cta_btn": "Teranova を通じて問い合わせる",
     "more": "プロフィールを開く →",
     "verified_suppliers": "確認済みサプライヤー",
-    "certs_h": "認証",
-    "certs_note": "",
+    "certs_h": "認証と登録",
+    "certs_note": "COSMOSとThe Vegan Societyはブランド全体ではなく、ラインナップの一部製品に適用されます。CPNP、SCPN、MoCRAは認証ではなく登録です。",
     "products_h": "製品",
     "products_note": ""
   }
