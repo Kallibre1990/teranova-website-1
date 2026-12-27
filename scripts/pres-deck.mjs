@@ -372,7 +372,9 @@ export function deckHTML(cfg, lang, d, t, cat, hero, logo) {
 
   /* 7. Условия и контакт */
   {
-    const rows = t.terms || [];
+    /* noTerms: termsData() falls back to the product lines, which already have
+       their own page — an identical second page is not "terms". */
+    const rows = cfg.noTerms ? [] : (t.terms || []);
     const groups = chunkBy(rows, 1150, 7, (x) => (x.label || '').length + (x.value || '').length);
     groups.forEach((g, i) => {
       const first = i === 0;
