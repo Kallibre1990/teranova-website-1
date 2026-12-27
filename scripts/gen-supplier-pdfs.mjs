@@ -688,15 +688,10 @@ const SUPPLIERS = [
     certs: ['EU CPNP', 'FDA MoCRA', 'KR Patent 10-2991658'],
   },
   {
-    /* Ugly Lab (Onggijonggi / JBT International): письменное согласие на
-       публикацию профиля от 02.12.2026. Оптовых цен и MOQ марка не
-       публиковала — прайс-PDF не собираем (T-20261216-027). Явных
-       commercial-terms данных нет (content.terms не передан); termsData()
-       честно откатывается на content.lines и подписывает документ "Линейки
-       продукции", а не выдуманными "условиями" — та же логика no-fabrication,
-       что и для прайса. */
-    id: 'ugly-lab', json: 'ugly-lab', supplier: 'JBT International', brand: 'Ugly Lab',
-    basis: '', noPrice: true,
+    /* Ugly Lab: письменное согласие на профиль от 02.12.2026. Цен, MOQ и условий
+       сотрудничества марка не присылала — собираем только презентацию (noTerms). */
+    id: 'ugly-lab', json: 'ugly-lab', supplier: 'Ugly Lab', brand: 'Ugly Lab',
+    basis: '', noPrice: true, noTerms: true,
     colors: { deep: '#3a2a28', sky: '#e8b9b0', accent: '#d8576a', bg: '#fdf6f3' },
     pres: true,
     certs: [],
@@ -1176,8 +1171,11 @@ for (const cfg of targets) {
     : JSON.parse(fs.readFileSync(path.join(DATA, `${cfg.json}.price.json`), 'utf8'));
   process.stdout.write(`\n${cfg.id}:`);
   for (const lang of LANGS) {
-    await toPDF(termsHTML(cfg, lang), path.join(OUT, `${cfg.id}-terms-${lang}.pdf`));
-    n += 1;
+    /* noTerms — марка не прислала условий: файла условий не должно быть вовсе. */
+    if (!cfg.noTerms) {
+      await toPDF(termsHTML(cfg, lang), path.join(OUT, `${cfg.id}-terms-${lang}.pdf`));
+      n += 1;
+    }
     if (cfg.catalogOnly) {
       await toPDF(catalogHTML(cfg, lang, catalogOf(cfg, lang) || []), path.join(OUT, `${cfg.id}-catalog-${lang}.pdf`));
       n += 1;

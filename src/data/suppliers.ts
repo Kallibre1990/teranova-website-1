@@ -4605,16 +4605,14 @@ export const suppliers: SupplierProfile[] = [
 
   {
     slug: 'ugly-lab', category: 'cosmetics', country: 'kr',
-    name: 'JBT International', brand: 'Ugly Lab',
+    name: 'Ugly Lab', brand: 'Ugly Lab',
     status: 'provided', legalRole: 'owner',
     /* Согласие на публикацию профиля — письмо 02.12.2026 («프로필 노출에 동의»).
        Согласие на соцсети запрошено 03.12.2026, ответа нет — в соцсетях не
-       использовать. Бренд ведут Onggijonggi (주식회사 옹기종기) и JBT
-       International (제이비티인터내셔널), один владелец — Ким Эбун (JIN AIFEN,
-       Jennifer Kim), письмо 04.12.2026 (msg 1a23ea7e7139a5dc). Сайт марки
-       www.uglylab.co.kr; футер сайта называет JBT International 상호
-       (юрлицо-держатель). Сертификатов и регистраций в материалах нет;
-       оптовых цен и MOQ марка не публиковала. */
+       использовать. Под каким названием показывать компанию, марка не ответила:
+       до ответа name = бренд, сноски о владельце нет. Год основания,
+       производство, сертификаты и страны продаж тоже не сообщены. Условий
+       сотрудничества марка не присылала — termsFile нет. Цен и MOQ нет. */
     brandColors: { deep: '#3a2a28', sky: '#e8b9b0', accent: '#d8576a', bg: '#fdf6f3' },
     voice: 'playful',
     catalog: uglyLabCatalog as SupplierProfile['catalog'],
@@ -4624,24 +4622,15 @@ export const suppliers: SupplierProfile[] = [
       '/img/suppliers/ugly-lab/gallery/mela-texture.jpg',
       '/img/suppliers/ugly-lab/gallery/peach-blossom-lifestyle.jpg',
       '/img/suppliers/ugly-lab/gallery/bubble-hand-wash-lineup.jpg',
+      '/img/suppliers/ugly-lab/gallery/flower-foam-five-bottles.jpg',
+      '/img/suppliers/ugly-lab/gallery/flower-foam-strawberry.jpg',
+      '/img/suppliers/ugly-lab/gallery/flower-foam-peach-blossom.jpg',
+      '/img/suppliers/ugly-lab/gallery/flower-foam-cherry-blossom.jpg',
+      '/img/suppliers/ugly-lab/gallery/refill-pouch-pour.jpg',
+      '/img/suppliers/ugly-lab/gallery/peach-blossom-in-hand.jpg',
+      '/img/suppliers/ugly-lab/gallery/mela-spot-cream-boxes.jpg',
     ],
     certs: [],
-    termsFile: {
-      ru: '/docs/ugly-lab-terms-ru.pdf',
-      en: '/docs/ugly-lab-terms-en.pdf',
-      ko: '/docs/ugly-lab-terms-ko.pdf',
-      zh: '/docs/ugly-lab-terms-zh.pdf',
-      ja: '/docs/ugly-lab-terms-ja.pdf',
-      it: '/docs/ugly-lab-terms-it.pdf',
-      de: '/docs/ugly-lab-terms-de.pdf',
-      fr: '/docs/ugly-lab-terms-fr.pdf',
-      tr: '/docs/ugly-lab-terms-tr.pdf',
-      es: '/docs/ugly-lab-terms-es.pdf',
-      pt: '/docs/ugly-lab-terms-pt.pdf',
-      he: '/docs/ugly-lab-terms-he.pdf',
-      hi: '/docs/ugly-lab-terms-hi.pdf',
-      ar: '/docs/ugly-lab-terms-ar.pdf',
-    },
     presFile: {
       ru: '/docs/ugly-lab-presentation-ru.pdf',
       en: '/docs/ugly-lab-presentation-en.pdf',

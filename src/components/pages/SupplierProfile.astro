@@ -102,6 +102,9 @@ import cellahealHero from '../../assets/suppliers/cellaheal/hero.jpg';
 import feelodyHero from '../../assets/suppliers/feelody/hero.jpg';
 import feelodyProducts from '../../assets/suppliers/feelody/products.jpg';
 import feelodyDrops from '../../assets/suppliers/feelody/drops.jpg';
+import uglyLabHero from '../../assets/suppliers/ugly-lab/hero.jpg';
+import uglyLabProducts from '../../assets/suppliers/ugly-lab/products.jpg';
+import uglyLabDrops from '../../assets/suppliers/ugly-lab/drops.jpg';
 
 interface Props {
   lang: Lang;
@@ -135,6 +138,7 @@ const media: Record<string, { hero: ImageMetadata; products: ImageMetadata; drop
   cheon365: { hero: cheon365Hero, products: cheon365Hero, drops: cheon365Hero },
   cellaheal: { hero: cellahealHero, products: cellahealHero, drops: cellahealHero },
   feelody: { hero: feelodyHero, products: feelodyProducts, drops: feelodyDrops },
+  'ugly-lab': { hero: uglyLabHero, products: uglyLabProducts, drops: uglyLabDrops },
 };
 const m = media[profile.slug];
 /* Some supplied-material profiles keep their optimised cut-outs in /public
@@ -161,7 +165,11 @@ const presDoc = pickDoc(profile.presFile, lang);
    buyer clicking "Download terms" expects commercial terms, not a product
    catalogue, and the downloaded PDF itself is titled from ui.lines_h. */
 const usingLinesFallback = !c.terms?.length && Boolean(termsDoc || priceDoc || presDoc);
-const profileTerms = c.terms?.length ? c.terms : (usingLinesFallback
+/* Only a presentation, no terms and no price sheet: the block is just the
+   download button. Repeating the product lines under it would duplicate the
+   section above (T-20261216-027). */
+const presentationOnly = !c.terms?.length && !termsDoc && !priceDoc && Boolean(presDoc);
+const profileTerms = c.terms?.length ? c.terms : (usingLinesFallback && !presentationOnly
   ? c.lines.map((line) => ({ label: line.name, value: line.note })) : []);
 const termsTitle = c.ui.terms_h || (usingLinesFallback ? c.ui.lines_h : c.ui.export_h);
 const documentLabel = c.ui.download_btn
@@ -661,18 +669,18 @@ function monogram(name: string): string {
   </section>
 
   <!-- TERMS -->
-  {profileTerms.length > 0 && (
+  {(profileTerms.length > 0 || presentationOnly) && (
     <section class="sp-sec sp-sec--tint">
       <div class="wrap sp-narrow">
-        <span class="sp-lvl">{termsTitle}</span>
-        <dl class="sp-terms">
+        {!presentationOnly && <span class="sp-lvl">{termsTitle}</span>}
+        {profileTerms.length > 0 && <dl class="sp-terms">
           {profileTerms.map((row) => (
             <div class="sp-terms__row">
               <dt>{row.label}</dt>
               <dd>{row.value}</dd>
             </div>
           ))}
-        </dl>
+        </dl>}
         <div class="sp-terms__dls">
           {termsDoc && (
             <a class="sp-terms__dl" href={termsDoc.href} hreflang={termsDoc.lang} download>
