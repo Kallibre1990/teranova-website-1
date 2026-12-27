@@ -48,8 +48,7 @@ const CITATION_DOMAINS = new Set(['pubmed.ncbi.nlm.nih.gov', 'pmc.ncbi.nlm.nih.g
 // non-href-only URL scan: the old href="..."-only regex never saw these.
 const NAMESPACE_DOMAINS = new Set(['www.w3.org', 'w3.org']);
 const TERANOVA_PHONE_DIGITS = '+82-10-2286-0969'.replace(/\D/g, '');
-// Demo category cards are fictional placeholders (src/data/demoSuppliers.ts),
-// always phone `+82 (00) 0000-XXXX` — the all-zero area/exchange marks them.
+// Placeholder phones `+82 (00) 0000-XXXX`: the all-zero area/exchange marks them.
 const isDemoPhone = (digits) => digits.includes('820000') || digits.includes('00000');
 
 const EMAIL_RE = /[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}/g;

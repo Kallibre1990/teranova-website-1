@@ -62,7 +62,7 @@ import oanicTr from './suppliers-i18n/oanic.tr.json';
 import oanicAr from './suppliers-i18n/oanic.ar.json';
 import oanicCatalog from './suppliers-i18n/oanic.catalog.json';
 import oanicLines from './suppliers-i18n/oanic.lines.json';
-/* Real suppliers published WITH written consent — the opposite of demoSuppliers.
+/* Real suppliers published WITH written consent.
    First entry: SANTE COSMETICS / Dr.SANTE (InterCHARM Korea 2026; written consent
    to publish logo, product images and catalogs on the Teranova platform, 2026-07-20).
 
