@@ -532,7 +532,7 @@ const SUPPLIERS = [
     colors: { deep: '#1F3350', sky: '#B9C8DD', accent: '#2F4F8A', bg: '#F4F7FB', line: '#D9E2EE' },
     pres: true,
     catalogPhotos: true,
-    certs: ['MFDS functional cosmetics · 7 skincare products', 'SPF50+ PA++++ · MFDS'],
+    certs: ['MFDS functional cosmetics · 7 skincare and 4 hair care products', 'SPF50+ PA++++ · MFDS'],
   },
   {
     /* THEMAQUEEN: согласие 16.09.2026 относится только к корпоративному

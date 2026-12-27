@@ -790,7 +790,7 @@ export const armingPosts: BlogPost[] = [
      {
       "h": "Собственный бренд как доказательство возможностей",
       "p": [
-       "ARMING, собственный бренд Enveco, показывает работу завода на практике: четыре средства для волос со статусом функциональной косметики MFDS для уменьшения симптомов выпадения волос (три средства линии Cashmere и Deep Care Collagen Shampoo) и семь средств ухода со статусом функциональной косметики MFDS, выпущенных в 2026 году. ARMING уже продаётся по экспортным контрактам в Сингапуре, на Филиппинах, Тайване и в Малайзии. Покупатель может начать с готовой продукции ARMING и перейти к собственной марке у того же производителя."
+       "ARMING, собственный бренд Enveco, показывает работу завода на практике: четыре средства для волос со статусом функциональной косметики MFDS для уменьшения симптомов выпадения волос (три средства линии Cashmere и Deep Care Collagen Shampoo) и семь средств ухода со статусом функциональной косметики MFDS, которые вышли в 2026 году. ARMING уже продаётся по экспортным контрактам в Сингапуре, на Филиппинах, Тайване и в Малайзии. Покупатель может начать с готовой продукции ARMING и перейти к собственной марке у того же производителя."
       ]
      }
     ]
@@ -816,7 +816,7 @@ export const armingPosts: BlogPost[] = [
      {
       "h": "Its own brand as proof of capability",
       "p": [
-       "ARMING, Enveco's own brand, shows the factory's work in practice: four MFDS functional hair care products for hair-loss symptom relief (three from the Cashmere line and Deep Care Collagen Shampoo) and seven MFDS functional skincare products, launched in 2026. ARMING is already sold under export contracts in Singapore, the Philippines, Taiwan and Malaysia. Buyers can start with finished ARMING products and move on to their own private-label range with the same manufacturer."
+       "ARMING, Enveco's own brand, shows the factory's work in practice: four MFDS functional hair care products for hair-loss symptom relief (three from the Cashmere line and Deep Care Collagen Shampoo) and seven MFDS functional skincare products launched in 2026. ARMING is already sold under export contracts in Singapore, the Philippines, Taiwan and Malaysia. Buyers can start with finished ARMING products and move on to their own private-label range with the same manufacturer."
       ]
      }
     ]
@@ -920,7 +920,7 @@ export const armingPosts: BlogPost[] = [
      {
       "h": "Il marchio proprietario come prova delle capacità",
       "p": [
-       "ARMING, il marchio proprietario di Enveco, mostra il lavoro dello stabilimento nella pratica: quattro prodotti per capelli con status funzionale MFDS per l'attenuazione dei sintomi della caduta dei capelli (tre prodotti della linea Cashmere e Deep Care Collagen Shampoo) e sette prodotti skincare con status funzionale MFDS, lanciati nel 2026. ARMING è già venduto con contratti di esportazione a Singapore, nelle Filippine, a Taiwan e in Malesia. Gli acquirenti possono iniziare con i prodotti ARMING finiti e passare poi a una propria gamma private label con lo stesso produttore."
+       "ARMING, il marchio proprietario di Enveco, mostra il lavoro dello stabilimento nella pratica: quattro prodotti per capelli con status funzionale MFDS per l'attenuazione dei sintomi della caduta dei capelli (tre prodotti della linea Cashmere e Deep Care Collagen Shampoo) e sette prodotti skincare con status funzionale MFDS lanciati nel 2026. ARMING è già venduto con contratti di esportazione a Singapore, nelle Filippine, a Taiwan e in Malesia. Gli acquirenti possono iniziare con i prodotti ARMING finiti e passare poi a una propria gamma private label con lo stesso produttore."
       ]
      }
     ]
@@ -972,7 +972,7 @@ export const armingPosts: BlogPost[] = [
      {
       "h": "Sa propre marque comme preuve de savoir-faire",
       "p": [
-       "ARMING, la marque propre d'Enveco, montre concrètement le travail de l'usine : quatre soins capillaires à statut fonctionnel MFDS pour le soulagement des symptômes de la chute des cheveux (trois produits de la gamme Cashmere et Deep Care Collagen Shampoo) et sept soins de la peau à statut fonctionnel MFDS, lancés en 2026. ARMING est déjà vendue dans le cadre de contrats d'export à Singapour, aux Philippines, à Taïwan et en Malaisie. Les acheteurs peuvent commencer par les produits ARMING finis, puis développer leur propre gamme en marque de distributeur avec le même fabricant."
+       "ARMING, la marque propre d'Enveco, montre concrètement le travail de l'usine : quatre soins capillaires à statut fonctionnel MFDS pour le soulagement des symptômes de la chute des cheveux (trois produits de la gamme Cashmere et Deep Care Collagen Shampoo) et sept soins de la peau à statut fonctionnel MFDS lancés en 2026. ARMING est déjà vendue dans le cadre de contrats d'export à Singapour, aux Philippines, à Taïwan et en Malaisie. Les acheteurs peuvent commencer par les produits ARMING finis, puis développer leur propre gamme en marque de distributeur avec le même fabricant."
       ]
      }
     ]
@@ -1024,7 +1024,7 @@ export const armingPosts: BlogPost[] = [
      {
       "h": "La marca propia como prueba de capacidad",
       "p": [
-       "ARMING, la marca propia de Enveco, muestra en la práctica el trabajo de la fábrica: cuatro productos capilares con estatus funcional MFDS para el alivio de los síntomas de la caída del cabello (tres productos de la línea Cashmere y Deep Care Collagen Shampoo) y siete productos de cuidado facial con estatus funcional MFDS, lanzados en 2026. ARMING ya se vende mediante contratos de exportación en Singapur, Filipinas, Taiwán y Malasia. Los compradores pueden empezar con productos ARMING terminados y pasar después a su propia gama de marca blanca con el mismo fabricante."
+       "ARMING, la marca propia de Enveco, muestra en la práctica el trabajo de la fábrica: cuatro productos capilares con estatus funcional MFDS para el alivio de los síntomas de la caída del cabello (tres productos de la línea Cashmere y Deep Care Collagen Shampoo) y siete productos de cuidado facial con estatus funcional MFDS lanzados en 2026. ARMING ya se vende mediante contratos de exportación en Singapur, Filipinas, Taiwán y Malasia. Los compradores pueden empezar con productos ARMING terminados y pasar después a su propia gama de marca blanca con el mismo fabricante."
       ]
      }
     ]
@@ -1050,7 +1050,7 @@ export const armingPosts: BlogPost[] = [
      {
       "h": "A marca própria como prova de capacidade",
       "p": [
-       "A ARMING, marca própria da Enveco, mostra na prática o trabalho da fábrica: quatro produtos capilares com status funcional MFDS para o alívio dos sintomas da queda de cabelo (três produtos da linha Cashmere e Deep Care Collagen Shampoo) e sete produtos de skincare com status funcional MFDS, lançados em 2026. A ARMING já é vendida por meio de contratos de exportação em Singapura, nas Filipinas, em Taiwan e na Malásia. Os compradores podem começar com os produtos ARMING acabados e depois passar para uma linha própria em private label com o mesmo fabricante."
+       "A ARMING, marca própria da Enveco, mostra na prática o trabalho da fábrica: quatro produtos capilares com status funcional MFDS para o alívio dos sintomas da queda de cabelo (três produtos da linha Cashmere e Deep Care Collagen Shampoo) e sete produtos de skincare com status funcional MFDS lançados em 2026. A ARMING já é vendida por meio de contratos de exportação em Singapura, nas Filipinas, em Taiwan e na Malásia. Os compradores podem começar com os produtos ARMING acabados e depois passar para uma linha própria em private label com o mesmo fabricante."
       ]
      }
     ]
