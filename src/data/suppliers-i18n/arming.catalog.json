@@ -684,76 +684,121 @@
         "name": "ARMING Cashmere Natural Clinic Shampoo",
         "img": "/img/suppliers/arming/products/cashmere-natural-clinic-shampoo.png",
         "volume": "300 ml · 500 ml",
+        "certs": [
+          "MFDS functional: hair-loss symptom relief"
+        ],
         "actives": [
           "Coconut-derived surfactants",
           "pH 5.0–6.0",
-          "Cypress oil"
+          "Cypress oil",
+          "L-menthol 0.30%",
+          "Salicylic acid 0.25%",
+          "Dexpanthenol 0.20%"
         ],
         "activesI18n": {
           "ar": [
             "مواد سطحية مشتقة من جوز الهند",
             "درجة حموضة 5.0–6.0",
-            "زيت السرو"
+            "زيت السرو",
+            "إل-مينثول 0.30%",
+            "حمض الساليسيليك 0.25%",
+            "الديكسبانثينول 0.20%"
           ],
           "ru": [
             "ПАВ кокосового происхождения",
             "pH 5,0–6,0",
-            "Масло кипариса"
+            "Масло кипариса",
+            "L-ментол 0,30 %",
+            "Салициловая кислота 0,25 %",
+            "Декспантенол 0,20 %"
           ],
           "ko": [
             "코코넛 유래 계면활성제",
             "pH 5.0–6.0",
-            "편백 오일"
+            "편백 오일",
+            "엘-멘톨 0.30%",
+            "살리실릭애씨드 0.25%",
+            "덱스판테놀 0.20%"
           ],
           "zh": [
             "椰子来源表面活性剂",
             "pH 5.0–6.0",
-            "扁柏精油"
+            "扁柏精油",
+            "L-薄荷醇 0.30%",
+            "水杨酸 0.25%",
+            "右泛醇 0.20%"
           ],
           "ja": [
             "ココナッツ由来の洗浄成分",
             "pH 5.0–6.0",
-            "ヒノキ油"
+            "ヒノキ油",
+            "l-メントール 0.30%",
+            "サリチル酸 0.25%",
+            "デクスパンテノール 0.20%"
           ],
           "it": [
             "Tensioattivi di origine cocco",
             "pH 5,0–6,0",
-            "Olio di cipresso"
+            "Olio di cipresso",
+            "L-mentolo 0,30%",
+            "Acido salicilico 0,25%",
+            "Dexpantenolo 0,20%"
           ],
           "de": [
             "Tenside auf Kokosbasis",
             "pH 5,0–6,0",
-            "Zypressenöl"
+            "Zypressenöl",
+            "L-Menthol 0,30 %",
+            "Salicylsäure 0,25 %",
+            "Dexpanthenol 0,20 %"
           ],
           "fr": [
             "Tensioactifs d'origine coco",
             "pH 5,0–6,0",
-            "Huile de cyprès"
+            "Huile de cyprès",
+            "L-menthol 0,30 %",
+            "Acide salicylique 0,25 %",
+            "Dexpanthénol 0,20 %"
           ],
           "tr": [
             "Hindistan cevizi kaynaklı yüzey aktif maddeler",
             "pH 5,0–6,0",
-            "Servi yağı"
+            "Servi yağı",
+            "%0,30 l-mentol",
+            "%0,25 salisilik asit",
+            "%0,20 dekspantenol"
           ],
           "es": [
             "Tensioactivos de origen coco",
             "pH 5,0–6,0",
-            "Aceite de ciprés"
+            "Aceite de ciprés",
+            "L-mentol 0,30%",
+            "Ácido salicílico 0,25%",
+            "Dexpantenol 0,20%"
           ],
           "pt": [
             "Tensoativos derivados do coco",
             "pH 5,0–6,0",
-            "Óleo de cipreste"
+            "Óleo de cipreste",
+            "L-mentol 0,30%",
+            "Ácido salicílico 0,25%",
+            "Dexpantenol 0,20%"
           ],
           "he": [
             "פעילי שטח מקוקוס",
             "pH 5.0–6.0",
-            "שמן ברוש"
+            "שמן ברוש",
+            "L-מנתול 0.30%",
+            "חומצה סליצילית 0.25%",
+            "דקספנתנול 0.20%"
           ],
           "hi": [
             "नारियल से प्राप्त सर्फ़ेक्टेंट",
             "pH 5.0–6.0",
-            "सरू का तेल"
+            "सरू का तेल",
+            "L-मेन्थॉल 0.30%",
+            "सैलिसिलिक एसिड 0.25%",
+            "डेक्सपैन्थेनॉल 0.20%"
           ]
         }
       },
@@ -761,62 +806,107 @@
         "name": "ARMING Cashmere Natural Clinic Treatment",
         "img": "/img/suppliers/arming/products/cashmere-natural-clinic-treatment.png",
         "volume": "200 ml",
+        "certs": [
+          "MFDS functional: hair-loss symptom relief"
+        ],
         "actives": [
           "Weakly acidic",
-          "Scalp and hair"
+          "Scalp and hair",
+          "L-menthol 0.30%",
+          "Salicylic acid 0.25%",
+          "Dexpanthenol 0.20%"
         ],
         "activesI18n": {
           "ar": [
             "تركيبة ضعيفة الحموضة",
-            "فروة الرأس والشعر"
+            "فروة الرأس والشعر",
+            "إل-مينثول 0.30%",
+            "حمض الساليسيليك 0.25%",
+            "الديكسبانثينول 0.20%"
           ],
           "ru": [
             "Слабокислая формула",
-            "Кожа головы и волосы"
+            "Кожа головы и волосы",
+            "L-ментол 0,30 %",
+            "Салициловая кислота 0,25 %",
+            "Декспантенол 0,20 %"
           ],
           "ko": [
             "약산성",
-            "두피·모발 케어"
+            "두피·모발 케어",
+            "엘-멘톨 0.30%",
+            "살리실릭애씨드 0.25%",
+            "덱스판테놀 0.20%"
           ],
           "zh": [
             "弱酸性",
-            "头皮与头发"
+            "头皮与头发",
+            "L-薄荷醇 0.30%",
+            "水杨酸 0.25%",
+            "右泛醇 0.20%"
           ],
           "ja": [
             "弱酸性",
-            "頭皮と髪に"
+            "頭皮と髪に",
+            "l-メントール 0.30%",
+            "サリチル酸 0.25%",
+            "デクスパンテノール 0.20%"
           ],
           "it": [
             "Leggermente acido",
-            "Cuoio capelluto e capelli"
+            "Cuoio capelluto e capelli",
+            "L-mentolo 0,30%",
+            "Acido salicilico 0,25%",
+            "Dexpantenolo 0,20%"
           ],
           "de": [
             "Schwach sauer",
-            "Kopfhaut und Haar"
+            "Kopfhaut und Haar",
+            "L-Menthol 0,30 %",
+            "Salicylsäure 0,25 %",
+            "Dexpanthenol 0,20 %"
           ],
           "fr": [
             "Légèrement acide",
-            "Cuir chevelu et cheveux"
+            "Cuir chevelu et cheveux",
+            "L-menthol 0,30 %",
+            "Acide salicylique 0,25 %",
+            "Dexpanthénol 0,20 %"
           ],
           "tr": [
             "Hafif asidik",
-            "Saç derisi ve saç için"
+            "Saç derisi ve saç için",
+            "%0,30 l-mentol",
+            "%0,25 salisilik asit",
+            "%0,20 dekspantenol"
           ],
           "es": [
             "Ligeramente ácido",
-            "Cuero cabelludo y cabello"
+            "Cuero cabelludo y cabello",
+            "L-mentol 0,30%",
+            "Ácido salicílico 0,25%",
+            "Dexpantenol 0,20%"
           ],
           "pt": [
             "Levemente ácido",
-            "Couro cabeludo e cabelo"
+            "Couro cabeludo e cabelo",
+            "L-mentol 0,30%",
+            "Ácido salicílico 0,25%",
+            "Dexpantenol 0,20%"
           ],
           "he": [
             "חומציות קלה",
-            "לקרקפת ולשיער"
+            "לקרקפת ולשיער",
+            "L-מנתול 0.30%",
+            "חומצה סליצילית 0.25%",
+            "דקספנתנול 0.20%"
           ],
           "hi": [
             "हल्का अम्लीय",
-            "स्कैल्प और बाल"
+            "स्कैल्प और बाल",
+            "L-मेन्थॉल 0.30%",
+            "सैलिसिलिक एसिड 0.25%",
+            "डेक्सपैन्थेनॉल 0.20%"
           ]
         }
       },
@@ -824,90 +914,187 @@
         "name": "ARMING Cashmere Hair & Scalp Booster",
         "img": "/img/suppliers/arming/products/cashmere-hair-scalp-booster.png",
         "volume": "150 ml",
+        "certs": [
+          "MFDS functional: hair-loss symptom relief"
+        ],
         "actives": [
           "Cypress water 81%",
-          "Dexpanthenol",
-          "L-Menthol",
-          "Salicylic acid"
+          "Dexpanthenol 0.20%",
+          "L-Menthol 0.30%",
+          "Salicylic acid 0.25%",
+          "pH 5.5"
         ],
         "activesI18n": {
           "ar": [
             "ماء السرو 81%",
-            "الديكسبانثينول",
-            "إل-مينثول",
-            "حمض الساليسيليك"
+            "الديكسبانثينول 0.20%",
+            "إل-مينثول 0.30%",
+            "حمض الساليسيليك 0.25%",
+            "درجة حموضة 5.5"
           ],
           "ru": [
             "Вода кипариса 81 %",
-            "Декспантенол",
-            "L-ментол",
-            "Салициловая кислота"
+            "Декспантенол 0,20 %",
+            "L-ментол 0,30 %",
+            "Салициловая кислота 0,25 %",
+            "pH 5,5"
           ],
           "ko": [
             "편백수 81%",
-            "덱스판테놀",
-            "엘-멘톨",
-            "살리실릭애씨드"
+            "덱스판테놀 0.20%",
+            "엘-멘톨 0.30%",
+            "살리실릭애씨드 0.25%",
+            "pH 5.5"
           ],
           "zh": [
             "扁柏水 81%",
-            "右泛醇",
-            "L-薄荷醇",
-            "水杨酸"
+            "右泛醇 0.20%",
+            "L-薄荷醇 0.30%",
+            "水杨酸 0.25%",
+            "pH 5.5"
           ],
           "ja": [
             "ヒノキ水 81%",
-            "デクスパンテノール",
-            "l-メントール",
-            "サリチル酸"
+            "デクスパンテノール 0.20%",
+            "l-メントール 0.30%",
+            "サリチル酸 0.25%",
+            "pH 5.5"
           ],
           "it": [
             "Acqua di cipresso 81%",
-            "Dexpantenolo",
-            "L-mentolo",
-            "Acido salicilico"
+            "Dexpantenolo 0,20%",
+            "L-mentolo 0,30%",
+            "Acido salicilico 0,25%",
+            "pH 5,5"
           ],
           "de": [
             "Zypressenwasser 81 %",
-            "Dexpanthenol",
-            "L-Menthol",
-            "Salicylsäure"
+            "Dexpanthenol 0,20 %",
+            "L-Menthol 0,30 %",
+            "Salicylsäure 0,25 %",
+            "pH 5,5"
           ],
           "fr": [
             "Eau de cyprès 81 %",
-            "Dexpanthénol",
-            "L-menthol",
-            "Acide salicylique"
+            "Dexpanthénol 0,20 %",
+            "L-menthol 0,30 %",
+            "Acide salicylique 0,25 %",
+            "pH 5,5"
           ],
           "tr": [
             "%81 servi suyu",
-            "Dekspantenol",
-            "L-mentol",
-            "Salisilik asit"
+            "%0,20 dekspantenol",
+            "%0,30 l-mentol",
+            "%0,25 salisilik asit",
+            "pH 5,5"
           ],
           "es": [
             "Agua de ciprés 81%",
-            "Dexpantenol",
-            "L-mentol",
-            "Ácido salicílico"
+            "Dexpantenol 0,20%",
+            "L-mentol 0,30%",
+            "Ácido salicílico 0,25%",
+            "pH 5,5"
           ],
           "pt": [
             "Água de cipreste 81%",
-            "Dexpantenol",
-            "L-mentol",
-            "Ácido salicílico"
+            "Dexpantenol 0,20%",
+            "L-mentol 0,30%",
+            "Ácido salicílico 0,25%",
+            "pH 5,5"
           ],
           "he": [
             "מי ברוש 81%",
-            "דקספנתנול",
-            "L-מנתול",
-            "חומצה סליצילית"
+            "דקספנתנול 0.20%",
+            "L-מנתול 0.30%",
+            "חומצה סליצילית 0.25%",
+            "pH 5.5"
           ],
           "hi": [
             "सरू जल 81%",
-            "डेक्सपैन्थेनॉल",
-            "L-मेन्थॉल",
-            "सैलिसिलिक एसिड"
+            "डेक्सपैन्थेनॉल 0.20%",
+            "L-मेन्थॉल 0.30%",
+            "सैलिसिलिक एसिड 0.25%",
+            "pH 5.5"
+          ]
+        }
+      },
+      {
+        "name": "ARMING Deep Care Collagen Shampoo",
+        "img": "/img/suppliers/arming/products/deep-care-collagen-shampoo.png",
+        "volume": "500 ml",
+        "certs": [
+          "MFDS functional: hair-loss symptom relief"
+        ],
+        "actives": [
+          "Salicylic acid 0.20%",
+          "Dexpanthenol 0.20%",
+          "Niacinamide 0.10%"
+        ],
+        "activesI18n": {
+          "ar": [
+            "حمض الساليسيليك 0.20%",
+            "الديكسبانثينول 0.20%",
+            "نياسيناميد 0.10%"
+          ],
+          "ru": [
+            "Салициловая кислота 0,20 %",
+            "Декспантенол 0,20 %",
+            "Ниацинамид 0,10 %"
+          ],
+          "ko": [
+            "살리실릭애씨드 0.20%",
+            "덱스판테놀 0.20%",
+            "나이아신아마이드 0.10%"
+          ],
+          "zh": [
+            "水杨酸 0.20%",
+            "右泛醇 0.20%",
+            "烟酰胺 0.10%"
+          ],
+          "ja": [
+            "サリチル酸 0.20%",
+            "デクスパンテノール 0.20%",
+            "ナイアシンアミド 0.10%"
+          ],
+          "it": [
+            "Acido salicilico 0,20%",
+            "Dexpantenolo 0,20%",
+            "Niacinamide 0,10%"
+          ],
+          "de": [
+            "Salicylsäure 0,20 %",
+            "Dexpanthenol 0,20 %",
+            "Niacinamid 0,10 %"
+          ],
+          "fr": [
+            "Acide salicylique 0,20 %",
+            "Dexpanthénol 0,20 %",
+            "Niacinamide 0,10 %"
+          ],
+          "tr": [
+            "%0,20 salisilik asit",
+            "%0,20 dekspantenol",
+            "%0,10 niasinamid"
+          ],
+          "es": [
+            "Ácido salicílico 0,20%",
+            "Dexpantenol 0,20%",
+            "Niacinamida 0,10%"
+          ],
+          "pt": [
+            "Ácido salicílico 0,20%",
+            "Dexpantenol 0,20%",
+            "Niacinamida 0,10%"
+          ],
+          "he": [
+            "חומצה סליצילית 0.20%",
+            "דקספנתנול 0.20%",
+            "ניאצינמיד 0.10%"
+          ],
+          "hi": [
+            "सैलिसिलिक एसिड 0.20%",
+            "डेक्सपैन्थेनॉल 0.20%",
+            "नियासिनामाइड 0.10%"
           ]
         }
       },
