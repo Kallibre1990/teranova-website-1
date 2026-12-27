@@ -4073,12 +4073,22 @@ export const suppliers: SupplierProfile[] = [
        _MAIL_CRM/contacts/yuhwa-co-kr/КАРТОЧКА.md (TN-0403). Сверка материалов
        против эталона — T-20261216-021 (_MATERIALY_POSTAVSHCHIKOV/Yuhwa/2026-12-17/
        SVERKA_T-20261216-021.md). Цены и MOQ не публикуются ни на одном языке.
-       Логотип отдельным ассетом поставщик не присылал — вырезан из обложки
-       YUHWA_Product_Catalog_V8.pdf (официальный материал бренда). Один из 11
-       присланных packshot-ов (общий кадр Hot Solution Cream) снят на сером
-       студийном фоне, не на белом, и не использован в каталоге — товар показан
-       без фото, как и PGA Glitter Perm, на который фото не присылали. */
+       Логотип — реальный бренд-логотип (D+S), вырезан из обложки
+       YUHWA_Product_Catalog_V8.pdf и обложки YUHWA_Company_Introduction_EN.pdf
+       (официальные материалы бренда), фон сделан прозрачным. Фото Hot Solution
+       Cream — отдельный packshot на сером студийном фоне, прислан брендом
+       (핫솔루션 뉴디자인 전체샷.png). Три варианта PGA Glitter Perm (healthy /
+       damaged / helper) вырезаны из YUHWA_Company_Introduction_EN.pdf, стр.
+       29–31, на чистом фоне без текста брошюры (T-20261218-004, HQ 27.12.2026).
+       Галерея — фирменные фото брендовой фотосъёмки из того же каталога V8
+       (обложка-лайнап, PGA Recovery Shampoo/Travel Kit/Serum Plus). */
     logoUrl: '/img/suppliers/doctors-secret/brand/logo.png',
+    gallery: [
+      '/img/suppliers/doctors-secret/gallery/lineup-cover.png',
+      '/img/suppliers/doctors-secret/gallery/recovery-shampoo-splash.png',
+      '/img/suppliers/doctors-secret/gallery/recovery-travel-kit-drop.png',
+      '/img/suppliers/doctors-secret/gallery/recovery-serum-plus-drop.png',
+    ],
     catalog: doctorsSecretCatalog,
     termsFile: { ru: '/docs/doctors-secret-terms-ru.pdf', en: '/docs/doctors-secret-terms-en.pdf', ko: '/docs/doctors-secret-terms-ko.pdf', zh: '/docs/doctors-secret-terms-zh.pdf', ja: '/docs/doctors-secret-terms-ja.pdf', it: '/docs/doctors-secret-terms-it.pdf', de: '/docs/doctors-secret-terms-de.pdf', fr: '/docs/doctors-secret-terms-fr.pdf', tr: '/docs/doctors-secret-terms-tr.pdf', es: '/docs/doctors-secret-terms-es.pdf', pt: '/docs/doctors-secret-terms-pt.pdf', he: '/docs/doctors-secret-terms-he.pdf', hi: '/docs/doctors-secret-terms-hi.pdf', ar: '/docs/doctors-secret-terms-ar.pdf' },
     presFile: { ru: '/docs/doctors-secret-presentation-ru.pdf', en: '/docs/doctors-secret-presentation-en.pdf', ko: '/docs/doctors-secret-presentation-ko.pdf', zh: '/docs/doctors-secret-presentation-zh.pdf', ja: '/docs/doctors-secret-presentation-ja.pdf', it: '/docs/doctors-secret-presentation-it.pdf', de: '/docs/doctors-secret-presentation-de.pdf', fr: '/docs/doctors-secret-presentation-fr.pdf', tr: '/docs/doctors-secret-presentation-tr.pdf', es: '/docs/doctors-secret-presentation-es.pdf', pt: '/docs/doctors-secret-presentation-pt.pdf', he: '/docs/doctors-secret-presentation-he.pdf', hi: '/docs/doctors-secret-presentation-hi.pdf', ar: '/docs/doctors-secret-presentation-ar.pdf' },
