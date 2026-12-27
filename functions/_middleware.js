@@ -19,7 +19,8 @@ const WWW_HOST = `www.${CANONICAL_HOST}`;
 // Pages-кэш переживает деплой без явной очистки, а purge_cache агентам
 // недоступен (T-20261129-061) — поэтому эти два пути и их потомков режем
 // здесь, до context.next(), отдельно от канонического редиректа выше.
-const RETIRED_TONEVER_PATH = /^\/(ja\/)?catalog\/tonever(\/|$)/;
+// Статьи о марке на ru и ja сняты тем же решением и режутся здесь же.
+const RETIRED_TONEVER_PATH = /^\/(ja\/)?(catalog\/tonever(\/|$)|blog\/tonever-)/;
 
 export async function onRequest(context) {
   try {
