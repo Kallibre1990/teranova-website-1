@@ -28,8 +28,16 @@
     ],
     "lines": [
       {
-        "name": "Drop Series",
-        "note": "각각 다른 고민을 겨냥한 세 가지 고농축 앰플입니다. 루미드롭은 톤과 윤기, 리젠드롭은 피부 장벽과 재생, 하이드라드롭은 진정과 수분 유지를 담당합니다. 반드시 함께 써야 하는 세트가 아니라, 필요한 하나를 고르고 이후에 나머지를 더하는 구조입니다. 세 제품 모두 인공 향료를 넣지 않았습니다."
+        "name": "Niacinamide Lumi Drop",
+        "note": "Niacinamide Lumi Drop — 쌀겨수 베이스에 나이아신아마이드 50,000ppm을 담은 30ml 단일 활성 성분 드롭, 톤 개선과 광채를 위한 제품입니다."
+      },
+      {
+        "name": "PDRN Regen Drop",
+        "note": "PDRN Regen Drop — 인삼수 베이스에 PDRN(소듐디엔에이) 15,000ppm을 담은 30ml 단일 활성 성분 드롭, 피부 장벽 지지와 재생을 위한 제품입니다."
+      },
+      {
+        "name": "Hyaluronic Hydra Drop",
+        "note": "Hyaluronic Hydra Drop — 녹차수 베이스에 소듐하이알루로네이트 5,008ppm을 담은 30ml 단일 활성 성분 드롭, 진정과 보습을 위한 제품입니다."
       }
     ],
     "tech": [

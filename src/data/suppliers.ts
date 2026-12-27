@@ -1251,6 +1251,11 @@ export interface SupplierProfile {
   photoSizeExceptions?: Record<string, string>;
   /* Certifications/registrations declared by the company (shown with a caveat). */
   certs?: string[];
+  /* Translated display text for certs (e.g. a bare "0.00" needs a per-language
+   * caption such as "Skin irritation index 0.00") — same contract as catalog
+   * items' certsI18n. Optional: other suppliers' plain cert labels are
+   * untranslated technical names (ISO 9001, CPNP…) and render unchanged. */
+  certsI18n?: Partial<Record<Lang, string[]>>;
   /* Downloadable terms sheet (per language, path under /public). */
   termsFile?: Partial<Record<Lang, string>>;
   priceFile?: Partial<Record<Lang, string>>;
@@ -3185,8 +3190,15 @@ export const suppliers: SupplierProfile[] = [
     /* 0,00 — индекс раздражения по трём продуктам серии Drop из бренд-бука
        компании: Корейский институт дерматологических наук, закрытый патч-тест
        24 часа, ноябрь 2025. Копии протоколов у нас пока нет, поэтому подпись
-       под знаком говорит «по результатам испытаний», а не «копии у нас». */
-    certs: ['0,00'],
+       под знаком говорит «по результатам испытаний», а не «копии у нас».
+       HQ-замечание 27.12.2026: голый «0,00» без подписи непонятен — certsI18n
+       даёт читаемую подпись на каждом языке вместо технического числа. */
+    certs: ['Skin irritation index 0.00'],
+    certsI18n: {
+      ru: ['Индекс раздражения 0,00'], en: ['Skin irritation index 0.00'], ko: ['피부 자극지수 0.00'], zh: ['皮肤刺激指数 0.00'], ja: ['皮膚刺激指数0.00'],
+      it: ['Indice di irritazione cutanea 0,00'], de: ['Hautirritationsindex 0,00'], fr: ["Indice d'irritation cutanée 0,00"], tr: ['Cilt irritasyon indeksi 0,00'],
+      es: ['Índice de irritación cutánea 0,00'], pt: ['Índice de irritação cutânea 0,00'], he: ['מדד גירוי עור 0.00'], hi: ['त्वचा जलन सूचकांक 0.00'], ar: ['مؤشر تهيّج الجلد 0.00'],
+    },
     /* priceFile нет: розничные цены из бренд-бука внутрикорейские, а вопрос о
        публикации экспортного прайса задан компании 05.09.2026 по R-022. */
     termsFile: {
@@ -4644,10 +4656,39 @@ export const visibleSuppliers = suppliers.filter((s) => !isHiddenSupplier(s.slug
 export interface SupplierLineItem {
   name: string;
   img?: string;
+  /** A second photo of the same SKU (e.g. the plain bottle, next to the hero shot). */
+  img2?: string;
+  /** A brand lifestyle/ingredient photo, people- and booth-free (docs/IMAGERY.md). */
+  gallery?: string;
   volume?: string;
   volumeI18n?: Partial<Record<Lang, string>>;
   price?: string;
   certs?: string[];
+  certsI18n?: Partial<Record<Lang, string[]>>;
+}
+/** A single named active with its stated concentration, e.g. {name: 'Niacinamide', value: '50,000 ppm'}. */
+export interface SupplierLineActive {
+  name: string;
+  value: string;
+}
+/** Structured single-product detail content (purpose/actives/usage/INCI/specs/test/price),
+ * used instead of a plain `about` wall of text on a one-item line page. Optional: a line
+ * page without `detail` renders the original `about`-paragraphs layout unchanged. */
+export interface SupplierLineDetail {
+  purpose_h: string;
+  purpose: string;
+  actives_h: string;
+  actives: SupplierLineActive[];
+  usage_h: string;
+  usage: string;
+  inci_h: string;
+  inci: string;
+  specs_h: string;
+  specs: string[];
+  test_h: string;
+  test: string;
+  price_h: string;
+  price: string;
 }
 export interface SupplierLineContent {
   seoTitle: string;
@@ -4655,6 +4696,9 @@ export interface SupplierLineContent {
   tagline: string;
   about: string[];
   itemNotes: string[];
+  detail?: SupplierLineDetail;
+  /** Heading for the "other products from this supplier" cross-link block. */
+  otherProductsHeading?: string;
 }
 export interface SupplierLinePage {
   slug: string;
@@ -4664,6 +4708,9 @@ export interface SupplierLinePage {
   lineName?: string;
   items: SupplierLineItem[];
   i18n: Partial<Record<Lang, SupplierLineContent>>;
+  /** Opt-in: show links to this supplier's other line pages at the bottom.
+   * Off by default so existing multi-item line pages render unchanged. */
+  relatedLinks?: boolean;
 }
 export const linePageContent = (p: SupplierLinePage, lang: Lang): SupplierLineContent => localizedContent(p.i18n, lang, `catalog/${p.supplierSlug}/${p.slug}`);
 

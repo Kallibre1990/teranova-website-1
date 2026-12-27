@@ -619,7 +619,7 @@ function monogram(name: string): string {
     <section class="sp-sec">
       <div class="wrap sp-narrow">
         <span class="sp-lvl">{c.ui.certs_h}</span>
-        <ul class="sp-certs">{profile.certs.map((cert) => <li>{cert}</li>)}</ul>
+        <ul class="sp-certs">{catalogList(profile.certs, profile.certsI18n, lang).map((cert) => <li>{cert}</li>)}</ul>
         {c.ui.certs_note && <p class="sp-certs__note">{c.ui.certs_note}</p>}
       </div>
     </section>

@@ -28,8 +28,16 @@
     ],
     "lines": [
       {
-        "name": "Drop Series",
-        "note": "Three concentrated ampoules, each for its own concern. Lumi Drop works on an even tone and radiance, Regen Drop on the skin barrier and renewal, Hydra Drop on soothing and holding moisture. They are not sold as a compulsory routine: the buyer takes the one that answers their concern and adds the others as needed. All three contain no artificial fragrance."
+        "name": "Niacinamide Lumi Drop",
+        "note": "Niacinamide Lumi Drop: a 30 ml single-active drop with niacinamide at 50,000 ppm on a rice-bran water base, for an even tone and radiance."
+      },
+      {
+        "name": "PDRN Regen Drop",
+        "note": "PDRN Regen Drop: a 30 ml single-active drop with PDRN (sodium DNA) at 15,000 ppm on a ginseng-root water base, for skin-barrier support and renewal."
+      },
+      {
+        "name": "Hyaluronic Hydra Drop",
+        "note": "Hyaluronic Hydra Drop: a 30 ml single-active drop with sodium hyaluronate at 5,008 ppm on a green-tea water base, for soothing and hydration."
       }
     ],
     "tech": [

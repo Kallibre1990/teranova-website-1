@@ -28,8 +28,16 @@
     ],
     "lines": [
       {
-        "name": "Drop Series",
-        "note": "Drei konzentrierte Ampullen, jede für ihr eigenes Thema. Lumi Drop arbeitet an einen ebenmäßigen Teint und Ausstrahlung, Regen Drop an der Hautbarriere und der Erneuerung, Hydra Drop beruhigt und hält Feuchtigkeit. Sie werden nicht als Pflichtroutine verkauft: Die Kundin nimmt die eine, die ihrem Anliegen entspricht, und ergänzt die übrigen bei Bedarf. Alle drei enthalten keinen künstlichen Duftstoff."
+        "name": "Niacinamide Lumi Drop",
+        "note": "Niacinamide Lumi Drop: ein 30-ml-Einzelwirkstoff-Tropfen mit Niacinamid in 50 000 ppm auf Reiskleiewasser-Basis, für einen ebenmäßigen Teint und Strahlkraft."
+      },
+      {
+        "name": "PDRN Regen Drop",
+        "note": "PDRN Regen Drop: ein 30-ml-Einzelwirkstoff-Tropfen mit PDRN (Natrium-DNA) in 15 000 ppm auf Ginsengwurzelwasser-Basis, zur Unterstützung und Erneuerung der Hautbarriere."
+      },
+      {
+        "name": "Hyaluronic Hydra Drop",
+        "note": "Hyaluronic Hydra Drop: ein 30-ml-Einzelwirkstoff-Tropfen mit Natriumhyaluronat in 5 008 ppm auf Grüntee-Wasser-Basis, zur Beruhigung und Feuchtigkeitsversorgung."
       }
     ],
     "tech": [

@@ -28,8 +28,16 @@
     ],
     "lines": [
       {
-        "name": "Drop Series",
-        "note": "三款高浓度安瓶，各自针对不同问题。Lumi Drop 处理肤色与光泽，Regen Drop 面向皮肤屏障与修护，Hydra Drop 负责舒缓与保湿。它们并非必须成套使用：消费者先选择对应自己问题的一款，再按需要添加其余产品。三款均不添加人工香料。"
+        "name": "Niacinamide Lumi Drop",
+        "note": "Niacinamide Lumi Drop——以米糠水为基底、含烟酰胺50 000ppm的30毫升单一活性成分精华滴剂，用于改善肤色和提亮光泽。"
+      },
+      {
+        "name": "PDRN Regen Drop",
+        "note": "PDRN Regen Drop——以人参根水为基底、含PDRN（DNA钠）15 000ppm的30毫升单一活性成分精华滴剂，用于支持和修护肌肤屏障。"
+      },
+      {
+        "name": "Hyaluronic Hydra Drop",
+        "note": "Hyaluronic Hydra Drop——以绿茶水为基底、含透明质酸钠5 008ppm的30毫升单一活性成分精华滴剂，用于舒缓和保湿。"
       }
     ],
     "tech": [

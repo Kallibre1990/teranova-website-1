@@ -28,8 +28,16 @@
     ],
     "lines": [
       {
-        "name": "Drop Series",
-        "note": "それぞれ異なる悩みに向けた 3 種類の高濃度アンプルです。Lumi Drop は均一なトーンとツヤ、Regen Drop は肌バリアと再生、Hydra Drop は鎮静と水分保持を担います。必ずセットで使う設計ではなく、自分の悩みに合う 1 本を選び、必要に応じて他を加える構成です。3 品目とも人工香料は使用していません。"
+        "name": "Niacinamide Lumi Drop",
+        "note": "Niacinamide Lumi Drop——米ぬか水ベースにナイアシンアミド50,000ppmを配合した30mlの単一有効成分ドロップ。トーンアップとツヤのための処方です。"
+      },
+      {
+        "name": "PDRN Regen Drop",
+        "note": "PDRN Regen Drop——人参水ベースにPDRN(DNAナトリウム)15,000ppmを配合した30mlの単一有効成分ドロップ。肌バリアのサポートと再生のための処方です。"
+      },
+      {
+        "name": "Hyaluronic Hydra Drop",
+        "note": "Hyaluronic Hydra Drop——緑茶水ベースにヒアルロン酸Na 5,008ppmを配合した30mlの単一有効成分ドロップ。鎮静と保湿のための処方です。"
       }
     ],
     "tech": [

@@ -28,8 +28,16 @@
     ],
     "lines": [
       {
-        "name": "Drop Series",
-        "note": "Tre fiale concentrate, ciascuna per la propria esigenza. Lumi Drop lavora su un tono uniforme e la luminosità, Regen Drop sulla barriera cutanea e il rinnovamento, Hydra Drop lenisce e trattiene l'idratazione. Non sono vendute come una routine obbligatoria: l'acquirente sceglie quella che risponde alla sua esigenza e aggiunge le altre quando servono. Tutte e tre sono senza profumazione artificiale."
+        "name": "Niacinamide Lumi Drop",
+        "note": "Niacinamide Lumi Drop: una goccia monoattivo da 30 ml con niacinamide al 50 000 ppm su base di acqua di crusca di riso, per un incarnato uniforme e luminoso."
+      },
+      {
+        "name": "PDRN Regen Drop",
+        "note": "PDRN Regen Drop: una goccia monoattivo da 30 ml con PDRN (DNA sodico) al 15 000 ppm su base di acqua di radice di ginseng, per il supporto e il rinnovamento della barriera cutanea."
+      },
+      {
+        "name": "Hyaluronic Hydra Drop",
+        "note": "Hyaluronic Hydra Drop: una goccia monoattivo da 30 ml con sodio ialuronato al 5 008 ppm su base di acqua di tè verde, per lenire e idratare."
       }
     ],
     "tech": [

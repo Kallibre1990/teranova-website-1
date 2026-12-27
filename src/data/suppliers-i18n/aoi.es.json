@@ -28,8 +28,16 @@
     ],
     "lines": [
       {
-        "name": "Drop Series",
-        "note": "Tres ampollas concentradas, cada una para su propia preocupación. Lumi Drop trabaja un tono uniforme y la luminosidad, Regen Drop la barrera cutánea y la renovación, Hydra Drop calma y retiene la hidratación. No se venden como una rutina obligatoria: el comprador toma la que responde a su preocupación y añade las demás cuando las necesita. Las tres son sin fragancia artificial."
+        "name": "Niacinamide Lumi Drop",
+        "note": "Niacinamide Lumi Drop: una gota monoactiva de 30 ml con niacinamida al 50 000 ppm sobre una base de agua de salvado de arroz, para un tono uniforme y luminoso."
+      },
+      {
+        "name": "PDRN Regen Drop",
+        "note": "PDRN Regen Drop: una gota monoactiva de 30 ml con PDRN (ADN sódico) al 15 000 ppm sobre una base de agua de raíz de ginseng, para apoyar y renovar la barrera cutánea."
+      },
+      {
+        "name": "Hyaluronic Hydra Drop",
+        "note": "Hyaluronic Hydra Drop: una gota monoactiva de 30 ml con hialuronato de sodio al 5 008 ppm sobre una base de agua de té verde, para calmar e hidratar."
       }
     ],
     "tech": [

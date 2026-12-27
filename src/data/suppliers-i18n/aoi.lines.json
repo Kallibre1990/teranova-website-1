@@ -4,184 +4,567 @@
     "supplierSlug": "aoi",
     "category": "cosmetics",
     "lineName": "Niacinamide Lumi Drop",
+    "relatedLinks": true,
     "items": [
       {
         "name": "Niacinamide Lumi Drop",
         "img": "/img/suppliers/aoi/products/lumi-drop-hero.png",
+        "img2": "/img/suppliers/aoi/products/lumi-drop.png",
+        "gallery": "/img/suppliers/aoi/gallery/lumi-drop-rice.jpg",
         "volume": "30 ml",
         "certs": [
-          "0,00"
-        ]
+          "Skin irritation index 0.00"
+        ],
+        "certsI18n": {
+          "ru": [
+            "Индекс раздражения 0,00"
+          ],
+          "en": [
+            "Skin irritation index 0.00"
+          ],
+          "ko": [
+            "피부 자극지수 0.00"
+          ],
+          "zh": [
+            "皮肤刺激指数 0.00"
+          ],
+          "ja": [
+            "皮膚刺激指数0.00"
+          ],
+          "it": [
+            "Indice di irritazione cutanea 0,00"
+          ],
+          "de": [
+            "Hautirritationsindex 0,00"
+          ],
+          "fr": [
+            "Indice d'irritation cutanée 0,00"
+          ],
+          "tr": [
+            "Cilt irritasyon indeksi 0,00"
+          ],
+          "es": [
+            "Índice de irritación cutánea 0,00"
+          ],
+          "pt": [
+            "Índice de irritação cutânea 0,00"
+          ],
+          "he": [
+            "מדד גירוי עור 0.00"
+          ],
+          "hi": [
+            "त्वचा जलन सूचकांक 0.00"
+          ],
+          "ar": [
+            "مؤشر تهيّج الجلد 0.00"
+          ]
+        }
       }
     ],
     "i18n": {
       "ru": {
         "seoTitle": "aoi Niacinamide Lumi Drop — ниацинамид 50 000 ppm · Teranova",
-        "seoDesc": "Niacinamide Lumi Drop — капли 30 мл с ниацинамидом 50 000 ppm на основе рисовой воды, для ровного тона и сияния. Оптовые поставки из Кореи через Teranova.",
-        "tagline": "Один активный компонент высокой концентрации, заявленный в ppm",
+        "seoDesc": "Niacinamide Lumi Drop — ампула 30 мл с ниацинамидом 50 000 ppm на основе рисовой воды, для ровного тона и сияния. Оптовые поставки из Кореи через Teranova.",
+        "tagline": "Высокая концентрация ниацинамида для ровного тона и сияния",
         "about": [
-          "Niacinamide Lumi Drop — одна из трёх монокомпонентных формул серии Drop марки aoi: каждая капля концентрируется на одном компоненте и указывает его точный уровень в ppm, а не смешивает несколько активов в низких, не раскрытых дозах. Niacinamide Lumi Drop — капли 30 мл с ниацинамидом 50 000 ppm на основе рисовой воды, для ровного тона и сияния. Наносить несколько капель на очищенную и тонизированную кожу утром и вечером, вбить подушечками пальцев и продолжить уходом следующего шага.",
-          "Полный состав (INCI): Rice Bran Water, Water, Yeast/Rice Ferment Filtrate, Glycerin, Niacinamide (50,000 ppm), Butylene Glycol, 1,2-Hexanediol, Meadowfoam Seed Oil, Pentylene Glycol, Glyceryl Glucoside, Arginine, Carbomer, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Xanthan Gum, Disodium EDTA, Glucose. Срок годности: 3 года до вскрытия, 12 месяцев после вскрытия. Закрытый патч-тест корейского института дерматологических исследований (ноябрь 2025) зафиксировал индекс раздражения 0,00 по всем трём продуктам серии Drop — классифицировано как не вызывающее раздражения."
+          "Niacinamide Lumi Drop — ампула 30 мл с ниацинамидом 50 000 ppm на основе рисовой воды, для ровного тона и сияния."
         ],
         "itemNotes": [
-          "Один активный компонент высокой концентрации, заявленный в ppm."
-        ]
+          "Высокая концентрация ниацинамида для ровного тона и сияния."
+        ],
+        "otherProductsHeading": "Другие продукты aoi",
+        "detail": {
+          "purpose_h": "Для чего",
+          "purpose": "Niacinamide Lumi Drop — ампула 30 мл с ниацинамидом 50 000 ppm на основе рисовой воды, для ровного тона и сияния.",
+          "actives_h": "Ключевые компоненты",
+          "actives": [
+            {
+              "name": "Niacinamide",
+              "value": "50,000 ppm"
+            }
+          ],
+          "usage_h": "Как применять",
+          "usage": "Наносить несколько капель на очищенную и тонизированную кожу утром и вечером, вбить подушечками пальцев и продолжить уходом следующего шага.",
+          "inci_h": "Полный состав (INCI)",
+          "inci": "Rice Bran Water, Water, Yeast/Rice Ferment Filtrate, Glycerin, Niacinamide (50,000 ppm), Butylene Glycol, 1,2-Hexanediol, Meadowfoam Seed Oil, Pentylene Glycol, Glyceryl Glucoside, Arginine, Carbomer, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Xanthan Gum, Disodium EDTA, Glucose",
+          "specs_h": "Характеристики",
+          "specs": [
+            "Объём: 30 мл",
+            "Срок годности: 3 года до вскрытия, 12 месяцев после вскрытия."
+          ],
+          "test_h": "Тест на раздражение",
+          "test": "Закрытый патч-тест Корейского института дерматологических исследований (ноябрь 2025) зафиксировал для этого продукта индекс раздражения 0,00 — самый низкий показатель шкалы.",
+          "price_h": "Цена",
+          "price": "По запросу"
+        }
       },
       "en": {
         "seoTitle": "aoi Niacinamide Lumi Drop — 50,000 ppm single-active drop · Teranova",
         "seoDesc": "Niacinamide Lumi Drop: a 30 ml single-active drop with niacinamide at 50,000 ppm on a rice-bran water base, for an even tone and radiance. Wholesale from Korea through Teranova.",
-        "tagline": "A single high-dose active, declared in ppm",
+        "tagline": "High-dose niacinamide for an even tone and radiance",
         "about": [
-          "Niacinamide Lumi Drop is one of three single-active formulas in aoi's Drop series: each Drop concentrates on one ingredient and states its exact level in ppm, rather than blending several actives at lower, undeclared doses. Niacinamide Lumi Drop: a 30 ml single-active drop with niacinamide at 50,000 ppm on a rice-bran water base, for an even tone and radiance. Apply a few drops onto cleansed, toned skin morning and evening, pat in and follow with the next step of the routine.",
-          "Full INCI: Rice Bran Water, Water, Yeast/Rice Ferment Filtrate, Glycerin, Niacinamide (50,000 ppm), Butylene Glycol, 1,2-Hexanediol, Meadowfoam Seed Oil, Pentylene Glycol, Glyceryl Glucoside, Arginine, Carbomer, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Xanthan Gum, Disodium EDTA, Glucose. Shelf life: 3 years unopened, 12 months after opening. A closed patch test by a Korean dermatology research institute (November 2025) recorded an irritation index of 0.00 across the three Drop products, classified as non-irritating."
+          "Niacinamide Lumi Drop: a 30 ml single-active drop with niacinamide at 50,000 ppm on a rice-bran water base, for an even tone and radiance."
         ],
         "itemNotes": [
-          "A single high-dose active, declared in ppm."
-        ]
+          "High-dose niacinamide for an even tone and radiance."
+        ],
+        "otherProductsHeading": "More from aoi",
+        "detail": {
+          "purpose_h": "What it's for",
+          "purpose": "Niacinamide Lumi Drop: a 30 ml single-active drop with niacinamide at 50,000 ppm on a rice-bran water base, for an even tone and radiance.",
+          "actives_h": "Key actives",
+          "actives": [
+            {
+              "name": "Niacinamide",
+              "value": "50,000 ppm"
+            }
+          ],
+          "usage_h": "How to use",
+          "usage": "Apply a few drops onto cleansed, toned skin morning and evening, pat in and follow with the next step of the routine.",
+          "inci_h": "Full INCI",
+          "inci": "Rice Bran Water, Water, Yeast/Rice Ferment Filtrate, Glycerin, Niacinamide (50,000 ppm), Butylene Glycol, 1,2-Hexanediol, Meadowfoam Seed Oil, Pentylene Glycol, Glyceryl Glucoside, Arginine, Carbomer, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Xanthan Gum, Disodium EDTA, Glucose",
+          "specs_h": "Specifications",
+          "specs": [
+            "Volume: 30 ml",
+            "Shelf life: 3 years unopened, 12 months after opening."
+          ],
+          "test_h": "Irritation test",
+          "test": "A closed patch test by a Korean dermatology research institute (November 2025) recorded an irritation index of 0.00 for this product — the lowest point on the scale.",
+          "price_h": "Price",
+          "price": "On request"
+        }
       },
       "ko": {
         "seoTitle": "aoi Niacinamide Lumi Drop — 나이아신아마이드 50,000ppm · Teranova",
         "seoDesc": "Niacinamide Lumi Drop — 쌀겨수 베이스에 나이아신아마이드 50,000ppm을 담은 30ml 단일 활성 성분 드롭, 톤 개선과 광채를 위한 제품입니다. Teranova를 통한 한국발 도매 공급.",
-        "tagline": "ppm으로 명시한 고농축 단일 활성 성분",
+        "tagline": "톤 개선과 광채를 위한 고농축 나이아신아마이드",
         "about": [
-          "Niacinamide Lumi Drop는 aoi Drop 시리즈의 세 가지 단일 활성 성분 제품 중 하나로, 여러 활성 성분을 낮은 비공개 농도로 섞는 대신 하나의 성분을 선택해 정확한 ppm 수치로 밝힙니다. Niacinamide Lumi Drop — 쌀겨수 베이스에 나이아신아마이드 50,000ppm을 담은 30ml 단일 활성 성분 드롭, 톤 개선과 광채를 위한 제품입니다. 세안 후 토너 단계 다음, 아침저녁으로 몇 방울을 바르고 가볍게 두드려 흡수시킨 뒤 다음 단계로 이어가세요.",
-          "전성분(INCI): Rice Bran Water, Water, Yeast/Rice Ferment Filtrate, Glycerin, Niacinamide (50,000 ppm), Butylene Glycol, 1,2-Hexanediol, Meadowfoam Seed Oil, Pentylene Glycol, Glyceryl Glucoside, Arginine, Carbomer, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Xanthan Gum, Disodium EDTA, Glucose. 사용기한: 미개봉 3년, 개봉 후 12개월. 한국 피부과학연구기관의 밀폐 첩포 시험(2025년 11월)에서 Drop 시리즈 세 제품 모두 자극지수 0.00으로 비자극으로 분류되었습니다."
+          "Niacinamide Lumi Drop — 쌀겨수 베이스에 나이아신아마이드 50,000ppm을 담은 30ml 단일 활성 성분 드롭, 톤 개선과 광채를 위한 제품입니다."
         ],
         "itemNotes": [
-          "ppm으로 명시한 고농축 단일 활성 성분."
-        ]
+          "톤 개선과 광채를 위한 고농축 나이아신아마이드."
+        ],
+        "otherProductsHeading": "aoi의 다른 제품",
+        "detail": {
+          "purpose_h": "효능",
+          "purpose": "Niacinamide Lumi Drop — 쌀겨수 베이스에 나이아신아마이드 50,000ppm을 담은 30ml 단일 활성 성분 드롭, 톤 개선과 광채를 위한 제품입니다.",
+          "actives_h": "핵심 성분",
+          "actives": [
+            {
+              "name": "Niacinamide",
+              "value": "50,000 ppm"
+            }
+          ],
+          "usage_h": "사용 방법",
+          "usage": "세안 후 토너 단계 다음, 아침저녁으로 몇 방울을 바르고 가볍게 두드려 흡수시킨 뒤 다음 단계로 이어가세요.",
+          "inci_h": "전성분(INCI)",
+          "inci": "Rice Bran Water, Water, Yeast/Rice Ferment Filtrate, Glycerin, Niacinamide (50,000 ppm), Butylene Glycol, 1,2-Hexanediol, Meadowfoam Seed Oil, Pentylene Glycol, Glyceryl Glucoside, Arginine, Carbomer, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Xanthan Gum, Disodium EDTA, Glucose",
+          "specs_h": "제품 정보",
+          "specs": [
+            "용량: 30ml",
+            "사용기한: 미개봉 3년, 개봉 후 12개월."
+          ],
+          "test_h": "자극 테스트",
+          "test": "한국 피부과학연구기관의 밀폐 첩포 시험(2025년 11월)에서 이 제품의 자극지수는 0.00으로, 척도상 가장 낮은 수치를 기록했습니다.",
+          "price_h": "가격",
+          "price": "요청 시 안내"
+        }
       },
       "zh": {
         "seoTitle": "aoi Niacinamide Lumi Drop — 烟酰胺 50 000 ppm · Teranova",
         "seoDesc": "Niacinamide Lumi Drop——以米糠水为基底、含烟酰胺50 000ppm的30毫升单一活性成分精华滴剂，用于改善肤色和提亮光泽。 Teranova 提供韩国直供批发。",
-        "tagline": "以ppm标明浓度的单一高浓度活性成分",
+        "tagline": "高浓度烟酰胺，改善肤色，提亮光泽",
         "about": [
-          "Niacinamide Lumi Drop是aoi Drop系列三款单一活性成分配方之一：每款Drop只专注于一种成分，并以精确的ppm数值标明含量，而不是以未标明的低浓度混合多种活性成分。 Niacinamide Lumi Drop——以米糠水为基底、含烟酰胺50 000ppm的30毫升单一活性成分精华滴剂，用于改善肤色和提亮光泽。 洁面爽肤后，早晚各取数滴涂于肌肤，轻拍吸收，再进行护肤程序的下一步。",
-          "全成分（INCI）： Rice Bran Water, Water, Yeast/Rice Ferment Filtrate, Glycerin, Niacinamide (50,000 ppm), Butylene Glycol, 1,2-Hexanediol, Meadowfoam Seed Oil, Pentylene Glycol, Glyceryl Glucoside, Arginine, Carbomer, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Xanthan Gum, Disodium EDTA, Glucose. 保质期：未开封3年，开封后12个月。 韩国皮肤科研究机构于2025年11月进行的封闭式贴肤测试显示，Drop系列三款产品的刺激指数均为0.00，归类为无刺激性。"
+          "Niacinamide Lumi Drop——以米糠水为基底、含烟酰胺50 000ppm的30毫升单一活性成分精华滴剂，用于改善肤色和提亮光泽。"
         ],
         "itemNotes": [
-          "以ppm标明浓度的单一高浓度活性成分."
-        ]
+          "高浓度烟酰胺，改善肤色，提亮光泽."
+        ],
+        "otherProductsHeading": "aoi的其他产品",
+        "detail": {
+          "purpose_h": "功效",
+          "purpose": "Niacinamide Lumi Drop——以米糠水为基底、含烟酰胺50 000ppm的30毫升单一活性成分精华滴剂，用于改善肤色和提亮光泽。",
+          "actives_h": "核心成分",
+          "actives": [
+            {
+              "name": "Niacinamide",
+              "value": "50,000 ppm"
+            }
+          ],
+          "usage_h": "使用方法",
+          "usage": "洁面爽肤后，早晚各取数滴涂于肌肤，轻拍吸收，再进行护肤程序的下一步。",
+          "inci_h": "全成分（INCI）",
+          "inci": "Rice Bran Water, Water, Yeast/Rice Ferment Filtrate, Glycerin, Niacinamide (50,000 ppm), Butylene Glycol, 1,2-Hexanediol, Meadowfoam Seed Oil, Pentylene Glycol, Glyceryl Glucoside, Arginine, Carbomer, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Xanthan Gum, Disodium EDTA, Glucose",
+          "specs_h": "产品规格",
+          "specs": [
+            "容量：30毫升",
+            "保质期：未开封3年，开封后12个月。"
+          ],
+          "test_h": "刺激性测试",
+          "test": "韩国皮肤科研究机构于2025年11月进行的封闭式贴肤测试显示，该产品的刺激指数为0.00，是量表上的最低数值。",
+          "price_h": "价格",
+          "price": "按询价"
+        }
       },
       "ja": {
         "seoTitle": "aoi Niacinamide Lumi Drop — ナイアシンアミド50,000ppm · Teranova",
         "seoDesc": "Niacinamide Lumi Drop——米ぬか水ベースにナイアシンアミド50,000ppmを配合した30mlの単一有効成分ドロップ。トーンアップとツヤのための処方です。 Teranova経由の韓国直仕入れ。",
-        "tagline": "ppmで明示した高濃度単一有効成分",
+        "tagline": "トーンアップとツヤのための高濃度ナイアシンアミド",
         "about": [
-          "Niacinamide Lumi Dropは、aoiのDropシリーズにおける3つの単一有効成分処方のひとつです。複数の有効成分を低く非公開の濃度で配合する代わりに、各Dropは一つの成分に絞り、正確なppm値を明示しています。 Niacinamide Lumi Drop——米ぬか水ベースにナイアシンアミド50,000ppmを配合した30mlの単一有効成分ドロップ。トーンアップとツヤのための処方です。 洗顔・化粧水の後、朝晩数滴を肌にのせて軽く押さえながらなじませ、次のステップに進んでください。",
-          "全成分（INCI）： Rice Bran Water, Water, Yeast/Rice Ferment Filtrate, Glycerin, Niacinamide (50,000 ppm), Butylene Glycol, 1,2-Hexanediol, Meadowfoam Seed Oil, Pentylene Glycol, Glyceryl Glucoside, Arginine, Carbomer, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Xanthan Gum, Disodium EDTA, Glucose. 使用期限：未開封で3年、開封後12カ月。 韓国の皮膚科学研究機関による閉塞パッチテスト（2025年11月）で、Dropシリーズ3製品すべてにおいて刺激指数0.00、非刺激性に分類されました。"
+          "Niacinamide Lumi Drop——米ぬか水ベースにナイアシンアミド50,000ppmを配合した30mlの単一有効成分ドロップ。トーンアップとツヤのための処方です。"
         ],
         "itemNotes": [
-          "ppmで明示した高濃度単一有効成分."
-        ]
+          "トーンアップとツヤのための高濃度ナイアシンアミド."
+        ],
+        "otherProductsHeading": "aoiの他の製品",
+        "detail": {
+          "purpose_h": "効果",
+          "purpose": "Niacinamide Lumi Drop——米ぬか水ベースにナイアシンアミド50,000ppmを配合した30mlの単一有効成分ドロップ。トーンアップとツヤのための処方です。",
+          "actives_h": "主要成分",
+          "actives": [
+            {
+              "name": "Niacinamide",
+              "value": "50,000 ppm"
+            }
+          ],
+          "usage_h": "使用方法",
+          "usage": "洗顔・化粧水の後、朝晩数滴を肌にのせて軽く押さえながらなじませ、次のステップに進んでください。",
+          "inci_h": "全成分（INCI）",
+          "inci": "Rice Bran Water, Water, Yeast/Rice Ferment Filtrate, Glycerin, Niacinamide (50,000 ppm), Butylene Glycol, 1,2-Hexanediol, Meadowfoam Seed Oil, Pentylene Glycol, Glyceryl Glucoside, Arginine, Carbomer, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Xanthan Gum, Disodium EDTA, Glucose",
+          "specs_h": "仕様",
+          "specs": [
+            "容量：30ml",
+            "使用期限：未開封で3年、開封後12カ月。"
+          ],
+          "test_h": "刺激性試験",
+          "test": "韓国の皮膚科学研究機関による閉塞パッチテスト（2025年11月）で、この製品の刺激指数は0.00と、尺度上最も低い数値を記録しました。",
+          "price_h": "価格",
+          "price": "お問い合わせください"
+        }
       },
       "it": {
         "seoTitle": "aoi Niacinamide Lumi Drop — niacinamide 50 000 ppm · Teranova",
         "seoDesc": "Niacinamide Lumi Drop: una goccia monoattivo da 30 ml con niacinamide al 50 000 ppm su base di acqua di crusca di riso, per un incarnato uniforme e luminoso. Vendita all'ingrosso dalla Corea con Teranova.",
-        "tagline": "Un solo attivo ad alta concentrazione, dichiarato in ppm",
+        "tagline": "Niacinamide ad alta concentrazione per un incarnato uniforme e luminoso",
         "about": [
-          "Niacinamide Lumi Drop è una delle tre formule monoattivo della serie Drop di aoi: ogni Drop si concentra su un solo ingrediente e ne dichiara il livello esatto in ppm, invece di miscelare più attivi a dosi basse e non dichiarate. Niacinamide Lumi Drop: una goccia monoattivo da 30 ml con niacinamide al 50 000 ppm su base di acqua di crusca di riso, per un incarnato uniforme e luminoso. Applicare alcune gocce sulla pelle detersa e tonificata, mattina e sera, picchiettare per favorire l'assorbimento e proseguire con il passaggio successivo della routine.",
-          "INCI completo: Rice Bran Water, Water, Yeast/Rice Ferment Filtrate, Glycerin, Niacinamide (50,000 ppm), Butylene Glycol, 1,2-Hexanediol, Meadowfoam Seed Oil, Pentylene Glycol, Glyceryl Glucoside, Arginine, Carbomer, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Xanthan Gum, Disodium EDTA, Glucose. Durata: 3 anni non aperto, 12 mesi dopo l'apertura. Un patch test occlusivo condotto da un istituto di ricerca dermatologica coreano (novembre 2025) ha registrato un indice di irritazione di 0,00 per tutti e tre i prodotti della linea Drop, classificati come non irritanti."
+          "Niacinamide Lumi Drop: una goccia monoattivo da 30 ml con niacinamide al 50 000 ppm su base di acqua di crusca di riso, per un incarnato uniforme e luminoso."
         ],
         "itemNotes": [
-          "Un solo attivo ad alta concentrazione, dichiarato in ppm."
-        ]
+          "Niacinamide ad alta concentrazione per un incarnato uniforme e luminoso."
+        ],
+        "otherProductsHeading": "Altri prodotti aoi",
+        "detail": {
+          "purpose_h": "A cosa serve",
+          "purpose": "Niacinamide Lumi Drop: una goccia monoattivo da 30 ml con niacinamide al 50 000 ppm su base di acqua di crusca di riso, per un incarnato uniforme e luminoso.",
+          "actives_h": "Attivi chiave",
+          "actives": [
+            {
+              "name": "Niacinamide",
+              "value": "50,000 ppm"
+            }
+          ],
+          "usage_h": "Come si usa",
+          "usage": "Applicare alcune gocce sulla pelle detersa e tonificata, mattina e sera, picchiettare per favorire l'assorbimento e proseguire con il passaggio successivo della routine.",
+          "inci_h": "INCI completo",
+          "inci": "Rice Bran Water, Water, Yeast/Rice Ferment Filtrate, Glycerin, Niacinamide (50,000 ppm), Butylene Glycol, 1,2-Hexanediol, Meadowfoam Seed Oil, Pentylene Glycol, Glyceryl Glucoside, Arginine, Carbomer, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Xanthan Gum, Disodium EDTA, Glucose",
+          "specs_h": "Caratteristiche",
+          "specs": [
+            "Volume: 30 ml",
+            "Durata: 3 anni non aperto, 12 mesi dopo l'apertura."
+          ],
+          "test_h": "Test di irritazione",
+          "test": "Un patch test occlusivo condotto da un istituto di ricerca dermatologica coreano (novembre 2025) ha registrato per questo prodotto un indice di irritazione di 0,00, il valore più basso della scala.",
+          "price_h": "Prezzo",
+          "price": "Su richiesta"
+        }
       },
       "de": {
         "seoTitle": "aoi Niacinamide Lumi Drop — Niacinamid 50 000 ppm · Teranova",
         "seoDesc": "Niacinamide Lumi Drop: ein 30-ml-Einzelwirkstoff-Tropfen mit Niacinamid in 50 000 ppm auf Reiskleiewasser-Basis, für einen ebenmäßigen Teint und Strahlkraft. Großhandel aus Korea über Teranova.",
-        "tagline": "Ein einziger hochdosierter Wirkstoff, in ppm deklariert",
+        "tagline": "Hochdosiertes Niacinamid für einen ebenmäßigen Teint und Strahlkraft",
         "about": [
-          "Niacinamide Lumi Drop ist eine von drei Einzelwirkstoff-Formeln der Drop-Serie von aoi: Jeder Drop konzentriert sich auf einen Inhaltsstoff und gibt dessen genaue Menge in ppm an, statt mehrere Wirkstoffe in niedrigen, nicht deklarierten Dosen zu mischen. Niacinamide Lumi Drop: ein 30-ml-Einzelwirkstoff-Tropfen mit Niacinamid in 50 000 ppm auf Reiskleiewasser-Basis, für einen ebenmäßigen Teint und Strahlkraft. Einige Tropfen morgens und abends auf gereinigte, getonte Haut auftragen, einklopfen und mit dem nächsten Pflegeschritt fortfahren.",
-          "Vollständige INCI-Liste: Rice Bran Water, Water, Yeast/Rice Ferment Filtrate, Glycerin, Niacinamide (50,000 ppm), Butylene Glycol, 1,2-Hexanediol, Meadowfoam Seed Oil, Pentylene Glycol, Glyceryl Glucoside, Arginine, Carbomer, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Xanthan Gum, Disodium EDTA, Glucose. Haltbarkeit: 3 Jahre ungeöffnet, 12 Monate nach Anbruch. Ein geschlossener Patch-Test eines koreanischen dermatologischen Forschungsinstituts (November 2025) ergab für alle drei Produkte der Drop-Serie einen Irritationsindex von 0,00, eingestuft als nicht reizend."
+          "Niacinamide Lumi Drop: ein 30-ml-Einzelwirkstoff-Tropfen mit Niacinamid in 50 000 ppm auf Reiskleiewasser-Basis, für einen ebenmäßigen Teint und Strahlkraft."
         ],
         "itemNotes": [
-          "Ein einziger hochdosierter Wirkstoff, in ppm deklariert."
-        ]
+          "Hochdosiertes Niacinamid für einen ebenmäßigen Teint und Strahlkraft."
+        ],
+        "otherProductsHeading": "Weitere Produkte von aoi",
+        "detail": {
+          "purpose_h": "Wofür",
+          "purpose": "Niacinamide Lumi Drop: ein 30-ml-Einzelwirkstoff-Tropfen mit Niacinamid in 50 000 ppm auf Reiskleiewasser-Basis, für einen ebenmäßigen Teint und Strahlkraft.",
+          "actives_h": "Schlüsselwirkstoffe",
+          "actives": [
+            {
+              "name": "Niacinamide",
+              "value": "50,000 ppm"
+            }
+          ],
+          "usage_h": "Anwendung",
+          "usage": "Einige Tropfen morgens und abends auf gereinigte, getonte Haut auftragen, einklopfen und mit dem nächsten Pflegeschritt fortfahren.",
+          "inci_h": "Vollständige INCI-Liste",
+          "inci": "Rice Bran Water, Water, Yeast/Rice Ferment Filtrate, Glycerin, Niacinamide (50,000 ppm), Butylene Glycol, 1,2-Hexanediol, Meadowfoam Seed Oil, Pentylene Glycol, Glyceryl Glucoside, Arginine, Carbomer, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Xanthan Gum, Disodium EDTA, Glucose",
+          "specs_h": "Produktdaten",
+          "specs": [
+            "Volumen: 30 ml",
+            "Haltbarkeit: 3 Jahre ungeöffnet, 12 Monate nach Anbruch."
+          ],
+          "test_h": "Irritationstest",
+          "test": "Ein geschlossener Patch-Test eines koreanischen dermatologischen Forschungsinstituts (November 2025) ergab für dieses Produkt einen Irritationsindex von 0,00 — den niedrigsten Wert der Skala.",
+          "price_h": "Preis",
+          "price": "Auf Anfrage"
+        }
       },
       "fr": {
         "seoTitle": "aoi Niacinamide Lumi Drop — niacinamide 50 000 ppm · Teranova",
         "seoDesc": "Niacinamide Lumi Drop : un sérum mono-actif de 30 ml au niacinamide à 50 000 ppm sur une base d'eau de son de riz, pour un teint uniforme et lumineux. Vente en gros depuis la Corée via Teranova.",
-        "tagline": "Un seul actif à haute concentration, déclaré en ppm",
+        "tagline": "Niacinamide à haute concentration pour un teint uniforme et lumineux",
         "about": [
-          "Niacinamide Lumi Drop est l'une des trois formules mono-actives de la gamme Drop d'aoi : chaque Drop se concentre sur un seul ingrédient et en déclare le taux exact en ppm, plutôt que de mélanger plusieurs actifs à des doses faibles et non déclarées. Niacinamide Lumi Drop : un sérum mono-actif de 30 ml au niacinamide à 50 000 ppm sur une base d'eau de son de riz, pour un teint uniforme et lumineux. Appliquer quelques gouttes sur une peau nettoyée et tonifiée, matin et soir, tapoter pour faire pénétrer puis poursuivre avec l'étape suivante de la routine.",
-          "INCI complète : Rice Bran Water, Water, Yeast/Rice Ferment Filtrate, Glycerin, Niacinamide (50,000 ppm), Butylene Glycol, 1,2-Hexanediol, Meadowfoam Seed Oil, Pentylene Glycol, Glyceryl Glucoside, Arginine, Carbomer, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Xanthan Gum, Disodium EDTA, Glucose. Durée de conservation : 3 ans non ouvert, 12 mois après ouverture. Un patch test occlusif réalisé par un institut de recherche dermatologique coréen (novembre 2025) a enregistré un indice d'irritation de 0,00 pour les trois produits de la gamme Drop, classés non irritants."
+          "Niacinamide Lumi Drop : un sérum mono-actif de 30 ml au niacinamide à 50 000 ppm sur une base d'eau de son de riz, pour un teint uniforme et lumineux."
         ],
         "itemNotes": [
-          "Un seul actif à haute concentration, déclaré en ppm."
-        ]
+          "Niacinamide à haute concentration pour un teint uniforme et lumineux."
+        ],
+        "otherProductsHeading": "Autres produits aoi",
+        "detail": {
+          "purpose_h": "À quoi ça sert",
+          "purpose": "Niacinamide Lumi Drop : un sérum mono-actif de 30 ml au niacinamide à 50 000 ppm sur une base d'eau de son de riz, pour un teint uniforme et lumineux.",
+          "actives_h": "Actifs clés",
+          "actives": [
+            {
+              "name": "Niacinamide",
+              "value": "50,000 ppm"
+            }
+          ],
+          "usage_h": "Mode d'emploi",
+          "usage": "Appliquer quelques gouttes sur une peau nettoyée et tonifiée, matin et soir, tapoter pour faire pénétrer puis poursuivre avec l'étape suivante de la routine.",
+          "inci_h": "INCI complète",
+          "inci": "Rice Bran Water, Water, Yeast/Rice Ferment Filtrate, Glycerin, Niacinamide (50,000 ppm), Butylene Glycol, 1,2-Hexanediol, Meadowfoam Seed Oil, Pentylene Glycol, Glyceryl Glucoside, Arginine, Carbomer, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Xanthan Gum, Disodium EDTA, Glucose",
+          "specs_h": "Caractéristiques",
+          "specs": [
+            "Volume : 30 ml",
+            "Durée de conservation : 3 ans non ouvert, 12 mois après ouverture."
+          ],
+          "test_h": "Test d'irritation",
+          "test": "Un patch test occlusif réalisé par un institut de recherche dermatologique coréen (novembre 2025) a enregistré pour ce produit un indice d'irritation de 0,00, la valeur la plus basse de l'échelle.",
+          "price_h": "Prix",
+          "price": "Sur demande"
+        }
       },
       "tr": {
         "seoTitle": "aoi Niacinamide Lumi Drop — niasinamid 50 000 ppm · Teranova",
         "seoDesc": "Niacinamide Lumi Drop: pirinç kepeği suyu bazında 50 000 ppm niasinamid içeren, 30 ml'lik tek aktifli bir damla; ten tonunu eşitlemek ve parlaklık içindir. Kore'den toptan, Teranova üzerinden.",
-        "tagline": "ppm cinsinden belirtilen tek, yüksek dozlu aktif",
+        "tagline": "Ten tonunu eşitlemek ve parlaklık için yüksek dozda niasinamid",
         "about": [
-          "Niacinamide Lumi Drop, aoi'nin Drop serisindeki üç tek aktifli formülden biridir: her Drop, düşük ve beyan edilmemiş dozlarda birden fazla aktifi karıştırmak yerine tek bir bileşene odaklanır ve ppm cinsinden tam oranını belirtir. Niacinamide Lumi Drop: pirinç kepeği suyu bazında 50 000 ppm niasinamid içeren, 30 ml'lik tek aktifli bir damla; ten tonunu eşitlemek ve parlaklık içindir. Temizlenmiş ve tonlanmış cilde sabah ve akşam birkaç damla uygulayın, hafifçe bastırarak emdirin ve rutinin bir sonraki adımına geçin.",
-          "Tam INCI listesi: Rice Bran Water, Water, Yeast/Rice Ferment Filtrate, Glycerin, Niacinamide (50,000 ppm), Butylene Glycol, 1,2-Hexanediol, Meadowfoam Seed Oil, Pentylene Glycol, Glyceryl Glucoside, Arginine, Carbomer, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Xanthan Gum, Disodium EDTA, Glucose. Raf ömrü: açılmamış halde 3 yıl, açıldıktan sonra 12 ay. Kore merkezli bir dermatoloji araştırma enstitüsünün yaptığı kapalı yama testinde (Kasım 2025) Drop serisindeki üç üründe de irritasyon indeksi 0,00 olarak ölçülmüş ve tahriş edici olmadığı sınıflandırılmıştır."
+          "Niacinamide Lumi Drop: pirinç kepeği suyu bazında 50 000 ppm niasinamid içeren, 30 ml'lik tek aktifli bir damla; ten tonunu eşitlemek ve parlaklık içindir."
         ],
         "itemNotes": [
-          "ppm cinsinden belirtilen tek, yüksek dozlu aktif."
-        ]
+          "Ten tonunu eşitlemek ve parlaklık için yüksek dozda niasinamid."
+        ],
+        "otherProductsHeading": "aoi'den diğer ürünler",
+        "detail": {
+          "purpose_h": "Ne için",
+          "purpose": "Niacinamide Lumi Drop: pirinç kepeği suyu bazında 50 000 ppm niasinamid içeren, 30 ml'lik tek aktifli bir damla; ten tonunu eşitlemek ve parlaklık içindir.",
+          "actives_h": "Temel aktifler",
+          "actives": [
+            {
+              "name": "Niacinamide",
+              "value": "50,000 ppm"
+            }
+          ],
+          "usage_h": "Nasıl kullanılır",
+          "usage": "Temizlenmiş ve tonlanmış cilde sabah ve akşam birkaç damla uygulayın, hafifçe bastırarak emdirin ve rutinin bir sonraki adımına geçin.",
+          "inci_h": "Tam INCI listesi",
+          "inci": "Rice Bran Water, Water, Yeast/Rice Ferment Filtrate, Glycerin, Niacinamide (50,000 ppm), Butylene Glycol, 1,2-Hexanediol, Meadowfoam Seed Oil, Pentylene Glycol, Glyceryl Glucoside, Arginine, Carbomer, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Xanthan Gum, Disodium EDTA, Glucose",
+          "specs_h": "Özellikler",
+          "specs": [
+            "Hacim: 30 ml",
+            "Raf ömrü: açılmamış halde 3 yıl, açıldıktan sonra 12 ay."
+          ],
+          "test_h": "İrritasyon testi",
+          "test": "Kore merkezli bir dermatoloji araştırma enstitüsünün yaptığı kapalı yama testinde (Kasım 2025) bu ürün için irritasyon indeksi 0,00 olarak ölçülmüş; bu, ölçekteki en düşük değerdir.",
+          "price_h": "Fiyat",
+          "price": "Talep üzerine"
+        }
       },
       "es": {
         "seoTitle": "aoi Niacinamide Lumi Drop — niacinamida 50 000 ppm · Teranova",
         "seoDesc": "Niacinamide Lumi Drop: una gota monoactiva de 30 ml con niacinamida al 50 000 ppm sobre una base de agua de salvado de arroz, para un tono uniforme y luminoso. Mayorista desde Corea a través de Teranova.",
-        "tagline": "Un único activo de alta concentración, declarado en ppm",
+        "tagline": "Niacinamida de alta concentración para un tono uniforme y luminoso",
         "about": [
-          "Niacinamide Lumi Drop es una de las tres fórmulas monoactivas de la línea Drop de aoi: cada Drop se concentra en un único ingrediente y declara su nivel exacto en ppm, en lugar de mezclar varios activos en dosis bajas y no declaradas. Niacinamide Lumi Drop: una gota monoactiva de 30 ml con niacinamida al 50 000 ppm sobre una base de agua de salvado de arroz, para un tono uniforme y luminoso. Aplicar unas gotas sobre la piel limpia y tonificada por la mañana y por la noche, dar pequeños toques para favorecer la absorción y continuar con el siguiente paso de la rutina.",
-          "INCI completo: Rice Bran Water, Water, Yeast/Rice Ferment Filtrate, Glycerin, Niacinamide (50,000 ppm), Butylene Glycol, 1,2-Hexanediol, Meadowfoam Seed Oil, Pentylene Glycol, Glyceryl Glucoside, Arginine, Carbomer, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Xanthan Gum, Disodium EDTA, Glucose. Caducidad: 3 años sin abrir, 12 meses tras la apertura. Una prueba de parche oclusiva realizada por un instituto de investigación dermatológica coreano (noviembre de 2025) registró un índice de irritación de 0,00 en los tres productos de la línea Drop, clasificados como no irritantes."
+          "Niacinamide Lumi Drop: una gota monoactiva de 30 ml con niacinamida al 50 000 ppm sobre una base de agua de salvado de arroz, para un tono uniforme y luminoso."
         ],
         "itemNotes": [
-          "Un único activo de alta concentración, declarado en ppm."
-        ]
+          "Niacinamida de alta concentración para un tono uniforme y luminoso."
+        ],
+        "otherProductsHeading": "Más productos de aoi",
+        "detail": {
+          "purpose_h": "Para qué sirve",
+          "purpose": "Niacinamide Lumi Drop: una gota monoactiva de 30 ml con niacinamida al 50 000 ppm sobre una base de agua de salvado de arroz, para un tono uniforme y luminoso.",
+          "actives_h": "Activos clave",
+          "actives": [
+            {
+              "name": "Niacinamide",
+              "value": "50,000 ppm"
+            }
+          ],
+          "usage_h": "Cómo se usa",
+          "usage": "Aplicar unas gotas sobre la piel limpia y tonificada por la mañana y por la noche, dar pequeños toques para favorecer la absorción y continuar con el siguiente paso de la rutina.",
+          "inci_h": "INCI completo",
+          "inci": "Rice Bran Water, Water, Yeast/Rice Ferment Filtrate, Glycerin, Niacinamide (50,000 ppm), Butylene Glycol, 1,2-Hexanediol, Meadowfoam Seed Oil, Pentylene Glycol, Glyceryl Glucoside, Arginine, Carbomer, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Xanthan Gum, Disodium EDTA, Glucose",
+          "specs_h": "Características",
+          "specs": [
+            "Volumen: 30 ml",
+            "Caducidad: 3 años sin abrir, 12 meses tras la apertura."
+          ],
+          "test_h": "Prueba de irritación",
+          "test": "Una prueba de parche oclusiva realizada por un instituto de investigación dermatológica coreano (noviembre de 2025) registró para este producto un índice de irritación de 0,00, el valor más bajo de la escala.",
+          "price_h": "Precio",
+          "price": "Bajo solicitud"
+        }
       },
       "pt": {
         "seoTitle": "aoi Niacinamide Lumi Drop — niacinamida 50.000 ppm · Teranova",
         "seoDesc": "Niacinamide Lumi Drop: uma gota monoativa de 30 ml com niacinamida a 50.000 ppm em base de água de farelo de arroz, para um tom uniforme e luminoso. Venda por atacado da Coreia via Teranova.",
-        "tagline": "Um único ativo de alta concentração, declarado em ppm",
+        "tagline": "Niacinamida de alta concentração para um tom uniforme e luminoso",
         "about": [
-          "Niacinamide Lumi Drop é uma das três fórmulas monoativas da linha Drop da aoi: cada Drop se concentra em um único ingrediente e declara seu nível exato em ppm, em vez de misturar vários ativos em doses baixas e não declaradas. Niacinamide Lumi Drop: uma gota monoativa de 30 ml com niacinamida a 50.000 ppm em base de água de farelo de arroz, para um tom uniforme e luminoso. Aplicar algumas gotas na pele limpa e tonificada, de manhã e à noite, dar leves batidinhas para absorver e seguir para o próximo passo da rotina.",
-          "INCI completo: Rice Bran Water, Water, Yeast/Rice Ferment Filtrate, Glycerin, Niacinamide (50,000 ppm), Butylene Glycol, 1,2-Hexanediol, Meadowfoam Seed Oil, Pentylene Glycol, Glyceryl Glucoside, Arginine, Carbomer, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Xanthan Gum, Disodium EDTA, Glucose. Validade: 3 anos fechado, 12 meses após aberto. Um teste de contato oclusivo realizado por um instituto de pesquisa dermatológica coreano (novembro de 2025) registrou índice de irritação de 0,00 nos três produtos da linha Drop, classificados como não irritantes."
+          "Niacinamide Lumi Drop: uma gota monoativa de 30 ml com niacinamida a 50.000 ppm em base de água de farelo de arroz, para um tom uniforme e luminoso."
         ],
         "itemNotes": [
-          "Um único ativo de alta concentração, declarado em ppm."
-        ]
+          "Niacinamida de alta concentração para um tom uniforme e luminoso."
+        ],
+        "otherProductsHeading": "Mais produtos da aoi",
+        "detail": {
+          "purpose_h": "Para que serve",
+          "purpose": "Niacinamide Lumi Drop: uma gota monoativa de 30 ml com niacinamida a 50.000 ppm em base de água de farelo de arroz, para um tom uniforme e luminoso.",
+          "actives_h": "Ativos-chave",
+          "actives": [
+            {
+              "name": "Niacinamide",
+              "value": "50,000 ppm"
+            }
+          ],
+          "usage_h": "Como usar",
+          "usage": "Aplicar algumas gotas na pele limpa e tonificada, de manhã e à noite, dar leves batidinhas para absorver e seguir para o próximo passo da rotina.",
+          "inci_h": "INCI completo",
+          "inci": "Rice Bran Water, Water, Yeast/Rice Ferment Filtrate, Glycerin, Niacinamide (50,000 ppm), Butylene Glycol, 1,2-Hexanediol, Meadowfoam Seed Oil, Pentylene Glycol, Glyceryl Glucoside, Arginine, Carbomer, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Xanthan Gum, Disodium EDTA, Glucose",
+          "specs_h": "Características",
+          "specs": [
+            "Volume: 30 ml",
+            "Validade: 3 anos fechado, 12 meses após aberto."
+          ],
+          "test_h": "Teste de irritação",
+          "test": "Um teste de contato oclusivo realizado por um instituto de pesquisa dermatológica coreano (novembro de 2025) registrou para este produto índice de irritação de 0,00, o valor mais baixo da escala.",
+          "price_h": "Preço",
+          "price": "Sob consulta"
+        }
       },
       "he": {
         "seoTitle": "aoi Niacinamide Lumi Drop — ניאצינאמיד 50,000 ppm · Teranova",
         "seoDesc": "Niacinamide Lumi Drop: טיפות חד-רכיביות בנפח 30 מ\"ל עם ניאצינאמיד בריכוז 50,000 ppm על בסיס מי סובין אורז, לגוון עור אחיד וזוהר. אספקה סיטונאית מקוריאה באמצעות Teranova.",
-        "tagline": "רכיב פעיל יחיד בריכוז גבוה, מוצהר ב-ppm",
+        "tagline": "ניאצינאמיד בריכוז גבוה לגוון עור אחיד וזוהר",
         "about": [
-          "Niacinamide Lumi Drop הוא אחד משלושה מוצרים חד-רכיביים בסדרת ה-Drop של aoi: כל Drop מתמקד ברכיב אחד ומצהיר על רמתו המדויקת ב-ppm, במקום לערבב כמה רכיבים פעילים במינונים נמוכים ולא מוצהרים. Niacinamide Lumi Drop: טיפות חד-רכיביות בנפח 30 מ\"ל עם ניאצינאמיד בריכוז 50,000 ppm על בסיס מי סובין אורז, לגוון עור אחיד וזוהר. למרוח מספר טיפות על עור נקי ולאחר טונר, בוקר וערב, לטפוח בעדינות לספיגה ולהמשיך לשלב הבא בשגרה.",
-          "רשימת INCI מלאה: Rice Bran Water, Water, Yeast/Rice Ferment Filtrate, Glycerin, Niacinamide (50,000 ppm), Butylene Glycol, 1,2-Hexanediol, Meadowfoam Seed Oil, Pentylene Glycol, Glyceryl Glucoside, Arginine, Carbomer, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Xanthan Gum, Disodium EDTA, Glucose. חיי מדף: 3 שנים סגור, 12 חודשים לאחר הפתיחה. בדיקת מדבקה סגורה שבוצעה על ידי מכון מחקר דרמטולוגי קוריאני (נובמבר 2025) מדדה מדד גירוי של 0.00 בשלושת מוצרי סדרת ה-Drop, המסווגים כלא מגרים."
+          "Niacinamide Lumi Drop: טיפות חד-רכיביות בנפח 30 מ\"ל עם ניאצינאמיד בריכוז 50,000 ppm על בסיס מי סובין אורז, לגוון עור אחיד וזוהר."
         ],
         "itemNotes": [
-          "רכיב פעיל יחיד בריכוז גבוה, מוצהר ב-ppm."
-        ]
+          "ניאצינאמיד בריכוז גבוה לגוון עור אחיד וזוהר."
+        ],
+        "otherProductsHeading": "עוד מוצרים של aoi",
+        "detail": {
+          "purpose_h": "למה זה משמש",
+          "purpose": "Niacinamide Lumi Drop: טיפות חד-רכיביות בנפח 30 מ\"ל עם ניאצינאמיד בריכוז 50,000 ppm על בסיס מי סובין אורז, לגוון עור אחיד וזוהר.",
+          "actives_h": "רכיבים פעילים מרכזיים",
+          "actives": [
+            {
+              "name": "Niacinamide",
+              "value": "50,000 ppm"
+            }
+          ],
+          "usage_h": "אופן השימוש",
+          "usage": "למרוח מספר טיפות על עור נקי ולאחר טונר, בוקר וערב, לטפוח בעדינות לספיגה ולהמשיך לשלב הבא בשגרה.",
+          "inci_h": "רשימת INCI מלאה",
+          "inci": "Rice Bran Water, Water, Yeast/Rice Ferment Filtrate, Glycerin, Niacinamide (50,000 ppm), Butylene Glycol, 1,2-Hexanediol, Meadowfoam Seed Oil, Pentylene Glycol, Glyceryl Glucoside, Arginine, Carbomer, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Xanthan Gum, Disodium EDTA, Glucose",
+          "specs_h": "מפרט",
+          "specs": [
+            "נפח: 30 מ\"ל",
+            "חיי מדף: 3 שנים סגור, 12 חודשים לאחר הפתיחה."
+          ],
+          "test_h": "בדיקת גירוי",
+          "test": "בדיקת מדבקה סגורה שבוצעה על ידי מכון מחקר דרמטולוגי קוריאני (נובמבר 2025) מדדה עבור מוצר זה מדד גירוי של 0.00 — הערך הנמוך ביותר בסולם.",
+          "price_h": "מחיר",
+          "price": "לפי בקשה"
+        }
       },
       "hi": {
         "seoTitle": "aoi Niacinamide Lumi Drop — नियासिनामाइड 50,000 ppm · Teranova",
         "seoDesc": "Niacinamide Lumi Drop: चावल की भूसी के पानी के आधार पर 50,000 ppm नियासिनामाइड वाला 30 मिली का एकल-सक्रिय ड्रॉप, त्वचा के रंग को एकसमान और चमकदार बनाने के लिए। कोरिया से थोक सप्लाई, Teranova के माध्यम से।",
-        "tagline": "ppm में घोषित एक उच्च-मात्रा वाला सक्रिय तत्व",
+        "tagline": "त्वचा के रंग को एकसमान और चमकदार बनाने के लिए उच्च-मात्रा नियासिनामाइड",
         "about": [
-          "Niacinamide Lumi Drop, aoi की Drop सीरीज़ के तीन एकल-सक्रिय फ़ॉर्मूलों में से एक है: कम और अघोषित मात्रा में कई सक्रिय तत्वों को मिलाने के बजाय, हर Drop एक ही तत्व पर केंद्रित होता है और उसकी सटीक मात्रा ppm में बताता है। Niacinamide Lumi Drop: चावल की भूसी के पानी के आधार पर 50,000 ppm नियासिनामाइड वाला 30 मिली का एकल-सक्रिय ड्रॉप, त्वचा के रंग को एकसमान और चमकदार बनाने के लिए। क्लींज़िंग और टोनर के बाद सुबह-शाम कुछ बूँदें त्वचा पर लगाएँ, हल्के हाथों से थपथपाकर सोखें और रूटीन के अगले चरण पर जाएँ।",
-          "पूर्ण संघटन (INCI): Rice Bran Water, Water, Yeast/Rice Ferment Filtrate, Glycerin, Niacinamide (50,000 ppm), Butylene Glycol, 1,2-Hexanediol, Meadowfoam Seed Oil, Pentylene Glycol, Glyceryl Glucoside, Arginine, Carbomer, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Xanthan Gum, Disodium EDTA, Glucose. शेल्फ लाइफ: बिना खोले 3 वर्ष, खोलने के बाद 12 महीने। एक कोरियाई त्वचाविज्ञान शोध संस्थान द्वारा किए गए बंद पैच टेस्ट (नवंबर 2025) में Drop सीरीज़ के तीनों उत्पादों का जलन सूचकांक 0.00 दर्ज हुआ, जिसे गैर-उत्तेजक वर्गीकृत किया गया।"
+          "Niacinamide Lumi Drop: चावल की भूसी के पानी के आधार पर 50,000 ppm नियासिनामाइड वाला 30 मिली का एकल-सक्रिय ड्रॉप, त्वचा के रंग को एकसमान और चमकदार बनाने के लिए।"
         ],
         "itemNotes": [
-          "ppm में घोषित एक उच्च-मात्रा वाला सक्रिय तत्व."
-        ]
+          "त्वचा के रंग को एकसमान और चमकदार बनाने के लिए उच्च-मात्रा नियासिनामाइड."
+        ],
+        "otherProductsHeading": "aoi के अन्य उत्पाद",
+        "detail": {
+          "purpose_h": "किसके लिए",
+          "purpose": "Niacinamide Lumi Drop: चावल की भूसी के पानी के आधार पर 50,000 ppm नियासिनामाइड वाला 30 मिली का एकल-सक्रिय ड्रॉप, त्वचा के रंग को एकसमान और चमकदार बनाने के लिए।",
+          "actives_h": "प्रमुख सक्रिय तत्व",
+          "actives": [
+            {
+              "name": "Niacinamide",
+              "value": "50,000 ppm"
+            }
+          ],
+          "usage_h": "कैसे इस्तेमाल करें",
+          "usage": "क्लींज़िंग और टोनर के बाद सुबह-शाम कुछ बूँदें त्वचा पर लगाएँ, हल्के हाथों से थपथपाकर सोखें और रूटीन के अगले चरण पर जाएँ।",
+          "inci_h": "पूर्ण संघटन (INCI)",
+          "inci": "Rice Bran Water, Water, Yeast/Rice Ferment Filtrate, Glycerin, Niacinamide (50,000 ppm), Butylene Glycol, 1,2-Hexanediol, Meadowfoam Seed Oil, Pentylene Glycol, Glyceryl Glucoside, Arginine, Carbomer, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Xanthan Gum, Disodium EDTA, Glucose",
+          "specs_h": "विशेषताएँ",
+          "specs": [
+            "मात्रा: 30 मिली",
+            "शेल्फ लाइफ: बिना खोले 3 वर्ष, खोलने के बाद 12 महीने।"
+          ],
+          "test_h": "जलन परीक्षण",
+          "test": "एक कोरियाई त्वचाविज्ञान शोध संस्थान द्वारा किए गए बंद पैच टेस्ट (नवंबर 2025) में इस उत्पाद का जलन सूचकांक 0.00 दर्ज हुआ — पैमाने का सबसे निचला स्तर।",
+          "price_h": "मूल्य",
+          "price": "माँगने पर"
+        }
       },
       "ar": {
         "seoTitle": "aoi Niacinamide Lumi Drop — نياسيناميد 50,000 ppm · Teranova",
         "seoDesc": "Niacinamide Lumi Drop: قطرة بمكوّن فعّال واحد سعة 30 مل تحتوي على نياسيناميد بتركيز 50,000 ppm على أساس ماء نخالة الأرز، لتوحيد لون البشرة وإشراقها. توريد بالجملة من كوريا عبر Teranova.",
-        "tagline": "مكوّن فعّال واحد بتركيز عالٍ، مُعلَن بوحدة ppm",
+        "tagline": "نياسيناميد بتركيز عالٍ لتوحيد لون البشرة وإشراقها",
         "about": [
-          "Niacinamide Lumi Drop هو أحد ثلاث تركيبات بمكوّن فعّال واحد ضمن سلسلة Drop من aoi: تركّز كل قطرة على مكوّن واحد وتعلن عن مستواه الدقيق بوحدة ppm، بدلاً من مزج عدة مكوّنات فعّالة بجرعات منخفضة وغير معلنة. Niacinamide Lumi Drop: قطرة بمكوّن فعّال واحد سعة 30 مل تحتوي على نياسيناميد بتركيز 50,000 ppm على أساس ماء نخالة الأرز، لتوحيد لون البشرة وإشراقها. ضعي بضع قطرات على بشرة نظيفة ومتوّنة صباحًا ومساءً، مع التربيت الخفيف لامتصاصها، ثم أكملي الخطوة التالية من روتين العناية.",
-          "القائمة الكاملة لمكونات INCI: Rice Bran Water, Water, Yeast/Rice Ferment Filtrate, Glycerin, Niacinamide (50,000 ppm), Butylene Glycol, 1,2-Hexanediol, Meadowfoam Seed Oil, Pentylene Glycol, Glyceryl Glucoside, Arginine, Carbomer, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Xanthan Gum, Disodium EDTA, Glucose. مدة الصلاحية: 3 سنوات مغلق، 12 شهرًا بعد الفتح. سجّل اختبار لصاقة مغلق أجراه معهد بحث جلدي كوري (نوفمبر 2025) مؤشر تهيّج قدره 0.00 في المنتجات الثلاثة من سلسلة Drop، وصُنِّفت على أنها غير مهيّجة."
+          "Niacinamide Lumi Drop: قطرة بمكوّن فعّال واحد سعة 30 مل تحتوي على نياسيناميد بتركيز 50,000 ppm على أساس ماء نخالة الأرز، لتوحيد لون البشرة وإشراقها."
         ],
         "itemNotes": [
-          "مكوّن فعّال واحد بتركيز عالٍ، مُعلَن بوحدة ppm."
-        ]
+          "نياسيناميد بتركيز عالٍ لتوحيد لون البشرة وإشراقها."
+        ],
+        "otherProductsHeading": "منتجات أخرى من aoi",
+        "detail": {
+          "purpose_h": "الغرض",
+          "purpose": "Niacinamide Lumi Drop: قطرة بمكوّن فعّال واحد سعة 30 مل تحتوي على نياسيناميد بتركيز 50,000 ppm على أساس ماء نخالة الأرز، لتوحيد لون البشرة وإشراقها.",
+          "actives_h": "المكوّنات الفعّالة الرئيسية",
+          "actives": [
+            {
+              "name": "Niacinamide",
+              "value": "50,000 ppm"
+            }
+          ],
+          "usage_h": "طريقة الاستخدام",
+          "usage": "ضعي بضع قطرات على بشرة نظيفة ومتوّنة صباحًا ومساءً، مع التربيت الخفيف لامتصاصها، ثم أكملي الخطوة التالية من روتين العناية.",
+          "inci_h": "القائمة الكاملة لمكونات INCI",
+          "inci": "Rice Bran Water, Water, Yeast/Rice Ferment Filtrate, Glycerin, Niacinamide (50,000 ppm), Butylene Glycol, 1,2-Hexanediol, Meadowfoam Seed Oil, Pentylene Glycol, Glyceryl Glucoside, Arginine, Carbomer, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Xanthan Gum, Disodium EDTA, Glucose",
+          "specs_h": "المواصفات",
+          "specs": [
+            "الحجم: 30 مل",
+            "مدة الصلاحية: 3 سنوات مغلق، 12 شهرًا بعد الفتح."
+          ],
+          "test_h": "اختبار التهيّج",
+          "test": "سجّل اختبار لصاقة مغلق أجراه معهد بحث جلدي كوري (نوفمبر 2025) لهذا المنتج مؤشر تهيّج قدره 0.00 — وهو أدنى قيمة على المقياس.",
+          "price_h": "السعر",
+          "price": "عند الطلب"
+        }
       }
     }
   },
@@ -190,184 +573,567 @@
     "supplierSlug": "aoi",
     "category": "cosmetics",
     "lineName": "PDRN Regen Drop",
+    "relatedLinks": true,
     "items": [
       {
         "name": "PDRN Regen Drop",
         "img": "/img/suppliers/aoi/products/regen-drop-hero.png",
+        "img2": "/img/suppliers/aoi/products/regen-drop.png",
+        "gallery": "/img/suppliers/aoi/gallery/regen-drop-ginseng.jpg",
         "volume": "30 ml",
         "certs": [
-          "0,00"
-        ]
+          "Skin irritation index 0.00"
+        ],
+        "certsI18n": {
+          "ru": [
+            "Индекс раздражения 0,00"
+          ],
+          "en": [
+            "Skin irritation index 0.00"
+          ],
+          "ko": [
+            "피부 자극지수 0.00"
+          ],
+          "zh": [
+            "皮肤刺激指数 0.00"
+          ],
+          "ja": [
+            "皮膚刺激指数0.00"
+          ],
+          "it": [
+            "Indice di irritazione cutanea 0,00"
+          ],
+          "de": [
+            "Hautirritationsindex 0,00"
+          ],
+          "fr": [
+            "Indice d'irritation cutanée 0,00"
+          ],
+          "tr": [
+            "Cilt irritasyon indeksi 0,00"
+          ],
+          "es": [
+            "Índice de irritación cutánea 0,00"
+          ],
+          "pt": [
+            "Índice de irritação cutânea 0,00"
+          ],
+          "he": [
+            "מדד גירוי עור 0.00"
+          ],
+          "hi": [
+            "त्वचा जलन सूचकांक 0.00"
+          ],
+          "ar": [
+            "مؤشر تهيّج الجلد 0.00"
+          ]
+        }
       }
     ],
     "i18n": {
       "ru": {
         "seoTitle": "aoi PDRN Regen Drop — PDRN 15 000 ppm · Teranova",
-        "seoDesc": "PDRN Regen Drop — капли 30 мл с PDRN (ДНК натрия) 15 000 ppm на основе воды из корня женьшеня, для поддержки и восстановления барьера кожи. Оптовые поставки из Кореи через Teranova.",
+        "seoDesc": "PDRN Regen Drop — ампула 30 мл с PDRN (ДНК натрия) 15 000 ppm на основе воды из корня женьшеня, для поддержки и восстановления барьера кожи. Оптовые поставки из Кореи через Teranova.",
         "tagline": "Высокая концентрация PDRN для восстановления барьера",
         "about": [
-          "PDRN Regen Drop — одна из трёх монокомпонентных формул серии Drop марки aoi: каждая капля концентрируется на одном компоненте и указывает его точный уровень в ppm, а не смешивает несколько активов в низких, не раскрытых дозах. PDRN Regen Drop — капли 30 мл с PDRN (ДНК натрия) 15 000 ppm на основе воды из корня женьшеня, для поддержки и восстановления барьера кожи. Наносить несколько капель на очищенную и тонизированную кожу утром и вечером, вбить подушечками пальцев и продолжить уходом следующего шага.",
-          "Полный состав (INCI): Ginseng Root Water, Water, Butylene Glycol, Caprylic/Capric Triglyceride, Glycerin, 1,2-Hexanediol, Vinyldimethicone, Sodium DNA (15,000 ppm), Ammonium Acryloyldimethyltaurate/VP Copolymer, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Arginine, Ethylhexylglycerin, Sodium Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Polyisobutene, Disodium EDTA, Borage Extract, Molokhia Leaf Extract, Carrot Extract, Mate Leaf Extract, Melia Azadirachta Flower Extract, Melia Azadirachta Leaf Extract, Betaine, Caprylyl/Capryl Glucoside, Sorbitan Oleate, Ivy Gourd Fruit Extract, Corallina Officinalis Extract. Срок годности: 3 года до вскрытия, 12 месяцев после вскрытия. Закрытый патч-тест корейского института дерматологических исследований (ноябрь 2025) зафиксировал индекс раздражения 0,00 по всем трём продуктам серии Drop — классифицировано как не вызывающее раздражения."
+          "PDRN Regen Drop — ампула 30 мл с PDRN (ДНК натрия) 15 000 ppm на основе воды из корня женьшеня, для поддержки и восстановления барьера кожи."
         ],
         "itemNotes": [
           "Высокая концентрация PDRN для восстановления барьера."
-        ]
+        ],
+        "otherProductsHeading": "Другие продукты aoi",
+        "detail": {
+          "purpose_h": "Для чего",
+          "purpose": "PDRN Regen Drop — ампула 30 мл с PDRN (ДНК натрия) 15 000 ppm на основе воды из корня женьшеня, для поддержки и восстановления барьера кожи.",
+          "actives_h": "Ключевые компоненты",
+          "actives": [
+            {
+              "name": "Sodium DNA",
+              "value": "15,000 ppm"
+            }
+          ],
+          "usage_h": "Как применять",
+          "usage": "Наносить несколько капель на очищенную и тонизированную кожу утром и вечером, вбить подушечками пальцев и продолжить уходом следующего шага.",
+          "inci_h": "Полный состав (INCI)",
+          "inci": "Ginseng Root Water, Water, Butylene Glycol, Caprylic/Capric Triglyceride, Glycerin, 1,2-Hexanediol, Vinyldimethicone, Sodium DNA (15,000 ppm), Ammonium Acryloyldimethyltaurate/VP Copolymer, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Arginine, Ethylhexylglycerin, Sodium Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Polyisobutene, Disodium EDTA, Borage Extract, Molokhia Leaf Extract, Carrot Extract, Mate Leaf Extract, Melia Azadirachta Flower Extract, Melia Azadirachta Leaf Extract, Betaine, Caprylyl/Capryl Glucoside, Sorbitan Oleate, Ivy Gourd Fruit Extract, Corallina Officinalis Extract",
+          "specs_h": "Характеристики",
+          "specs": [
+            "Объём: 30 мл",
+            "Срок годности: 3 года до вскрытия, 12 месяцев после вскрытия."
+          ],
+          "test_h": "Тест на раздражение",
+          "test": "Закрытый патч-тест Корейского института дерматологических исследований (ноябрь 2025) зафиксировал для этого продукта индекс раздражения 0,00 — самый низкий показатель шкалы.",
+          "price_h": "Цена",
+          "price": "По запросу"
+        }
       },
       "en": {
         "seoTitle": "aoi PDRN Regen Drop — 15,000 ppm sodium DNA drop · Teranova",
         "seoDesc": "PDRN Regen Drop: a 30 ml single-active drop with PDRN (sodium DNA) at 15,000 ppm on a ginseng-root water base, for skin-barrier support and renewal. Wholesale from Korea through Teranova.",
         "tagline": "High-dose PDRN for barrier renewal",
         "about": [
-          "PDRN Regen Drop is one of three single-active formulas in aoi's Drop series: each Drop concentrates on one ingredient and states its exact level in ppm, rather than blending several actives at lower, undeclared doses. PDRN Regen Drop: a 30 ml single-active drop with PDRN (sodium DNA) at 15,000 ppm on a ginseng-root water base, for skin-barrier support and renewal. Apply a few drops onto cleansed, toned skin morning and evening, pat in and follow with the next step of the routine.",
-          "Full INCI: Ginseng Root Water, Water, Butylene Glycol, Caprylic/Capric Triglyceride, Glycerin, 1,2-Hexanediol, Vinyldimethicone, Sodium DNA (15,000 ppm), Ammonium Acryloyldimethyltaurate/VP Copolymer, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Arginine, Ethylhexylglycerin, Sodium Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Polyisobutene, Disodium EDTA, Borage Extract, Molokhia Leaf Extract, Carrot Extract, Mate Leaf Extract, Melia Azadirachta Flower Extract, Melia Azadirachta Leaf Extract, Betaine, Caprylyl/Capryl Glucoside, Sorbitan Oleate, Ivy Gourd Fruit Extract, Corallina Officinalis Extract. Shelf life: 3 years unopened, 12 months after opening. A closed patch test by a Korean dermatology research institute (November 2025) recorded an irritation index of 0.00 across the three Drop products, classified as non-irritating."
+          "PDRN Regen Drop: a 30 ml single-active drop with PDRN (sodium DNA) at 15,000 ppm on a ginseng-root water base, for skin-barrier support and renewal."
         ],
         "itemNotes": [
           "High-dose PDRN for barrier renewal."
-        ]
+        ],
+        "otherProductsHeading": "More from aoi",
+        "detail": {
+          "purpose_h": "What it's for",
+          "purpose": "PDRN Regen Drop: a 30 ml single-active drop with PDRN (sodium DNA) at 15,000 ppm on a ginseng-root water base, for skin-barrier support and renewal.",
+          "actives_h": "Key actives",
+          "actives": [
+            {
+              "name": "Sodium DNA",
+              "value": "15,000 ppm"
+            }
+          ],
+          "usage_h": "How to use",
+          "usage": "Apply a few drops onto cleansed, toned skin morning and evening, pat in and follow with the next step of the routine.",
+          "inci_h": "Full INCI",
+          "inci": "Ginseng Root Water, Water, Butylene Glycol, Caprylic/Capric Triglyceride, Glycerin, 1,2-Hexanediol, Vinyldimethicone, Sodium DNA (15,000 ppm), Ammonium Acryloyldimethyltaurate/VP Copolymer, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Arginine, Ethylhexylglycerin, Sodium Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Polyisobutene, Disodium EDTA, Borage Extract, Molokhia Leaf Extract, Carrot Extract, Mate Leaf Extract, Melia Azadirachta Flower Extract, Melia Azadirachta Leaf Extract, Betaine, Caprylyl/Capryl Glucoside, Sorbitan Oleate, Ivy Gourd Fruit Extract, Corallina Officinalis Extract",
+          "specs_h": "Specifications",
+          "specs": [
+            "Volume: 30 ml",
+            "Shelf life: 3 years unopened, 12 months after opening."
+          ],
+          "test_h": "Irritation test",
+          "test": "A closed patch test by a Korean dermatology research institute (November 2025) recorded an irritation index of 0.00 for this product — the lowest point on the scale.",
+          "price_h": "Price",
+          "price": "On request"
+        }
       },
       "ko": {
         "seoTitle": "aoi PDRN Regen Drop — PDRN 15,000ppm · Teranova",
         "seoDesc": "PDRN Regen Drop — 인삼수 베이스에 PDRN(소듐디엔에이) 15,000ppm을 담은 30ml 단일 활성 성분 드롭, 피부 장벽 지지와 재생을 위한 제품입니다. Teranova를 통한 한국발 도매 공급.",
         "tagline": "장벽 재생을 위한 고농축 PDRN",
         "about": [
-          "PDRN Regen Drop는 aoi Drop 시리즈의 세 가지 단일 활성 성분 제품 중 하나로, 여러 활성 성분을 낮은 비공개 농도로 섞는 대신 하나의 성분을 선택해 정확한 ppm 수치로 밝힙니다. PDRN Regen Drop — 인삼수 베이스에 PDRN(소듐디엔에이) 15,000ppm을 담은 30ml 단일 활성 성분 드롭, 피부 장벽 지지와 재생을 위한 제품입니다. 세안 후 토너 단계 다음, 아침저녁으로 몇 방울을 바르고 가볍게 두드려 흡수시킨 뒤 다음 단계로 이어가세요.",
-          "전성분(INCI): Ginseng Root Water, Water, Butylene Glycol, Caprylic/Capric Triglyceride, Glycerin, 1,2-Hexanediol, Vinyldimethicone, Sodium DNA (15,000 ppm), Ammonium Acryloyldimethyltaurate/VP Copolymer, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Arginine, Ethylhexylglycerin, Sodium Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Polyisobutene, Disodium EDTA, Borage Extract, Molokhia Leaf Extract, Carrot Extract, Mate Leaf Extract, Melia Azadirachta Flower Extract, Melia Azadirachta Leaf Extract, Betaine, Caprylyl/Capryl Glucoside, Sorbitan Oleate, Ivy Gourd Fruit Extract, Corallina Officinalis Extract. 사용기한: 미개봉 3년, 개봉 후 12개월. 한국 피부과학연구기관의 밀폐 첩포 시험(2025년 11월)에서 Drop 시리즈 세 제품 모두 자극지수 0.00으로 비자극으로 분류되었습니다."
+          "PDRN Regen Drop — 인삼수 베이스에 PDRN(소듐디엔에이) 15,000ppm을 담은 30ml 단일 활성 성분 드롭, 피부 장벽 지지와 재생을 위한 제품입니다."
         ],
         "itemNotes": [
           "장벽 재생을 위한 고농축 PDRN."
-        ]
+        ],
+        "otherProductsHeading": "aoi의 다른 제품",
+        "detail": {
+          "purpose_h": "효능",
+          "purpose": "PDRN Regen Drop — 인삼수 베이스에 PDRN(소듐디엔에이) 15,000ppm을 담은 30ml 단일 활성 성분 드롭, 피부 장벽 지지와 재생을 위한 제품입니다.",
+          "actives_h": "핵심 성분",
+          "actives": [
+            {
+              "name": "Sodium DNA",
+              "value": "15,000 ppm"
+            }
+          ],
+          "usage_h": "사용 방법",
+          "usage": "세안 후 토너 단계 다음, 아침저녁으로 몇 방울을 바르고 가볍게 두드려 흡수시킨 뒤 다음 단계로 이어가세요.",
+          "inci_h": "전성분(INCI)",
+          "inci": "Ginseng Root Water, Water, Butylene Glycol, Caprylic/Capric Triglyceride, Glycerin, 1,2-Hexanediol, Vinyldimethicone, Sodium DNA (15,000 ppm), Ammonium Acryloyldimethyltaurate/VP Copolymer, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Arginine, Ethylhexylglycerin, Sodium Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Polyisobutene, Disodium EDTA, Borage Extract, Molokhia Leaf Extract, Carrot Extract, Mate Leaf Extract, Melia Azadirachta Flower Extract, Melia Azadirachta Leaf Extract, Betaine, Caprylyl/Capryl Glucoside, Sorbitan Oleate, Ivy Gourd Fruit Extract, Corallina Officinalis Extract",
+          "specs_h": "제품 정보",
+          "specs": [
+            "용량: 30ml",
+            "사용기한: 미개봉 3년, 개봉 후 12개월."
+          ],
+          "test_h": "자극 테스트",
+          "test": "한국 피부과학연구기관의 밀폐 첩포 시험(2025년 11월)에서 이 제품의 자극지수는 0.00으로, 척도상 가장 낮은 수치를 기록했습니다.",
+          "price_h": "가격",
+          "price": "요청 시 안내"
+        }
       },
       "zh": {
         "seoTitle": "aoi PDRN Regen Drop — PDRN 15 000 ppm · Teranova",
         "seoDesc": "PDRN Regen Drop——以人参根水为基底、含PDRN（DNA钠）15 000ppm的30毫升单一活性成分精华滴剂，用于支持和修护肌肤屏障。 Teranova 提供韩国直供批发。",
         "tagline": "高浓度PDRN，修护肌肤屏障",
         "about": [
-          "PDRN Regen Drop是aoi Drop系列三款单一活性成分配方之一：每款Drop只专注于一种成分，并以精确的ppm数值标明含量，而不是以未标明的低浓度混合多种活性成分。 PDRN Regen Drop——以人参根水为基底、含PDRN（DNA钠）15 000ppm的30毫升单一活性成分精华滴剂，用于支持和修护肌肤屏障。 洁面爽肤后，早晚各取数滴涂于肌肤，轻拍吸收，再进行护肤程序的下一步。",
-          "全成分（INCI）： Ginseng Root Water, Water, Butylene Glycol, Caprylic/Capric Triglyceride, Glycerin, 1,2-Hexanediol, Vinyldimethicone, Sodium DNA (15,000 ppm), Ammonium Acryloyldimethyltaurate/VP Copolymer, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Arginine, Ethylhexylglycerin, Sodium Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Polyisobutene, Disodium EDTA, Borage Extract, Molokhia Leaf Extract, Carrot Extract, Mate Leaf Extract, Melia Azadirachta Flower Extract, Melia Azadirachta Leaf Extract, Betaine, Caprylyl/Capryl Glucoside, Sorbitan Oleate, Ivy Gourd Fruit Extract, Corallina Officinalis Extract. 保质期：未开封3年，开封后12个月。 韩国皮肤科研究机构于2025年11月进行的封闭式贴肤测试显示，Drop系列三款产品的刺激指数均为0.00，归类为无刺激性。"
+          "PDRN Regen Drop——以人参根水为基底、含PDRN（DNA钠）15 000ppm的30毫升单一活性成分精华滴剂，用于支持和修护肌肤屏障。"
         ],
         "itemNotes": [
           "高浓度PDRN，修护肌肤屏障."
-        ]
+        ],
+        "otherProductsHeading": "aoi的其他产品",
+        "detail": {
+          "purpose_h": "功效",
+          "purpose": "PDRN Regen Drop——以人参根水为基底、含PDRN（DNA钠）15 000ppm的30毫升单一活性成分精华滴剂，用于支持和修护肌肤屏障。",
+          "actives_h": "核心成分",
+          "actives": [
+            {
+              "name": "Sodium DNA",
+              "value": "15,000 ppm"
+            }
+          ],
+          "usage_h": "使用方法",
+          "usage": "洁面爽肤后，早晚各取数滴涂于肌肤，轻拍吸收，再进行护肤程序的下一步。",
+          "inci_h": "全成分（INCI）",
+          "inci": "Ginseng Root Water, Water, Butylene Glycol, Caprylic/Capric Triglyceride, Glycerin, 1,2-Hexanediol, Vinyldimethicone, Sodium DNA (15,000 ppm), Ammonium Acryloyldimethyltaurate/VP Copolymer, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Arginine, Ethylhexylglycerin, Sodium Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Polyisobutene, Disodium EDTA, Borage Extract, Molokhia Leaf Extract, Carrot Extract, Mate Leaf Extract, Melia Azadirachta Flower Extract, Melia Azadirachta Leaf Extract, Betaine, Caprylyl/Capryl Glucoside, Sorbitan Oleate, Ivy Gourd Fruit Extract, Corallina Officinalis Extract",
+          "specs_h": "产品规格",
+          "specs": [
+            "容量：30毫升",
+            "保质期：未开封3年，开封后12个月。"
+          ],
+          "test_h": "刺激性测试",
+          "test": "韩国皮肤科研究机构于2025年11月进行的封闭式贴肤测试显示，该产品的刺激指数为0.00，是量表上的最低数值。",
+          "price_h": "价格",
+          "price": "按询价"
+        }
       },
       "ja": {
         "seoTitle": "aoi PDRN Regen Drop — PDRN 15,000ppm · Teranova",
         "seoDesc": "PDRN Regen Drop——人参水ベースにPDRN(DNAナトリウム)15,000ppmを配合した30mlの単一有効成分ドロップ。肌バリアのサポートと再生のための処方です。 Teranova経由の韓国直仕入れ。",
         "tagline": "バリア再生のための高濃度PDRN",
         "about": [
-          "PDRN Regen Dropは、aoiのDropシリーズにおける3つの単一有効成分処方のひとつです。複数の有効成分を低く非公開の濃度で配合する代わりに、各Dropは一つの成分に絞り、正確なppm値を明示しています。 PDRN Regen Drop——人参水ベースにPDRN(DNAナトリウム)15,000ppmを配合した30mlの単一有効成分ドロップ。肌バリアのサポートと再生のための処方です。 洗顔・化粧水の後、朝晩数滴を肌にのせて軽く押さえながらなじませ、次のステップに進んでください。",
-          "全成分（INCI）： Ginseng Root Water, Water, Butylene Glycol, Caprylic/Capric Triglyceride, Glycerin, 1,2-Hexanediol, Vinyldimethicone, Sodium DNA (15,000 ppm), Ammonium Acryloyldimethyltaurate/VP Copolymer, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Arginine, Ethylhexylglycerin, Sodium Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Polyisobutene, Disodium EDTA, Borage Extract, Molokhia Leaf Extract, Carrot Extract, Mate Leaf Extract, Melia Azadirachta Flower Extract, Melia Azadirachta Leaf Extract, Betaine, Caprylyl/Capryl Glucoside, Sorbitan Oleate, Ivy Gourd Fruit Extract, Corallina Officinalis Extract. 使用期限：未開封で3年、開封後12カ月。 韓国の皮膚科学研究機関による閉塞パッチテスト（2025年11月）で、Dropシリーズ3製品すべてにおいて刺激指数0.00、非刺激性に分類されました。"
+          "PDRN Regen Drop——人参水ベースにPDRN(DNAナトリウム)15,000ppmを配合した30mlの単一有効成分ドロップ。肌バリアのサポートと再生のための処方です。"
         ],
         "itemNotes": [
           "バリア再生のための高濃度PDRN."
-        ]
+        ],
+        "otherProductsHeading": "aoiの他の製品",
+        "detail": {
+          "purpose_h": "効果",
+          "purpose": "PDRN Regen Drop——人参水ベースにPDRN(DNAナトリウム)15,000ppmを配合した30mlの単一有効成分ドロップ。肌バリアのサポートと再生のための処方です。",
+          "actives_h": "主要成分",
+          "actives": [
+            {
+              "name": "Sodium DNA",
+              "value": "15,000 ppm"
+            }
+          ],
+          "usage_h": "使用方法",
+          "usage": "洗顔・化粧水の後、朝晩数滴を肌にのせて軽く押さえながらなじませ、次のステップに進んでください。",
+          "inci_h": "全成分（INCI）",
+          "inci": "Ginseng Root Water, Water, Butylene Glycol, Caprylic/Capric Triglyceride, Glycerin, 1,2-Hexanediol, Vinyldimethicone, Sodium DNA (15,000 ppm), Ammonium Acryloyldimethyltaurate/VP Copolymer, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Arginine, Ethylhexylglycerin, Sodium Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Polyisobutene, Disodium EDTA, Borage Extract, Molokhia Leaf Extract, Carrot Extract, Mate Leaf Extract, Melia Azadirachta Flower Extract, Melia Azadirachta Leaf Extract, Betaine, Caprylyl/Capryl Glucoside, Sorbitan Oleate, Ivy Gourd Fruit Extract, Corallina Officinalis Extract",
+          "specs_h": "仕様",
+          "specs": [
+            "容量：30ml",
+            "使用期限：未開封で3年、開封後12カ月。"
+          ],
+          "test_h": "刺激性試験",
+          "test": "韓国の皮膚科学研究機関による閉塞パッチテスト（2025年11月）で、この製品の刺激指数は0.00と、尺度上最も低い数値を記録しました。",
+          "price_h": "価格",
+          "price": "お問い合わせください"
+        }
       },
       "it": {
         "seoTitle": "aoi PDRN Regen Drop — PDRN 15 000 ppm · Teranova",
         "seoDesc": "PDRN Regen Drop: una goccia monoattivo da 30 ml con PDRN (DNA sodico) al 15 000 ppm su base di acqua di radice di ginseng, per il supporto e il rinnovamento della barriera cutanea. Vendita all'ingrosso dalla Corea con Teranova.",
         "tagline": "PDRN ad alto dosaggio per la rigenerazione della barriera",
         "about": [
-          "PDRN Regen Drop è una delle tre formule monoattivo della serie Drop di aoi: ogni Drop si concentra su un solo ingrediente e ne dichiara il livello esatto in ppm, invece di miscelare più attivi a dosi basse e non dichiarate. PDRN Regen Drop: una goccia monoattivo da 30 ml con PDRN (DNA sodico) al 15 000 ppm su base di acqua di radice di ginseng, per il supporto e il rinnovamento della barriera cutanea. Applicare alcune gocce sulla pelle detersa e tonificata, mattina e sera, picchiettare per favorire l'assorbimento e proseguire con il passaggio successivo della routine.",
-          "INCI completo: Ginseng Root Water, Water, Butylene Glycol, Caprylic/Capric Triglyceride, Glycerin, 1,2-Hexanediol, Vinyldimethicone, Sodium DNA (15,000 ppm), Ammonium Acryloyldimethyltaurate/VP Copolymer, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Arginine, Ethylhexylglycerin, Sodium Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Polyisobutene, Disodium EDTA, Borage Extract, Molokhia Leaf Extract, Carrot Extract, Mate Leaf Extract, Melia Azadirachta Flower Extract, Melia Azadirachta Leaf Extract, Betaine, Caprylyl/Capryl Glucoside, Sorbitan Oleate, Ivy Gourd Fruit Extract, Corallina Officinalis Extract. Durata: 3 anni non aperto, 12 mesi dopo l'apertura. Un patch test occlusivo condotto da un istituto di ricerca dermatologica coreano (novembre 2025) ha registrato un indice di irritazione di 0,00 per tutti e tre i prodotti della linea Drop, classificati come non irritanti."
+          "PDRN Regen Drop: una goccia monoattivo da 30 ml con PDRN (DNA sodico) al 15 000 ppm su base di acqua di radice di ginseng, per il supporto e il rinnovamento della barriera cutanea."
         ],
         "itemNotes": [
           "PDRN ad alto dosaggio per la rigenerazione della barriera."
-        ]
+        ],
+        "otherProductsHeading": "Altri prodotti aoi",
+        "detail": {
+          "purpose_h": "A cosa serve",
+          "purpose": "PDRN Regen Drop: una goccia monoattivo da 30 ml con PDRN (DNA sodico) al 15 000 ppm su base di acqua di radice di ginseng, per il supporto e il rinnovamento della barriera cutanea.",
+          "actives_h": "Attivi chiave",
+          "actives": [
+            {
+              "name": "Sodium DNA",
+              "value": "15,000 ppm"
+            }
+          ],
+          "usage_h": "Come si usa",
+          "usage": "Applicare alcune gocce sulla pelle detersa e tonificata, mattina e sera, picchiettare per favorire l'assorbimento e proseguire con il passaggio successivo della routine.",
+          "inci_h": "INCI completo",
+          "inci": "Ginseng Root Water, Water, Butylene Glycol, Caprylic/Capric Triglyceride, Glycerin, 1,2-Hexanediol, Vinyldimethicone, Sodium DNA (15,000 ppm), Ammonium Acryloyldimethyltaurate/VP Copolymer, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Arginine, Ethylhexylglycerin, Sodium Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Polyisobutene, Disodium EDTA, Borage Extract, Molokhia Leaf Extract, Carrot Extract, Mate Leaf Extract, Melia Azadirachta Flower Extract, Melia Azadirachta Leaf Extract, Betaine, Caprylyl/Capryl Glucoside, Sorbitan Oleate, Ivy Gourd Fruit Extract, Corallina Officinalis Extract",
+          "specs_h": "Caratteristiche",
+          "specs": [
+            "Volume: 30 ml",
+            "Durata: 3 anni non aperto, 12 mesi dopo l'apertura."
+          ],
+          "test_h": "Test di irritazione",
+          "test": "Un patch test occlusivo condotto da un istituto di ricerca dermatologica coreano (novembre 2025) ha registrato per questo prodotto un indice di irritazione di 0,00, il valore più basso della scala.",
+          "price_h": "Prezzo",
+          "price": "Su richiesta"
+        }
       },
       "de": {
         "seoTitle": "aoi PDRN Regen Drop — PDRN 15 000 ppm · Teranova",
         "seoDesc": "PDRN Regen Drop: ein 30-ml-Einzelwirkstoff-Tropfen mit PDRN (Natrium-DNA) in 15 000 ppm auf Ginsengwurzelwasser-Basis, zur Unterstützung und Erneuerung der Hautbarriere. Großhandel aus Korea über Teranova.",
         "tagline": "Hochdosiertes PDRN zur Barriere-Erneuerung",
         "about": [
-          "PDRN Regen Drop ist eine von drei Einzelwirkstoff-Formeln der Drop-Serie von aoi: Jeder Drop konzentriert sich auf einen Inhaltsstoff und gibt dessen genaue Menge in ppm an, statt mehrere Wirkstoffe in niedrigen, nicht deklarierten Dosen zu mischen. PDRN Regen Drop: ein 30-ml-Einzelwirkstoff-Tropfen mit PDRN (Natrium-DNA) in 15 000 ppm auf Ginsengwurzelwasser-Basis, zur Unterstützung und Erneuerung der Hautbarriere. Einige Tropfen morgens und abends auf gereinigte, getonte Haut auftragen, einklopfen und mit dem nächsten Pflegeschritt fortfahren.",
-          "Vollständige INCI-Liste: Ginseng Root Water, Water, Butylene Glycol, Caprylic/Capric Triglyceride, Glycerin, 1,2-Hexanediol, Vinyldimethicone, Sodium DNA (15,000 ppm), Ammonium Acryloyldimethyltaurate/VP Copolymer, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Arginine, Ethylhexylglycerin, Sodium Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Polyisobutene, Disodium EDTA, Borage Extract, Molokhia Leaf Extract, Carrot Extract, Mate Leaf Extract, Melia Azadirachta Flower Extract, Melia Azadirachta Leaf Extract, Betaine, Caprylyl/Capryl Glucoside, Sorbitan Oleate, Ivy Gourd Fruit Extract, Corallina Officinalis Extract. Haltbarkeit: 3 Jahre ungeöffnet, 12 Monate nach Anbruch. Ein geschlossener Patch-Test eines koreanischen dermatologischen Forschungsinstituts (November 2025) ergab für alle drei Produkte der Drop-Serie einen Irritationsindex von 0,00, eingestuft als nicht reizend."
+          "PDRN Regen Drop: ein 30-ml-Einzelwirkstoff-Tropfen mit PDRN (Natrium-DNA) in 15 000 ppm auf Ginsengwurzelwasser-Basis, zur Unterstützung und Erneuerung der Hautbarriere."
         ],
         "itemNotes": [
           "Hochdosiertes PDRN zur Barriere-Erneuerung."
-        ]
+        ],
+        "otherProductsHeading": "Weitere Produkte von aoi",
+        "detail": {
+          "purpose_h": "Wofür",
+          "purpose": "PDRN Regen Drop: ein 30-ml-Einzelwirkstoff-Tropfen mit PDRN (Natrium-DNA) in 15 000 ppm auf Ginsengwurzelwasser-Basis, zur Unterstützung und Erneuerung der Hautbarriere.",
+          "actives_h": "Schlüsselwirkstoffe",
+          "actives": [
+            {
+              "name": "Sodium DNA",
+              "value": "15,000 ppm"
+            }
+          ],
+          "usage_h": "Anwendung",
+          "usage": "Einige Tropfen morgens und abends auf gereinigte, getonte Haut auftragen, einklopfen und mit dem nächsten Pflegeschritt fortfahren.",
+          "inci_h": "Vollständige INCI-Liste",
+          "inci": "Ginseng Root Water, Water, Butylene Glycol, Caprylic/Capric Triglyceride, Glycerin, 1,2-Hexanediol, Vinyldimethicone, Sodium DNA (15,000 ppm), Ammonium Acryloyldimethyltaurate/VP Copolymer, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Arginine, Ethylhexylglycerin, Sodium Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Polyisobutene, Disodium EDTA, Borage Extract, Molokhia Leaf Extract, Carrot Extract, Mate Leaf Extract, Melia Azadirachta Flower Extract, Melia Azadirachta Leaf Extract, Betaine, Caprylyl/Capryl Glucoside, Sorbitan Oleate, Ivy Gourd Fruit Extract, Corallina Officinalis Extract",
+          "specs_h": "Produktdaten",
+          "specs": [
+            "Volumen: 30 ml",
+            "Haltbarkeit: 3 Jahre ungeöffnet, 12 Monate nach Anbruch."
+          ],
+          "test_h": "Irritationstest",
+          "test": "Ein geschlossener Patch-Test eines koreanischen dermatologischen Forschungsinstituts (November 2025) ergab für dieses Produkt einen Irritationsindex von 0,00 — den niedrigsten Wert der Skala.",
+          "price_h": "Preis",
+          "price": "Auf Anfrage"
+        }
       },
       "fr": {
         "seoTitle": "aoi PDRN Regen Drop — PDRN 15 000 ppm · Teranova",
         "seoDesc": "PDRN Regen Drop : un sérum mono-actif de 30 ml au PDRN (ADN de sodium) à 15 000 ppm sur une base d'eau de racine de ginseng, pour soutenir et renouveler la barrière cutanée. Vente en gros depuis la Corée via Teranova.",
         "tagline": "PDRN à haute dose pour la régénération de la barrière",
         "about": [
-          "PDRN Regen Drop est l'une des trois formules mono-actives de la gamme Drop d'aoi : chaque Drop se concentre sur un seul ingrédient et en déclare le taux exact en ppm, plutôt que de mélanger plusieurs actifs à des doses faibles et non déclarées. PDRN Regen Drop : un sérum mono-actif de 30 ml au PDRN (ADN de sodium) à 15 000 ppm sur une base d'eau de racine de ginseng, pour soutenir et renouveler la barrière cutanée. Appliquer quelques gouttes sur une peau nettoyée et tonifiée, matin et soir, tapoter pour faire pénétrer puis poursuivre avec l'étape suivante de la routine.",
-          "INCI complète : Ginseng Root Water, Water, Butylene Glycol, Caprylic/Capric Triglyceride, Glycerin, 1,2-Hexanediol, Vinyldimethicone, Sodium DNA (15,000 ppm), Ammonium Acryloyldimethyltaurate/VP Copolymer, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Arginine, Ethylhexylglycerin, Sodium Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Polyisobutene, Disodium EDTA, Borage Extract, Molokhia Leaf Extract, Carrot Extract, Mate Leaf Extract, Melia Azadirachta Flower Extract, Melia Azadirachta Leaf Extract, Betaine, Caprylyl/Capryl Glucoside, Sorbitan Oleate, Ivy Gourd Fruit Extract, Corallina Officinalis Extract. Durée de conservation : 3 ans non ouvert, 12 mois après ouverture. Un patch test occlusif réalisé par un institut de recherche dermatologique coréen (novembre 2025) a enregistré un indice d'irritation de 0,00 pour les trois produits de la gamme Drop, classés non irritants."
+          "PDRN Regen Drop : un sérum mono-actif de 30 ml au PDRN (ADN de sodium) à 15 000 ppm sur une base d'eau de racine de ginseng, pour soutenir et renouveler la barrière cutanée."
         ],
         "itemNotes": [
           "PDRN à haute dose pour la régénération de la barrière."
-        ]
+        ],
+        "otherProductsHeading": "Autres produits aoi",
+        "detail": {
+          "purpose_h": "À quoi ça sert",
+          "purpose": "PDRN Regen Drop : un sérum mono-actif de 30 ml au PDRN (ADN de sodium) à 15 000 ppm sur une base d'eau de racine de ginseng, pour soutenir et renouveler la barrière cutanée.",
+          "actives_h": "Actifs clés",
+          "actives": [
+            {
+              "name": "Sodium DNA",
+              "value": "15,000 ppm"
+            }
+          ],
+          "usage_h": "Mode d'emploi",
+          "usage": "Appliquer quelques gouttes sur une peau nettoyée et tonifiée, matin et soir, tapoter pour faire pénétrer puis poursuivre avec l'étape suivante de la routine.",
+          "inci_h": "INCI complète",
+          "inci": "Ginseng Root Water, Water, Butylene Glycol, Caprylic/Capric Triglyceride, Glycerin, 1,2-Hexanediol, Vinyldimethicone, Sodium DNA (15,000 ppm), Ammonium Acryloyldimethyltaurate/VP Copolymer, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Arginine, Ethylhexylglycerin, Sodium Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Polyisobutene, Disodium EDTA, Borage Extract, Molokhia Leaf Extract, Carrot Extract, Mate Leaf Extract, Melia Azadirachta Flower Extract, Melia Azadirachta Leaf Extract, Betaine, Caprylyl/Capryl Glucoside, Sorbitan Oleate, Ivy Gourd Fruit Extract, Corallina Officinalis Extract",
+          "specs_h": "Caractéristiques",
+          "specs": [
+            "Volume : 30 ml",
+            "Durée de conservation : 3 ans non ouvert, 12 mois après ouverture."
+          ],
+          "test_h": "Test d'irritation",
+          "test": "Un patch test occlusif réalisé par un institut de recherche dermatologique coréen (novembre 2025) a enregistré pour ce produit un indice d'irritation de 0,00, la valeur la plus basse de l'échelle.",
+          "price_h": "Prix",
+          "price": "Sur demande"
+        }
       },
       "tr": {
         "seoTitle": "aoi PDRN Regen Drop — PDRN 15 000 ppm · Teranova",
         "seoDesc": "PDRN Regen Drop: ginseng kökü suyu bazında 15 000 ppm PDRN (sodyum DNA) içeren, 30 ml'lik tek aktifli bir damla; cilt bariyerini desteklemek ve yenilemek içindir. Kore'den toptan, Teranova üzerinden.",
         "tagline": "Bariyer yenilenmesi için yüksek dozda PDRN",
         "about": [
-          "PDRN Regen Drop, aoi'nin Drop serisindeki üç tek aktifli formülden biridir: her Drop, düşük ve beyan edilmemiş dozlarda birden fazla aktifi karıştırmak yerine tek bir bileşene odaklanır ve ppm cinsinden tam oranını belirtir. PDRN Regen Drop: ginseng kökü suyu bazında 15 000 ppm PDRN (sodyum DNA) içeren, 30 ml'lik tek aktifli bir damla; cilt bariyerini desteklemek ve yenilemek içindir. Temizlenmiş ve tonlanmış cilde sabah ve akşam birkaç damla uygulayın, hafifçe bastırarak emdirin ve rutinin bir sonraki adımına geçin.",
-          "Tam INCI listesi: Ginseng Root Water, Water, Butylene Glycol, Caprylic/Capric Triglyceride, Glycerin, 1,2-Hexanediol, Vinyldimethicone, Sodium DNA (15,000 ppm), Ammonium Acryloyldimethyltaurate/VP Copolymer, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Arginine, Ethylhexylglycerin, Sodium Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Polyisobutene, Disodium EDTA, Borage Extract, Molokhia Leaf Extract, Carrot Extract, Mate Leaf Extract, Melia Azadirachta Flower Extract, Melia Azadirachta Leaf Extract, Betaine, Caprylyl/Capryl Glucoside, Sorbitan Oleate, Ivy Gourd Fruit Extract, Corallina Officinalis Extract. Raf ömrü: açılmamış halde 3 yıl, açıldıktan sonra 12 ay. Kore merkezli bir dermatoloji araştırma enstitüsünün yaptığı kapalı yama testinde (Kasım 2025) Drop serisindeki üç üründe de irritasyon indeksi 0,00 olarak ölçülmüş ve tahriş edici olmadığı sınıflandırılmıştır."
+          "PDRN Regen Drop: ginseng kökü suyu bazında 15 000 ppm PDRN (sodyum DNA) içeren, 30 ml'lik tek aktifli bir damla; cilt bariyerini desteklemek ve yenilemek içindir."
         ],
         "itemNotes": [
           "Bariyer yenilenmesi için yüksek dozda PDRN."
-        ]
+        ],
+        "otherProductsHeading": "aoi'den diğer ürünler",
+        "detail": {
+          "purpose_h": "Ne için",
+          "purpose": "PDRN Regen Drop: ginseng kökü suyu bazında 15 000 ppm PDRN (sodyum DNA) içeren, 30 ml'lik tek aktifli bir damla; cilt bariyerini desteklemek ve yenilemek içindir.",
+          "actives_h": "Temel aktifler",
+          "actives": [
+            {
+              "name": "Sodium DNA",
+              "value": "15,000 ppm"
+            }
+          ],
+          "usage_h": "Nasıl kullanılır",
+          "usage": "Temizlenmiş ve tonlanmış cilde sabah ve akşam birkaç damla uygulayın, hafifçe bastırarak emdirin ve rutinin bir sonraki adımına geçin.",
+          "inci_h": "Tam INCI listesi",
+          "inci": "Ginseng Root Water, Water, Butylene Glycol, Caprylic/Capric Triglyceride, Glycerin, 1,2-Hexanediol, Vinyldimethicone, Sodium DNA (15,000 ppm), Ammonium Acryloyldimethyltaurate/VP Copolymer, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Arginine, Ethylhexylglycerin, Sodium Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Polyisobutene, Disodium EDTA, Borage Extract, Molokhia Leaf Extract, Carrot Extract, Mate Leaf Extract, Melia Azadirachta Flower Extract, Melia Azadirachta Leaf Extract, Betaine, Caprylyl/Capryl Glucoside, Sorbitan Oleate, Ivy Gourd Fruit Extract, Corallina Officinalis Extract",
+          "specs_h": "Özellikler",
+          "specs": [
+            "Hacim: 30 ml",
+            "Raf ömrü: açılmamış halde 3 yıl, açıldıktan sonra 12 ay."
+          ],
+          "test_h": "İrritasyon testi",
+          "test": "Kore merkezli bir dermatoloji araştırma enstitüsünün yaptığı kapalı yama testinde (Kasım 2025) bu ürün için irritasyon indeksi 0,00 olarak ölçülmüş; bu, ölçekteki en düşük değerdir.",
+          "price_h": "Fiyat",
+          "price": "Talep üzerine"
+        }
       },
       "es": {
         "seoTitle": "aoi PDRN Regen Drop — PDRN 15 000 ppm · Teranova",
         "seoDesc": "PDRN Regen Drop: una gota monoactiva de 30 ml con PDRN (ADN sódico) al 15 000 ppm sobre una base de agua de raíz de ginseng, para apoyar y renovar la barrera cutánea. Mayorista desde Corea a través de Teranova.",
         "tagline": "PDRN de alta dosis para la renovación de la barrera",
         "about": [
-          "PDRN Regen Drop es una de las tres fórmulas monoactivas de la línea Drop de aoi: cada Drop se concentra en un único ingrediente y declara su nivel exacto en ppm, en lugar de mezclar varios activos en dosis bajas y no declaradas. PDRN Regen Drop: una gota monoactiva de 30 ml con PDRN (ADN sódico) al 15 000 ppm sobre una base de agua de raíz de ginseng, para apoyar y renovar la barrera cutánea. Aplicar unas gotas sobre la piel limpia y tonificada por la mañana y por la noche, dar pequeños toques para favorecer la absorción y continuar con el siguiente paso de la rutina.",
-          "INCI completo: Ginseng Root Water, Water, Butylene Glycol, Caprylic/Capric Triglyceride, Glycerin, 1,2-Hexanediol, Vinyldimethicone, Sodium DNA (15,000 ppm), Ammonium Acryloyldimethyltaurate/VP Copolymer, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Arginine, Ethylhexylglycerin, Sodium Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Polyisobutene, Disodium EDTA, Borage Extract, Molokhia Leaf Extract, Carrot Extract, Mate Leaf Extract, Melia Azadirachta Flower Extract, Melia Azadirachta Leaf Extract, Betaine, Caprylyl/Capryl Glucoside, Sorbitan Oleate, Ivy Gourd Fruit Extract, Corallina Officinalis Extract. Caducidad: 3 años sin abrir, 12 meses tras la apertura. Una prueba de parche oclusiva realizada por un instituto de investigación dermatológica coreano (noviembre de 2025) registró un índice de irritación de 0,00 en los tres productos de la línea Drop, clasificados como no irritantes."
+          "PDRN Regen Drop: una gota monoactiva de 30 ml con PDRN (ADN sódico) al 15 000 ppm sobre una base de agua de raíz de ginseng, para apoyar y renovar la barrera cutánea."
         ],
         "itemNotes": [
           "PDRN de alta dosis para la renovación de la barrera."
-        ]
+        ],
+        "otherProductsHeading": "Más productos de aoi",
+        "detail": {
+          "purpose_h": "Para qué sirve",
+          "purpose": "PDRN Regen Drop: una gota monoactiva de 30 ml con PDRN (ADN sódico) al 15 000 ppm sobre una base de agua de raíz de ginseng, para apoyar y renovar la barrera cutánea.",
+          "actives_h": "Activos clave",
+          "actives": [
+            {
+              "name": "Sodium DNA",
+              "value": "15,000 ppm"
+            }
+          ],
+          "usage_h": "Cómo se usa",
+          "usage": "Aplicar unas gotas sobre la piel limpia y tonificada por la mañana y por la noche, dar pequeños toques para favorecer la absorción y continuar con el siguiente paso de la rutina.",
+          "inci_h": "INCI completo",
+          "inci": "Ginseng Root Water, Water, Butylene Glycol, Caprylic/Capric Triglyceride, Glycerin, 1,2-Hexanediol, Vinyldimethicone, Sodium DNA (15,000 ppm), Ammonium Acryloyldimethyltaurate/VP Copolymer, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Arginine, Ethylhexylglycerin, Sodium Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Polyisobutene, Disodium EDTA, Borage Extract, Molokhia Leaf Extract, Carrot Extract, Mate Leaf Extract, Melia Azadirachta Flower Extract, Melia Azadirachta Leaf Extract, Betaine, Caprylyl/Capryl Glucoside, Sorbitan Oleate, Ivy Gourd Fruit Extract, Corallina Officinalis Extract",
+          "specs_h": "Características",
+          "specs": [
+            "Volumen: 30 ml",
+            "Caducidad: 3 años sin abrir, 12 meses tras la apertura."
+          ],
+          "test_h": "Prueba de irritación",
+          "test": "Una prueba de parche oclusiva realizada por un instituto de investigación dermatológica coreano (noviembre de 2025) registró para este producto un índice de irritación de 0,00, el valor más bajo de la escala.",
+          "price_h": "Precio",
+          "price": "Bajo solicitud"
+        }
       },
       "pt": {
         "seoTitle": "aoi PDRN Regen Drop — PDRN 15.000 ppm · Teranova",
         "seoDesc": "PDRN Regen Drop: uma gota monoativa de 30 ml com PDRN (DNA sódico) a 15.000 ppm em base de água de raiz de ginseng, para apoiar e renovar a barreira da pele. Venda por atacado da Coreia via Teranova.",
         "tagline": "PDRN em alta dose para renovação da barreira",
         "about": [
-          "PDRN Regen Drop é uma das três fórmulas monoativas da linha Drop da aoi: cada Drop se concentra em um único ingrediente e declara seu nível exato em ppm, em vez de misturar vários ativos em doses baixas e não declaradas. PDRN Regen Drop: uma gota monoativa de 30 ml com PDRN (DNA sódico) a 15.000 ppm em base de água de raiz de ginseng, para apoiar e renovar a barreira da pele. Aplicar algumas gotas na pele limpa e tonificada, de manhã e à noite, dar leves batidinhas para absorver e seguir para o próximo passo da rotina.",
-          "INCI completo: Ginseng Root Water, Water, Butylene Glycol, Caprylic/Capric Triglyceride, Glycerin, 1,2-Hexanediol, Vinyldimethicone, Sodium DNA (15,000 ppm), Ammonium Acryloyldimethyltaurate/VP Copolymer, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Arginine, Ethylhexylglycerin, Sodium Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Polyisobutene, Disodium EDTA, Borage Extract, Molokhia Leaf Extract, Carrot Extract, Mate Leaf Extract, Melia Azadirachta Flower Extract, Melia Azadirachta Leaf Extract, Betaine, Caprylyl/Capryl Glucoside, Sorbitan Oleate, Ivy Gourd Fruit Extract, Corallina Officinalis Extract. Validade: 3 anos fechado, 12 meses após aberto. Um teste de contato oclusivo realizado por um instituto de pesquisa dermatológica coreano (novembro de 2025) registrou índice de irritação de 0,00 nos três produtos da linha Drop, classificados como não irritantes."
+          "PDRN Regen Drop: uma gota monoativa de 30 ml com PDRN (DNA sódico) a 15.000 ppm em base de água de raiz de ginseng, para apoiar e renovar a barreira da pele."
         ],
         "itemNotes": [
           "PDRN em alta dose para renovação da barreira."
-        ]
+        ],
+        "otherProductsHeading": "Mais produtos da aoi",
+        "detail": {
+          "purpose_h": "Para que serve",
+          "purpose": "PDRN Regen Drop: uma gota monoativa de 30 ml com PDRN (DNA sódico) a 15.000 ppm em base de água de raiz de ginseng, para apoiar e renovar a barreira da pele.",
+          "actives_h": "Ativos-chave",
+          "actives": [
+            {
+              "name": "Sodium DNA",
+              "value": "15,000 ppm"
+            }
+          ],
+          "usage_h": "Como usar",
+          "usage": "Aplicar algumas gotas na pele limpa e tonificada, de manhã e à noite, dar leves batidinhas para absorver e seguir para o próximo passo da rotina.",
+          "inci_h": "INCI completo",
+          "inci": "Ginseng Root Water, Water, Butylene Glycol, Caprylic/Capric Triglyceride, Glycerin, 1,2-Hexanediol, Vinyldimethicone, Sodium DNA (15,000 ppm), Ammonium Acryloyldimethyltaurate/VP Copolymer, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Arginine, Ethylhexylglycerin, Sodium Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Polyisobutene, Disodium EDTA, Borage Extract, Molokhia Leaf Extract, Carrot Extract, Mate Leaf Extract, Melia Azadirachta Flower Extract, Melia Azadirachta Leaf Extract, Betaine, Caprylyl/Capryl Glucoside, Sorbitan Oleate, Ivy Gourd Fruit Extract, Corallina Officinalis Extract",
+          "specs_h": "Características",
+          "specs": [
+            "Volume: 30 ml",
+            "Validade: 3 anos fechado, 12 meses após aberto."
+          ],
+          "test_h": "Teste de irritação",
+          "test": "Um teste de contato oclusivo realizado por um instituto de pesquisa dermatológica coreano (novembro de 2025) registrou para este produto índice de irritação de 0,00, o valor mais baixo da escala.",
+          "price_h": "Preço",
+          "price": "Sob consulta"
+        }
       },
       "he": {
         "seoTitle": "aoi PDRN Regen Drop — PDRN 15,000 ppm · Teranova",
         "seoDesc": "PDRN Regen Drop: טיפות חד-רכיביות בנפח 30 מ\"ל עם PDRN (DNA נתרן) בריכוז 15,000 ppm על בסיס מי שורש ג'ינסנג, לתמיכה בחידוש מחסום העור. אספקה סיטונאית מקוריאה באמצעות Teranova.",
         "tagline": "PDRN במינון גבוה לחידוש מחסום העור",
         "about": [
-          "PDRN Regen Drop הוא אחד משלושה מוצרים חד-רכיביים בסדרת ה-Drop של aoi: כל Drop מתמקד ברכיב אחד ומצהיר על רמתו המדויקת ב-ppm, במקום לערבב כמה רכיבים פעילים במינונים נמוכים ולא מוצהרים. PDRN Regen Drop: טיפות חד-רכיביות בנפח 30 מ\"ל עם PDRN (DNA נתרן) בריכוז 15,000 ppm על בסיס מי שורש ג'ינסנג, לתמיכה בחידוש מחסום העור. למרוח מספר טיפות על עור נקי ולאחר טונר, בוקר וערב, לטפוח בעדינות לספיגה ולהמשיך לשלב הבא בשגרה.",
-          "רשימת INCI מלאה: Ginseng Root Water, Water, Butylene Glycol, Caprylic/Capric Triglyceride, Glycerin, 1,2-Hexanediol, Vinyldimethicone, Sodium DNA (15,000 ppm), Ammonium Acryloyldimethyltaurate/VP Copolymer, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Arginine, Ethylhexylglycerin, Sodium Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Polyisobutene, Disodium EDTA, Borage Extract, Molokhia Leaf Extract, Carrot Extract, Mate Leaf Extract, Melia Azadirachta Flower Extract, Melia Azadirachta Leaf Extract, Betaine, Caprylyl/Capryl Glucoside, Sorbitan Oleate, Ivy Gourd Fruit Extract, Corallina Officinalis Extract. חיי מדף: 3 שנים סגור, 12 חודשים לאחר הפתיחה. בדיקת מדבקה סגורה שבוצעה על ידי מכון מחקר דרמטולוגי קוריאני (נובמבר 2025) מדדה מדד גירוי של 0.00 בשלושת מוצרי סדרת ה-Drop, המסווגים כלא מגרים."
+          "PDRN Regen Drop: טיפות חד-רכיביות בנפח 30 מ\"ל עם PDRN (DNA נתרן) בריכוז 15,000 ppm על בסיס מי שורש ג'ינסנג, לתמיכה בחידוש מחסום העור."
         ],
         "itemNotes": [
           "PDRN במינון גבוה לחידוש מחסום העור."
-        ]
+        ],
+        "otherProductsHeading": "עוד מוצרים של aoi",
+        "detail": {
+          "purpose_h": "למה זה משמש",
+          "purpose": "PDRN Regen Drop: טיפות חד-רכיביות בנפח 30 מ\"ל עם PDRN (DNA נתרן) בריכוז 15,000 ppm על בסיס מי שורש ג'ינסנג, לתמיכה בחידוש מחסום העור.",
+          "actives_h": "רכיבים פעילים מרכזיים",
+          "actives": [
+            {
+              "name": "Sodium DNA",
+              "value": "15,000 ppm"
+            }
+          ],
+          "usage_h": "אופן השימוש",
+          "usage": "למרוח מספר טיפות על עור נקי ולאחר טונר, בוקר וערב, לטפוח בעדינות לספיגה ולהמשיך לשלב הבא בשגרה.",
+          "inci_h": "רשימת INCI מלאה",
+          "inci": "Ginseng Root Water, Water, Butylene Glycol, Caprylic/Capric Triglyceride, Glycerin, 1,2-Hexanediol, Vinyldimethicone, Sodium DNA (15,000 ppm), Ammonium Acryloyldimethyltaurate/VP Copolymer, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Arginine, Ethylhexylglycerin, Sodium Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Polyisobutene, Disodium EDTA, Borage Extract, Molokhia Leaf Extract, Carrot Extract, Mate Leaf Extract, Melia Azadirachta Flower Extract, Melia Azadirachta Leaf Extract, Betaine, Caprylyl/Capryl Glucoside, Sorbitan Oleate, Ivy Gourd Fruit Extract, Corallina Officinalis Extract",
+          "specs_h": "מפרט",
+          "specs": [
+            "נפח: 30 מ\"ל",
+            "חיי מדף: 3 שנים סגור, 12 חודשים לאחר הפתיחה."
+          ],
+          "test_h": "בדיקת גירוי",
+          "test": "בדיקת מדבקה סגורה שבוצעה על ידי מכון מחקר דרמטולוגי קוריאני (נובמבר 2025) מדדה עבור מוצר זה מדד גירוי של 0.00 — הערך הנמוך ביותר בסולם.",
+          "price_h": "מחיר",
+          "price": "לפי בקשה"
+        }
       },
       "hi": {
         "seoTitle": "aoi PDRN Regen Drop — PDRN 15,000 ppm · Teranova",
         "seoDesc": "PDRN Regen Drop: जिनसेंग रूट वाटर बेस पर 15,000 ppm PDRN (सोडियम डीएनए) वाला 30 मिली का एकल-सक्रिय ड्रॉप, त्वचा के बैरियर को सहारा देने और रिन्यू करने के लिए। कोरिया से थोक सप्लाई, Teranova के माध्यम से।",
         "tagline": "बैरियर रिन्यूअल के लिए उच्च-मात्रा वाला PDRN",
         "about": [
-          "PDRN Regen Drop, aoi की Drop सीरीज़ के तीन एकल-सक्रिय फ़ॉर्मूलों में से एक है: कम और अघोषित मात्रा में कई सक्रिय तत्वों को मिलाने के बजाय, हर Drop एक ही तत्व पर केंद्रित होता है और उसकी सटीक मात्रा ppm में बताता है। PDRN Regen Drop: जिनसेंग रूट वाटर बेस पर 15,000 ppm PDRN (सोडियम डीएनए) वाला 30 मिली का एकल-सक्रिय ड्रॉप, त्वचा के बैरियर को सहारा देने और रिन्यू करने के लिए। क्लींज़िंग और टोनर के बाद सुबह-शाम कुछ बूँदें त्वचा पर लगाएँ, हल्के हाथों से थपथपाकर सोखें और रूटीन के अगले चरण पर जाएँ।",
-          "पूर्ण संघटन (INCI): Ginseng Root Water, Water, Butylene Glycol, Caprylic/Capric Triglyceride, Glycerin, 1,2-Hexanediol, Vinyldimethicone, Sodium DNA (15,000 ppm), Ammonium Acryloyldimethyltaurate/VP Copolymer, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Arginine, Ethylhexylglycerin, Sodium Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Polyisobutene, Disodium EDTA, Borage Extract, Molokhia Leaf Extract, Carrot Extract, Mate Leaf Extract, Melia Azadirachta Flower Extract, Melia Azadirachta Leaf Extract, Betaine, Caprylyl/Capryl Glucoside, Sorbitan Oleate, Ivy Gourd Fruit Extract, Corallina Officinalis Extract. शेल्फ लाइफ: बिना खोले 3 वर्ष, खोलने के बाद 12 महीने। एक कोरियाई त्वचाविज्ञान शोध संस्थान द्वारा किए गए बंद पैच टेस्ट (नवंबर 2025) में Drop सीरीज़ के तीनों उत्पादों का जलन सूचकांक 0.00 दर्ज हुआ, जिसे गैर-उत्तेजक वर्गीकृत किया गया।"
+          "PDRN Regen Drop: जिनसेंग रूट वाटर बेस पर 15,000 ppm PDRN (सोडियम डीएनए) वाला 30 मिली का एकल-सक्रिय ड्रॉप, त्वचा के बैरियर को सहारा देने और रिन्यू करने के लिए।"
         ],
         "itemNotes": [
           "बैरियर रिन्यूअल के लिए उच्च-मात्रा वाला PDRN."
-        ]
+        ],
+        "otherProductsHeading": "aoi के अन्य उत्पाद",
+        "detail": {
+          "purpose_h": "किसके लिए",
+          "purpose": "PDRN Regen Drop: जिनसेंग रूट वाटर बेस पर 15,000 ppm PDRN (सोडियम डीएनए) वाला 30 मिली का एकल-सक्रिय ड्रॉप, त्वचा के बैरियर को सहारा देने और रिन्यू करने के लिए।",
+          "actives_h": "प्रमुख सक्रिय तत्व",
+          "actives": [
+            {
+              "name": "Sodium DNA",
+              "value": "15,000 ppm"
+            }
+          ],
+          "usage_h": "कैसे इस्तेमाल करें",
+          "usage": "क्लींज़िंग और टोनर के बाद सुबह-शाम कुछ बूँदें त्वचा पर लगाएँ, हल्के हाथों से थपथपाकर सोखें और रूटीन के अगले चरण पर जाएँ।",
+          "inci_h": "पूर्ण संघटन (INCI)",
+          "inci": "Ginseng Root Water, Water, Butylene Glycol, Caprylic/Capric Triglyceride, Glycerin, 1,2-Hexanediol, Vinyldimethicone, Sodium DNA (15,000 ppm), Ammonium Acryloyldimethyltaurate/VP Copolymer, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Arginine, Ethylhexylglycerin, Sodium Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Polyisobutene, Disodium EDTA, Borage Extract, Molokhia Leaf Extract, Carrot Extract, Mate Leaf Extract, Melia Azadirachta Flower Extract, Melia Azadirachta Leaf Extract, Betaine, Caprylyl/Capryl Glucoside, Sorbitan Oleate, Ivy Gourd Fruit Extract, Corallina Officinalis Extract",
+          "specs_h": "विशेषताएँ",
+          "specs": [
+            "मात्रा: 30 मिली",
+            "शेल्फ लाइफ: बिना खोले 3 वर्ष, खोलने के बाद 12 महीने।"
+          ],
+          "test_h": "जलन परीक्षण",
+          "test": "एक कोरियाई त्वचाविज्ञान शोध संस्थान द्वारा किए गए बंद पैच टेस्ट (नवंबर 2025) में इस उत्पाद का जलन सूचकांक 0.00 दर्ज हुआ — पैमाने का सबसे निचला स्तर।",
+          "price_h": "मूल्य",
+          "price": "माँगने पर"
+        }
       },
       "ar": {
         "seoTitle": "aoi PDRN Regen Drop — PDRN 15,000 ppm · Teranova",
         "seoDesc": "PDRN Regen Drop: قطرة بمكوّن فعّال واحد سعة 30 مل تحتوي على PDRN (حمض نووي صوديومي) بتركيز 15,000 ppm على أساس ماء جذر الجينسنغ، لدعم حاجز البشرة وتجديده. توريد بالجملة من كوريا عبر Teranova.",
         "tagline": "PDRN بجرعة عالية لتجديد حاجز البشرة",
         "about": [
-          "PDRN Regen Drop هو أحد ثلاث تركيبات بمكوّن فعّال واحد ضمن سلسلة Drop من aoi: تركّز كل قطرة على مكوّن واحد وتعلن عن مستواه الدقيق بوحدة ppm، بدلاً من مزج عدة مكوّنات فعّالة بجرعات منخفضة وغير معلنة. PDRN Regen Drop: قطرة بمكوّن فعّال واحد سعة 30 مل تحتوي على PDRN (حمض نووي صوديومي) بتركيز 15,000 ppm على أساس ماء جذر الجينسنغ، لدعم حاجز البشرة وتجديده. ضعي بضع قطرات على بشرة نظيفة ومتوّنة صباحًا ومساءً، مع التربيت الخفيف لامتصاصها، ثم أكملي الخطوة التالية من روتين العناية.",
-          "القائمة الكاملة لمكونات INCI: Ginseng Root Water, Water, Butylene Glycol, Caprylic/Capric Triglyceride, Glycerin, 1,2-Hexanediol, Vinyldimethicone, Sodium DNA (15,000 ppm), Ammonium Acryloyldimethyltaurate/VP Copolymer, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Arginine, Ethylhexylglycerin, Sodium Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Polyisobutene, Disodium EDTA, Borage Extract, Molokhia Leaf Extract, Carrot Extract, Mate Leaf Extract, Melia Azadirachta Flower Extract, Melia Azadirachta Leaf Extract, Betaine, Caprylyl/Capryl Glucoside, Sorbitan Oleate, Ivy Gourd Fruit Extract, Corallina Officinalis Extract. مدة الصلاحية: 3 سنوات مغلق، 12 شهرًا بعد الفتح. سجّل اختبار لصاقة مغلق أجراه معهد بحث جلدي كوري (نوفمبر 2025) مؤشر تهيّج قدره 0.00 في المنتجات الثلاثة من سلسلة Drop، وصُنِّفت على أنها غير مهيّجة."
+          "PDRN Regen Drop: قطرة بمكوّن فعّال واحد سعة 30 مل تحتوي على PDRN (حمض نووي صوديومي) بتركيز 15,000 ppm على أساس ماء جذر الجينسنغ، لدعم حاجز البشرة وتجديده."
         ],
         "itemNotes": [
           "PDRN بجرعة عالية لتجديد حاجز البشرة."
-        ]
+        ],
+        "otherProductsHeading": "منتجات أخرى من aoi",
+        "detail": {
+          "purpose_h": "الغرض",
+          "purpose": "PDRN Regen Drop: قطرة بمكوّن فعّال واحد سعة 30 مل تحتوي على PDRN (حمض نووي صوديومي) بتركيز 15,000 ppm على أساس ماء جذر الجينسنغ، لدعم حاجز البشرة وتجديده.",
+          "actives_h": "المكوّنات الفعّالة الرئيسية",
+          "actives": [
+            {
+              "name": "Sodium DNA",
+              "value": "15,000 ppm"
+            }
+          ],
+          "usage_h": "طريقة الاستخدام",
+          "usage": "ضعي بضع قطرات على بشرة نظيفة ومتوّنة صباحًا ومساءً، مع التربيت الخفيف لامتصاصها، ثم أكملي الخطوة التالية من روتين العناية.",
+          "inci_h": "القائمة الكاملة لمكونات INCI",
+          "inci": "Ginseng Root Water, Water, Butylene Glycol, Caprylic/Capric Triglyceride, Glycerin, 1,2-Hexanediol, Vinyldimethicone, Sodium DNA (15,000 ppm), Ammonium Acryloyldimethyltaurate/VP Copolymer, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Arginine, Ethylhexylglycerin, Sodium Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Polyisobutene, Disodium EDTA, Borage Extract, Molokhia Leaf Extract, Carrot Extract, Mate Leaf Extract, Melia Azadirachta Flower Extract, Melia Azadirachta Leaf Extract, Betaine, Caprylyl/Capryl Glucoside, Sorbitan Oleate, Ivy Gourd Fruit Extract, Corallina Officinalis Extract",
+          "specs_h": "المواصفات",
+          "specs": [
+            "الحجم: 30 مل",
+            "مدة الصلاحية: 3 سنوات مغلق، 12 شهرًا بعد الفتح."
+          ],
+          "test_h": "اختبار التهيّج",
+          "test": "سجّل اختبار لصاقة مغلق أجراه معهد بحث جلدي كوري (نوفمبر 2025) لهذا المنتج مؤشر تهيّج قدره 0.00 — وهو أدنى قيمة على المقياس.",
+          "price_h": "السعر",
+          "price": "عند الطلب"
+        }
       }
     }
   },
@@ -376,184 +1142,959 @@
     "supplierSlug": "aoi",
     "category": "cosmetics",
     "lineName": "Hyaluronic Hydra Drop",
+    "relatedLinks": true,
     "items": [
       {
         "name": "Hyaluronic Hydra Drop",
         "img": "/img/suppliers/aoi/products/hydra-drop-hero.png",
+        "img2": "/img/suppliers/aoi/products/hydra-drop.png",
+        "gallery": "/img/suppliers/aoi/gallery/hydra-drop-green-tea.jpg",
         "volume": "30 ml",
         "certs": [
-          "0,00"
-        ]
+          "Skin irritation index 0.00"
+        ],
+        "certsI18n": {
+          "ru": [
+            "Индекс раздражения 0,00"
+          ],
+          "en": [
+            "Skin irritation index 0.00"
+          ],
+          "ko": [
+            "피부 자극지수 0.00"
+          ],
+          "zh": [
+            "皮肤刺激指数 0.00"
+          ],
+          "ja": [
+            "皮膚刺激指数0.00"
+          ],
+          "it": [
+            "Indice di irritazione cutanea 0,00"
+          ],
+          "de": [
+            "Hautirritationsindex 0,00"
+          ],
+          "fr": [
+            "Indice d'irritation cutanée 0,00"
+          ],
+          "tr": [
+            "Cilt irritasyon indeksi 0,00"
+          ],
+          "es": [
+            "Índice de irritación cutánea 0,00"
+          ],
+          "pt": [
+            "Índice de irritação cutânea 0,00"
+          ],
+          "he": [
+            "מדד גירוי עור 0.00"
+          ],
+          "hi": [
+            "त्वचा जलन सूचकांक 0.00"
+          ],
+          "ar": [
+            "مؤشر تهيّج الجلد 0.00"
+          ]
+        }
       }
     ],
     "i18n": {
       "ru": {
         "seoTitle": "aoi Hyaluronic Hydra Drop — гиалуронат натрия 5 008 ppm · Teranova",
-        "seoDesc": "Hyaluronic Hydra Drop — капли 30 мл с гиалуронатом натрия 5 008 ppm на основе воды зелёного чая, для успокоения и увлажнения. Оптовые поставки из Кореи через Teranova.",
+        "seoDesc": "Hyaluronic Hydra Drop — ампула 30 мл с гиалуронатом натрия 5 008 ppm на основе воды зелёного чая, для успокоения и увлажнения. Оптовые поставки из Кореи через Teranova.",
         "tagline": "Несколько форм гиалуроновой кислоты для успокаивающего увлажнения",
         "about": [
-          "Hyaluronic Hydra Drop — одна из трёх монокомпонентных формул серии Drop марки aoi: каждая капля концентрируется на одном компоненте и указывает его точный уровень в ppm, а не смешивает несколько активов в низких, не раскрытых дозах. Hyaluronic Hydra Drop — капли 30 мл с гиалуронатом натрия 5 008 ppm на основе воды зелёного чая, для успокоения и увлажнения. Наносить несколько капель на очищенную и тонизированную кожу утром и вечером, вбить подушечками пальцев и продолжить уходом следующего шага.",
-          "Полный состав (INCI): Camellia Sinensis Leaf Water, Water, Butylene Glycol, Propanediol, 1,2-Hexanediol, Glycerin, Meadowfoam Seed Oil, Trehalose, Sodium Hyaluronate (5,008 ppm), Polyacrylate Crosspolymer-6, Pentylene Glycol, Caprylyl Glycol, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Disodium EDTA, Melia Azadirachta Leaf Extract, Melia Azadirachta Flower Extract, Ivy Gourd Fruit Extract, Apple Mint Leaf Extract, Aloe Vera Flower Extract, Green Tea Extract, Eggplant Fruit Extract, Thyme Leaf Extract, Holy Basil Leaf Extract, Corallina Officinalis Extract, Turmeric Root Extract, Hyaluronic Acid (0.3 ppm), Hydrolyzed Hyaluronic Acid (0.3 ppm), Hydrolyzed Sodium Hyaluronate (0.3 ppm), Hydroxypropyltrimonium Hyaluronate (0.3 ppm), Potassium Hyaluronate (0.3 ppm), Sodium Hyaluronate Crosspolymer (0.3 ppm), Sodium Acetylated Hyaluronate (0.1 ppm). Срок годности: 3 года до вскрытия, 12 месяцев после вскрытия. Закрытый патч-тест корейского института дерматологических исследований (ноябрь 2025) зафиксировал индекс раздражения 0,00 по всем трём продуктам серии Drop — классифицировано как не вызывающее раздражения."
+          "Hyaluronic Hydra Drop — ампула 30 мл с гиалуронатом натрия 5 008 ppm на основе воды зелёного чая, для успокоения и увлажнения."
         ],
         "itemNotes": [
           "Несколько форм гиалуроновой кислоты для успокаивающего увлажнения."
-        ]
+        ],
+        "otherProductsHeading": "Другие продукты aoi",
+        "detail": {
+          "purpose_h": "Для чего",
+          "purpose": "Hyaluronic Hydra Drop — ампула 30 мл с гиалуронатом натрия 5 008 ppm на основе воды зелёного чая, для успокоения и увлажнения.",
+          "actives_h": "Ключевые компоненты",
+          "actives": [
+            {
+              "name": "Sodium Hyaluronate",
+              "value": "5,008 ppm"
+            },
+            {
+              "name": "Hyaluronic Acid",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Hydrolyzed Hyaluronic Acid",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Hydrolyzed Sodium Hyaluronate",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Hydroxypropyltrimonium Hyaluronate",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Potassium Hyaluronate",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Sodium Hyaluronate Crosspolymer",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Sodium Acetylated Hyaluronate",
+              "value": "0.1 ppm"
+            }
+          ],
+          "usage_h": "Как применять",
+          "usage": "Наносить несколько капель на очищенную и тонизированную кожу утром и вечером, вбить подушечками пальцев и продолжить уходом следующего шага.",
+          "inci_h": "Полный состав (INCI)",
+          "inci": "Camellia Sinensis Leaf Water, Water, Butylene Glycol, Propanediol, 1,2-Hexanediol, Glycerin, Meadowfoam Seed Oil, Trehalose, Sodium Hyaluronate (5,008 ppm), Polyacrylate Crosspolymer-6, Pentylene Glycol, Caprylyl Glycol, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Disodium EDTA, Melia Azadirachta Leaf Extract, Melia Azadirachta Flower Extract, Ivy Gourd Fruit Extract, Apple Mint Leaf Extract, Aloe Vera Flower Extract, Green Tea Extract, Eggplant Fruit Extract, Thyme Leaf Extract, Holy Basil Leaf Extract, Corallina Officinalis Extract, Turmeric Root Extract, Hyaluronic Acid (0.3 ppm), Hydrolyzed Hyaluronic Acid (0.3 ppm), Hydrolyzed Sodium Hyaluronate (0.3 ppm), Hydroxypropyltrimonium Hyaluronate (0.3 ppm), Potassium Hyaluronate (0.3 ppm), Sodium Hyaluronate Crosspolymer (0.3 ppm), Sodium Acetylated Hyaluronate (0.1 ppm)",
+          "specs_h": "Характеристики",
+          "specs": [
+            "Объём: 30 мл",
+            "Срок годности: 3 года до вскрытия, 12 месяцев после вскрытия."
+          ],
+          "test_h": "Тест на раздражение",
+          "test": "Закрытый патч-тест Корейского института дерматологических исследований (ноябрь 2025) зафиксировал для этого продукта индекс раздражения 0,00 — самый низкий показатель шкалы.",
+          "price_h": "Цена",
+          "price": "По запросу"
+        }
       },
       "en": {
         "seoTitle": "aoi Hyaluronic Hydra Drop — 5,008 ppm sodium hyaluronate drop · Teranova",
         "seoDesc": "Hyaluronic Hydra Drop: a 30 ml single-active drop with sodium hyaluronate at 5,008 ppm on a green-tea water base, for soothing and hydration. Wholesale from Korea through Teranova.",
         "tagline": "Multiple hyaluronic acid forms for soothing hydration",
         "about": [
-          "Hyaluronic Hydra Drop is one of three single-active formulas in aoi's Drop series: each Drop concentrates on one ingredient and states its exact level in ppm, rather than blending several actives at lower, undeclared doses. Hyaluronic Hydra Drop: a 30 ml single-active drop with sodium hyaluronate at 5,008 ppm on a green-tea water base, for soothing and hydration. Apply a few drops onto cleansed, toned skin morning and evening, pat in and follow with the next step of the routine.",
-          "Full INCI: Camellia Sinensis Leaf Water, Water, Butylene Glycol, Propanediol, 1,2-Hexanediol, Glycerin, Meadowfoam Seed Oil, Trehalose, Sodium Hyaluronate (5,008 ppm), Polyacrylate Crosspolymer-6, Pentylene Glycol, Caprylyl Glycol, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Disodium EDTA, Melia Azadirachta Leaf Extract, Melia Azadirachta Flower Extract, Ivy Gourd Fruit Extract, Apple Mint Leaf Extract, Aloe Vera Flower Extract, Green Tea Extract, Eggplant Fruit Extract, Thyme Leaf Extract, Holy Basil Leaf Extract, Corallina Officinalis Extract, Turmeric Root Extract, Hyaluronic Acid (0.3 ppm), Hydrolyzed Hyaluronic Acid (0.3 ppm), Hydrolyzed Sodium Hyaluronate (0.3 ppm), Hydroxypropyltrimonium Hyaluronate (0.3 ppm), Potassium Hyaluronate (0.3 ppm), Sodium Hyaluronate Crosspolymer (0.3 ppm), Sodium Acetylated Hyaluronate (0.1 ppm). Shelf life: 3 years unopened, 12 months after opening. A closed patch test by a Korean dermatology research institute (November 2025) recorded an irritation index of 0.00 across the three Drop products, classified as non-irritating."
+          "Hyaluronic Hydra Drop: a 30 ml single-active drop with sodium hyaluronate at 5,008 ppm on a green-tea water base, for soothing and hydration."
         ],
         "itemNotes": [
           "Multiple hyaluronic acid forms for soothing hydration."
-        ]
+        ],
+        "otherProductsHeading": "More from aoi",
+        "detail": {
+          "purpose_h": "What it's for",
+          "purpose": "Hyaluronic Hydra Drop: a 30 ml single-active drop with sodium hyaluronate at 5,008 ppm on a green-tea water base, for soothing and hydration.",
+          "actives_h": "Key actives",
+          "actives": [
+            {
+              "name": "Sodium Hyaluronate",
+              "value": "5,008 ppm"
+            },
+            {
+              "name": "Hyaluronic Acid",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Hydrolyzed Hyaluronic Acid",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Hydrolyzed Sodium Hyaluronate",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Hydroxypropyltrimonium Hyaluronate",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Potassium Hyaluronate",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Sodium Hyaluronate Crosspolymer",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Sodium Acetylated Hyaluronate",
+              "value": "0.1 ppm"
+            }
+          ],
+          "usage_h": "How to use",
+          "usage": "Apply a few drops onto cleansed, toned skin morning and evening, pat in and follow with the next step of the routine.",
+          "inci_h": "Full INCI",
+          "inci": "Camellia Sinensis Leaf Water, Water, Butylene Glycol, Propanediol, 1,2-Hexanediol, Glycerin, Meadowfoam Seed Oil, Trehalose, Sodium Hyaluronate (5,008 ppm), Polyacrylate Crosspolymer-6, Pentylene Glycol, Caprylyl Glycol, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Disodium EDTA, Melia Azadirachta Leaf Extract, Melia Azadirachta Flower Extract, Ivy Gourd Fruit Extract, Apple Mint Leaf Extract, Aloe Vera Flower Extract, Green Tea Extract, Eggplant Fruit Extract, Thyme Leaf Extract, Holy Basil Leaf Extract, Corallina Officinalis Extract, Turmeric Root Extract, Hyaluronic Acid (0.3 ppm), Hydrolyzed Hyaluronic Acid (0.3 ppm), Hydrolyzed Sodium Hyaluronate (0.3 ppm), Hydroxypropyltrimonium Hyaluronate (0.3 ppm), Potassium Hyaluronate (0.3 ppm), Sodium Hyaluronate Crosspolymer (0.3 ppm), Sodium Acetylated Hyaluronate (0.1 ppm)",
+          "specs_h": "Specifications",
+          "specs": [
+            "Volume: 30 ml",
+            "Shelf life: 3 years unopened, 12 months after opening."
+          ],
+          "test_h": "Irritation test",
+          "test": "A closed patch test by a Korean dermatology research institute (November 2025) recorded an irritation index of 0.00 for this product — the lowest point on the scale.",
+          "price_h": "Price",
+          "price": "On request"
+        }
       },
       "ko": {
         "seoTitle": "aoi Hyaluronic Hydra Drop — 소듐하이알루로네이트 5,008ppm · Teranova",
         "seoDesc": "Hyaluronic Hydra Drop — 녹차수 베이스에 소듐하이알루로네이트 5,008ppm을 담은 30ml 단일 활성 성분 드롭, 진정과 보습을 위한 제품입니다. Teranova를 통한 한국발 도매 공급.",
         "tagline": "진정 보습을 위한 다양한 형태의 히알루론산",
         "about": [
-          "Hyaluronic Hydra Drop는 aoi Drop 시리즈의 세 가지 단일 활성 성분 제품 중 하나로, 여러 활성 성분을 낮은 비공개 농도로 섞는 대신 하나의 성분을 선택해 정확한 ppm 수치로 밝힙니다. Hyaluronic Hydra Drop — 녹차수 베이스에 소듐하이알루로네이트 5,008ppm을 담은 30ml 단일 활성 성분 드롭, 진정과 보습을 위한 제품입니다. 세안 후 토너 단계 다음, 아침저녁으로 몇 방울을 바르고 가볍게 두드려 흡수시킨 뒤 다음 단계로 이어가세요.",
-          "전성분(INCI): Camellia Sinensis Leaf Water, Water, Butylene Glycol, Propanediol, 1,2-Hexanediol, Glycerin, Meadowfoam Seed Oil, Trehalose, Sodium Hyaluronate (5,008 ppm), Polyacrylate Crosspolymer-6, Pentylene Glycol, Caprylyl Glycol, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Disodium EDTA, Melia Azadirachta Leaf Extract, Melia Azadirachta Flower Extract, Ivy Gourd Fruit Extract, Apple Mint Leaf Extract, Aloe Vera Flower Extract, Green Tea Extract, Eggplant Fruit Extract, Thyme Leaf Extract, Holy Basil Leaf Extract, Corallina Officinalis Extract, Turmeric Root Extract, Hyaluronic Acid (0.3 ppm), Hydrolyzed Hyaluronic Acid (0.3 ppm), Hydrolyzed Sodium Hyaluronate (0.3 ppm), Hydroxypropyltrimonium Hyaluronate (0.3 ppm), Potassium Hyaluronate (0.3 ppm), Sodium Hyaluronate Crosspolymer (0.3 ppm), Sodium Acetylated Hyaluronate (0.1 ppm). 사용기한: 미개봉 3년, 개봉 후 12개월. 한국 피부과학연구기관의 밀폐 첩포 시험(2025년 11월)에서 Drop 시리즈 세 제품 모두 자극지수 0.00으로 비자극으로 분류되었습니다."
+          "Hyaluronic Hydra Drop — 녹차수 베이스에 소듐하이알루로네이트 5,008ppm을 담은 30ml 단일 활성 성분 드롭, 진정과 보습을 위한 제품입니다."
         ],
         "itemNotes": [
           "진정 보습을 위한 다양한 형태의 히알루론산."
-        ]
+        ],
+        "otherProductsHeading": "aoi의 다른 제품",
+        "detail": {
+          "purpose_h": "효능",
+          "purpose": "Hyaluronic Hydra Drop — 녹차수 베이스에 소듐하이알루로네이트 5,008ppm을 담은 30ml 단일 활성 성분 드롭, 진정과 보습을 위한 제품입니다.",
+          "actives_h": "핵심 성분",
+          "actives": [
+            {
+              "name": "Sodium Hyaluronate",
+              "value": "5,008 ppm"
+            },
+            {
+              "name": "Hyaluronic Acid",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Hydrolyzed Hyaluronic Acid",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Hydrolyzed Sodium Hyaluronate",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Hydroxypropyltrimonium Hyaluronate",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Potassium Hyaluronate",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Sodium Hyaluronate Crosspolymer",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Sodium Acetylated Hyaluronate",
+              "value": "0.1 ppm"
+            }
+          ],
+          "usage_h": "사용 방법",
+          "usage": "세안 후 토너 단계 다음, 아침저녁으로 몇 방울을 바르고 가볍게 두드려 흡수시킨 뒤 다음 단계로 이어가세요.",
+          "inci_h": "전성분(INCI)",
+          "inci": "Camellia Sinensis Leaf Water, Water, Butylene Glycol, Propanediol, 1,2-Hexanediol, Glycerin, Meadowfoam Seed Oil, Trehalose, Sodium Hyaluronate (5,008 ppm), Polyacrylate Crosspolymer-6, Pentylene Glycol, Caprylyl Glycol, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Disodium EDTA, Melia Azadirachta Leaf Extract, Melia Azadirachta Flower Extract, Ivy Gourd Fruit Extract, Apple Mint Leaf Extract, Aloe Vera Flower Extract, Green Tea Extract, Eggplant Fruit Extract, Thyme Leaf Extract, Holy Basil Leaf Extract, Corallina Officinalis Extract, Turmeric Root Extract, Hyaluronic Acid (0.3 ppm), Hydrolyzed Hyaluronic Acid (0.3 ppm), Hydrolyzed Sodium Hyaluronate (0.3 ppm), Hydroxypropyltrimonium Hyaluronate (0.3 ppm), Potassium Hyaluronate (0.3 ppm), Sodium Hyaluronate Crosspolymer (0.3 ppm), Sodium Acetylated Hyaluronate (0.1 ppm)",
+          "specs_h": "제품 정보",
+          "specs": [
+            "용량: 30ml",
+            "사용기한: 미개봉 3년, 개봉 후 12개월."
+          ],
+          "test_h": "자극 테스트",
+          "test": "한국 피부과학연구기관의 밀폐 첩포 시험(2025년 11월)에서 이 제품의 자극지수는 0.00으로, 척도상 가장 낮은 수치를 기록했습니다.",
+          "price_h": "가격",
+          "price": "요청 시 안내"
+        }
       },
       "zh": {
         "seoTitle": "aoi Hyaluronic Hydra Drop — 透明质酸钠 5 008 ppm · Teranova",
         "seoDesc": "Hyaluronic Hydra Drop——以绿茶水为基底、含透明质酸钠5 008ppm的30毫升单一活性成分精华滴剂，用于舒缓和保湿。 Teranova 提供韩国直供批发。",
         "tagline": "多种玻尿酸形式，带来舒缓保湿",
         "about": [
-          "Hyaluronic Hydra Drop是aoi Drop系列三款单一活性成分配方之一：每款Drop只专注于一种成分，并以精确的ppm数值标明含量，而不是以未标明的低浓度混合多种活性成分。 Hyaluronic Hydra Drop——以绿茶水为基底、含透明质酸钠5 008ppm的30毫升单一活性成分精华滴剂，用于舒缓和保湿。 洁面爽肤后，早晚各取数滴涂于肌肤，轻拍吸收，再进行护肤程序的下一步。",
-          "全成分（INCI）： Camellia Sinensis Leaf Water, Water, Butylene Glycol, Propanediol, 1,2-Hexanediol, Glycerin, Meadowfoam Seed Oil, Trehalose, Sodium Hyaluronate (5,008 ppm), Polyacrylate Crosspolymer-6, Pentylene Glycol, Caprylyl Glycol, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Disodium EDTA, Melia Azadirachta Leaf Extract, Melia Azadirachta Flower Extract, Ivy Gourd Fruit Extract, Apple Mint Leaf Extract, Aloe Vera Flower Extract, Green Tea Extract, Eggplant Fruit Extract, Thyme Leaf Extract, Holy Basil Leaf Extract, Corallina Officinalis Extract, Turmeric Root Extract, Hyaluronic Acid (0.3 ppm), Hydrolyzed Hyaluronic Acid (0.3 ppm), Hydrolyzed Sodium Hyaluronate (0.3 ppm), Hydroxypropyltrimonium Hyaluronate (0.3 ppm), Potassium Hyaluronate (0.3 ppm), Sodium Hyaluronate Crosspolymer (0.3 ppm), Sodium Acetylated Hyaluronate (0.1 ppm). 保质期：未开封3年，开封后12个月。 韩国皮肤科研究机构于2025年11月进行的封闭式贴肤测试显示，Drop系列三款产品的刺激指数均为0.00，归类为无刺激性。"
+          "Hyaluronic Hydra Drop——以绿茶水为基底、含透明质酸钠5 008ppm的30毫升单一活性成分精华滴剂，用于舒缓和保湿。"
         ],
         "itemNotes": [
           "多种玻尿酸形式，带来舒缓保湿."
-        ]
+        ],
+        "otherProductsHeading": "aoi的其他产品",
+        "detail": {
+          "purpose_h": "功效",
+          "purpose": "Hyaluronic Hydra Drop——以绿茶水为基底、含透明质酸钠5 008ppm的30毫升单一活性成分精华滴剂，用于舒缓和保湿。",
+          "actives_h": "核心成分",
+          "actives": [
+            {
+              "name": "Sodium Hyaluronate",
+              "value": "5,008 ppm"
+            },
+            {
+              "name": "Hyaluronic Acid",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Hydrolyzed Hyaluronic Acid",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Hydrolyzed Sodium Hyaluronate",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Hydroxypropyltrimonium Hyaluronate",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Potassium Hyaluronate",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Sodium Hyaluronate Crosspolymer",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Sodium Acetylated Hyaluronate",
+              "value": "0.1 ppm"
+            }
+          ],
+          "usage_h": "使用方法",
+          "usage": "洁面爽肤后，早晚各取数滴涂于肌肤，轻拍吸收，再进行护肤程序的下一步。",
+          "inci_h": "全成分（INCI）",
+          "inci": "Camellia Sinensis Leaf Water, Water, Butylene Glycol, Propanediol, 1,2-Hexanediol, Glycerin, Meadowfoam Seed Oil, Trehalose, Sodium Hyaluronate (5,008 ppm), Polyacrylate Crosspolymer-6, Pentylene Glycol, Caprylyl Glycol, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Disodium EDTA, Melia Azadirachta Leaf Extract, Melia Azadirachta Flower Extract, Ivy Gourd Fruit Extract, Apple Mint Leaf Extract, Aloe Vera Flower Extract, Green Tea Extract, Eggplant Fruit Extract, Thyme Leaf Extract, Holy Basil Leaf Extract, Corallina Officinalis Extract, Turmeric Root Extract, Hyaluronic Acid (0.3 ppm), Hydrolyzed Hyaluronic Acid (0.3 ppm), Hydrolyzed Sodium Hyaluronate (0.3 ppm), Hydroxypropyltrimonium Hyaluronate (0.3 ppm), Potassium Hyaluronate (0.3 ppm), Sodium Hyaluronate Crosspolymer (0.3 ppm), Sodium Acetylated Hyaluronate (0.1 ppm)",
+          "specs_h": "产品规格",
+          "specs": [
+            "容量：30毫升",
+            "保质期：未开封3年，开封后12个月。"
+          ],
+          "test_h": "刺激性测试",
+          "test": "韩国皮肤科研究机构于2025年11月进行的封闭式贴肤测试显示，该产品的刺激指数为0.00，是量表上的最低数值。",
+          "price_h": "价格",
+          "price": "按询价"
+        }
       },
       "ja": {
         "seoTitle": "aoi Hyaluronic Hydra Drop — ヒアルロン酸Na 5,008ppm · Teranova",
         "seoDesc": "Hyaluronic Hydra Drop——緑茶水ベースにヒアルロン酸Na 5,008ppmを配合した30mlの単一有効成分ドロップ。鎮静と保湿のための処方です。 Teranova経由の韓国直仕入れ。",
         "tagline": "鎮静保湿のための複数形態のヒアルロン酸",
         "about": [
-          "Hyaluronic Hydra Dropは、aoiのDropシリーズにおける3つの単一有効成分処方のひとつです。複数の有効成分を低く非公開の濃度で配合する代わりに、各Dropは一つの成分に絞り、正確なppm値を明示しています。 Hyaluronic Hydra Drop——緑茶水ベースにヒアルロン酸Na 5,008ppmを配合した30mlの単一有効成分ドロップ。鎮静と保湿のための処方です。 洗顔・化粧水の後、朝晩数滴を肌にのせて軽く押さえながらなじませ、次のステップに進んでください。",
-          "全成分（INCI）： Camellia Sinensis Leaf Water, Water, Butylene Glycol, Propanediol, 1,2-Hexanediol, Glycerin, Meadowfoam Seed Oil, Trehalose, Sodium Hyaluronate (5,008 ppm), Polyacrylate Crosspolymer-6, Pentylene Glycol, Caprylyl Glycol, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Disodium EDTA, Melia Azadirachta Leaf Extract, Melia Azadirachta Flower Extract, Ivy Gourd Fruit Extract, Apple Mint Leaf Extract, Aloe Vera Flower Extract, Green Tea Extract, Eggplant Fruit Extract, Thyme Leaf Extract, Holy Basil Leaf Extract, Corallina Officinalis Extract, Turmeric Root Extract, Hyaluronic Acid (0.3 ppm), Hydrolyzed Hyaluronic Acid (0.3 ppm), Hydrolyzed Sodium Hyaluronate (0.3 ppm), Hydroxypropyltrimonium Hyaluronate (0.3 ppm), Potassium Hyaluronate (0.3 ppm), Sodium Hyaluronate Crosspolymer (0.3 ppm), Sodium Acetylated Hyaluronate (0.1 ppm). 使用期限：未開封で3年、開封後12カ月。 韓国の皮膚科学研究機関による閉塞パッチテスト（2025年11月）で、Dropシリーズ3製品すべてにおいて刺激指数0.00、非刺激性に分類されました。"
+          "Hyaluronic Hydra Drop——緑茶水ベースにヒアルロン酸Na 5,008ppmを配合した30mlの単一有効成分ドロップ。鎮静と保湿のための処方です。"
         ],
         "itemNotes": [
           "鎮静保湿のための複数形態のヒアルロン酸."
-        ]
+        ],
+        "otherProductsHeading": "aoiの他の製品",
+        "detail": {
+          "purpose_h": "効果",
+          "purpose": "Hyaluronic Hydra Drop——緑茶水ベースにヒアルロン酸Na 5,008ppmを配合した30mlの単一有効成分ドロップ。鎮静と保湿のための処方です。",
+          "actives_h": "主要成分",
+          "actives": [
+            {
+              "name": "Sodium Hyaluronate",
+              "value": "5,008 ppm"
+            },
+            {
+              "name": "Hyaluronic Acid",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Hydrolyzed Hyaluronic Acid",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Hydrolyzed Sodium Hyaluronate",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Hydroxypropyltrimonium Hyaluronate",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Potassium Hyaluronate",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Sodium Hyaluronate Crosspolymer",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Sodium Acetylated Hyaluronate",
+              "value": "0.1 ppm"
+            }
+          ],
+          "usage_h": "使用方法",
+          "usage": "洗顔・化粧水の後、朝晩数滴を肌にのせて軽く押さえながらなじませ、次のステップに進んでください。",
+          "inci_h": "全成分（INCI）",
+          "inci": "Camellia Sinensis Leaf Water, Water, Butylene Glycol, Propanediol, 1,2-Hexanediol, Glycerin, Meadowfoam Seed Oil, Trehalose, Sodium Hyaluronate (5,008 ppm), Polyacrylate Crosspolymer-6, Pentylene Glycol, Caprylyl Glycol, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Disodium EDTA, Melia Azadirachta Leaf Extract, Melia Azadirachta Flower Extract, Ivy Gourd Fruit Extract, Apple Mint Leaf Extract, Aloe Vera Flower Extract, Green Tea Extract, Eggplant Fruit Extract, Thyme Leaf Extract, Holy Basil Leaf Extract, Corallina Officinalis Extract, Turmeric Root Extract, Hyaluronic Acid (0.3 ppm), Hydrolyzed Hyaluronic Acid (0.3 ppm), Hydrolyzed Sodium Hyaluronate (0.3 ppm), Hydroxypropyltrimonium Hyaluronate (0.3 ppm), Potassium Hyaluronate (0.3 ppm), Sodium Hyaluronate Crosspolymer (0.3 ppm), Sodium Acetylated Hyaluronate (0.1 ppm)",
+          "specs_h": "仕様",
+          "specs": [
+            "容量：30ml",
+            "使用期限：未開封で3年、開封後12カ月。"
+          ],
+          "test_h": "刺激性試験",
+          "test": "韓国の皮膚科学研究機関による閉塞パッチテスト（2025年11月）で、この製品の刺激指数は0.00と、尺度上最も低い数値を記録しました。",
+          "price_h": "価格",
+          "price": "お問い合わせください"
+        }
       },
       "it": {
         "seoTitle": "aoi Hyaluronic Hydra Drop — sodio ialuronato 5 008 ppm · Teranova",
         "seoDesc": "Hyaluronic Hydra Drop: una goccia monoattivo da 30 ml con sodio ialuronato al 5 008 ppm su base di acqua di tè verde, per lenire e idratare. Vendita all'ingrosso dalla Corea con Teranova.",
         "tagline": "Diverse forme di acido ialuronico per un'idratazione lenitiva",
         "about": [
-          "Hyaluronic Hydra Drop è una delle tre formule monoattivo della serie Drop di aoi: ogni Drop si concentra su un solo ingrediente e ne dichiara il livello esatto in ppm, invece di miscelare più attivi a dosi basse e non dichiarate. Hyaluronic Hydra Drop: una goccia monoattivo da 30 ml con sodio ialuronato al 5 008 ppm su base di acqua di tè verde, per lenire e idratare. Applicare alcune gocce sulla pelle detersa e tonificata, mattina e sera, picchiettare per favorire l'assorbimento e proseguire con il passaggio successivo della routine.",
-          "INCI completo: Camellia Sinensis Leaf Water, Water, Butylene Glycol, Propanediol, 1,2-Hexanediol, Glycerin, Meadowfoam Seed Oil, Trehalose, Sodium Hyaluronate (5,008 ppm), Polyacrylate Crosspolymer-6, Pentylene Glycol, Caprylyl Glycol, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Disodium EDTA, Melia Azadirachta Leaf Extract, Melia Azadirachta Flower Extract, Ivy Gourd Fruit Extract, Apple Mint Leaf Extract, Aloe Vera Flower Extract, Green Tea Extract, Eggplant Fruit Extract, Thyme Leaf Extract, Holy Basil Leaf Extract, Corallina Officinalis Extract, Turmeric Root Extract, Hyaluronic Acid (0.3 ppm), Hydrolyzed Hyaluronic Acid (0.3 ppm), Hydrolyzed Sodium Hyaluronate (0.3 ppm), Hydroxypropyltrimonium Hyaluronate (0.3 ppm), Potassium Hyaluronate (0.3 ppm), Sodium Hyaluronate Crosspolymer (0.3 ppm), Sodium Acetylated Hyaluronate (0.1 ppm). Durata: 3 anni non aperto, 12 mesi dopo l'apertura. Un patch test occlusivo condotto da un istituto di ricerca dermatologica coreano (novembre 2025) ha registrato un indice di irritazione di 0,00 per tutti e tre i prodotti della linea Drop, classificati come non irritanti."
+          "Hyaluronic Hydra Drop: una goccia monoattivo da 30 ml con sodio ialuronato al 5 008 ppm su base di acqua di tè verde, per lenire e idratare."
         ],
         "itemNotes": [
           "Diverse forme di acido ialuronico per un'idratazione lenitiva."
-        ]
+        ],
+        "otherProductsHeading": "Altri prodotti aoi",
+        "detail": {
+          "purpose_h": "A cosa serve",
+          "purpose": "Hyaluronic Hydra Drop: una goccia monoattivo da 30 ml con sodio ialuronato al 5 008 ppm su base di acqua di tè verde, per lenire e idratare.",
+          "actives_h": "Attivi chiave",
+          "actives": [
+            {
+              "name": "Sodium Hyaluronate",
+              "value": "5,008 ppm"
+            },
+            {
+              "name": "Hyaluronic Acid",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Hydrolyzed Hyaluronic Acid",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Hydrolyzed Sodium Hyaluronate",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Hydroxypropyltrimonium Hyaluronate",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Potassium Hyaluronate",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Sodium Hyaluronate Crosspolymer",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Sodium Acetylated Hyaluronate",
+              "value": "0.1 ppm"
+            }
+          ],
+          "usage_h": "Come si usa",
+          "usage": "Applicare alcune gocce sulla pelle detersa e tonificata, mattina e sera, picchiettare per favorire l'assorbimento e proseguire con il passaggio successivo della routine.",
+          "inci_h": "INCI completo",
+          "inci": "Camellia Sinensis Leaf Water, Water, Butylene Glycol, Propanediol, 1,2-Hexanediol, Glycerin, Meadowfoam Seed Oil, Trehalose, Sodium Hyaluronate (5,008 ppm), Polyacrylate Crosspolymer-6, Pentylene Glycol, Caprylyl Glycol, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Disodium EDTA, Melia Azadirachta Leaf Extract, Melia Azadirachta Flower Extract, Ivy Gourd Fruit Extract, Apple Mint Leaf Extract, Aloe Vera Flower Extract, Green Tea Extract, Eggplant Fruit Extract, Thyme Leaf Extract, Holy Basil Leaf Extract, Corallina Officinalis Extract, Turmeric Root Extract, Hyaluronic Acid (0.3 ppm), Hydrolyzed Hyaluronic Acid (0.3 ppm), Hydrolyzed Sodium Hyaluronate (0.3 ppm), Hydroxypropyltrimonium Hyaluronate (0.3 ppm), Potassium Hyaluronate (0.3 ppm), Sodium Hyaluronate Crosspolymer (0.3 ppm), Sodium Acetylated Hyaluronate (0.1 ppm)",
+          "specs_h": "Caratteristiche",
+          "specs": [
+            "Volume: 30 ml",
+            "Durata: 3 anni non aperto, 12 mesi dopo l'apertura."
+          ],
+          "test_h": "Test di irritazione",
+          "test": "Un patch test occlusivo condotto da un istituto di ricerca dermatologica coreano (novembre 2025) ha registrato per questo prodotto un indice di irritazione di 0,00, il valore più basso della scala.",
+          "price_h": "Prezzo",
+          "price": "Su richiesta"
+        }
       },
       "de": {
         "seoTitle": "aoi Hyaluronic Hydra Drop — Natriumhyaluronat 5 008 ppm · Teranova",
         "seoDesc": "Hyaluronic Hydra Drop: ein 30-ml-Einzelwirkstoff-Tropfen mit Natriumhyaluronat in 5 008 ppm auf Grüntee-Wasser-Basis, zur Beruhigung und Feuchtigkeitsversorgung. Großhandel aus Korea über Teranova.",
         "tagline": "Mehrere Hyaluronsäure-Formen für beruhigende Feuchtigkeit",
         "about": [
-          "Hyaluronic Hydra Drop ist eine von drei Einzelwirkstoff-Formeln der Drop-Serie von aoi: Jeder Drop konzentriert sich auf einen Inhaltsstoff und gibt dessen genaue Menge in ppm an, statt mehrere Wirkstoffe in niedrigen, nicht deklarierten Dosen zu mischen. Hyaluronic Hydra Drop: ein 30-ml-Einzelwirkstoff-Tropfen mit Natriumhyaluronat in 5 008 ppm auf Grüntee-Wasser-Basis, zur Beruhigung und Feuchtigkeitsversorgung. Einige Tropfen morgens und abends auf gereinigte, getonte Haut auftragen, einklopfen und mit dem nächsten Pflegeschritt fortfahren.",
-          "Vollständige INCI-Liste: Camellia Sinensis Leaf Water, Water, Butylene Glycol, Propanediol, 1,2-Hexanediol, Glycerin, Meadowfoam Seed Oil, Trehalose, Sodium Hyaluronate (5,008 ppm), Polyacrylate Crosspolymer-6, Pentylene Glycol, Caprylyl Glycol, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Disodium EDTA, Melia Azadirachta Leaf Extract, Melia Azadirachta Flower Extract, Ivy Gourd Fruit Extract, Apple Mint Leaf Extract, Aloe Vera Flower Extract, Green Tea Extract, Eggplant Fruit Extract, Thyme Leaf Extract, Holy Basil Leaf Extract, Corallina Officinalis Extract, Turmeric Root Extract, Hyaluronic Acid (0.3 ppm), Hydrolyzed Hyaluronic Acid (0.3 ppm), Hydrolyzed Sodium Hyaluronate (0.3 ppm), Hydroxypropyltrimonium Hyaluronate (0.3 ppm), Potassium Hyaluronate (0.3 ppm), Sodium Hyaluronate Crosspolymer (0.3 ppm), Sodium Acetylated Hyaluronate (0.1 ppm). Haltbarkeit: 3 Jahre ungeöffnet, 12 Monate nach Anbruch. Ein geschlossener Patch-Test eines koreanischen dermatologischen Forschungsinstituts (November 2025) ergab für alle drei Produkte der Drop-Serie einen Irritationsindex von 0,00, eingestuft als nicht reizend."
+          "Hyaluronic Hydra Drop: ein 30-ml-Einzelwirkstoff-Tropfen mit Natriumhyaluronat in 5 008 ppm auf Grüntee-Wasser-Basis, zur Beruhigung und Feuchtigkeitsversorgung."
         ],
         "itemNotes": [
           "Mehrere Hyaluronsäure-Formen für beruhigende Feuchtigkeit."
-        ]
+        ],
+        "otherProductsHeading": "Weitere Produkte von aoi",
+        "detail": {
+          "purpose_h": "Wofür",
+          "purpose": "Hyaluronic Hydra Drop: ein 30-ml-Einzelwirkstoff-Tropfen mit Natriumhyaluronat in 5 008 ppm auf Grüntee-Wasser-Basis, zur Beruhigung und Feuchtigkeitsversorgung.",
+          "actives_h": "Schlüsselwirkstoffe",
+          "actives": [
+            {
+              "name": "Sodium Hyaluronate",
+              "value": "5,008 ppm"
+            },
+            {
+              "name": "Hyaluronic Acid",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Hydrolyzed Hyaluronic Acid",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Hydrolyzed Sodium Hyaluronate",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Hydroxypropyltrimonium Hyaluronate",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Potassium Hyaluronate",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Sodium Hyaluronate Crosspolymer",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Sodium Acetylated Hyaluronate",
+              "value": "0.1 ppm"
+            }
+          ],
+          "usage_h": "Anwendung",
+          "usage": "Einige Tropfen morgens und abends auf gereinigte, getonte Haut auftragen, einklopfen und mit dem nächsten Pflegeschritt fortfahren.",
+          "inci_h": "Vollständige INCI-Liste",
+          "inci": "Camellia Sinensis Leaf Water, Water, Butylene Glycol, Propanediol, 1,2-Hexanediol, Glycerin, Meadowfoam Seed Oil, Trehalose, Sodium Hyaluronate (5,008 ppm), Polyacrylate Crosspolymer-6, Pentylene Glycol, Caprylyl Glycol, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Disodium EDTA, Melia Azadirachta Leaf Extract, Melia Azadirachta Flower Extract, Ivy Gourd Fruit Extract, Apple Mint Leaf Extract, Aloe Vera Flower Extract, Green Tea Extract, Eggplant Fruit Extract, Thyme Leaf Extract, Holy Basil Leaf Extract, Corallina Officinalis Extract, Turmeric Root Extract, Hyaluronic Acid (0.3 ppm), Hydrolyzed Hyaluronic Acid (0.3 ppm), Hydrolyzed Sodium Hyaluronate (0.3 ppm), Hydroxypropyltrimonium Hyaluronate (0.3 ppm), Potassium Hyaluronate (0.3 ppm), Sodium Hyaluronate Crosspolymer (0.3 ppm), Sodium Acetylated Hyaluronate (0.1 ppm)",
+          "specs_h": "Produktdaten",
+          "specs": [
+            "Volumen: 30 ml",
+            "Haltbarkeit: 3 Jahre ungeöffnet, 12 Monate nach Anbruch."
+          ],
+          "test_h": "Irritationstest",
+          "test": "Ein geschlossener Patch-Test eines koreanischen dermatologischen Forschungsinstituts (November 2025) ergab für dieses Produkt einen Irritationsindex von 0,00 — den niedrigsten Wert der Skala.",
+          "price_h": "Preis",
+          "price": "Auf Anfrage"
+        }
       },
       "fr": {
         "seoTitle": "aoi Hyaluronic Hydra Drop — hyaluronate de sodium 5 008 ppm · Teranova",
         "seoDesc": "Hyaluronic Hydra Drop : un sérum mono-actif de 30 ml à l'hyaluronate de sodium à 5 008 ppm sur une base d'eau de thé vert, pour apaiser et hydrater. Vente en gros depuis la Corée via Teranova.",
         "tagline": "Plusieurs formes d'acide hyaluronique pour une hydratation apaisante",
         "about": [
-          "Hyaluronic Hydra Drop est l'une des trois formules mono-actives de la gamme Drop d'aoi : chaque Drop se concentre sur un seul ingrédient et en déclare le taux exact en ppm, plutôt que de mélanger plusieurs actifs à des doses faibles et non déclarées. Hyaluronic Hydra Drop : un sérum mono-actif de 30 ml à l'hyaluronate de sodium à 5 008 ppm sur une base d'eau de thé vert, pour apaiser et hydrater. Appliquer quelques gouttes sur une peau nettoyée et tonifiée, matin et soir, tapoter pour faire pénétrer puis poursuivre avec l'étape suivante de la routine.",
-          "INCI complète : Camellia Sinensis Leaf Water, Water, Butylene Glycol, Propanediol, 1,2-Hexanediol, Glycerin, Meadowfoam Seed Oil, Trehalose, Sodium Hyaluronate (5,008 ppm), Polyacrylate Crosspolymer-6, Pentylene Glycol, Caprylyl Glycol, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Disodium EDTA, Melia Azadirachta Leaf Extract, Melia Azadirachta Flower Extract, Ivy Gourd Fruit Extract, Apple Mint Leaf Extract, Aloe Vera Flower Extract, Green Tea Extract, Eggplant Fruit Extract, Thyme Leaf Extract, Holy Basil Leaf Extract, Corallina Officinalis Extract, Turmeric Root Extract, Hyaluronic Acid (0.3 ppm), Hydrolyzed Hyaluronic Acid (0.3 ppm), Hydrolyzed Sodium Hyaluronate (0.3 ppm), Hydroxypropyltrimonium Hyaluronate (0.3 ppm), Potassium Hyaluronate (0.3 ppm), Sodium Hyaluronate Crosspolymer (0.3 ppm), Sodium Acetylated Hyaluronate (0.1 ppm). Durée de conservation : 3 ans non ouvert, 12 mois après ouverture. Un patch test occlusif réalisé par un institut de recherche dermatologique coréen (novembre 2025) a enregistré un indice d'irritation de 0,00 pour les trois produits de la gamme Drop, classés non irritants."
+          "Hyaluronic Hydra Drop : un sérum mono-actif de 30 ml à l'hyaluronate de sodium à 5 008 ppm sur une base d'eau de thé vert, pour apaiser et hydrater."
         ],
         "itemNotes": [
           "Plusieurs formes d'acide hyaluronique pour une hydratation apaisante."
-        ]
+        ],
+        "otherProductsHeading": "Autres produits aoi",
+        "detail": {
+          "purpose_h": "À quoi ça sert",
+          "purpose": "Hyaluronic Hydra Drop : un sérum mono-actif de 30 ml à l'hyaluronate de sodium à 5 008 ppm sur une base d'eau de thé vert, pour apaiser et hydrater.",
+          "actives_h": "Actifs clés",
+          "actives": [
+            {
+              "name": "Sodium Hyaluronate",
+              "value": "5,008 ppm"
+            },
+            {
+              "name": "Hyaluronic Acid",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Hydrolyzed Hyaluronic Acid",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Hydrolyzed Sodium Hyaluronate",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Hydroxypropyltrimonium Hyaluronate",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Potassium Hyaluronate",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Sodium Hyaluronate Crosspolymer",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Sodium Acetylated Hyaluronate",
+              "value": "0.1 ppm"
+            }
+          ],
+          "usage_h": "Mode d'emploi",
+          "usage": "Appliquer quelques gouttes sur une peau nettoyée et tonifiée, matin et soir, tapoter pour faire pénétrer puis poursuivre avec l'étape suivante de la routine.",
+          "inci_h": "INCI complète",
+          "inci": "Camellia Sinensis Leaf Water, Water, Butylene Glycol, Propanediol, 1,2-Hexanediol, Glycerin, Meadowfoam Seed Oil, Trehalose, Sodium Hyaluronate (5,008 ppm), Polyacrylate Crosspolymer-6, Pentylene Glycol, Caprylyl Glycol, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Disodium EDTA, Melia Azadirachta Leaf Extract, Melia Azadirachta Flower Extract, Ivy Gourd Fruit Extract, Apple Mint Leaf Extract, Aloe Vera Flower Extract, Green Tea Extract, Eggplant Fruit Extract, Thyme Leaf Extract, Holy Basil Leaf Extract, Corallina Officinalis Extract, Turmeric Root Extract, Hyaluronic Acid (0.3 ppm), Hydrolyzed Hyaluronic Acid (0.3 ppm), Hydrolyzed Sodium Hyaluronate (0.3 ppm), Hydroxypropyltrimonium Hyaluronate (0.3 ppm), Potassium Hyaluronate (0.3 ppm), Sodium Hyaluronate Crosspolymer (0.3 ppm), Sodium Acetylated Hyaluronate (0.1 ppm)",
+          "specs_h": "Caractéristiques",
+          "specs": [
+            "Volume : 30 ml",
+            "Durée de conservation : 3 ans non ouvert, 12 mois après ouverture."
+          ],
+          "test_h": "Test d'irritation",
+          "test": "Un patch test occlusif réalisé par un institut de recherche dermatologique coréen (novembre 2025) a enregistré pour ce produit un indice d'irritation de 0,00, la valeur la plus basse de l'échelle.",
+          "price_h": "Prix",
+          "price": "Sur demande"
+        }
       },
       "tr": {
         "seoTitle": "aoi Hyaluronic Hydra Drop — sodyum hyaluronat 5 008 ppm · Teranova",
         "seoDesc": "Hyaluronic Hydra Drop: yeşil çay suyu bazında 5 008 ppm sodyum hyaluronat içeren, 30 ml'lik tek aktifli bir damla; yatıştırmak ve nemlendirmek içindir. Kore'den toptan, Teranova üzerinden.",
         "tagline": "Yatıştırıcı nemlendirme için birden fazla hyalüronik asit formu",
         "about": [
-          "Hyaluronic Hydra Drop, aoi'nin Drop serisindeki üç tek aktifli formülden biridir: her Drop, düşük ve beyan edilmemiş dozlarda birden fazla aktifi karıştırmak yerine tek bir bileşene odaklanır ve ppm cinsinden tam oranını belirtir. Hyaluronic Hydra Drop: yeşil çay suyu bazında 5 008 ppm sodyum hyaluronat içeren, 30 ml'lik tek aktifli bir damla; yatıştırmak ve nemlendirmek içindir. Temizlenmiş ve tonlanmış cilde sabah ve akşam birkaç damla uygulayın, hafifçe bastırarak emdirin ve rutinin bir sonraki adımına geçin.",
-          "Tam INCI listesi: Camellia Sinensis Leaf Water, Water, Butylene Glycol, Propanediol, 1,2-Hexanediol, Glycerin, Meadowfoam Seed Oil, Trehalose, Sodium Hyaluronate (5,008 ppm), Polyacrylate Crosspolymer-6, Pentylene Glycol, Caprylyl Glycol, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Disodium EDTA, Melia Azadirachta Leaf Extract, Melia Azadirachta Flower Extract, Ivy Gourd Fruit Extract, Apple Mint Leaf Extract, Aloe Vera Flower Extract, Green Tea Extract, Eggplant Fruit Extract, Thyme Leaf Extract, Holy Basil Leaf Extract, Corallina Officinalis Extract, Turmeric Root Extract, Hyaluronic Acid (0.3 ppm), Hydrolyzed Hyaluronic Acid (0.3 ppm), Hydrolyzed Sodium Hyaluronate (0.3 ppm), Hydroxypropyltrimonium Hyaluronate (0.3 ppm), Potassium Hyaluronate (0.3 ppm), Sodium Hyaluronate Crosspolymer (0.3 ppm), Sodium Acetylated Hyaluronate (0.1 ppm). Raf ömrü: açılmamış halde 3 yıl, açıldıktan sonra 12 ay. Kore merkezli bir dermatoloji araştırma enstitüsünün yaptığı kapalı yama testinde (Kasım 2025) Drop serisindeki üç üründe de irritasyon indeksi 0,00 olarak ölçülmüş ve tahriş edici olmadığı sınıflandırılmıştır."
+          "Hyaluronic Hydra Drop: yeşil çay suyu bazında 5 008 ppm sodyum hyaluronat içeren, 30 ml'lik tek aktifli bir damla; yatıştırmak ve nemlendirmek içindir."
         ],
         "itemNotes": [
           "Yatıştırıcı nemlendirme için birden fazla hyalüronik asit formu."
-        ]
+        ],
+        "otherProductsHeading": "aoi'den diğer ürünler",
+        "detail": {
+          "purpose_h": "Ne için",
+          "purpose": "Hyaluronic Hydra Drop: yeşil çay suyu bazında 5 008 ppm sodyum hyaluronat içeren, 30 ml'lik tek aktifli bir damla; yatıştırmak ve nemlendirmek içindir.",
+          "actives_h": "Temel aktifler",
+          "actives": [
+            {
+              "name": "Sodium Hyaluronate",
+              "value": "5,008 ppm"
+            },
+            {
+              "name": "Hyaluronic Acid",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Hydrolyzed Hyaluronic Acid",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Hydrolyzed Sodium Hyaluronate",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Hydroxypropyltrimonium Hyaluronate",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Potassium Hyaluronate",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Sodium Hyaluronate Crosspolymer",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Sodium Acetylated Hyaluronate",
+              "value": "0.1 ppm"
+            }
+          ],
+          "usage_h": "Nasıl kullanılır",
+          "usage": "Temizlenmiş ve tonlanmış cilde sabah ve akşam birkaç damla uygulayın, hafifçe bastırarak emdirin ve rutinin bir sonraki adımına geçin.",
+          "inci_h": "Tam INCI listesi",
+          "inci": "Camellia Sinensis Leaf Water, Water, Butylene Glycol, Propanediol, 1,2-Hexanediol, Glycerin, Meadowfoam Seed Oil, Trehalose, Sodium Hyaluronate (5,008 ppm), Polyacrylate Crosspolymer-6, Pentylene Glycol, Caprylyl Glycol, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Disodium EDTA, Melia Azadirachta Leaf Extract, Melia Azadirachta Flower Extract, Ivy Gourd Fruit Extract, Apple Mint Leaf Extract, Aloe Vera Flower Extract, Green Tea Extract, Eggplant Fruit Extract, Thyme Leaf Extract, Holy Basil Leaf Extract, Corallina Officinalis Extract, Turmeric Root Extract, Hyaluronic Acid (0.3 ppm), Hydrolyzed Hyaluronic Acid (0.3 ppm), Hydrolyzed Sodium Hyaluronate (0.3 ppm), Hydroxypropyltrimonium Hyaluronate (0.3 ppm), Potassium Hyaluronate (0.3 ppm), Sodium Hyaluronate Crosspolymer (0.3 ppm), Sodium Acetylated Hyaluronate (0.1 ppm)",
+          "specs_h": "Özellikler",
+          "specs": [
+            "Hacim: 30 ml",
+            "Raf ömrü: açılmamış halde 3 yıl, açıldıktan sonra 12 ay."
+          ],
+          "test_h": "İrritasyon testi",
+          "test": "Kore merkezli bir dermatoloji araştırma enstitüsünün yaptığı kapalı yama testinde (Kasım 2025) bu ürün için irritasyon indeksi 0,00 olarak ölçülmüş; bu, ölçekteki en düşük değerdir.",
+          "price_h": "Fiyat",
+          "price": "Talep üzerine"
+        }
       },
       "es": {
         "seoTitle": "aoi Hyaluronic Hydra Drop — hialuronato de sodio 5 008 ppm · Teranova",
         "seoDesc": "Hyaluronic Hydra Drop: una gota monoactiva de 30 ml con hialuronato de sodio al 5 008 ppm sobre una base de agua de té verde, para calmar e hidratar. Mayorista desde Corea a través de Teranova.",
         "tagline": "Varias formas de ácido hialurónico para una hidratación calmante",
         "about": [
-          "Hyaluronic Hydra Drop es una de las tres fórmulas monoactivas de la línea Drop de aoi: cada Drop se concentra en un único ingrediente y declara su nivel exacto en ppm, en lugar de mezclar varios activos en dosis bajas y no declaradas. Hyaluronic Hydra Drop: una gota monoactiva de 30 ml con hialuronato de sodio al 5 008 ppm sobre una base de agua de té verde, para calmar e hidratar. Aplicar unas gotas sobre la piel limpia y tonificada por la mañana y por la noche, dar pequeños toques para favorecer la absorción y continuar con el siguiente paso de la rutina.",
-          "INCI completo: Camellia Sinensis Leaf Water, Water, Butylene Glycol, Propanediol, 1,2-Hexanediol, Glycerin, Meadowfoam Seed Oil, Trehalose, Sodium Hyaluronate (5,008 ppm), Polyacrylate Crosspolymer-6, Pentylene Glycol, Caprylyl Glycol, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Disodium EDTA, Melia Azadirachta Leaf Extract, Melia Azadirachta Flower Extract, Ivy Gourd Fruit Extract, Apple Mint Leaf Extract, Aloe Vera Flower Extract, Green Tea Extract, Eggplant Fruit Extract, Thyme Leaf Extract, Holy Basil Leaf Extract, Corallina Officinalis Extract, Turmeric Root Extract, Hyaluronic Acid (0.3 ppm), Hydrolyzed Hyaluronic Acid (0.3 ppm), Hydrolyzed Sodium Hyaluronate (0.3 ppm), Hydroxypropyltrimonium Hyaluronate (0.3 ppm), Potassium Hyaluronate (0.3 ppm), Sodium Hyaluronate Crosspolymer (0.3 ppm), Sodium Acetylated Hyaluronate (0.1 ppm). Caducidad: 3 años sin abrir, 12 meses tras la apertura. Una prueba de parche oclusiva realizada por un instituto de investigación dermatológica coreano (noviembre de 2025) registró un índice de irritación de 0,00 en los tres productos de la línea Drop, clasificados como no irritantes."
+          "Hyaluronic Hydra Drop: una gota monoactiva de 30 ml con hialuronato de sodio al 5 008 ppm sobre una base de agua de té verde, para calmar e hidratar."
         ],
         "itemNotes": [
           "Varias formas de ácido hialurónico para una hidratación calmante."
-        ]
+        ],
+        "otherProductsHeading": "Más productos de aoi",
+        "detail": {
+          "purpose_h": "Para qué sirve",
+          "purpose": "Hyaluronic Hydra Drop: una gota monoactiva de 30 ml con hialuronato de sodio al 5 008 ppm sobre una base de agua de té verde, para calmar e hidratar.",
+          "actives_h": "Activos clave",
+          "actives": [
+            {
+              "name": "Sodium Hyaluronate",
+              "value": "5,008 ppm"
+            },
+            {
+              "name": "Hyaluronic Acid",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Hydrolyzed Hyaluronic Acid",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Hydrolyzed Sodium Hyaluronate",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Hydroxypropyltrimonium Hyaluronate",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Potassium Hyaluronate",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Sodium Hyaluronate Crosspolymer",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Sodium Acetylated Hyaluronate",
+              "value": "0.1 ppm"
+            }
+          ],
+          "usage_h": "Cómo se usa",
+          "usage": "Aplicar unas gotas sobre la piel limpia y tonificada por la mañana y por la noche, dar pequeños toques para favorecer la absorción y continuar con el siguiente paso de la rutina.",
+          "inci_h": "INCI completo",
+          "inci": "Camellia Sinensis Leaf Water, Water, Butylene Glycol, Propanediol, 1,2-Hexanediol, Glycerin, Meadowfoam Seed Oil, Trehalose, Sodium Hyaluronate (5,008 ppm), Polyacrylate Crosspolymer-6, Pentylene Glycol, Caprylyl Glycol, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Disodium EDTA, Melia Azadirachta Leaf Extract, Melia Azadirachta Flower Extract, Ivy Gourd Fruit Extract, Apple Mint Leaf Extract, Aloe Vera Flower Extract, Green Tea Extract, Eggplant Fruit Extract, Thyme Leaf Extract, Holy Basil Leaf Extract, Corallina Officinalis Extract, Turmeric Root Extract, Hyaluronic Acid (0.3 ppm), Hydrolyzed Hyaluronic Acid (0.3 ppm), Hydrolyzed Sodium Hyaluronate (0.3 ppm), Hydroxypropyltrimonium Hyaluronate (0.3 ppm), Potassium Hyaluronate (0.3 ppm), Sodium Hyaluronate Crosspolymer (0.3 ppm), Sodium Acetylated Hyaluronate (0.1 ppm)",
+          "specs_h": "Características",
+          "specs": [
+            "Volumen: 30 ml",
+            "Caducidad: 3 años sin abrir, 12 meses tras la apertura."
+          ],
+          "test_h": "Prueba de irritación",
+          "test": "Una prueba de parche oclusiva realizada por un instituto de investigación dermatológica coreano (noviembre de 2025) registró para este producto un índice de irritación de 0,00, el valor más bajo de la escala.",
+          "price_h": "Precio",
+          "price": "Bajo solicitud"
+        }
       },
       "pt": {
         "seoTitle": "aoi Hyaluronic Hydra Drop — hialuronato de sódio 5.008 ppm · Teranova",
         "seoDesc": "Hyaluronic Hydra Drop: uma gota monoativa de 30 ml com hialuronato de sódio a 5.008 ppm em base de água de chá verde, para acalmar e hidratar. Venda por atacado da Coreia via Teranova.",
         "tagline": "Várias formas de ácido hialurônico para hidratação calmante",
         "about": [
-          "Hyaluronic Hydra Drop é uma das três fórmulas monoativas da linha Drop da aoi: cada Drop se concentra em um único ingrediente e declara seu nível exato em ppm, em vez de misturar vários ativos em doses baixas e não declaradas. Hyaluronic Hydra Drop: uma gota monoativa de 30 ml com hialuronato de sódio a 5.008 ppm em base de água de chá verde, para acalmar e hidratar. Aplicar algumas gotas na pele limpa e tonificada, de manhã e à noite, dar leves batidinhas para absorver e seguir para o próximo passo da rotina.",
-          "INCI completo: Camellia Sinensis Leaf Water, Water, Butylene Glycol, Propanediol, 1,2-Hexanediol, Glycerin, Meadowfoam Seed Oil, Trehalose, Sodium Hyaluronate (5,008 ppm), Polyacrylate Crosspolymer-6, Pentylene Glycol, Caprylyl Glycol, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Disodium EDTA, Melia Azadirachta Leaf Extract, Melia Azadirachta Flower Extract, Ivy Gourd Fruit Extract, Apple Mint Leaf Extract, Aloe Vera Flower Extract, Green Tea Extract, Eggplant Fruit Extract, Thyme Leaf Extract, Holy Basil Leaf Extract, Corallina Officinalis Extract, Turmeric Root Extract, Hyaluronic Acid (0.3 ppm), Hydrolyzed Hyaluronic Acid (0.3 ppm), Hydrolyzed Sodium Hyaluronate (0.3 ppm), Hydroxypropyltrimonium Hyaluronate (0.3 ppm), Potassium Hyaluronate (0.3 ppm), Sodium Hyaluronate Crosspolymer (0.3 ppm), Sodium Acetylated Hyaluronate (0.1 ppm). Validade: 3 anos fechado, 12 meses após aberto. Um teste de contato oclusivo realizado por um instituto de pesquisa dermatológica coreano (novembro de 2025) registrou índice de irritação de 0,00 nos três produtos da linha Drop, classificados como não irritantes."
+          "Hyaluronic Hydra Drop: uma gota monoativa de 30 ml com hialuronato de sódio a 5.008 ppm em base de água de chá verde, para acalmar e hidratar."
         ],
         "itemNotes": [
           "Várias formas de ácido hialurônico para hidratação calmante."
-        ]
+        ],
+        "otherProductsHeading": "Mais produtos da aoi",
+        "detail": {
+          "purpose_h": "Para que serve",
+          "purpose": "Hyaluronic Hydra Drop: uma gota monoativa de 30 ml com hialuronato de sódio a 5.008 ppm em base de água de chá verde, para acalmar e hidratar.",
+          "actives_h": "Ativos-chave",
+          "actives": [
+            {
+              "name": "Sodium Hyaluronate",
+              "value": "5,008 ppm"
+            },
+            {
+              "name": "Hyaluronic Acid",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Hydrolyzed Hyaluronic Acid",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Hydrolyzed Sodium Hyaluronate",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Hydroxypropyltrimonium Hyaluronate",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Potassium Hyaluronate",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Sodium Hyaluronate Crosspolymer",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Sodium Acetylated Hyaluronate",
+              "value": "0.1 ppm"
+            }
+          ],
+          "usage_h": "Como usar",
+          "usage": "Aplicar algumas gotas na pele limpa e tonificada, de manhã e à noite, dar leves batidinhas para absorver e seguir para o próximo passo da rotina.",
+          "inci_h": "INCI completo",
+          "inci": "Camellia Sinensis Leaf Water, Water, Butylene Glycol, Propanediol, 1,2-Hexanediol, Glycerin, Meadowfoam Seed Oil, Trehalose, Sodium Hyaluronate (5,008 ppm), Polyacrylate Crosspolymer-6, Pentylene Glycol, Caprylyl Glycol, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Disodium EDTA, Melia Azadirachta Leaf Extract, Melia Azadirachta Flower Extract, Ivy Gourd Fruit Extract, Apple Mint Leaf Extract, Aloe Vera Flower Extract, Green Tea Extract, Eggplant Fruit Extract, Thyme Leaf Extract, Holy Basil Leaf Extract, Corallina Officinalis Extract, Turmeric Root Extract, Hyaluronic Acid (0.3 ppm), Hydrolyzed Hyaluronic Acid (0.3 ppm), Hydrolyzed Sodium Hyaluronate (0.3 ppm), Hydroxypropyltrimonium Hyaluronate (0.3 ppm), Potassium Hyaluronate (0.3 ppm), Sodium Hyaluronate Crosspolymer (0.3 ppm), Sodium Acetylated Hyaluronate (0.1 ppm)",
+          "specs_h": "Características",
+          "specs": [
+            "Volume: 30 ml",
+            "Validade: 3 anos fechado, 12 meses após aberto."
+          ],
+          "test_h": "Teste de irritação",
+          "test": "Um teste de contato oclusivo realizado por um instituto de pesquisa dermatológica coreano (novembro de 2025) registrou para este produto índice de irritação de 0,00, o valor mais baixo da escala.",
+          "price_h": "Preço",
+          "price": "Sob consulta"
+        }
       },
       "he": {
         "seoTitle": "aoi Hyaluronic Hydra Drop — נתרן היאלורונט 5,008 ppm · Teranova",
         "seoDesc": "Hyaluronic Hydra Drop: טיפות חד-רכיביות בנפח 30 מ\"ל עם נתרן היאלורונט בריכוז 5,008 ppm על בסיס מי תה ירוק, להרגעה ולחות. אספקה סיטונאית מקוריאה באמצעות Teranova.",
         "tagline": "מספר צורות של חומצה היאלורונית להרגעה ולחות",
         "about": [
-          "Hyaluronic Hydra Drop הוא אחד משלושה מוצרים חד-רכיביים בסדרת ה-Drop של aoi: כל Drop מתמקד ברכיב אחד ומצהיר על רמתו המדויקת ב-ppm, במקום לערבב כמה רכיבים פעילים במינונים נמוכים ולא מוצהרים. Hyaluronic Hydra Drop: טיפות חד-רכיביות בנפח 30 מ\"ל עם נתרן היאלורונט בריכוז 5,008 ppm על בסיס מי תה ירוק, להרגעה ולחות. למרוח מספר טיפות על עור נקי ולאחר טונר, בוקר וערב, לטפוח בעדינות לספיגה ולהמשיך לשלב הבא בשגרה.",
-          "רשימת INCI מלאה: Camellia Sinensis Leaf Water, Water, Butylene Glycol, Propanediol, 1,2-Hexanediol, Glycerin, Meadowfoam Seed Oil, Trehalose, Sodium Hyaluronate (5,008 ppm), Polyacrylate Crosspolymer-6, Pentylene Glycol, Caprylyl Glycol, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Disodium EDTA, Melia Azadirachta Leaf Extract, Melia Azadirachta Flower Extract, Ivy Gourd Fruit Extract, Apple Mint Leaf Extract, Aloe Vera Flower Extract, Green Tea Extract, Eggplant Fruit Extract, Thyme Leaf Extract, Holy Basil Leaf Extract, Corallina Officinalis Extract, Turmeric Root Extract, Hyaluronic Acid (0.3 ppm), Hydrolyzed Hyaluronic Acid (0.3 ppm), Hydrolyzed Sodium Hyaluronate (0.3 ppm), Hydroxypropyltrimonium Hyaluronate (0.3 ppm), Potassium Hyaluronate (0.3 ppm), Sodium Hyaluronate Crosspolymer (0.3 ppm), Sodium Acetylated Hyaluronate (0.1 ppm). חיי מדף: 3 שנים סגור, 12 חודשים לאחר הפתיחה. בדיקת מדבקה סגורה שבוצעה על ידי מכון מחקר דרמטולוגי קוריאני (נובמבר 2025) מדדה מדד גירוי של 0.00 בשלושת מוצרי סדרת ה-Drop, המסווגים כלא מגרים."
+          "Hyaluronic Hydra Drop: טיפות חד-רכיביות בנפח 30 מ\"ל עם נתרן היאלורונט בריכוז 5,008 ppm על בסיס מי תה ירוק, להרגעה ולחות."
         ],
         "itemNotes": [
           "מספר צורות של חומצה היאלורונית להרגעה ולחות."
-        ]
+        ],
+        "otherProductsHeading": "עוד מוצרים של aoi",
+        "detail": {
+          "purpose_h": "למה זה משמש",
+          "purpose": "Hyaluronic Hydra Drop: טיפות חד-רכיביות בנפח 30 מ\"ל עם נתרן היאלורונט בריכוז 5,008 ppm על בסיס מי תה ירוק, להרגעה ולחות.",
+          "actives_h": "רכיבים פעילים מרכזיים",
+          "actives": [
+            {
+              "name": "Sodium Hyaluronate",
+              "value": "5,008 ppm"
+            },
+            {
+              "name": "Hyaluronic Acid",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Hydrolyzed Hyaluronic Acid",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Hydrolyzed Sodium Hyaluronate",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Hydroxypropyltrimonium Hyaluronate",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Potassium Hyaluronate",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Sodium Hyaluronate Crosspolymer",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Sodium Acetylated Hyaluronate",
+              "value": "0.1 ppm"
+            }
+          ],
+          "usage_h": "אופן השימוש",
+          "usage": "למרוח מספר טיפות על עור נקי ולאחר טונר, בוקר וערב, לטפוח בעדינות לספיגה ולהמשיך לשלב הבא בשגרה.",
+          "inci_h": "רשימת INCI מלאה",
+          "inci": "Camellia Sinensis Leaf Water, Water, Butylene Glycol, Propanediol, 1,2-Hexanediol, Glycerin, Meadowfoam Seed Oil, Trehalose, Sodium Hyaluronate (5,008 ppm), Polyacrylate Crosspolymer-6, Pentylene Glycol, Caprylyl Glycol, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Disodium EDTA, Melia Azadirachta Leaf Extract, Melia Azadirachta Flower Extract, Ivy Gourd Fruit Extract, Apple Mint Leaf Extract, Aloe Vera Flower Extract, Green Tea Extract, Eggplant Fruit Extract, Thyme Leaf Extract, Holy Basil Leaf Extract, Corallina Officinalis Extract, Turmeric Root Extract, Hyaluronic Acid (0.3 ppm), Hydrolyzed Hyaluronic Acid (0.3 ppm), Hydrolyzed Sodium Hyaluronate (0.3 ppm), Hydroxypropyltrimonium Hyaluronate (0.3 ppm), Potassium Hyaluronate (0.3 ppm), Sodium Hyaluronate Crosspolymer (0.3 ppm), Sodium Acetylated Hyaluronate (0.1 ppm)",
+          "specs_h": "מפרט",
+          "specs": [
+            "נפח: 30 מ\"ל",
+            "חיי מדף: 3 שנים סגור, 12 חודשים לאחר הפתיחה."
+          ],
+          "test_h": "בדיקת גירוי",
+          "test": "בדיקת מדבקה סגורה שבוצעה על ידי מכון מחקר דרמטולוגי קוריאני (נובמבר 2025) מדדה עבור מוצר זה מדד גירוי של 0.00 — הערך הנמוך ביותר בסולם.",
+          "price_h": "מחיר",
+          "price": "לפי בקשה"
+        }
       },
       "hi": {
         "seoTitle": "aoi Hyaluronic Hydra Drop — सोडियम हायल्यूरोनेट 5,008 ppm · Teranova",
         "seoDesc": "Hyaluronic Hydra Drop: ग्रीन टी वाटर बेस पर 5,008 ppm सोडियम हायल्यूरोनेट वाला 30 मिली का एकल-सक्रिय ड्रॉप, त्वचा को शांत करने और नमी देने के लिए। कोरिया से थोक सप्लाई, Teranova के माध्यम से।",
         "tagline": "सुखदायक जलयोजन के लिए हायलूरोनिक एसिड के कई रूप",
         "about": [
-          "Hyaluronic Hydra Drop, aoi की Drop सीरीज़ के तीन एकल-सक्रिय फ़ॉर्मूलों में से एक है: कम और अघोषित मात्रा में कई सक्रिय तत्वों को मिलाने के बजाय, हर Drop एक ही तत्व पर केंद्रित होता है और उसकी सटीक मात्रा ppm में बताता है। Hyaluronic Hydra Drop: ग्रीन टी वाटर बेस पर 5,008 ppm सोडियम हायल्यूरोनेट वाला 30 मिली का एकल-सक्रिय ड्रॉप, त्वचा को शांत करने और नमी देने के लिए। क्लींज़िंग और टोनर के बाद सुबह-शाम कुछ बूँदें त्वचा पर लगाएँ, हल्के हाथों से थपथपाकर सोखें और रूटीन के अगले चरण पर जाएँ।",
-          "पूर्ण संघटन (INCI): Camellia Sinensis Leaf Water, Water, Butylene Glycol, Propanediol, 1,2-Hexanediol, Glycerin, Meadowfoam Seed Oil, Trehalose, Sodium Hyaluronate (5,008 ppm), Polyacrylate Crosspolymer-6, Pentylene Glycol, Caprylyl Glycol, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Disodium EDTA, Melia Azadirachta Leaf Extract, Melia Azadirachta Flower Extract, Ivy Gourd Fruit Extract, Apple Mint Leaf Extract, Aloe Vera Flower Extract, Green Tea Extract, Eggplant Fruit Extract, Thyme Leaf Extract, Holy Basil Leaf Extract, Corallina Officinalis Extract, Turmeric Root Extract, Hyaluronic Acid (0.3 ppm), Hydrolyzed Hyaluronic Acid (0.3 ppm), Hydrolyzed Sodium Hyaluronate (0.3 ppm), Hydroxypropyltrimonium Hyaluronate (0.3 ppm), Potassium Hyaluronate (0.3 ppm), Sodium Hyaluronate Crosspolymer (0.3 ppm), Sodium Acetylated Hyaluronate (0.1 ppm). शेल्फ लाइफ: बिना खोले 3 वर्ष, खोलने के बाद 12 महीने। एक कोरियाई त्वचाविज्ञान शोध संस्थान द्वारा किए गए बंद पैच टेस्ट (नवंबर 2025) में Drop सीरीज़ के तीनों उत्पादों का जलन सूचकांक 0.00 दर्ज हुआ, जिसे गैर-उत्तेजक वर्गीकृत किया गया।"
+          "Hyaluronic Hydra Drop: ग्रीन टी वाटर बेस पर 5,008 ppm सोडियम हायल्यूरोनेट वाला 30 मिली का एकल-सक्रिय ड्रॉप, त्वचा को शांत करने और नमी देने के लिए।"
         ],
         "itemNotes": [
           "सुखदायक जलयोजन के लिए हायलूरोनिक एसिड के कई रूप."
-        ]
+        ],
+        "otherProductsHeading": "aoi के अन्य उत्पाद",
+        "detail": {
+          "purpose_h": "किसके लिए",
+          "purpose": "Hyaluronic Hydra Drop: ग्रीन टी वाटर बेस पर 5,008 ppm सोडियम हायल्यूरोनेट वाला 30 मिली का एकल-सक्रिय ड्रॉप, त्वचा को शांत करने और नमी देने के लिए।",
+          "actives_h": "प्रमुख सक्रिय तत्व",
+          "actives": [
+            {
+              "name": "Sodium Hyaluronate",
+              "value": "5,008 ppm"
+            },
+            {
+              "name": "Hyaluronic Acid",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Hydrolyzed Hyaluronic Acid",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Hydrolyzed Sodium Hyaluronate",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Hydroxypropyltrimonium Hyaluronate",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Potassium Hyaluronate",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Sodium Hyaluronate Crosspolymer",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Sodium Acetylated Hyaluronate",
+              "value": "0.1 ppm"
+            }
+          ],
+          "usage_h": "कैसे इस्तेमाल करें",
+          "usage": "क्लींज़िंग और टोनर के बाद सुबह-शाम कुछ बूँदें त्वचा पर लगाएँ, हल्के हाथों से थपथपाकर सोखें और रूटीन के अगले चरण पर जाएँ।",
+          "inci_h": "पूर्ण संघटन (INCI)",
+          "inci": "Camellia Sinensis Leaf Water, Water, Butylene Glycol, Propanediol, 1,2-Hexanediol, Glycerin, Meadowfoam Seed Oil, Trehalose, Sodium Hyaluronate (5,008 ppm), Polyacrylate Crosspolymer-6, Pentylene Glycol, Caprylyl Glycol, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Disodium EDTA, Melia Azadirachta Leaf Extract, Melia Azadirachta Flower Extract, Ivy Gourd Fruit Extract, Apple Mint Leaf Extract, Aloe Vera Flower Extract, Green Tea Extract, Eggplant Fruit Extract, Thyme Leaf Extract, Holy Basil Leaf Extract, Corallina Officinalis Extract, Turmeric Root Extract, Hyaluronic Acid (0.3 ppm), Hydrolyzed Hyaluronic Acid (0.3 ppm), Hydrolyzed Sodium Hyaluronate (0.3 ppm), Hydroxypropyltrimonium Hyaluronate (0.3 ppm), Potassium Hyaluronate (0.3 ppm), Sodium Hyaluronate Crosspolymer (0.3 ppm), Sodium Acetylated Hyaluronate (0.1 ppm)",
+          "specs_h": "विशेषताएँ",
+          "specs": [
+            "मात्रा: 30 मिली",
+            "शेल्फ लाइफ: बिना खोले 3 वर्ष, खोलने के बाद 12 महीने।"
+          ],
+          "test_h": "जलन परीक्षण",
+          "test": "एक कोरियाई त्वचाविज्ञान शोध संस्थान द्वारा किए गए बंद पैच टेस्ट (नवंबर 2025) में इस उत्पाद का जलन सूचकांक 0.00 दर्ज हुआ — पैमाने का सबसे निचला स्तर।",
+          "price_h": "मूल्य",
+          "price": "माँगने पर"
+        }
       },
       "ar": {
         "seoTitle": "aoi Hyaluronic Hydra Drop — هيالورونات الصوديوم 5,008 ppm · Teranova",
         "seoDesc": "Hyaluronic Hydra Drop: قطرة بمكوّن فعّال واحد سعة 30 مل تحتوي على هيالورونات الصوديوم بتركيز 5,008 ppm على أساس ماء الشاي الأخضر، لتهدئة البشرة وترطيبها. توريد بالجملة من كوريا عبر Teranova.",
         "tagline": "أشكال متعددة من حمض الهيالورونيك لترطيب مهدئ",
         "about": [
-          "Hyaluronic Hydra Drop هو أحد ثلاث تركيبات بمكوّن فعّال واحد ضمن سلسلة Drop من aoi: تركّز كل قطرة على مكوّن واحد وتعلن عن مستواه الدقيق بوحدة ppm، بدلاً من مزج عدة مكوّنات فعّالة بجرعات منخفضة وغير معلنة. Hyaluronic Hydra Drop: قطرة بمكوّن فعّال واحد سعة 30 مل تحتوي على هيالورونات الصوديوم بتركيز 5,008 ppm على أساس ماء الشاي الأخضر، لتهدئة البشرة وترطيبها. ضعي بضع قطرات على بشرة نظيفة ومتوّنة صباحًا ومساءً، مع التربيت الخفيف لامتصاصها، ثم أكملي الخطوة التالية من روتين العناية.",
-          "القائمة الكاملة لمكونات INCI: Camellia Sinensis Leaf Water, Water, Butylene Glycol, Propanediol, 1,2-Hexanediol, Glycerin, Meadowfoam Seed Oil, Trehalose, Sodium Hyaluronate (5,008 ppm), Polyacrylate Crosspolymer-6, Pentylene Glycol, Caprylyl Glycol, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Disodium EDTA, Melia Azadirachta Leaf Extract, Melia Azadirachta Flower Extract, Ivy Gourd Fruit Extract, Apple Mint Leaf Extract, Aloe Vera Flower Extract, Green Tea Extract, Eggplant Fruit Extract, Thyme Leaf Extract, Holy Basil Leaf Extract, Corallina Officinalis Extract, Turmeric Root Extract, Hyaluronic Acid (0.3 ppm), Hydrolyzed Hyaluronic Acid (0.3 ppm), Hydrolyzed Sodium Hyaluronate (0.3 ppm), Hydroxypropyltrimonium Hyaluronate (0.3 ppm), Potassium Hyaluronate (0.3 ppm), Sodium Hyaluronate Crosspolymer (0.3 ppm), Sodium Acetylated Hyaluronate (0.1 ppm). مدة الصلاحية: 3 سنوات مغلق، 12 شهرًا بعد الفتح. سجّل اختبار لصاقة مغلق أجراه معهد بحث جلدي كوري (نوفمبر 2025) مؤشر تهيّج قدره 0.00 في المنتجات الثلاثة من سلسلة Drop، وصُنِّفت على أنها غير مهيّجة."
+          "Hyaluronic Hydra Drop: قطرة بمكوّن فعّال واحد سعة 30 مل تحتوي على هيالورونات الصوديوم بتركيز 5,008 ppm على أساس ماء الشاي الأخضر، لتهدئة البشرة وترطيبها."
         ],
         "itemNotes": [
           "أشكال متعددة من حمض الهيالورونيك لترطيب مهدئ."
-        ]
+        ],
+        "otherProductsHeading": "منتجات أخرى من aoi",
+        "detail": {
+          "purpose_h": "الغرض",
+          "purpose": "Hyaluronic Hydra Drop: قطرة بمكوّن فعّال واحد سعة 30 مل تحتوي على هيالورونات الصوديوم بتركيز 5,008 ppm على أساس ماء الشاي الأخضر، لتهدئة البشرة وترطيبها.",
+          "actives_h": "المكوّنات الفعّالة الرئيسية",
+          "actives": [
+            {
+              "name": "Sodium Hyaluronate",
+              "value": "5,008 ppm"
+            },
+            {
+              "name": "Hyaluronic Acid",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Hydrolyzed Hyaluronic Acid",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Hydrolyzed Sodium Hyaluronate",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Hydroxypropyltrimonium Hyaluronate",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Potassium Hyaluronate",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Sodium Hyaluronate Crosspolymer",
+              "value": "0.3 ppm"
+            },
+            {
+              "name": "Sodium Acetylated Hyaluronate",
+              "value": "0.1 ppm"
+            }
+          ],
+          "usage_h": "طريقة الاستخدام",
+          "usage": "ضعي بضع قطرات على بشرة نظيفة ومتوّنة صباحًا ومساءً، مع التربيت الخفيف لامتصاصها، ثم أكملي الخطوة التالية من روتين العناية.",
+          "inci_h": "القائمة الكاملة لمكونات INCI",
+          "inci": "Camellia Sinensis Leaf Water, Water, Butylene Glycol, Propanediol, 1,2-Hexanediol, Glycerin, Meadowfoam Seed Oil, Trehalose, Sodium Hyaluronate (5,008 ppm), Polyacrylate Crosspolymer-6, Pentylene Glycol, Caprylyl Glycol, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Disodium EDTA, Melia Azadirachta Leaf Extract, Melia Azadirachta Flower Extract, Ivy Gourd Fruit Extract, Apple Mint Leaf Extract, Aloe Vera Flower Extract, Green Tea Extract, Eggplant Fruit Extract, Thyme Leaf Extract, Holy Basil Leaf Extract, Corallina Officinalis Extract, Turmeric Root Extract, Hyaluronic Acid (0.3 ppm), Hydrolyzed Hyaluronic Acid (0.3 ppm), Hydrolyzed Sodium Hyaluronate (0.3 ppm), Hydroxypropyltrimonium Hyaluronate (0.3 ppm), Potassium Hyaluronate (0.3 ppm), Sodium Hyaluronate Crosspolymer (0.3 ppm), Sodium Acetylated Hyaluronate (0.1 ppm)",
+          "specs_h": "المواصفات",
+          "specs": [
+            "الحجم: 30 مل",
+            "مدة الصلاحية: 3 سنوات مغلق، 12 شهرًا بعد الفتح."
+          ],
+          "test_h": "اختبار التهيّج",
+          "test": "سجّل اختبار لصاقة مغلق أجراه معهد بحث جلدي كوري (نوفمبر 2025) لهذا المنتج مؤشر تهيّج قدره 0.00 — وهو أدنى قيمة على المقياس.",
+          "price_h": "السعر",
+          "price": "عند الطلب"
+        }
       }
     }
   }

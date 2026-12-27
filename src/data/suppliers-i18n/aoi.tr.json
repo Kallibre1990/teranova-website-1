@@ -28,8 +28,16 @@
     ],
     "lines": [
       {
-        "name": "Drop Series",
-        "note": "Her biri kendi sorununa yönelik üç yoğun ampul. Lumi Drop eşit ton ve parlaklıkla, Regen Drop cilt bariyeri ve yenilenmeyle, Hydra Drop yatıştırma ve nem tutmayla ilgileniyor. Zorunlu bir rutin olarak satılmıyorlar: alıcı kendi sorununa karşılık gelen bir tanesini alıyor, gerektikçe diğerlerini ekliyor. Üçünde de yapay parfüm yoktur."
+        "name": "Niacinamide Lumi Drop",
+        "note": "Niacinamide Lumi Drop: pirinç kepeği suyu bazında 50 000 ppm niasinamid içeren, 30 ml'lik tek aktifli bir damla; ten tonunu eşitlemek ve parlaklık içindir."
+      },
+      {
+        "name": "PDRN Regen Drop",
+        "note": "PDRN Regen Drop: ginseng kökü suyu bazında 15 000 ppm PDRN (sodyum DNA) içeren, 30 ml'lik tek aktifli bir damla; cilt bariyerini desteklemek ve yenilemek içindir."
+      },
+      {
+        "name": "Hyaluronic Hydra Drop",
+        "note": "Hyaluronic Hydra Drop: yeşil çay suyu bazında 5 008 ppm sodyum hyaluronat içeren, 30 ml'lik tek aktifli bir damla; yatıştırmak ve nemlendirmek içindir."
       }
     ],
     "tech": [

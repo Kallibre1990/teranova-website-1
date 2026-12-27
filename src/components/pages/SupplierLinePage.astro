@@ -3,8 +3,8 @@
    Products shown as cards; a photo is rendered when the item has one. */
 import { localizePath, anchorHref, pickDoc } from '../../i18n/utils';
 import { ui, type Lang } from '../../i18n/ui';
-import { catalogText } from '../../i18n/strict-content';
-import { linePageContent, supplierBySlug, type SupplierLinePage } from '../../data/suppliers';
+import { catalogText, catalogList } from '../../i18n/strict-content';
+import { linePageContent, linePagesBySupplier, supplierBySlug, type SupplierLinePage } from '../../data/suppliers';
 import { brandInk } from '../../lib/brand-ink.mjs';
 
 interface Props {
@@ -24,72 +24,167 @@ const bc = supplier?.brandColors ?? { deep: '#12306e', sky: '#4ca6fc', accent: '
    на профиле), иначе бледный sky марки (напр. KOY, DREAMCOS) даёт < 4,5:1. */
 const brandStyle = `--ds-deep:${bc.deep};--ds-sky:${bc.sky};--ds-accent:${bc.accent};--ds-bg:${bc.bg};--ds-ink-auto:${brandInk(bc)};`;
 const priceDoc = pickDoc(supplier?.priceFile, lang);
+/* Single-product detail layout (HQ remark 2026-12-27): a one-item line page with
+   `detail` content gets a photo beside the hero text and structured sections
+   instead of a wall of `about` paragraphs. Gated on items.length === 1 so every
+   existing multi-item line page (DREAMCOS, KOY…) renders exactly as before. */
+const soleItem = page.items.length === 1 ? page.items[0] : undefined;
+const detail = soleItem ? c.detail : undefined;
+const otherLines = page.relatedLinks
+  ? linePagesBySupplier(page.supplierSlug).filter((p) => p.slug !== page.slug)
+  : [];
 ---
 
 <article class="sl" data-supplier={page.supplierSlug} style={brandStyle}>
   <section class="sl-hero">
     <div class="wrap">
-      <nav class="sl-crumbs" aria-label="breadcrumb">
-        <a href={localizePath('/catalog', lang)}>{t.nav.catalog}</a>
-        <span aria-hidden="true">/</span>
-        <a href={localizePath(`/catalog/${page.category}`, lang)}>{cat?.name}</a>
-        <span aria-hidden="true">/</span>
-        <a href={localizePath(`/catalog/${page.supplierSlug}`, lang)}>{brand}</a>
-      </nav>
-      <span class="sl-eyebrow">{name} · {brand}</span>
-      <h1 class="sl-h1">{lineName}</h1>
-      <p class="sl-tagline">{c.tagline}</p>
-      {c.about.map((p) => <p class="sl-about">{p}</p>)}
-    </div>
-  </section>
-
-  <section class="sl-sec">
-    <div class="wrap">
-      <div class="sl-grid">
-        {page.items.map((it, i) => (
-          <article class="sl-card sl-card--ph">
-            <div class="sl-card__ph">
-              {it.img ? (
-                <img src={it.img} alt={it.name} width="800" height="800" loading="lazy" decoding="async" />
-              ) : (
-                /* No supplier photo for this SKU yet — a drawn placeholder keeps the
-                   grid even; it is plainly graphic, never a stand-in for a real photo. */
-                <svg class="sl-card__noph" viewBox="0 0 64 64" fill="none" aria-hidden="true">
-                  <path d="M26 6h12v7a5 5 0 0 0 1.4 3.5l3.2 3.3A9 9 0 0 1 45 26v27a5 5 0 0 1-5 5H24a5 5 0 0 1-5-5V26a9 9 0 0 1 2.4-6.2l3.2-3.3A5 5 0 0 0 26 13V6Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>
-                  <path d="M19 36h26" stroke="currentColor" stroke-width="2.2" opacity=".55"/>
-                  <path d="M26 6h12" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
-                </svg>
-              )}
-            </div>
-            <div class="sl-card__head">
-              <h2 class="sl-card__nm">{it.name}</h2>
-              {it.volume && <span class="sl-card__vol">{catalogText(it.volume, it.volumeI18n, lang)}</span>}
-            </div>
-            {c.itemNotes?.[i] && <p class="sl-card__note">{c.itemNotes[i]}</p>}
-            <div class="sl-card__foot">
-              {it.certs && it.certs.length > 0 && (
-                <span class="sl-card__certs">{it.certs.map((cc) => <span>{cc}</span>)}</span>
-              )}
-              {it.actives && it.actives.length > 0 && (
-                <span class="sl-card__act">{it.actives.map((a) => <span>{a}</span>)}</span>
-              )}
-              {it.price && <span class="sl-card__price">≈ ${it.price}</span>}
-            </div>
-          </article>
-        ))}
-      </div>
-
-      <div class="sl-cta">
-        <a class="btn btn--primary btn--lg" href={anchorHref('ondemand', lang)}>{supplier ? supplierBySlug(page.supplierSlug)!.i18n[lang]?.ui.cta_btn ?? 'Связаться через Teranova' : 'Связаться через Teranova'}</a>
-        {priceDoc && supplier?.i18n[lang]?.ui.price_btn && (
-          <a class="sl-dl" href={priceDoc.href} hreflang={priceDoc.lang} download>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 21h14"/></svg>
-            {supplier.i18n[lang]!.ui.price_btn}{priceDoc.note && <span lang={priceDoc.lang}> ({priceDoc.note})</span>}
-          </a>
+      <div class:list={['sl-hero__inner', detail && 'sl-hero__inner--split']}>
+        <div class="sl-hero__text">
+          <nav class="sl-crumbs" aria-label="breadcrumb">
+            <a href={localizePath('/catalog', lang)}>{t.nav.catalog}</a>
+            <span aria-hidden="true">/</span>
+            <a href={localizePath(`/catalog/${page.category}`, lang)}>{cat?.name}</a>
+            <span aria-hidden="true">/</span>
+            <a href={localizePath(`/catalog/${page.supplierSlug}`, lang)}>{brand}</a>
+          </nav>
+          <span class="sl-eyebrow">{name} · {brand}</span>
+          <h1 class="sl-h1">{lineName}</h1>
+          <p class="sl-tagline">{c.tagline}</p>
+          {!detail && c.about.map((p) => <p class="sl-about">{p}</p>)}
+        </div>
+        {detail && soleItem?.img && (
+          <div class="sl-hero__photo">
+            <img class="sl-hero__photo-main" src={soleItem.img} alt={soleItem.name} width="640" height="640" loading="eager" decoding="async" />
+            {soleItem.img2 && (
+              <img class="sl-hero__photo-alt" src={soleItem.img2} alt={soleItem.name} width="220" height="220" loading="lazy" decoding="async" />
+            )}
+          </div>
         )}
       </div>
     </div>
   </section>
+
+  {detail ? (
+    <section class="sl-sec sl-detail">
+      <div class="wrap">
+        <div class="sl-detail__grid">
+          <div class="sl-detail__col">
+            <h2 class="sl-detail__h">{detail.purpose_h}</h2>
+            <p class="sl-detail__p">{detail.purpose}</p>
+
+            {detail.actives.length > 0 && (<>
+              <h2 class="sl-detail__h">{detail.actives_h}</h2>
+              <ul class="sl-actives">
+                {detail.actives.map((a) => (
+                  <li><span class="sl-actives__nm">{a.name}</span><span class="sl-actives__val">{a.value}</span></li>
+                ))}
+              </ul>
+            </>)}
+
+            <h2 class="sl-detail__h">{detail.usage_h}</h2>
+            <p class="sl-detail__p">{detail.usage}</p>
+
+            <h2 class="sl-detail__h">{detail.specs_h}</h2>
+            <ul class="sl-specs">{detail.specs.map((s) => <li>{s}</li>)}</ul>
+
+            <h2 class="sl-detail__h">{detail.test_h}</h2>
+            <p class="sl-detail__p">{detail.test}</p>
+            {soleItem?.certs && soleItem.certs.length > 0 && (
+              <span class="sl-card__certs">{catalogList(soleItem.certs, soleItem.certsI18n, lang).map((cc) => <span>{cc}</span>)}</span>
+            )}
+
+            <h2 class="sl-detail__h sl-detail__h--small">{detail.inci_h}</h2>
+            <p class="sl-detail__inci">{detail.inci}</p>
+
+            <div class="sl-price">
+              <span class="sl-price__h">{detail.price_h}</span>
+              <span class="sl-price__v">{detail.price}</span>
+            </div>
+          </div>
+          {soleItem?.gallery && (
+            <div class="sl-detail__gallery">
+              <img src={soleItem.gallery} alt={soleItem.name} width="640" height="800" loading="lazy" decoding="async" />
+            </div>
+          )}
+        </div>
+
+        <div class="sl-cta">
+          <a class="btn btn--primary btn--lg" href={anchorHref('ondemand', lang)}>{supplier ? supplierBySlug(page.supplierSlug)!.i18n[lang]?.ui.cta_btn ?? 'Связаться через Teranova' : 'Связаться через Teranova'}</a>
+          {priceDoc && supplier?.i18n[lang]?.ui.price_btn && (
+            <a class="sl-dl" href={priceDoc.href} hreflang={priceDoc.lang} download>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 21h14"/></svg>
+              {supplier.i18n[lang]!.ui.price_btn}{priceDoc.note && <span lang={priceDoc.lang}> ({priceDoc.note})</span>}
+            </a>
+          )}
+        </div>
+
+        {otherLines.length > 0 && c.otherProductsHeading && (
+          <div class="sl-related">
+            <span class="sl-lvl">{c.otherProductsHeading}</span>
+            <div class="sl-related__grid">
+              {otherLines.map((op) => {
+                const opImg = op.items[0]?.img2 ?? op.items[0]?.img;
+                return (
+                  <a class="sl-related__card" href={localizePath(`/catalog/${page.supplierSlug}/${op.slug}`, lang)}>
+                    {opImg && <img src={opImg} alt={op.lineName ?? op.slug} width="200" height="200" loading="lazy" decoding="async" />}
+                    <span>{op.lineName ?? op.slug}</span>
+                  </a>
+                );
+              })}
+            </div>
+          </div>
+        )}
+      </div>
+    </section>
+  ) : (
+    <section class="sl-sec">
+      <div class="wrap">
+        <div class="sl-grid">
+          {page.items.map((it, i) => (
+            <article class="sl-card sl-card--ph">
+              <div class="sl-card__ph">
+                {it.img ? (
+                  <img src={it.img} alt={it.name} width="800" height="800" loading="lazy" decoding="async" />
+                ) : (
+                  /* No supplier photo for this SKU yet — a drawn placeholder keeps the
+                     grid even; it is plainly graphic, never a stand-in for a real photo. */
+                  <svg class="sl-card__noph" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                    <path d="M26 6h12v7a5 5 0 0 0 1.4 3.5l3.2 3.3A9 9 0 0 1 45 26v27a5 5 0 0 1-5 5H24a5 5 0 0 1-5-5V26a9 9 0 0 1 2.4-6.2l3.2-3.3A5 5 0 0 0 26 13V6Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>
+                    <path d="M19 36h26" stroke="currentColor" stroke-width="2.2" opacity=".55"/>
+                    <path d="M26 6h12" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+                  </svg>
+                )}
+              </div>
+              <div class="sl-card__head">
+                <h2 class="sl-card__nm">{it.name}</h2>
+                {it.volume && <span class="sl-card__vol">{catalogText(it.volume, it.volumeI18n, lang)}</span>}
+              </div>
+              {c.itemNotes?.[i] && <p class="sl-card__note">{c.itemNotes[i]}</p>}
+              <div class="sl-card__foot">
+                {it.certs && it.certs.length > 0 && (
+                  <span class="sl-card__certs">{catalogList(it.certs, it.certsI18n, lang).map((cc) => <span>{cc}</span>)}</span>
+                )}
+                {it.actives && it.actives.length > 0 && (
+                  <span class="sl-card__act">{it.actives.map((a) => <span>{a}</span>)}</span>
+                )}
+                {it.price && <span class="sl-card__price">≈ ${it.price}</span>}
+              </div>
+            </article>
+          ))}
+        </div>
+
+        <div class="sl-cta">
+          <a class="btn btn--primary btn--lg" href={anchorHref('ondemand', lang)}>{supplier ? supplierBySlug(page.supplierSlug)!.i18n[lang]?.ui.cta_btn ?? 'Связаться через Teranova' : 'Связаться через Teranova'}</a>
+          {priceDoc && supplier?.i18n[lang]?.ui.price_btn && (
+            <a class="sl-dl" href={priceDoc.href} hreflang={priceDoc.lang} download>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 21h14"/></svg>
+              {supplier.i18n[lang]!.ui.price_btn}{priceDoc.note && <span lang={priceDoc.lang}> ({priceDoc.note})</span>}
+            </a>
+          )}
+        </div>
+      </div>
+    </section>
+  )}
 </article>
 
 <style>
@@ -134,4 +229,43 @@ const priceDoc = pickDoc(supplier?.priceFile, lang);
   .sl-dl svg { width: 17px; height: 17px; }
 
   @media (max-width: 720px) { .sl-grid { grid-template-columns: 1fr; } }
+
+  /* --- Single-product detail layout (one-item line pages with `detail` content) --- */
+  .sl-hero__inner--split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 300px); gap: clamp(20px, 4vw, 48px); align-items: center; }
+  .sl-hero__photo { position: relative; display: flex; align-items: center; justify-content: center; }
+  .sl-hero__photo-main { width: 100%; max-width: 280px; height: auto; filter: drop-shadow(0 18px 30px color-mix(in srgb, var(--ds-deep) 18%, transparent)); }
+  .sl-hero__photo-alt { position: absolute; left: -8px; bottom: -6px; width: 34%; max-width: 110px; height: auto; border-radius: 12px; border: 3px solid #fff; box-shadow: 0 6px 18px rgba(0,0,0,.14); background: #fff; }
+  @media (max-width: 720px) {
+    .sl-hero__inner--split { grid-template-columns: 1fr; }
+    .sl-hero__photo { margin-top: 8px; }
+  }
+
+  .sl-detail__grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 280px); gap: clamp(24px, 4vw, 48px); align-items: start; }
+  .sl-detail__col { min-width: 0; }
+  .sl-detail__h { font-size: 1.1rem; font-weight: 800; color: var(--ds-deep); letter-spacing: -0.01em; margin-top: 28px; }
+  .sl-detail__h:first-child { margin-top: 0; }
+  .sl-detail__h--small { font-size: 0.86rem; opacity: 0.8; }
+  .sl-detail__p { font-size: 1rem; line-height: 1.7; color: #364357; margin-top: 10px; max-width: 68ch; }
+  .sl-detail__inci { font-size: 0.78rem; line-height: 1.6; color: #6b7889; margin-top: 8px; overflow-wrap: break-word; }
+  .sl-actives { list-style: none; margin: 10px 0 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+  .sl-actives li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; padding: 9px 13px; background: color-mix(in srgb, var(--ds-bg) 70%, #fff); border: 1px solid color-mix(in srgb, var(--ds-sky) 18%, #e2e8f0); border-radius: 9px; }
+  .sl-actives__nm { font-weight: 700; color: var(--ds-deep); }
+  .sl-actives__val { font-weight: 700; color: var(--ds-ink); white-space: nowrap; }
+  .sl-specs { list-style: none; margin: 10px 0 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+  .sl-specs li { font-size: 0.92rem; color: #45576f; padding-left: 16px; position: relative; }
+  .sl-specs li::before { content: ''; position: absolute; left: 0; top: 0.65em; width: 6px; height: 6px; border-radius: 50%; background: var(--ds-sky); }
+  .sl-price { display: flex; align-items: baseline; gap: 10px; margin-top: 28px; padding-top: 18px; border-top: 1px solid color-mix(in srgb, var(--ds-sky) 22%, #e2e8f0); }
+  .sl-price__h { font-size: 0.82rem; font-weight: 700; color: #7c8aa0; text-transform: uppercase; letter-spacing: 0.06em; }
+  .sl-price__v { font-size: 1.15rem; font-weight: 800; color: var(--ds-ink); }
+  .sl-detail__gallery { border-radius: 14px; overflow: hidden; }
+  .sl-detail__gallery img { width: 100%; height: auto; display: block; }
+  @media (max-width: 720px) { .sl-detail__grid { grid-template-columns: 1fr; } .sl-detail__gallery { max-width: 320px; } }
+
+  .sl-related { margin-top: clamp(36px, 5vw, 56px); padding-top: clamp(24px, 4vw, 36px); border-top: 1px solid color-mix(in srgb, var(--ds-sky) 22%, #e2e8f0); }
+  .sl-lvl { display: block; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ds-ink); }
+  .sl-related__grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 14px; margin-top: 14px; }
+  .sl-related__card { display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center; padding: 16px; border: 1px solid color-mix(in srgb, var(--ds-sky) 22%, #e2e8f0); border-radius: 12px; font-weight: 700; font-size: 0.9rem; color: var(--ds-deep); }
+  .sl-related__card img { width: 72px; height: 72px; object-fit: contain; }
+  .sl-related__card:hover { border-color: var(--ds-sky); }
 </style>
+
