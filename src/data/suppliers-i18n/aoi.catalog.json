@@ -4,15 +4,18 @@
     "items": [
       {
         "name": "Niacinamide Lumi Drop",
-        "img": "/img/suppliers/aoi/products/lumi-drop.jpg"
+        "img": "/img/suppliers/aoi/products/lumi-drop.png",
+        "volume": "30 ml"
       },
       {
         "name": "PDRN Regen Drop",
-        "img": "/img/suppliers/aoi/products/regen-drop.jpg"
+        "img": "/img/suppliers/aoi/products/regen-drop.png",
+        "volume": "30 ml"
       },
       {
         "name": "Hyaluronic Hydra Drop",
-        "img": "/img/suppliers/aoi/products/hydra-drop.jpg"
+        "img": "/img/suppliers/aoi/products/hydra-drop.png",
+        "volume": "30 ml"
       }
     ]
   }

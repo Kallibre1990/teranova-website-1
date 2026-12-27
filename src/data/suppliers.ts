@@ -3164,6 +3164,8 @@ export const suppliers: SupplierProfile[] = [
     brand: 'aoi',
     status: 'provided',
     legalRole: 'manufacturer',
+    logoUrl: '/img/suppliers/aoi/logo.svg',
+    logoAlt: 'aoi',
     /* Пудровый розовый бренд-бука и тёмная слива подписей на их же макетах. */
     brandColors: { deep: '#6E4256', sky: '#F2C6D6', accent: '#D96A93', bg: '#FDF5F8' },
     /* Бренд объясняется процентами активов и протоколами испытаний — подача лабораторная. */
