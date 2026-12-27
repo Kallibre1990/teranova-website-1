@@ -569,7 +569,7 @@ function monogram(name: string): string {
                           <span class="sp-prod__nm">{catalogText(it.name, it.nameI18n, lang)}{it.volume && <span class="sp-prod__vol"> · {catalogText(it.volume, it.volumeI18n, lang)}</span>}</span>
                           {note && <span class="sp-prod__desc">{note}</span>}
                           {it.certs && it.certs.length > 0 && (
-                            <span class="sp-prod__certs">{it.certs.map((cc) => <span>{cc}</span>)}</span>
+                            <span class="sp-prod__certs">{catalogList(it.certs, it.certsI18n, lang).map((cc) => <span>{cc}</span>)}</span>
                           )}
                           {!showEffect && it.actives && it.actives.length > 0 && (
                             <span class="sp-prod__act">{catalogList(it.actives, it.activesI18n, lang).map((a) => <span>{a}</span>)}</span>

@@ -1239,7 +1239,7 @@ export interface SupplierProfile {
   /* Product identities/assets stay shared; descriptive group/pack labels can be localized. */
   /* img необязателен: у поставщика сырья товар — порошок или масло, и снимка
      позиции может не быть вовсе. Карточка тогда показывает монограмму. */
-  catalog?: { line: string; lineI18n?: Partial<Record<Lang, string>>; items: { name: string; brand?: string; manifestId?: string; nameI18n?: Partial<Record<Lang, string>>; img?: string; volume?: string; volumeI18n?: Partial<Record<Lang, string>>; price?: string; moq?: number; certs?: string[]; actives?: string[]; activesI18n?: Partial<Record<Lang, string[]>> }[] }[];
+  catalog?: { line: string; lineI18n?: Partial<Record<Lang, string>>; items: { name: string; brand?: string; manifestId?: string; nameI18n?: Partial<Record<Lang, string>>; img?: string; volume?: string; volumeI18n?: Partial<Record<Lang, string>>; price?: string; moq?: number; certs?: string[]; certsI18n?: Partial<Record<Lang, string[]>>; actives?: string[]; activesI18n?: Partial<Record<Lang, string[]>> }[] }[];
   /* scripts/check-product-photo-size.mjs требует ≥800px по длинной стороне у
      каждого снимка в public/img/suppliers/<slug>/{products,cutout}. Когда у
      поставщика нет источника крупнее (брошюра/сайт не дают больше — пример:
