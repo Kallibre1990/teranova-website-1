@@ -256,6 +256,7 @@ import aoiHe from './suppliers-i18n/aoi.he.json';
 import aoiHi from './suppliers-i18n/aoi.hi.json';
 import aoiAr from './suppliers-i18n/aoi.ar.json';
 import aoiCatalog from './suppliers-i18n/aoi.catalog.json';
+import aoiLines from './suppliers-i18n/aoi.lines.json';
 import fauRu from './suppliers-i18n/fau.ru.json';
 import fauEn from './suppliers-i18n/fau.en.json';
 import fauKo from './suppliers-i18n/fau.ko.json';
@@ -4682,6 +4683,7 @@ export const linePages: SupplierLinePage[] = [
   ...(jellykoLines as SupplierLinePage[]),
   ...(koyLines as SupplierLinePage[]),
   ...(doctorsSecretLines as SupplierLinePage[]),
+  ...(aoiLines as SupplierLinePage[]),
 ] as SupplierLinePage[];
 /** Lines of one supplier, in catalog order — used to link them from the profile. */
 export const linePagesBySupplier = (slug: string): SupplierLinePage[] =>
