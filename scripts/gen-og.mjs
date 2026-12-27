@@ -119,7 +119,7 @@ const SUPPLIERS = {
   multifit: { eyebrow: 'Supplier profile', title: 'MULTIFIT — solar panel cleaning robots & brushes', accent: '#f2b21c' },
   sunpure: { eyebrow: 'Supplier profile', title: 'Sunpure Extracts — standardised botanical actives from India', accent: '#4e9a5f' },
   biopt: { eyebrow: 'Supplier profile', title: 'VENDERMA by BIOPT — Korean exosome derma skincare', accent: '#c0392b' },
-  loobee: { eyebrow: 'Supplier profile', title: 'LOOBEE by SEUNGGUN COSMETICS — Korean vegan skincare', accent: '#3e9b72' },
+  loobee: { eyebrow: 'Supplier profile', title: 'LOOBEE — Korean skincare for sensitive skin', accent: '#3e9b72' },
   'slow-lounge': { eyebrow: 'Supplier profile', title: 'SLOW LOUNGE by TeamPass — Korean hand, body and lip care', accent: '#B8823C' },
   aberede: { eyebrow: 'Supplier profile', title: 'ABEREDE by Lubedecacorn Global — Korean vegan derma-cosmetics', accent: '#CE3A32' },
   aoi: { eyebrow: 'Supplier profile', title: 'aoi by Red Purple Blue — Korean skincare with concentrations shown openly', accent: '#D96A93' },

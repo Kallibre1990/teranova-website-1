@@ -3033,10 +3033,10 @@ export const suppliers: SupplierProfile[] = [
     brandColors: { deep: '#1f5f45', sky: '#8fc7ac', accent: '#3e9b72', bg: '#edf6f1' },
     voice: 'natural',
     catalog: loobeeCatalog as { line: string; items: { name: string; img: string; volume?: string; certs?: string[] }[] }[],
-    /* Знаки с их материалов, оба нейтральны к языку страницы. Протоколы —
-       на стадии сделки: в согласии от 18.08.2026 они этого не запрещают, но и
-       копий не прикладывали. */
-    certs: ['Vegan', 'Dermatest® EXCELLENT'],
+    /* Отчёт Dermatest есть только по Red Mask, поэтому знак назван вместе с
+       ней. Веганский знак марка (07.09.2026) просит показывать лишь у четырёх
+       сертифицированных позиций — он стоит на их карточках в каталоге. */
+    certs: ['Dermatest® EXCELLENT · Signal Light Red Mask'],
     /* priceFile нет и не будет: пункт 5 письменного согласия — экспортный
        прайс EXW конфиденциален и не публикуется ни на площадке, ни в любом
        другом открытом канале. */

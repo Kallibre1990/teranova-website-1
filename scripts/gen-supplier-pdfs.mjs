@@ -353,7 +353,7 @@ const SUPPLIERS = [
     basis: 'EXW Korea', noPrice: true,
     colors: { deep: '#1f5f45', sky: '#3e9b72', bg: '#edf6f1', line: '#dbe9e1' },
     pres: true,
-    certs: ['Vegan', 'Dermatest® EXCELLENT'],
+    certs: ['Dermatest® EXCELLENT · Signal Light Red Mask'],
   },
   {
     /* noPrice — экспортный прайс TeamPass пометки «конфиденциально» не несёт,
