@@ -79,7 +79,6 @@ const fr: DeepPartial<UIDict> = {
     sup: "Catalogue",
     title: "Ce que nous fournissons depuis la Corée",
     sub: "Le catalogue regroupe ce que nous avons déjà vérifié. Ce qui n'y figure pas, nous le sourçons sur demande. Les véhicules commerciaux, de transport de personnes et spéciaux constituent une activité distincte ; les voitures particulières grand public sont hors de notre périmètre.",
-    demo_note: "Le catalogue est en cours d'enrichissement — certaines données sont actuellement présentées à titre de démonstration.",
     more: "En savoir plus",
     groups: [
       { key: "marine", name: "Avitaillement maritime", blurb: "Avitaillement complet pour navires et chantiers navals.", items: ["moteurs et pièces détachées", "équipements de pont", "hélices, gouvernails, propulseurs", "navigation et communications", "sauvetage et lutte contre l'incendie", "peintures et revêtements"] },
@@ -192,7 +191,7 @@ const fr: DeepPartial<UIDict> = {
     },
     catalog: {
       title: "Catalogue des secteurs",
-      sub: "Sept secteurs de sourcing depuis la Corée. Ouvrez un secteur pour découvrir les sous-niches et les fournisseurs vérifiés. Le catalogue est en cours d'enrichissement — certaines fiches sont des échantillons de démonstration.",
+      sub: "Sept secteurs de sourcing depuis la Corée. Ouvrez un secteur pour découvrir les sous-niches et les fournisseurs vérifiés.",
       view: "Voir les fournisseurs",
     },
     group: {
@@ -463,7 +462,7 @@ const fr: DeepPartial<UIDict> = {
     loc: "Corée",
     joint_brand: "Teranova Group — une marque commune d'AIA Group Ltd et de Teranova Group Ltd.",
     disclaimer:
-      "Le catalogue est en cours d'enrichissement ; certaines données sont présentées à titre de démonstration. Les prix sont indicatifs et ne constituent pas une offre. Teranova Group coordonne et accompagne les transactions par l'intermédiaire de partenaires de confiance et n'est pas un fabricant.",
+      "Les prix sont indicatifs et ne constituent pas une offre. Teranova Group coordonne et accompagne les transactions par l'intermédiaire de partenaires de confiance et n'est pas un fabricant.",
     rights: "© 2025 Teranova Group",
   },
 

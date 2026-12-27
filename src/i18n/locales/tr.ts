@@ -79,7 +79,6 @@ const tr: DeepPartial<UIDict> = {
     sup: "Katalog",
     title: "Kore'den neler tedarik ediyoruz",
     sub: "Katalog, halihazırda doğruladığımız şeylerdir. Burada olmayanı talep üzerine buluruz. Ticari, yolcu ve özel araçlar ayrı bir alandır; binek otomobiller kapsam dışıdır.",
-    demo_note: "Katalog dolduruluyor — bazı veriler şu anda gösterim amaçlıdır.",
     more: "Daha fazla bilgi",
     groups: [
       { key: "marine", name: "Denizcilik tedariki", blurb: "Gemiler ve tersaneler için eksiksiz tedarik.", items: ["motorlar ve yedek parçalar", "güverte ekipmanları", "pervaneler, dümenler, manevra iticileri", "navigasyon ve haberleşme", "can kurtarma ve yangın söndürme", "boyalar ve kaplamalar"] },
@@ -268,7 +267,7 @@ const tr: DeepPartial<UIDict> = {
     },
     catalog: {
       title: "Yönler kataloğu",
-      sub: "Kore'den yedi tedarik alanı. Bir alanı açın — alt nişleri ve doğrulanmış tedarikçileri görün. Katalog dolduruluyor: bazı kartlar gösterim amaçlı örneklerdir.",
+      sub: "Kore'den yedi tedarik alanı. Bir alanı açın — alt nişleri ve doğrulanmış tedarikçileri görün.",
       view: "Tedarikçileri görüntüle",
     },
     group: {
@@ -471,7 +470,7 @@ const tr: DeepPartial<UIDict> = {
     loc: "Kore",
     joint_brand: "Teranova Group — AIA Group Ltd ve Teranova Group Ltd'nin ortak markasıdır.",
     disclaimer:
-      "Katalog dolduruluyor; bazı veriler gösterim amaçlıdır. Fiyatlar yaklaşık değerlerdir ve bir teklif niteliği taşımaz. Teranova Group, güvenilir ortaklar aracılığıyla anlaşmaları koordine eder ve destekler, üretici değildir.",
+      "Fiyatlar yaklaşık değerlerdir ve bir teklif niteliği taşımaz. Teranova Group, güvenilir ortaklar aracılığıyla anlaşmaları koordine eder ve destekler, üretici değildir.",
     rights: "© 2025 Teranova Group",
   },
 

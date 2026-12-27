@@ -108,7 +108,6 @@ export const en: UIDict = {
     sup: 'Catalog',
     title: 'What we supply from Korea',
     sub: 'The catalog is what we have already verified. What is not there — we source on demand. Commercial, passenger and special vehicles are a separate direction; consumer cars are out of scope.',
-    demo_note: 'The catalog is being populated — some data is currently for demonstration.',
     more: 'Learn more',
     groups: [
       { key: 'marine', name: 'Marine supply', blurb: 'Full supply for ships and shipyards.', items: ['engines & spare parts', 'deck equipment', 'propellers, rudders, thrusters', 'navigation & communications', 'life-saving & firefighting', 'paints & coatings'] },
@@ -261,7 +260,7 @@ export const en: UIDict = {
     },
     catalog: {
       title: 'Catalog of directions',
-      sub: 'Seven sourcing directions from Korea. Open a direction to see sub-niches and verified suppliers. The catalog is being populated — some cards are demonstration samples.',
+      sub: 'Seven sourcing directions from Korea. Open a direction to see sub-niches and verified suppliers.',
       view: 'View suppliers',
     },
     group: {
@@ -533,7 +532,7 @@ export const en: UIDict = {
     loc: 'Korea',
     joint_brand: 'Teranova Group — a joint brand of AIA Group Ltd and Teranova Group Ltd.',
     disclaimer:
-      'The catalog is being populated; some data is for demonstration. Prices are indicative and not an offer. Teranova Group coordinates and supports deals through trusted partners and is not a manufacturer.',
+      'Prices are indicative and not an offer. Teranova Group coordinates and supports deals through trusted partners and is not a manufacturer.',
     rights: '© 2025 Teranova Group',
     marine_title: 'Also from us',
     marine_name: 'Teranova Marine',
