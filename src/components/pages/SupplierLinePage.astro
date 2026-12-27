@@ -36,7 +36,7 @@ const priceDoc = pickDoc(supplier?.priceFile, lang);
         <span aria-hidden="true">/</span>
         <a href={localizePath(`/catalog/${page.supplierSlug}`, lang)}>{brand}</a>
       </nav>
-      <span class="sl-eyebrow">{name} · {brand}</span>
+      <span class="sl-eyebrow">{name === brand ? brand : `${name} · ${brand}`}</span>
       <h1 class="sl-h1">{lineName}</h1>
       <p class="sl-tagline">{c.tagline}</p>
       {c.about.map((p) => <p class="sl-about">{p}</p>)}
