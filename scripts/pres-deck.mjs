@@ -194,6 +194,23 @@ export function deckCSS(C, voice) {
           font-size: 7.5pt; color: #98a1ad; border-top: 1px solid ${line}; }
   .brand-note { color: #98a1ad; font-size: 7.5pt; line-height: 1.5; margin-top: 3mm; }
 
+  /* ── страница одного продукта (cfg.productPages) ── */
+  .pp { display: grid; grid-template-columns: 72mm 1fr; gap: 8mm; }
+  .pp__ph { height: 84mm; background: ${bg}; border: 1px solid ${line}; border-radius: ${radius}; overflow: hidden; }
+  .pp__ph img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .pp__spec { border-top: 1px solid ${line}; }
+  .pp__spec > div { display: grid; grid-template-columns: 30mm 1fr; gap: 3mm; padding: 2.2mm 0; border-bottom: 1px solid ${line}; font-size: 9.5pt; line-height: 1.4; }
+  .pp__spec dt { color: #7b8593; }
+  .pp__spec dd { margin: 0; font-weight: 700; color: ${deep}; }
+  .pp__sub { font-size: 11.5pt; color: ${deep}; font-weight: 700; margin: 0 0 4mm; line-height: 1.4; }
+  .pp__h { font-weight: 800; color: ${deep}; font-size: 10.5pt; margin: 4mm 0 1.2mm; }
+  .pp p, .pp__full p, .pp__full li { font-size: 9.5pt; line-height: 1.5; margin: 0 0 1.5mm; color: #2c3542; }
+  .pp .chip { font-size: 7.6pt; padding: 1.2mm 2.6mm; }
+  .pp .chips { gap: 1.4mm; }
+  .pp + .pp__full { margin-top: 1mm; }
+  .pp__full ol { margin: 0; padding-inline-start: 5mm; }
+  .pp__full .pp__inci { font-size: 7.8pt; line-height: 1.5; color: #48525f; }
+
   /* ── манера бренда: идёт последней, поэтому перекрывает базовые правила ── */
   .cover__art { position: absolute; inset: 0; width: 100%; height: 100%; }
   .cover__t, .cover__ph { position: relative; z-index: 1; }
@@ -281,11 +298,35 @@ export function deckHTML(cfg, lang, d, t, cat, hero, logo) {
     P.push(page(cfg, u.profile_sup || 'Supplier profile', u.about_h || 'About the company', aboutBody));
   }
 
+  /* 3а. cfg.productPages: по странице на продукт вместо страниц линеек и каталога.
+     Для марок с двумя-тремя продуктами, где те страницы оставались полупустыми. */
+  const products = cfg.productPages ? (d.products || []) : [];
+  products.forEach((x, i) => {
+    const l = u.product || {};
+    const spec = [['volume', x.volume], ['skin', x.skin], ['texture', x.texture], ['pack', x.pack]].filter(([, v]) => v);
+    const sec = (h, body) => (body ? `<div class="pp__h">${esc(h)}</div>${body}` : '');
+    P.push(page(cfg, `${l.step || ''} ${i + 1} / ${products.length}`.trim(), x.name, `
+      <div class="pp">
+        <div class="pp__ph">${x.abs ? `<img src="file://${x.abs}">` : ''}</div>
+        <div>
+          <div class="pp__sub">${esc(x.tagline)}</div>
+          <dl class="pp__spec" style="margin:0">${spec.map(([k, v]) => `<div><dt>${esc(l[k])}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>
+          ${sec(l.actives, `<div class="chips">${chips(x.actives)}</div>`)}
+        </div>
+      </div>
+      <div class="pp__full">
+        ${sec(l.purpose, (x.about || []).map((q) => `<p>${esc(q)}</p>`).join(''))}
+        ${sec(l.howto, `<ol>${(x.howto || []).map((q) => `<li>${esc(q)}</li>`).join('')}</ol>`)}
+        ${sec(l.caution, x.caution ? `<p>${esc(x.caution)}</p>` : '')}
+        ${sec(l.inci, x.inci ? `<p class="pp__inci" dir="ltr">${esc(x.inci)}</p>` : '')}
+      </div>`));
+  });
+
   /* 3. Линейки — при большом объёме разносятся на несколько страниц.
      Карточка несёт фото товара линейки, когда каталог содержит позицию
      с тем же именем линейки (см. linesWithPhotos в gen-supplier-pdfs.mjs);
      без совпадения .abs просто нет, и карточка остаётся текстовой, как раньше. */
-  if ((d.lines || []).length) {
+  if (!products.length && (d.lines || []).length) {
     const groups = chunkBy(d.lines, 1150, 7, (l) => (l.name || '').length + (l.note || '').length);
     groups.forEach((g, i) => P.push(page(cfg, cfg.brand,
       (u.lines_h || 'Product lines') + (groups.length > 1 ? ` (${i + 1}/${groups.length})` : ''),
@@ -307,7 +348,7 @@ export function deckHTML(cfg, lang, d, t, cat, hero, logo) {
      до трёх четвертей ассортимента. Теперь каталог разбивается на
      страницы, как разделы выше. Пояснение печатаем только на первой,
      иначе оно съедает место под товары на каждой. */
-  if (cat && cat.length) {
+  if (!products.length && cat && cat.length) {
     /* Разбиение на страницы по 12 позиций максимум греди жадно — последняя
        страница часто получала 1 позицию на 11 пустых мест (DAILY COMMA:
        73 позиции → 6×12 + 1×1). Балансируем: считаем число страниц от
@@ -368,7 +409,7 @@ export function deckHTML(cfg, lang, d, t, cat, hero, logo) {
     ? `<div class="lbl" style="margin-top:7mm">${esc(u.formats_h || 'Product formats')}</div>
        <div class="chips">${chips(d.formats)}</div>` : '';
   const exportBlock = `<p>${esc(d.exportNote)}</p>${certsBlock}${formatsBlock}`;
-  if (!cfg.compactExport) P.push(page(cfg, cfg.brand, u.export_h || 'Export and markets', exportBlock));
+  if (!cfg.compactExport && !products.length) P.push(page(cfg, cfg.brand, u.export_h || 'Export and markets', exportBlock));
 
   /* 7. Условия и контакт */
   {
@@ -394,8 +435,8 @@ export function deckHTML(cfg, lang, d, t, cat, hero, logo) {
        doesn't track the fixed per-row box height, so it judged the page as
        having room when it didn't (T-20261203-022, cellaheal: the footnote
        vanished from the output entirely). */
-    P.push(page(cfg, cfg.brand, u.cta_h || 'Interested in this supplier?',
-      `<div class="cta"><div class="d">${esc(u.cta_d || '')}</div>
+    P.push(page(cfg, cfg.brand, products.length ? (u.export_h || 'Export and markets') : (u.cta_h || 'Interested in this supplier?'),
+      `${products.length ? exportBlock + `<div class="lbl" style="margin:9mm 0 3mm">${esc(u.cta_h || '')}</div>` : ''}<div class="cta"${products.length ? ' style="margin-top:0"' : ''}><div class="d">${esc(u.cta_d || '')}</div>
        <div class="d" style="font-weight:700">Teranova Group · info@teranovagroup.com · teranovagroup.com</div></div>`,
       brandNote(cfg, lang)));
   }

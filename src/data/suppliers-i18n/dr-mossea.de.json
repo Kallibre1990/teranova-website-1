@@ -1,62 +1,117 @@
 {
   "content": {
-    "tagline": "Beruhigende Dermacare für empfindliche, reaktive Haut",
-    "descriptor": "DR. MOSSEA, eine südkoreanische Marke für beruhigende Dermacare für empfindliche Haut, Jinjung-Linie, 3 SKUs",
+    "tagline": "Stabilität vor Intensität",
+    "descriptor": "Koreanische Derma-Hautpflege für sensible Haut: Reinigung, Gesichtswasser und Creme in einer Linie, Jinjung",
     "origin": "Korea",
     "about": [
-      "DR. MOSSEA ist eine südkoreanische Dermacare-Marke, die Jinjung-Linie: ein Foaming Cleanser, Balance Toner und Balance Cream zur Beruhigung empfindlicher, reaktiver Haut."
+      "DR. MOSSEA ist eine koreanische Derma-Hautpflegemarke für den Moment, in dem die Haut sensibel wird. Am Anfang stand ein Muster, das sensible Haut immer wieder zeigt: Spannungsgefühl nach dem Waschen, Rötungen und eine Ruhe, die nicht anhält.",
+      "Die Marke antwortet darauf mit einer stabileren Struktur statt mit stärkeren Wirkstoffen. Die Reinigung basiert auf Tensiden vom Betain-Typ, die beruhigende Basis verbindet Centella, Houttuynia und Panthenol, und sanftes Verfeinern ersetzt übermäßiges Peeling.",
+      "Die Philosophie passt in drei Worte: Stabilität vor Intensität. DR. MOSSEA unterstützt die Haut lieber stetig, als sie schnell zu verändern. Ruhe ist eine Richtung, kein Moment."
     ],
     "facts": [
-      "Eine südkoreanische Marke für beruhigende Dermacare, DR. MOSSEA",
-      "3 SKUs in der Jinjung-Linie: Foaming Cleanser, Balance Toner und Balance Cream"
+      "Drei parfümfreie Produkte",
+      "Eine Linie: Jinjung",
+      "Centella, Houttuynia und Panthenol in jeder Formel",
+      "Vollständige Inhaltsstofflisten veröffentlicht"
     ],
     "channels": [
-      "Kosmetikimporteure und -distributoren",
-      "Einzelhandelsketten, Kaufhäuser und Beauty-Pop-ups",
-      "Online-Marktplätze und E-Commerce-Marken",
-      "Apotheken- und dermokosmetischer Einzelhandel"
+      "Importeure und Händler von Kosmetik",
+      "Apotheken und Dermokosmetik-Geschäfte",
+      "Schönheitsketten und Kaufhäuser",
+      "Onlineshops und Marktplätze"
     ],
     "lines": [
       {
-        "name": "Dr. MOSSEA Jinjung — beruhigende Dermacare",
-        "note": "Eine beruhigende Dermacare-Sublinie: Foaming Cleanser, Balance Toner und Balance Cream zur Beruhigung empfindlicher, reaktiver Haut."
+        "name": "Jinjung Foaming Cleanser",
+        "note": "Der leicht saure Schaum entfernt überschüssiges Öl und Verunreinigungen, ohne zu rubbeln."
+      },
+      {
+        "name": "Jinjung Balance Toner",
+        "note": "Ein wässriges Gesichtswasser beruhigt und spendet der Haut nach der Reinigung Feuchtigkeit. Es eignet sich auch als kurze Maske mit Wattepads."
+      },
+      {
+        "name": "Jinjung Balance Cream",
+        "note": "Eine Barrierecreme mit Ceramid NP schließt die Routine ab und hilft, Feuchtigkeit zu bewahren."
       }
     ],
     "tech": [
       {
-        "name": "Dr. MOSSEA Jinjung — beruhigende Dermacare",
-        "note": "Eine beruhigende Dermacare-Sublinie: Foaming Cleanser, Balance Toner und Balance Cream zur Beruhigung empfindlicher, reaktiver Haut. Produktionsdetails und etwaige Anpassungen werden in der Verhandlungsphase über Teranova bestätigt."
+        "name": "Eine sanfte Reinigungsbasis",
+        "note": "Lauryl Betaine und Decyl Glucoside bilden einen feinen, dichten Schaum. Der Reiniger enthält 0,5 % Salicylsäure und ist leicht sauer."
+      },
+      {
+        "name": "Eine beruhigende Basis für die ganze Linie",
+        "note": "Centella asiatica, Houttuynia (Houttuynia cordata) und Panthenol stecken in allen drei Produkten, sodass jeder Schritt den vorigen fortführt."
+      },
+      {
+        "name": "Barrierepflege im letzten Schritt",
+        "note": "Die Creme verbindet Ceramid NP und Phytosphingosin mit Allantoin und Lactobacillus-Ferment."
       }
     ],
     "formats": [
-      "Foaming Cleanser, 150 ml",
-      "Toner, 300 ml",
-      "Creme, 150 ml"
+      "Reinigungsschaum, 150-ml-Pumpflasche",
+      "Gesichtswasser, 300-ml-Flasche",
+      "Creme, 150-ml-Tube"
     ],
-    "exportNote": "Exportmärkte und der Registrierungsstatus der Marke DR. MOSSEA werden in der Verhandlungsphase über Teranova bestätigt.",
+    "exportNote": "Teranova koordiniert Anfragen zu Produkten von DR. MOSSEA: Muster, Großhandelspreise und Produktunterlagen. Nennen Sie uns das Land, die gewünschten Produkte und die ungefähre Menge, dann geben wir die Anfrage an die Marke weiter.",
     "catalog_notes": [
-      "Ein Jinjung Foaming Cleanser für sanfte, beruhigende Reinigung.",
-      "Ein Jinjung Balance Toner zur Beruhigung und Rebalancierung empfindlicher Haut.",
-      "Eine Jinjung Balance Cream für beruhigende tägliche Feuchtigkeit."
+      "Für die tägliche Reinigung trockener und sensibler Haut. Feiner, dichter Schaum.",
+      "Für trockene oder sensible Haut, auch wenn sie glänzt und sich dennoch trocken anfühlt. Zieht ein, ohne zu kleben.",
+      "Für Jugendliche und Erwachsene mit sensibler Haut. Weiche Creme, die sich gleichmäßig verteilen lässt."
     ],
-    "seoTitle": "DR. MOSSEA — beruhigende Dermacare · Teranova",
-    "seoDesc": "DR. MOSSEA — eine südkoreanische Marke für beruhigende Dermacare für empfindliche Haut: Cleanser, Toner und Creme der Jinjung-Linie."
+    "faq": [
+      {
+        "q": "Für welchen Hauttyp ist DR. MOSSEA gedacht?",
+        "a": "Die Linie Jinjung ist für sensible und trockene Haut entwickelt. Das Gesichtswasser passt auch zu Haut, die glänzt und sich innen trocken anfühlt, die Creme ist für Jugendliche und Erwachsene gedacht."
+      },
+      {
+        "q": "In welcher Reihenfolge werden die Produkte angewendet?",
+        "a": "Zuerst der Reinigungsschaum, dann das Gesichtswasser, dann die Creme. Das Gesichtswasser lässt sich in mehreren leichten Schichten auftragen, die Creme auf sehr trockenen Stellen mehrfach."
+      },
+      {
+        "q": "Enthalten die Produkte Duftstoffe?",
+        "a": "Alle drei Produkte sind parfümfrei. Die vollständige Inhaltsstoffliste steht auf der jeweiligen Produktseite."
+      },
+      {
+        "q": "Kann ich Muster bestellen?",
+        "a": "Senden Sie eine Anfrage über Teranova und nennen Sie die Produkte und das Lieferland. Wir klären die Musterbedingungen mit der Marke und melden uns bei Ihnen."
+      }
+    ],
+    "seoTitle": "DR. MOSSEA: Koreanische Pflege für sensible Haut · Teranova",
+    "seoDesc": "DR. MOSSEA, koreanische Derma-Hautpflege: Reinigungsschaum, Gesichtswasser und Creme der Linie Jinjung für sensible Haut, mit vollständiger Inhaltsliste."
   },
   "ui": {
     "profile_sup": "Lieferantenprofil",
-    "about_h": "Über das Unternehmen",
-    "for_whom": "Für wen:",
-    "lines_h": "Produktlinien",
+    "about_h": "Über die Marke",
+    "for_whom": "Für wen geeignet:",
+    "lines_h": "Eine Routine in drei Schritten",
     "catalog_h": "Produktkatalog",
-    "tech_h": "Ansatz und Fertigung",
-    "products_h": "Produkte",
+    "tech_h": "Wie die Formeln aufgebaut sind",
+    "products_h": "Verpackung und Textur",
+    "products_note": "Weiße Verpackung, ein marineblaues Band mit dem Produktnamen und ein rotes Kreuz: Die drei Produkte sind sofort als ein Set zu erkennen. Der Reiniger kommt in einer Pumpflasche, das Gesichtswasser in einer Flasche und die Creme in einer Tube.",
     "formats_h": "Produktformate",
-    "export_h": "Export und Märkte",
-    "cta_h": "Interesse an diesem Lieferanten?",
-    "cta_d": "Nehmen Sie Kontakt auf — Teranova organisiert Verhandlungen, Due Diligence und Deal-Unterstützung vom ersten Kontakt bis zur Lieferung.",
-    "cta_btn": "Kontakt über Teranova",
-    "more": "Profil öffnen →",
-    "verified_suppliers": "Verifizierte Lieferanten",
-    "products_note": "Beruhigende Dermacare von DR. MOSSEA, die Jinjung-Linie: Foaming Cleanser, Balance Toner und Balance Cream zur Beruhigung empfindlicher, reaktiver Haut."
+    "export_h": "Muster und Bestellungen",
+    "gallery_h": "Produktfotos",
+    "faq_h": "Fragen und Antworten",
+    "pres_btn": "Präsentation herunterladen (PDF)",
+    "cta_h": "Interesse an DR. MOSSEA?",
+    "cta_d": "Schreiben Sie uns. Teranova begleitet Verhandlungen, Prüfung und Abwicklung vom ersten Kontakt bis zur Lieferung.",
+    "cta_btn": "Über Teranova anfragen",
+    "more": "Produktseite öffnen →",
+    "verified_suppliers": "Geprüfte Lieferanten",
+    "product": {
+      "step": "Schritt",
+      "volume": "Inhalt",
+      "skin": "Hauttyp",
+      "texture": "Textur",
+      "pack": "Verpackung",
+      "purpose": "Wofür es gedacht ist",
+      "actives": "Wichtige Inhaltsstoffe",
+      "howto": "Anwendung",
+      "inci": "Vollständige Inhaltsstoffe (INCI)",
+      "caution": "Hinweise",
+      "photos": "Fotos",
+      "routine": "Die ganze Routine"
+    }
   }
 }

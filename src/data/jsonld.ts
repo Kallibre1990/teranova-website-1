@@ -201,6 +201,7 @@ export function supplierLineJsonLd(lang: Lang, page: SupplierLinePage) {
   const catName = t.categories.groups.find((g) => g.key === page.category)?.name ?? '';
   const supplier = supplierBySlug(page.supplierSlug);
   const lineName = page.lineName ?? page.slug;
+  const pageUrl = base + localizePath(`/catalog/${page.supplierSlug}/${page.slug}`, lang);
   return [
     {
       '@context': 'https://schema.org',
@@ -214,12 +215,22 @@ export function supplierLineJsonLd(lang: Lang, page: SupplierLinePage) {
         { name: lineName, path: `/catalog/${page.supplierSlug}/${page.slug}` },
       ].map((cr, i) => ({ '@type': 'ListItem', position: i + 1, name: cr.name, item: base + localizePath(cr.path, lang) })),
     },
-    {
+    page.product && c.product ? {
+      '@context': 'https://schema.org',
+      '@type': 'Product',
+      name: `${supplier?.brand ?? ''} ${lineName}`.trim(),
+      description: c.seoDesc,
+      url: pageUrl,
+      image: base + page.product.photo,
+      brand: { '@type': 'Brand', name: supplier?.brand ?? page.supplierSlug },
+      category: catName,
+      size: c.product.volume,
+    } : {
       '@context': 'https://schema.org',
       '@type': 'CollectionPage',
       name: supplier ? `${lineName} — ${supplier.brand}` : lineName,
       description: c.seoDesc,
-      url: base + localizePath(`/catalog/${page.supplierSlug}/${page.slug}`, lang),
+      url: pageUrl,
       inLanguage: t.htmlLang,
       hasPart: page.items.map((it) => ({ '@type': 'Product', name: it.name, brand: { '@type': 'Brand', name: supplier?.brand ?? page.supplierSlug }, category: catName })),
     },

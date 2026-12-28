@@ -696,6 +696,15 @@ const SUPPLIERS = [
     pres: true,
     certs: [],
   },
+  {
+    /* DR. MOSSEA: условия и цены марка показывать не разрешила — только презентация. */
+    id: 'dr-mossea', json: 'dr-mossea', supplier: 'NOVAGELAB Co., Ltd.', brand: 'DR. MOSSEA',
+    basis: '', noPrice: true, noTerms: true, compactTech: true, productPages: true,
+    logo: '/img/suppliers/dr-mossea/logo.png',
+    colors: { deep: '#1b1f52', sky: '#a9c3e6', accent: '#4a6ea9', bg: '#eff4fb' },
+    pres: true,
+    certs: [],
+  },
 ];
 
 /* Price-sheet headings per language. 9 langs are the exact strings from the existing
@@ -996,12 +1005,23 @@ function linesWithPhotos(cfg, lines) {
   });
 }
 
+/* Страницы продуктов презентации берутся из того же файла, что и страницы сайта. */
+function productPagesOf(cfg, lang) {
+  const all = JSON.parse(fs.readFileSync(path.join(DATA, `${cfg.json}.lines.json`), 'utf8'));
+  return all.map((x) => {
+    const t = x.i18n[lang];
+    return { name: x.lineName, tagline: t.tagline, about: t.about, ...t.product,
+      inci: x.product.inci, abs: path.join(ROOT, 'public', x.product.photo.replace(/^\//, '')) };
+  });
+}
+
 function presData(cfg, lang) {
   const c = currentContent(cfg, lang), u = currentUI(cfg, lang);
   return {
     tagline: c.tagline, descriptor: c.descriptor, about: c.about, facts: c.facts, lines: linesWithPhotos(cfg, c.lines),
     tech: c.tech, formats: c.formats, exportNote: c.exportNote, certs: cfg.certs,
     catalogNotes: c.catalog_notes || [],
+    products: cfg.productPages ? productPagesOf(cfg, lang) : [],
     certs_note: u.certs_note || '', ui: { certs_h: 'Certifications', ...u },
   };
 }

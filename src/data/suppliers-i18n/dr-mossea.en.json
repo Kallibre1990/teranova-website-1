@@ -1,62 +1,117 @@
 {
   "content": {
-    "tagline": "Soothing dermacare for sensitive, reactive skin",
-    "descriptor": "DR. MOSSEA, a South Korean soothing dermacare brand for sensitive skin, the Jinjung line, 3 SKUs",
+    "tagline": "Stability Before Intensity",
+    "descriptor": "Korean derma skincare for sensitive skin: a cleanser, a toner and a cream in one Jinjung line",
     "origin": "Korea",
     "about": [
-      "DR. MOSSEA is a South Korean dermacare brand, the Jinjung line: a foaming cleanser, balance toner and balance cream for calming sensitive, reactive skin."
+      "DR. MOSSEA is a Korean derma skincare brand made for the moment skin turns sensitive. It began with a pattern that sensitive skin keeps repeating: tightness after washing, redness, and a calm that does not last.",
+      "The brand answers this with a more stable structure rather than stronger ingredients. Cleansing is built on betaine-type surfactants, the calming base combines centella, heartleaf and panthenol, and gentle refining takes the place of over-exfoliating.",
+      "The philosophy fits into three words: Stability Before Intensity. DR. MOSSEA would rather support skin steadily than change it fast. Calm is a direction, not a moment."
     ],
     "facts": [
-      "A South Korean soothing dermacare brand, DR. MOSSEA",
-      "3 SKUs in the Jinjung line: foaming cleanser, balance toner and balance cream"
+      "Three unscented products",
+      "One line: Jinjung",
+      "Centella, heartleaf and panthenol in every formula",
+      "Full ingredient lists published"
     ],
     "channels": [
       "Cosmetics importers and distributors",
-      "Retail chains, department stores and beauty pop-ups",
-      "Online marketplaces and e-commerce brands",
-      "Pharmacy and dermocosmetic retail"
+      "Pharmacies and dermocosmetic stores",
+      "Beauty retail chains and department stores",
+      "Online stores and marketplaces"
     ],
     "lines": [
       {
-        "name": "Dr. MOSSEA Jinjung — soothing dermacare",
-        "note": "A soothing dermacare sub-line: foaming cleanser, balance toner and balance cream for calming sensitive, reactive skin."
+        "name": "Jinjung Foaming Cleanser",
+        "note": "Mildly acidic foam washes away excess oil and impurities without scrubbing."
+      },
+      {
+        "name": "Jinjung Balance Toner",
+        "note": "A watery toner soothes and hydrates skin after cleansing. It also works as a short cotton-pad mask."
+      },
+      {
+        "name": "Jinjung Balance Cream",
+        "note": "A barrier cream with ceramide NP completes the routine and helps seal in moisture."
       }
     ],
     "tech": [
       {
-        "name": "Dr. MOSSEA Jinjung — soothing dermacare",
-        "note": "A soothing dermacare sub-line: foaming cleanser, balance toner and balance cream for calming sensitive, reactive skin. Production details and any customization are confirmed at the deal stage through Teranova."
+        "name": "A gentle cleansing base",
+        "note": "Lauryl betaine and decyl glucoside create a fine, dense foam. The cleanser contains 0.5% salicylic acid and is mildly acidic."
+      },
+      {
+        "name": "One calming base across the line",
+        "note": "Centella asiatica, heartleaf (Houttuynia cordata) and panthenol appear in all three products, so each step continues the previous one."
+      },
+      {
+        "name": "Barrier care in the final step",
+        "note": "The cream combines ceramide NP and phytosphingosine with allantoin and Lactobacillus ferment."
       }
     ],
     "formats": [
-      "Foaming cleanser, 150 ml",
-      "Toner, 300 ml",
-      "Cream, 150 ml"
+      "Foaming cleanser, 150 ml pump bottle",
+      "Toner, 300 ml bottle",
+      "Cream, 150 ml tube"
     ],
-    "exportNote": "Export markets and registration status for the DR. MOSSEA brand are confirmed at the deal stage through Teranova.",
+    "exportNote": "Teranova coordinates requests for DR. MOSSEA products: samples, wholesale prices and product documents. Tell us the country, the products you need and the approximate quantity, and we will take the request to the brand.",
     "catalog_notes": [
-      "A Jinjung foaming cleanser for gentle, soothing cleansing.",
-      "A Jinjung balance toner to calm and rebalance sensitive skin.",
-      "A Jinjung balance cream for soothing daily moisture."
+      "For daily washing of dry and sensitive skin. Fine, dense foam.",
+      "For dry or sensitive skin, including skin that looks shiny but feels dry. Absorbs without a sticky finish.",
+      "For teens and adults with sensitive skin. Soft cream that spreads smoothly."
     ],
-    "seoTitle": "DR. MOSSEA — soothing dermacare · Teranova",
-    "seoDesc": "DR. MOSSEA — a South Korean soothing dermacare brand for sensitive skin: the Jinjung line's cleanser, toner and cream."
+    "faq": [
+      {
+        "q": "Which skin type is DR. MOSSEA made for?",
+        "a": "The Jinjung line is designed for sensitive and dry skin. The toner also suits skin that looks shiny but feels dry inside, and the cream is intended for teens and adults."
+      },
+      {
+        "q": "In what order are the products used?",
+        "a": "Foaming cleanser first, then toner, then cream. The toner can be applied in several light layers, and the cream can be layered on very dry areas."
+      },
+      {
+        "q": "Do the products contain fragrance?",
+        "a": "All three products are unscented. The full ingredient list is given on each product page."
+      },
+      {
+        "q": "Can I order samples?",
+        "a": "Send a request through Teranova and name the products and the delivery country. We will clarify the sample terms with the brand and reply to you."
+      }
+    ],
+    "seoTitle": "DR. MOSSEA: Korean skincare for sensitive skin · Teranova",
+    "seoDesc": "DR. MOSSEA, a Korean derma skincare brand: foaming cleanser, toner and cream of the Jinjung line for sensitive skin, with full ingredients and directions."
   },
   "ui": {
     "profile_sup": "Supplier profile",
-    "about_h": "About the company",
-    "for_whom": "Who it's for:",
-    "lines_h": "Product lines",
-    "catalog_h": "Product catalog",
-    "tech_h": "Approach and manufacturing",
-    "products_h": "Products",
+    "about_h": "About the brand",
+    "for_whom": "Who it suits:",
+    "lines_h": "A three-step routine",
+    "catalog_h": "Product catalogue",
+    "tech_h": "How the formulas are built",
+    "products_h": "Packaging and texture",
+    "products_note": "White packaging, a navy band with the product name and a red cross: the three products are easy to recognise as one set. The cleanser comes in a pump bottle, the toner in a bottle and the cream in a tube.",
     "formats_h": "Product formats",
-    "export_h": "Export and markets",
-    "cta_h": "Interested in this supplier?",
-    "cta_d": "Get in touch — Teranova arranges negotiations, due diligence and deal support from first contact to delivery.",
+    "export_h": "Samples and orders",
+    "gallery_h": "Product photos",
+    "faq_h": "Questions and answers",
+    "pres_btn": "Download presentation (PDF)",
+    "cta_h": "Interested in DR. MOSSEA?",
+    "cta_d": "Contact us. Teranova arranges negotiations, verification and deal support from first contact to delivery.",
     "cta_btn": "Contact via Teranova",
-    "more": "Open profile →",
+    "more": "Open product page →",
     "verified_suppliers": "Verified suppliers",
-    "products_note": "DR. MOSSEA soothing dermacare, the Jinjung line: a foaming cleanser, balance toner and balance cream for calming sensitive, reactive skin."
+    "product": {
+      "step": "Step",
+      "volume": "Volume",
+      "skin": "Skin type",
+      "texture": "Texture",
+      "pack": "Packaging",
+      "purpose": "What it is for",
+      "actives": "Key ingredients",
+      "howto": "How to use",
+      "inci": "Full ingredients (INCI)",
+      "caution": "Precautions",
+      "photos": "Photos",
+      "routine": "The full routine"
+    }
   }
 }

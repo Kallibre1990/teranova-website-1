@@ -1058,6 +1058,7 @@ import licorneHe from './suppliers-i18n/licorne.he.json';
 import licorneHi from './suppliers-i18n/licorne.hi.json';
 import licorneAr from './suppliers-i18n/licorne.ar.json';
 import drMosseaCatalog from './suppliers-i18n/dr-mossea.catalog.json';
+import drMosseaLines from './suppliers-i18n/dr-mossea.lines.json';
 import drMosseaRu from './suppliers-i18n/dr-mossea.ru.json';
 import drMosseaEn from './suppliers-i18n/dr-mossea.en.json';
 import drMosseaKo from './suppliers-i18n/dr-mossea.ko.json';
@@ -1129,6 +1130,8 @@ export interface SupplierUI {
   video_h?: string;
   video_note?: string;
   faq_h?: string;
+  /** Labels of the single-product pages (SupplierProductDetail). */
+  product?: Record<'step' | 'volume' | 'skin' | 'texture' | 'pack' | 'purpose' | 'actives' | 'howto' | 'inci' | 'caution' | 'photos' | 'routine', string>;
 }
 export interface SupplierContent {
   tagline: string;
@@ -2507,12 +2510,42 @@ export const suppliers: SupplierProfile[] = [
     name: 'NOVAGELAB Co., Ltd.',
     brand: 'DR. MOSSEA',
     status: 'provided',
-    legalRole: 'manufacturer',
-    /* Спокойная клиническая сине-зелёная гамма — отличается от зелёного LICORNE,
-       соответствует позиционированию dermacare. */
-    brandColors: { deep: '#2d4a5c', sky: '#aecbd6', accent: '#4a90a4', bg: '#eef5f7' },
+    /* Кто производит, марка не сообщила: NOVAGELAB указана на её сайте как компания
+       марки, поэтому здесь владелец, а не производитель (T-20261227-086). */
+    legalRole: 'owner',
+    /* Цвета упаковки марки: тёмно-синяя полоса, голубой студийный фон. Красный
+       крест живёт точечно в стилях: в градиентах обложек он даёт фиолетовый. */
+    brandColors: { deep: '#1b1f52', sky: '#a9c3e6', accent: '#4a6ea9', bg: '#eff4fb' },
     voice: 'clinical',
-    catalog: drMosseaCatalog as { line: string; items: { name: string; img: string; volume?: string; certs?: string[] }[] }[],
+    logoUrl: '/img/suppliers/dr-mossea/logo.png',
+    lineShots: {
+      'Jinjung Foaming Cleanser': '/img/suppliers/dr-mossea/cutout/jinjung-foaming-cleanser.webp',
+      'Jinjung Balance Toner': '/img/suppliers/dr-mossea/cutout/jinjung-balance-toner.webp',
+      'Jinjung Balance Cream': '/img/suppliers/dr-mossea/cutout/jinjung-balance-cream.webp',
+    },
+    catalog: drMosseaCatalog as SupplierProfile['catalog'],
+    gallery: [
+      '/img/suppliers/dr-mossea/gallery/foaming-cleanser-close.jpg',
+      '/img/suppliers/dr-mossea/gallery/balance-toner-glass.jpg',
+      '/img/suppliers/dr-mossea/gallery/balance-cream-drops.jpg',
+      '/img/suppliers/dr-mossea/gallery/foam-texture.jpg',
+    ],
+    presFile: {
+      ru: '/docs/dr-mossea-presentation-ru.pdf',
+      en: '/docs/dr-mossea-presentation-en.pdf',
+      ko: '/docs/dr-mossea-presentation-ko.pdf',
+      zh: '/docs/dr-mossea-presentation-zh.pdf',
+      ja: '/docs/dr-mossea-presentation-ja.pdf',
+      it: '/docs/dr-mossea-presentation-it.pdf',
+      de: '/docs/dr-mossea-presentation-de.pdf',
+      fr: '/docs/dr-mossea-presentation-fr.pdf',
+      tr: '/docs/dr-mossea-presentation-tr.pdf',
+      es: '/docs/dr-mossea-presentation-es.pdf',
+      pt: '/docs/dr-mossea-presentation-pt.pdf',
+      he: '/docs/dr-mossea-presentation-he.pdf',
+      hi: '/docs/dr-mossea-presentation-hi.pdf',
+      ar: '/docs/dr-mossea-presentation-ar.pdf',
+    },
     i18n: {
       ru: mk(drMosseaRu as any),
       en: mk(drMosseaEn as any),
@@ -4674,6 +4707,7 @@ export interface SupplierLineContent {
   tagline: string;
   about: string[];
   itemNotes: string[];
+  product?: { volume: string; skin: string; texture: string; pack: string; actives: string[]; howto: string[]; caution: string };
 }
 export interface SupplierLinePage {
   slug: string;
@@ -4682,6 +4716,8 @@ export interface SupplierLinePage {
   /** Display name of the line, e.g. "Azulene Soother". */
   lineName?: string;
   items: SupplierLineItem[];
+  /** Set when the page is about one product: rendered by SupplierProductDetail. INCI is language-neutral. */
+  product?: { photo: string; cutout: string; gallery: string[]; inci: string };
   i18n: Partial<Record<Lang, SupplierLineContent>>;
 }
 export const linePageContent = (p: SupplierLinePage, lang: Lang): SupplierLineContent => localizedContent(p.i18n, lang, `catalog/${p.supplierSlug}/${p.slug}`);
@@ -4703,6 +4739,7 @@ export const linePages: SupplierLinePage[] = [
   ...(koyLines as SupplierLinePage[]),
   ...(doctorsSecretLines as SupplierLinePage[]),
   ...(uglyLabLines as SupplierLinePage[]),
+  ...(drMosseaLines as SupplierLinePage[]),
 ] as SupplierLinePage[];
 /** Lines of one supplier, in catalog order — used to link them from the profile. */
 export const linePagesBySupplier = (slug: string): SupplierLinePage[] =>

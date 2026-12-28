@@ -1,62 +1,117 @@
 {
   "content": {
-    "tagline": "Dermacare lenitiva per pelle sensibile e reattiva",
-    "descriptor": "DR. MOSSEA, marchio coreano di dermacare lenitiva per pelli sensibili, linea Jinjung, 3 SKU",
+    "tagline": "Stabilità prima dell'intensità",
+    "descriptor": "Skincare derma coreana per pelli sensibili: un detergente, una lozione e una crema in un'unica linea, Jinjung",
     "origin": "Corea",
     "about": [
-      "DR. MOSSEA è un marchio coreano di dermacare, la linea Jinjung: un detergente in schiuma, un tonico balance e una crema balance per calmare la pelle sensibile e reattiva."
+      "DR. MOSSEA è un marchio coreano di skincare derma pensato per il momento in cui la pelle diventa sensibile. Nasce da uno schema che la pelle sensibile ripete di continuo: tensione dopo il lavaggio, arrossamenti e una calma che non dura.",
+      "Il marchio risponde con una struttura più stabile anziché con ingredienti più forti. La detersione si basa su tensioattivi di tipo betaina, la base lenitiva unisce centella, houttuynia e pantenolo, e un affinamento delicato prende il posto dell'esfoliazione eccessiva.",
+      "La filosofia sta in una frase: stabilità prima dell'intensità. DR. MOSSEA preferisce accompagnare la pelle con costanza piuttosto che cambiarla in fretta. La calma è una direzione, non un momento."
     ],
     "facts": [
-      "Un marchio coreano di dermacare lenitiva, DR. MOSSEA",
-      "3 SKU nella linea Jinjung: detergente in schiuma, tonico balance e crema balance"
+      "Tre prodotti senza profumo",
+      "Un'unica linea: Jinjung",
+      "Centella, houttuynia e pantenolo in ogni formula",
+      "Elenchi completi degli ingredienti pubblicati"
     ],
     "channels": [
       "Importatori e distributori di cosmetici",
-      "Catene retail, grandi magazzini e beauty pop-up",
-      "Marketplace online e brand e-commerce",
-      "Retail farmaceutico e dermocosmetico"
+      "Farmacie e negozi di dermocosmesi",
+      "Catene di profumeria e grandi magazzini",
+      "Negozi online e marketplace"
     ],
     "lines": [
       {
-        "name": "Dr. MOSSEA Jinjung — dermacare lenitiva",
-        "note": "Una sotto-linea di dermacare lenitiva: detergente in schiuma, tonico balance e crema balance per calmare la pelle sensibile e reattiva."
+        "name": "Jinjung Foaming Cleanser",
+        "note": "Una schiuma leggermente acida elimina l'eccesso di sebo e le impurità senza strofinare."
+      },
+      {
+        "name": "Jinjung Balance Toner",
+        "note": "Una lozione acquosa lenisce e idrata la pelle dopo la detersione. Può servire anche come breve maschera con i dischetti di cotone."
+      },
+      {
+        "name": "Jinjung Balance Cream",
+        "note": "Una crema barriera con ceramide NP completa la routine e aiuta a trattenere l'idratazione."
       }
     ],
     "tech": [
       {
-        "name": "Dr. MOSSEA Jinjung — dermacare lenitiva",
-        "note": "Una sotto-linea di dermacare lenitiva: detergente in schiuma, tonico balance e crema balance per calmare la pelle sensibile e reattiva. I dettagli di produzione ed eventuali personalizzazioni sono confermati nella fase di trattativa tramite Teranova."
+        "name": "Una base detergente delicata",
+        "note": "Lauril betaina e decil glucoside creano una schiuma fine e densa. Il detergente contiene lo 0,5 % di acido salicilico ed è leggermente acido."
+      },
+      {
+        "name": "Un'unica base lenitiva per tutta la linea",
+        "note": "Centella asiatica, houttuynia (Houttuynia cordata) e pantenolo sono presenti in tutti e tre i prodotti, così ogni fase prosegue la precedente."
+      },
+      {
+        "name": "Cura della barriera nell'ultima fase",
+        "note": "La crema unisce ceramide NP e fitosfingosina ad allantoina e fermento di Lactobacillus."
       }
     ],
     "formats": [
-      "Detergente in schiuma, 150 ml",
-      "Tonico, 300 ml",
-      "Crema, 150 ml"
+      "Detergente schiumogeno, flacone con pompa da 150 ml",
+      "Lozione, flacone da 300 ml",
+      "Crema, tubo da 150 ml"
     ],
-    "exportNote": "I mercati di esportazione e lo stato delle registrazioni del marchio DR. MOSSEA sono confermati nella fase di trattativa tramite Teranova.",
+    "exportNote": "Teranova coordina le richieste sui prodotti DR. MOSSEA: campioni, prezzi all'ingrosso e documenti di prodotto. Indicateci il paese, i prodotti che vi servono e la quantità approssimativa, e porteremo la richiesta al marchio.",
     "catalog_notes": [
-      "Un detergente in schiuma Jinjung per una pulizia delicata e lenitiva.",
-      "Un tonico balance Jinjung per calmare e riequilibrare la pelle sensibile.",
-      "Una crema balance Jinjung per un'idratazione quotidiana lenitiva."
+      "Per la detersione quotidiana di pelli secche e sensibili. Schiuma fine e densa.",
+      "Per pelli secche o sensibili, comprese quelle che appaiono lucide ma si sentono secche. Si assorbe senza lasciare una sensazione appiccicosa.",
+      "Per adolescenti e adulti con pelle sensibile. Crema morbida che si stende con facilità."
     ],
-    "seoTitle": "DR. MOSSEA — dermacare lenitiva · Teranova",
-    "seoDesc": "DR. MOSSEA — marchio coreano di dermacare lenitiva per pelli sensibili: detergente, tonico e crema della linea Jinjung."
+    "faq": [
+      {
+        "q": "Per quale tipo di pelle è pensato DR. MOSSEA?",
+        "a": "La linea Jinjung è pensata per pelli sensibili e secche. La lozione si adatta anche alla pelle che appare lucida ma dentro si sente secca, mentre la crema è destinata ad adolescenti e adulti."
+      },
+      {
+        "q": "In che ordine si usano i prodotti?",
+        "a": "Prima il detergente schiumogeno, poi la lozione, poi la crema. La lozione si può applicare in più strati leggeri, e la crema si può sovrapporre sulle zone molto secche."
+      },
+      {
+        "q": "I prodotti contengono profumo?",
+        "a": "Tutti e tre i prodotti sono senza profumo. L'elenco completo degli ingredienti è riportato nella pagina di ogni prodotto."
+      },
+      {
+        "q": "Posso ordinare dei campioni?",
+        "a": "Inviate una richiesta tramite Teranova indicando i prodotti e il paese di consegna. Chiariremo le condizioni dei campioni con il marchio e vi risponderemo."
+      }
+    ],
+    "seoTitle": "DR. MOSSEA: skincare coreana per pelli sensibili · Teranova",
+    "seoDesc": "DR. MOSSEA, marchio coreano di skincare derma: detergente schiumogeno, lozione e crema della linea Jinjung per pelli sensibili, con ingredienti completi."
   },
   "ui": {
-    "profile_sup": "Profilo del fornitore",
-    "about_h": "Informazioni sull'azienda",
-    "for_whom": "A chi è rivolto:",
-    "lines_h": "Linee di prodotto",
+    "profile_sup": "Profilo fornitore",
+    "about_h": "Il marchio",
+    "for_whom": "A chi si adatta:",
+    "lines_h": "Una routine in tre fasi",
     "catalog_h": "Catalogo prodotti",
-    "tech_h": "Approccio e produzione",
-    "products_h": "Prodotti",
+    "tech_h": "Come sono costruite le formule",
+    "products_h": "Confezione e consistenza",
+    "products_note": "Confezione bianca, fascia blu navy con il nome del prodotto e croce rossa: i tre prodotti si riconoscono subito come un unico set. Il detergente è in flacone con pompa, la lozione in flacone e la crema in tubo.",
     "formats_h": "Formati dei prodotti",
-    "export_h": "Esportazione e mercati",
-    "cta_h": "Interessato a questo fornitore?",
-    "cta_d": "Mettiti in contatto — Teranova organizza trattative, due diligence e supporto all'operazione dal primo contatto alla consegna.",
+    "export_h": "Campioni e ordini",
+    "gallery_h": "Foto dei prodotti",
+    "faq_h": "Domande e risposte",
+    "pres_btn": "Scarica la presentazione (PDF)",
+    "cta_h": "Vi interessa DR. MOSSEA?",
+    "cta_d": "Contattateci. Teranova organizza le trattative e le verifiche e segue l'affare dal primo contatto alla consegna.",
     "cta_btn": "Contatta tramite Teranova",
-    "more": "Apri il profilo →",
+    "more": "Apri la pagina del prodotto →",
     "verified_suppliers": "Fornitori verificati",
-    "products_note": "Dermacare lenitiva DR. MOSSEA, linea Jinjung: detergente in schiuma, tonico balance e crema balance per calmare la pelle sensibile e reattiva."
+    "product": {
+      "step": "Fase",
+      "volume": "Contenuto",
+      "skin": "Tipo di pelle",
+      "texture": "Consistenza",
+      "pack": "Confezione",
+      "purpose": "A cosa serve",
+      "actives": "Ingredienti chiave",
+      "howto": "Modo d'uso",
+      "inci": "Ingredienti completi (INCI)",
+      "caution": "Avvertenze",
+      "photos": "Foto",
+      "routine": "La routine completa"
+    }
   }
 }
