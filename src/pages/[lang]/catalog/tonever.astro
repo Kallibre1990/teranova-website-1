@@ -10,6 +10,6 @@ const lang = Astro.params.lang as Lang;
 const profile = supplierBySlug('tonever')!;
 const c = supplierContent(profile, lang);
 ---
-<Base lang={lang} path="/catalog/tonever" title={c.seoTitle} description={c.seoDesc} image="/img/suppliers/tonever/the-pamin.png" jsonLd={supplierJsonLd(lang, profile)}>
+<Base lang={lang} path="/catalog/tonever" title={c.seoTitle} description={c.seoDesc} image="/brand/og-tonever.png" jsonLd={supplierJsonLd(lang, profile)}>
   <SupplierProfile lang={lang} profile={profile} />
 </Base>

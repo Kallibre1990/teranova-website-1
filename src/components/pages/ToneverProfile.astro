@@ -3,10 +3,12 @@ import SupplierProfile from './SupplierProfile.astro';
 import type { SupplierProfile as Profile } from '../../data/suppliers';
 import type { Lang } from '../../i18n/ui';
 import { tonever2026, toneverEditorialPhotos } from '../../data/tonever-2026';
+import { toneverPartners } from '../../data/tonever';
 import { localizePath } from '../../i18n/utils';
 interface Props { lang: Lang; profile: Profile }
 const { lang, profile } = Astro.props;
 const copy = tonever2026[lang];
+const partners = toneverPartners[lang];
 ---
 <SupplierProfile lang={lang} profile={profile}>
   <section slot="details" class="tn-editorial">
@@ -25,9 +27,34 @@ const copy = tonever2026[lang];
       {copy.credit && <p class="tn-editorial__credit">{copy.credit}</p>}
     </div>
   </section>
+  {partners && (
+    <section slot="details" class="tn-partners">
+      <div class="wrap tn-narrow">
+        <h2>{partners.heading}</h2>
+        <p class="tn-partners__intro">{partners.intro}</p>
+        <div class="tn-partners__grid">
+          {partners.cards.map((card) => (
+            <article class="tn-partners__card">
+              <h3>{card.title}</h3>
+              <p>{card.note}</p>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+  )}
 </SupplierProfile>
 <style>
   .tn-editorial { padding: 64px 0; background: oklch(98% 0.012 85); color: oklch(28% 0.015 75); }
+  .tn-partners { padding: 56px 0 64px; }
+  .tn-narrow { max-width: 760px; }
+  .tn-partners h2 { font-size: clamp(1.3rem, 2.6vw, 1.9rem); margin: 0 0 10px; }
+  .tn-partners__intro { font-size: 1rem; line-height: 1.65; color: oklch(40% 0.02 75); margin: 0 0 28px; max-width: 70ch; }
+  .tn-partners__grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+  .tn-partners__card { border-inline-start: 3px solid oklch(75% 0.05 80); background: #fff; border-radius: 0 14px 14px 0; padding: 18px 20px; }
+  .tn-partners__card h3 { font-size: 1rem; font-weight: 800; margin: 0 0 8px; color: oklch(28% 0.015 75); }
+  .tn-partners__card p { font-size: 0.9rem; line-height: 1.6; margin: 0; color: oklch(40% 0.02 75); }
+  @media (max-width: 720px) { .tn-partners__grid { grid-template-columns: 1fr; } }
   .tn-editorial h2 { font-size: clamp(1.5rem, 3vw, 2.25rem); max-width: 28ch; margin: 0 0 32px; }
   .tn-editorial__grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 36px 28px; }
   .tn-editorial figure { margin: 0; min-width: 0; }
