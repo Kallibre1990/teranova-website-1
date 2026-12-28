@@ -1244,6 +1244,9 @@ function monogram(name: string): string {
   .sp[data-supplier="plu"] .sp-line__shot img { display: block; width: 86%; height: 86%; max-width: 100%; max-height: 100%; min-height: 0; object-fit: contain; }
   /* ACFIT's tall packshots grow past the 84px box under place-items: center
      and cover the heading below. Pin the image inside the box instead. */
+  /* aoi's three Drop Series lines were wrapping 2+1 under the generic
+     two-column grid, leaving the second row half-empty (HQ 2026-12-27). */
+  .sp[data-supplier='aoi'] .sp-lines { grid-template-columns: repeat(3, 1fr); }
   .sp[data-supplier='acfit'] .sp-line__shot { position: relative; display: block; }
   .sp[data-supplier='acfit'] .sp-line__shot img { position: absolute; inset: 7%; width: 86%; height: 86%; object-fit: contain; }
   .sp-line__ic { width: 40px; height: 40px; border-radius: 11px; display: grid; place-items: center; color: var(--ds-ink); background: color-mix(in srgb, var(--ds-sky) 12%, #fff); border: 1px solid color-mix(in srgb, var(--ds-sky) 26%, transparent); margin-bottom: 14px; }
@@ -1282,6 +1285,7 @@ function monogram(name: string): string {
     .sp-showcase { grid-template-columns: 1fr; }
     .sp-tech { grid-template-columns: 1fr; }
     .sp-terms__row { grid-template-columns: 1fr; gap: 4px; }
+    .sp[data-supplier='aoi'] .sp-lines { grid-template-columns: 1fr; }
   }
 
   /* Вход в подборку «Волосы и кожа головы» — в фирменных цветах профиля */

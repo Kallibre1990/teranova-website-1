@@ -8,8 +8,8 @@
     "items": [
       {
         "name": "Niacinamide Lumi Drop",
-        "img": "/img/suppliers/aoi/products/lumi-drop-hero.png",
-        "img2": "/img/suppliers/aoi/products/lumi-drop.png",
+        "img": "/img/suppliers/aoi/products/lumi-drop-hero.webp",
+        "img2": "/img/suppliers/aoi/products/lumi-drop.webp",
         "gallery": "/img/suppliers/aoi/gallery/lumi-drop-rice.jpg",
         "volume": "30 ml",
         "certs": [
@@ -80,16 +80,25 @@
           "actives": [
             {
               "name": "Ниацинамид",
-              "value": "50,000 ppm"
+              "value": "5% (50,000 ppm)"
+            },
+            {
+              "name": "Рисовая отрубная вода",
+              "value": "41% (411,600 ppm)"
+            },
+            {
+              "name": "Riferm-NPG",
+              "value": "10% (100,000 ppm)"
             }
           ],
           "usage_h": "Как применять",
-          "usage": "Наносить несколько капель на очищенную и тонизированную кожу утром и вечером, вбить подушечками пальцев и продолжить уходом следующего шага.",
+          "usage": "Нанесите нужное количество, мягко распределите по всему лицу и помассируйте.",
           "inci_h": "Полный состав (INCI)",
           "inci": "Rice Bran Water, Water, Yeast/Rice Ferment Filtrate, Glycerin, Niacinamide (50,000 ppm), Butylene Glycol, 1,2-Hexanediol, Meadowfoam Seed Oil, Pentylene Glycol, Glyceryl Glucoside, Arginine, Carbomer, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Xanthan Gum, Disodium EDTA, Glucose",
           "specs_h": "Характеристики",
           "specs": [
             "Объём: 30 мл",
+            "Тип кожи: для всех типов кожи",
             "Срок годности: 3 года до вскрытия, 12 месяцев после вскрытия."
           ],
           "test_h": "Тест на раздражение",
@@ -116,16 +125,25 @@
           "actives": [
             {
               "name": "Niacinamide",
-              "value": "50,000 ppm"
+              "value": "5% (50,000 ppm)"
+            },
+            {
+              "name": "Rice Bran Water",
+              "value": "41% (411,600 ppm)"
+            },
+            {
+              "name": "Riferm-NPG",
+              "value": "10% (100,000 ppm)"
             }
           ],
           "usage_h": "How to use",
-          "usage": "Apply a few drops onto cleansed, toned skin morning and evening, pat in and follow with the next step of the routine.",
+          "usage": "Take an appropriate amount, spread it gently over the entire face, and massage it in.",
           "inci_h": "Full INCI",
           "inci": "Rice Bran Water, Water, Yeast/Rice Ferment Filtrate, Glycerin, Niacinamide (50,000 ppm), Butylene Glycol, 1,2-Hexanediol, Meadowfoam Seed Oil, Pentylene Glycol, Glyceryl Glucoside, Arginine, Carbomer, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Xanthan Gum, Disodium EDTA, Glucose",
           "specs_h": "Specifications",
           "specs": [
             "Volume: 30 ml",
+            "Skin type: all skin types",
             "Shelf life: 3 years unopened, 12 months after opening."
           ],
           "test_h": "Irritation test",
@@ -152,16 +170,25 @@
           "actives": [
             {
               "name": "나이아신아마이드",
-              "value": "50,000 ppm"
+              "value": "5% (50,000 ppm)"
+            },
+            {
+              "name": "쌀겨수",
+              "value": "41% (411,600 ppm)"
+            },
+            {
+              "name": "Riferm-NPG",
+              "value": "10% (100,000 ppm)"
             }
           ],
           "usage_h": "사용 방법",
-          "usage": "세안 후 토너 단계 다음, 아침저녁으로 몇 방울을 바르고 가볍게 두드려 흡수시킨 뒤 다음 단계로 이어가세요.",
+          "usage": "적당량을 덜어 얼굴 전체에 부드럽게 펴 바른 후 마사지합니다.",
           "inci_h": "전성분(INCI)",
           "inci": "Rice Bran Water, Water, Yeast/Rice Ferment Filtrate, Glycerin, Niacinamide (50,000 ppm), Butylene Glycol, 1,2-Hexanediol, Meadowfoam Seed Oil, Pentylene Glycol, Glyceryl Glucoside, Arginine, Carbomer, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Xanthan Gum, Disodium EDTA, Glucose",
           "specs_h": "제품 정보",
           "specs": [
             "용량: 30ml",
+            "피부 타입: 모든 피부 타입",
             "사용기한: 미개봉 3년, 개봉 후 12개월."
           ],
           "test_h": "자극 테스트",
@@ -188,16 +215,25 @@
           "actives": [
             {
               "name": "烟酰胺",
-              "value": "50,000 ppm"
+              "value": "5% (50,000 ppm)"
+            },
+            {
+              "name": "米糠水",
+              "value": "41% (411,600 ppm)"
+            },
+            {
+              "name": "Riferm-NPG",
+              "value": "10% (100,000 ppm)"
             }
           ],
           "usage_h": "使用方法",
-          "usage": "洁面爽肤后，早晚各取数滴涂于肌肤，轻拍吸收，再进行护肤程序的下一步。",
+          "usage": "取适量，轻轻涂抹于全脸，然后按摩至吸收。",
           "inci_h": "全成分（INCI）",
           "inci": "Rice Bran Water, Water, Yeast/Rice Ferment Filtrate, Glycerin, Niacinamide (50,000 ppm), Butylene Glycol, 1,2-Hexanediol, Meadowfoam Seed Oil, Pentylene Glycol, Glyceryl Glucoside, Arginine, Carbomer, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Xanthan Gum, Disodium EDTA, Glucose",
           "specs_h": "产品规格",
           "specs": [
             "容量：30毫升",
+            "肤质：适合所有肤质",
             "保质期：未开封3年，开封后12个月。"
           ],
           "test_h": "刺激性测试",
@@ -224,16 +260,25 @@
           "actives": [
             {
               "name": "ナイアシンアミド",
-              "value": "50,000 ppm"
+              "value": "5% (50,000 ppm)"
+            },
+            {
+              "name": "米ぬか水",
+              "value": "41% (411,600 ppm)"
+            },
+            {
+              "name": "Riferm-NPG",
+              "value": "10% (100,000 ppm)"
             }
           ],
           "usage_h": "使用方法",
-          "usage": "洗顔・化粧水の後、朝晩数滴を肌にのせて軽く押さえながらなじませ、次のステップに進んでください。",
+          "usage": "適量を取り、顔全体に優しく伸ばしてからマッサージしてください。",
           "inci_h": "全成分（INCI）",
           "inci": "Rice Bran Water, Water, Yeast/Rice Ferment Filtrate, Glycerin, Niacinamide (50,000 ppm), Butylene Glycol, 1,2-Hexanediol, Meadowfoam Seed Oil, Pentylene Glycol, Glyceryl Glucoside, Arginine, Carbomer, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Xanthan Gum, Disodium EDTA, Glucose",
           "specs_h": "仕様",
           "specs": [
             "容量：30ml",
+            "肌タイプ：全ての肌タイプ",
             "使用期限：未開封で3年、開封後12カ月。"
           ],
           "test_h": "刺激性試験",
@@ -260,16 +305,25 @@
           "actives": [
             {
               "name": "Niacinamide",
-              "value": "50,000 ppm"
+              "value": "5% (50,000 ppm)"
+            },
+            {
+              "name": "Acqua di crusca di riso",
+              "value": "41% (411,600 ppm)"
+            },
+            {
+              "name": "Riferm-NPG",
+              "value": "10% (100,000 ppm)"
             }
           ],
           "usage_h": "Come si usa",
-          "usage": "Applicare alcune gocce sulla pelle detersa e tonificata, mattina e sera, picchiettare per favorire l'assorbimento e proseguire con il passaggio successivo della routine.",
+          "usage": "Prelevare una quantità adeguata, distribuirla delicatamente su tutto il viso e massaggiare.",
           "inci_h": "INCI completo",
           "inci": "Rice Bran Water, Water, Yeast/Rice Ferment Filtrate, Glycerin, Niacinamide (50,000 ppm), Butylene Glycol, 1,2-Hexanediol, Meadowfoam Seed Oil, Pentylene Glycol, Glyceryl Glucoside, Arginine, Carbomer, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Xanthan Gum, Disodium EDTA, Glucose",
           "specs_h": "Caratteristiche",
           "specs": [
             "Volume: 30 ml",
+            "Tipo di pelle: tutti i tipi di pelle",
             "Durata: 3 anni non aperto, 12 mesi dopo l'apertura."
           ],
           "test_h": "Test di irritazione",
@@ -296,16 +350,25 @@
           "actives": [
             {
               "name": "Niacinamid",
-              "value": "50,000 ppm"
+              "value": "5% (50,000 ppm)"
+            },
+            {
+              "name": "Reiskleiewasser",
+              "value": "41% (411,600 ppm)"
+            },
+            {
+              "name": "Riferm-NPG",
+              "value": "10% (100,000 ppm)"
             }
           ],
           "usage_h": "Anwendung",
-          "usage": "Einige Tropfen morgens und abends auf gereinigte, getonte Haut auftragen, einklopfen und mit dem nächsten Pflegeschritt fortfahren.",
+          "usage": "Eine angemessene Menge auftragen, sanft im gesamten Gesicht verteilen und einmassieren.",
           "inci_h": "Vollständige INCI-Liste",
           "inci": "Rice Bran Water, Water, Yeast/Rice Ferment Filtrate, Glycerin, Niacinamide (50,000 ppm), Butylene Glycol, 1,2-Hexanediol, Meadowfoam Seed Oil, Pentylene Glycol, Glyceryl Glucoside, Arginine, Carbomer, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Xanthan Gum, Disodium EDTA, Glucose",
           "specs_h": "Produktdaten",
           "specs": [
             "Volumen: 30 ml",
+            "Hauttyp: für alle Hauttypen",
             "Haltbarkeit: 3 Jahre ungeöffnet, 12 Monate nach Anbruch."
           ],
           "test_h": "Irritationstest",
@@ -332,16 +395,25 @@
           "actives": [
             {
               "name": "Niacinamide",
-              "value": "50,000 ppm"
+              "value": "5% (50,000 ppm)"
+            },
+            {
+              "name": "Eau de son de riz",
+              "value": "41% (411,600 ppm)"
+            },
+            {
+              "name": "Riferm-NPG",
+              "value": "10% (100,000 ppm)"
             }
           ],
           "usage_h": "Mode d'emploi",
-          "usage": "Appliquer quelques gouttes sur une peau nettoyée et tonifiée, matin et soir, tapoter pour faire pénétrer puis poursuivre avec l'étape suivante de la routine.",
+          "usage": "Prélevez une quantité appropriée, étalez-la délicatement sur tout le visage, puis massez.",
           "inci_h": "INCI complète",
           "inci": "Rice Bran Water, Water, Yeast/Rice Ferment Filtrate, Glycerin, Niacinamide (50,000 ppm), Butylene Glycol, 1,2-Hexanediol, Meadowfoam Seed Oil, Pentylene Glycol, Glyceryl Glucoside, Arginine, Carbomer, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Xanthan Gum, Disodium EDTA, Glucose",
           "specs_h": "Caractéristiques",
           "specs": [
             "Volume : 30 ml",
+            "Type de peau : tous types de peau",
             "Durée de conservation : 3 ans non ouvert, 12 mois après ouverture."
           ],
           "test_h": "Test d'irritation",
@@ -368,16 +440,25 @@
           "actives": [
             {
               "name": "Niasinamid",
-              "value": "50,000 ppm"
+              "value": "5% (50,000 ppm)"
+            },
+            {
+              "name": "Pirinç kepeği suyu",
+              "value": "41% (411,600 ppm)"
+            },
+            {
+              "name": "Riferm-NPG",
+              "value": "10% (100,000 ppm)"
             }
           ],
           "usage_h": "Nasıl kullanılır",
-          "usage": "Temizlenmiş ve tonlanmış cilde sabah ve akşam birkaç damla uygulayın, hafifçe bastırarak emdirin ve rutinin bir sonraki adımına geçin.",
+          "usage": "Uygun miktarda alıp tüm yüze nazikçe yayın ve masaj yaparak uygulayın.",
           "inci_h": "Tam INCI listesi",
           "inci": "Rice Bran Water, Water, Yeast/Rice Ferment Filtrate, Glycerin, Niacinamide (50,000 ppm), Butylene Glycol, 1,2-Hexanediol, Meadowfoam Seed Oil, Pentylene Glycol, Glyceryl Glucoside, Arginine, Carbomer, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Xanthan Gum, Disodium EDTA, Glucose",
           "specs_h": "Özellikler",
           "specs": [
             "Hacim: 30 ml",
+            "Cilt tipi: tüm cilt tipleri için",
             "Raf ömrü: açılmamış halde 3 yıl, açıldıktan sonra 12 ay."
           ],
           "test_h": "İrritasyon testi",
@@ -404,16 +485,25 @@
           "actives": [
             {
               "name": "Niacinamida",
-              "value": "50,000 ppm"
+              "value": "5% (50,000 ppm)"
+            },
+            {
+              "name": "Agua de salvado de arroz",
+              "value": "41% (411,600 ppm)"
+            },
+            {
+              "name": "Riferm-NPG",
+              "value": "10% (100,000 ppm)"
             }
           ],
           "usage_h": "Cómo se usa",
-          "usage": "Aplicar unas gotas sobre la piel limpia y tonificada por la mañana y por la noche, dar pequeños toques para favorecer la absorción y continuar con el siguiente paso de la rutina.",
+          "usage": "Toma la cantidad adecuada, extiéndela suavemente por todo el rostro y masajea.",
           "inci_h": "INCI completo",
           "inci": "Rice Bran Water, Water, Yeast/Rice Ferment Filtrate, Glycerin, Niacinamide (50,000 ppm), Butylene Glycol, 1,2-Hexanediol, Meadowfoam Seed Oil, Pentylene Glycol, Glyceryl Glucoside, Arginine, Carbomer, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Xanthan Gum, Disodium EDTA, Glucose",
           "specs_h": "Características",
           "specs": [
             "Volumen: 30 ml",
+            "Tipo de piel: todos los tipos de piel",
             "Caducidad: 3 años sin abrir, 12 meses tras la apertura."
           ],
           "test_h": "Prueba de irritación",
@@ -440,16 +530,25 @@
           "actives": [
             {
               "name": "Niacinamida",
-              "value": "50,000 ppm"
+              "value": "5% (50,000 ppm)"
+            },
+            {
+              "name": "Água de farelo de arroz",
+              "value": "41% (411,600 ppm)"
+            },
+            {
+              "name": "Riferm-NPG",
+              "value": "10% (100,000 ppm)"
             }
           ],
           "usage_h": "Como usar",
-          "usage": "Aplicar algumas gotas na pele limpa e tonificada, de manhã e à noite, dar leves batidinhas para absorver e seguir para o próximo passo da rotina.",
+          "usage": "Retire a quantidade adequada, espalhe suavemente por todo o rosto e massageie.",
           "inci_h": "INCI completo",
           "inci": "Rice Bran Water, Water, Yeast/Rice Ferment Filtrate, Glycerin, Niacinamide (50,000 ppm), Butylene Glycol, 1,2-Hexanediol, Meadowfoam Seed Oil, Pentylene Glycol, Glyceryl Glucoside, Arginine, Carbomer, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Xanthan Gum, Disodium EDTA, Glucose",
           "specs_h": "Características",
           "specs": [
             "Volume: 30 ml",
+            "Tipo de pele: todos os tipos de pele",
             "Validade: 3 anos fechado, 12 meses após aberto."
           ],
           "test_h": "Teste de irritação",
@@ -476,16 +575,25 @@
           "actives": [
             {
               "name": "ניאצינאמיד",
-              "value": "50,000 ppm"
+              "value": "5% (50,000 ppm)"
+            },
+            {
+              "name": "מי סובין אורז",
+              "value": "41% (411,600 ppm)"
+            },
+            {
+              "name": "Riferm-NPG",
+              "value": "10% (100,000 ppm)"
             }
           ],
           "usage_h": "אופן השימוש",
-          "usage": "למרוח מספר טיפות על עור נקי ולאחר טונר, בוקר וערב, לטפוח בעדינות לספיגה ולהמשיך לשלב הבא בשגרה.",
+          "usage": "יש לקחת כמות מתאימה, לפזר בעדינות על פני כל הפנים ולעסות.",
           "inci_h": "רשימת INCI מלאה",
           "inci": "Rice Bran Water, Water, Yeast/Rice Ferment Filtrate, Glycerin, Niacinamide (50,000 ppm), Butylene Glycol, 1,2-Hexanediol, Meadowfoam Seed Oil, Pentylene Glycol, Glyceryl Glucoside, Arginine, Carbomer, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Xanthan Gum, Disodium EDTA, Glucose",
           "specs_h": "מפרט",
           "specs": [
             "נפח: 30 מ\"ל",
+            "סוג עור: לכל סוגי העור",
             "חיי מדף: 3 שנים סגור, 12 חודשים לאחר הפתיחה."
           ],
           "test_h": "בדיקת גירוי",
@@ -512,16 +620,25 @@
           "actives": [
             {
               "name": "नियासिनामाइड",
-              "value": "50,000 ppm"
+              "value": "5% (50,000 ppm)"
+            },
+            {
+              "name": "चावल की भूसी का पानी",
+              "value": "41% (411,600 ppm)"
+            },
+            {
+              "name": "Riferm-NPG",
+              "value": "10% (100,000 ppm)"
             }
           ],
           "usage_h": "कैसे इस्तेमाल करें",
-          "usage": "क्लींज़िंग और टोनर के बाद सुबह-शाम कुछ बूँदें त्वचा पर लगाएँ, हल्के हाथों से थपथपाकर सोखें और रूटीन के अगले चरण पर जाएँ।",
+          "usage": "उचित मात्रा लें, इसे पूरे चेहरे पर धीरे से फैलाएं और मालिश करें।",
           "inci_h": "पूर्ण संघटन (INCI)",
           "inci": "Rice Bran Water, Water, Yeast/Rice Ferment Filtrate, Glycerin, Niacinamide (50,000 ppm), Butylene Glycol, 1,2-Hexanediol, Meadowfoam Seed Oil, Pentylene Glycol, Glyceryl Glucoside, Arginine, Carbomer, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Xanthan Gum, Disodium EDTA, Glucose",
           "specs_h": "विशेषताएँ",
           "specs": [
             "मात्रा: 30 मिली",
+            "त्वचा का प्रकार: सभी प्रकार की त्वचा के लिए",
             "शेल्फ लाइफ: बिना खोले 3 वर्ष, खोलने के बाद 12 महीने।"
           ],
           "test_h": "जलन परीक्षण",
@@ -548,16 +665,25 @@
           "actives": [
             {
               "name": "نياسيناميد",
-              "value": "50,000 ppm"
+              "value": "5% (50,000 ppm)"
+            },
+            {
+              "name": "ماء نخالة الأرز",
+              "value": "41% (411,600 ppm)"
+            },
+            {
+              "name": "Riferm-NPG",
+              "value": "10% (100,000 ppm)"
             }
           ],
           "usage_h": "طريقة الاستخدام",
-          "usage": "ضعي بضع قطرات على بشرة نظيفة ومتوّنة صباحًا ومساءً، مع التربيت الخفيف لامتصاصها، ثم أكملي الخطوة التالية من روتين العناية.",
+          "usage": "تؤخذ كمية مناسبة وتوزع برفق على الوجه بالكامل ثم تُدلّك.",
           "inci_h": "القائمة الكاملة لمكونات INCI",
           "inci": "Rice Bran Water, Water, Yeast/Rice Ferment Filtrate, Glycerin, Niacinamide (50,000 ppm), Butylene Glycol, 1,2-Hexanediol, Meadowfoam Seed Oil, Pentylene Glycol, Glyceryl Glucoside, Arginine, Carbomer, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Xanthan Gum, Disodium EDTA, Glucose",
           "specs_h": "المواصفات",
           "specs": [
             "الحجم: 30 مل",
+            "نوع البشرة: لجميع أنواع البشرة",
             "مدة الصلاحية: 3 سنوات مغلق، 12 شهرًا بعد الفتح."
           ],
           "test_h": "اختبار التهيّج",
@@ -577,8 +703,8 @@
     "items": [
       {
         "name": "PDRN Regen Drop",
-        "img": "/img/suppliers/aoi/products/regen-drop-hero.png",
-        "img2": "/img/suppliers/aoi/products/regen-drop.png",
+        "img": "/img/suppliers/aoi/products/regen-drop-hero.webp",
+        "img2": "/img/suppliers/aoi/products/regen-drop.webp",
         "gallery": "/img/suppliers/aoi/gallery/regen-drop-ginseng.jpg",
         "volume": "30 ml",
         "certs": [
@@ -649,16 +775,25 @@
           "actives": [
             {
               "name": "ДНК натрия",
-              "value": "15,000 ppm"
+              "value": "1.5% (15,000 ppm)"
+            },
+            {
+              "name": "Вода из корня женьшеня",
+              "value": "42% (421,400 ppm)"
+            },
+            {
+              "name": "NB-P Complex",
+              "value": "1% (10,000 ppm)"
             }
           ],
           "usage_h": "Как применять",
-          "usage": "Наносить несколько капель на очищенную и тонизированную кожу утром и вечером, вбить подушечками пальцев и продолжить уходом следующего шага.",
+          "usage": "Нанесите нужное количество, мягко распределите по всему лицу и помассируйте.",
           "inci_h": "Полный состав (INCI)",
           "inci": "Ginseng Root Water, Water, Butylene Glycol, Caprylic/Capric Triglyceride, Glycerin, 1,2-Hexanediol, Vinyldimethicone, Sodium DNA (15,000 ppm), Ammonium Acryloyldimethyltaurate/VP Copolymer, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Arginine, Ethylhexylglycerin, Sodium Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Polyisobutene, Disodium EDTA, Borage Extract, Molokhia Leaf Extract, Carrot Extract, Mate Leaf Extract, Melia Azadirachta Flower Extract, Melia Azadirachta Leaf Extract, Betaine, Caprylyl/Capryl Glucoside, Sorbitan Oleate, Ivy Gourd Fruit Extract, Corallina Officinalis Extract",
           "specs_h": "Характеристики",
           "specs": [
             "Объём: 30 мл",
+            "Тип кожи: для всех типов кожи",
             "Срок годности: 3 года до вскрытия, 12 месяцев после вскрытия."
           ],
           "test_h": "Тест на раздражение",
@@ -685,16 +820,25 @@
           "actives": [
             {
               "name": "Sodium DNA",
-              "value": "15,000 ppm"
+              "value": "1.5% (15,000 ppm)"
+            },
+            {
+              "name": "Ginseng Root Water",
+              "value": "42% (421,400 ppm)"
+            },
+            {
+              "name": "NB-P Complex",
+              "value": "1% (10,000 ppm)"
             }
           ],
           "usage_h": "How to use",
-          "usage": "Apply a few drops onto cleansed, toned skin morning and evening, pat in and follow with the next step of the routine.",
+          "usage": "Take an appropriate amount, spread it gently over the entire face, and massage it in.",
           "inci_h": "Full INCI",
           "inci": "Ginseng Root Water, Water, Butylene Glycol, Caprylic/Capric Triglyceride, Glycerin, 1,2-Hexanediol, Vinyldimethicone, Sodium DNA (15,000 ppm), Ammonium Acryloyldimethyltaurate/VP Copolymer, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Arginine, Ethylhexylglycerin, Sodium Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Polyisobutene, Disodium EDTA, Borage Extract, Molokhia Leaf Extract, Carrot Extract, Mate Leaf Extract, Melia Azadirachta Flower Extract, Melia Azadirachta Leaf Extract, Betaine, Caprylyl/Capryl Glucoside, Sorbitan Oleate, Ivy Gourd Fruit Extract, Corallina Officinalis Extract",
           "specs_h": "Specifications",
           "specs": [
             "Volume: 30 ml",
+            "Skin type: all skin types",
             "Shelf life: 3 years unopened, 12 months after opening."
           ],
           "test_h": "Irritation test",
@@ -721,16 +865,25 @@
           "actives": [
             {
               "name": "소듐디엔에이",
-              "value": "15,000 ppm"
+              "value": "1.5% (15,000 ppm)"
+            },
+            {
+              "name": "인삼뿌리수",
+              "value": "42% (421,400 ppm)"
+            },
+            {
+              "name": "NB-P Complex",
+              "value": "1% (10,000 ppm)"
             }
           ],
           "usage_h": "사용 방법",
-          "usage": "세안 후 토너 단계 다음, 아침저녁으로 몇 방울을 바르고 가볍게 두드려 흡수시킨 뒤 다음 단계로 이어가세요.",
+          "usage": "적당량을 덜어 얼굴 전체에 부드럽게 펴 바른 후 마사지합니다.",
           "inci_h": "전성분(INCI)",
           "inci": "Ginseng Root Water, Water, Butylene Glycol, Caprylic/Capric Triglyceride, Glycerin, 1,2-Hexanediol, Vinyldimethicone, Sodium DNA (15,000 ppm), Ammonium Acryloyldimethyltaurate/VP Copolymer, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Arginine, Ethylhexylglycerin, Sodium Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Polyisobutene, Disodium EDTA, Borage Extract, Molokhia Leaf Extract, Carrot Extract, Mate Leaf Extract, Melia Azadirachta Flower Extract, Melia Azadirachta Leaf Extract, Betaine, Caprylyl/Capryl Glucoside, Sorbitan Oleate, Ivy Gourd Fruit Extract, Corallina Officinalis Extract",
           "specs_h": "제품 정보",
           "specs": [
             "용량: 30ml",
+            "피부 타입: 모든 피부 타입",
             "사용기한: 미개봉 3년, 개봉 후 12개월."
           ],
           "test_h": "자극 테스트",
@@ -757,16 +910,25 @@
           "actives": [
             {
               "name": "DNA钠",
-              "value": "15,000 ppm"
+              "value": "1.5% (15,000 ppm)"
+            },
+            {
+              "name": "人参根水",
+              "value": "42% (421,400 ppm)"
+            },
+            {
+              "name": "NB-P Complex",
+              "value": "1% (10,000 ppm)"
             }
           ],
           "usage_h": "使用方法",
-          "usage": "洁面爽肤后，早晚各取数滴涂于肌肤，轻拍吸收，再进行护肤程序的下一步。",
+          "usage": "取适量，轻轻涂抹于全脸，然后按摩至吸收。",
           "inci_h": "全成分（INCI）",
           "inci": "Ginseng Root Water, Water, Butylene Glycol, Caprylic/Capric Triglyceride, Glycerin, 1,2-Hexanediol, Vinyldimethicone, Sodium DNA (15,000 ppm), Ammonium Acryloyldimethyltaurate/VP Copolymer, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Arginine, Ethylhexylglycerin, Sodium Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Polyisobutene, Disodium EDTA, Borage Extract, Molokhia Leaf Extract, Carrot Extract, Mate Leaf Extract, Melia Azadirachta Flower Extract, Melia Azadirachta Leaf Extract, Betaine, Caprylyl/Capryl Glucoside, Sorbitan Oleate, Ivy Gourd Fruit Extract, Corallina Officinalis Extract",
           "specs_h": "产品规格",
           "specs": [
             "容量：30毫升",
+            "肤质：适合所有肤质",
             "保质期：未开封3年，开封后12个月。"
           ],
           "test_h": "刺激性测试",
@@ -793,16 +955,25 @@
           "actives": [
             {
               "name": "DNA-Na",
-              "value": "15,000 ppm"
+              "value": "1.5% (15,000 ppm)"
+            },
+            {
+              "name": "高麗人参根水",
+              "value": "42% (421,400 ppm)"
+            },
+            {
+              "name": "NB-P Complex",
+              "value": "1% (10,000 ppm)"
             }
           ],
           "usage_h": "使用方法",
-          "usage": "洗顔・化粧水の後、朝晩数滴を肌にのせて軽く押さえながらなじませ、次のステップに進んでください。",
+          "usage": "適量を取り、顔全体に優しく伸ばしてからマッサージしてください。",
           "inci_h": "全成分（INCI）",
           "inci": "Ginseng Root Water, Water, Butylene Glycol, Caprylic/Capric Triglyceride, Glycerin, 1,2-Hexanediol, Vinyldimethicone, Sodium DNA (15,000 ppm), Ammonium Acryloyldimethyltaurate/VP Copolymer, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Arginine, Ethylhexylglycerin, Sodium Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Polyisobutene, Disodium EDTA, Borage Extract, Molokhia Leaf Extract, Carrot Extract, Mate Leaf Extract, Melia Azadirachta Flower Extract, Melia Azadirachta Leaf Extract, Betaine, Caprylyl/Capryl Glucoside, Sorbitan Oleate, Ivy Gourd Fruit Extract, Corallina Officinalis Extract",
           "specs_h": "仕様",
           "specs": [
             "容量：30ml",
+            "肌タイプ：全ての肌タイプ",
             "使用期限：未開封で3年、開封後12カ月。"
           ],
           "test_h": "刺激性試験",
@@ -829,16 +1000,25 @@
           "actives": [
             {
               "name": "DNA sodico",
-              "value": "15,000 ppm"
+              "value": "1.5% (15,000 ppm)"
+            },
+            {
+              "name": "Acqua di radice di ginseng",
+              "value": "42% (421,400 ppm)"
+            },
+            {
+              "name": "NB-P Complex",
+              "value": "1% (10,000 ppm)"
             }
           ],
           "usage_h": "Come si usa",
-          "usage": "Applicare alcune gocce sulla pelle detersa e tonificata, mattina e sera, picchiettare per favorire l'assorbimento e proseguire con il passaggio successivo della routine.",
+          "usage": "Prelevare una quantità adeguata, distribuirla delicatamente su tutto il viso e massaggiare.",
           "inci_h": "INCI completo",
           "inci": "Ginseng Root Water, Water, Butylene Glycol, Caprylic/Capric Triglyceride, Glycerin, 1,2-Hexanediol, Vinyldimethicone, Sodium DNA (15,000 ppm), Ammonium Acryloyldimethyltaurate/VP Copolymer, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Arginine, Ethylhexylglycerin, Sodium Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Polyisobutene, Disodium EDTA, Borage Extract, Molokhia Leaf Extract, Carrot Extract, Mate Leaf Extract, Melia Azadirachta Flower Extract, Melia Azadirachta Leaf Extract, Betaine, Caprylyl/Capryl Glucoside, Sorbitan Oleate, Ivy Gourd Fruit Extract, Corallina Officinalis Extract",
           "specs_h": "Caratteristiche",
           "specs": [
             "Volume: 30 ml",
+            "Tipo di pelle: tutti i tipi di pelle",
             "Durata: 3 anni non aperto, 12 mesi dopo l'apertura."
           ],
           "test_h": "Test di irritazione",
@@ -865,16 +1045,25 @@
           "actives": [
             {
               "name": "Natrium-DNA",
-              "value": "15,000 ppm"
+              "value": "1.5% (15,000 ppm)"
+            },
+            {
+              "name": "Ginsengwurzelwasser",
+              "value": "42% (421,400 ppm)"
+            },
+            {
+              "name": "NB-P Complex",
+              "value": "1% (10,000 ppm)"
             }
           ],
           "usage_h": "Anwendung",
-          "usage": "Einige Tropfen morgens und abends auf gereinigte, getonte Haut auftragen, einklopfen und mit dem nächsten Pflegeschritt fortfahren.",
+          "usage": "Eine angemessene Menge auftragen, sanft im gesamten Gesicht verteilen und einmassieren.",
           "inci_h": "Vollständige INCI-Liste",
           "inci": "Ginseng Root Water, Water, Butylene Glycol, Caprylic/Capric Triglyceride, Glycerin, 1,2-Hexanediol, Vinyldimethicone, Sodium DNA (15,000 ppm), Ammonium Acryloyldimethyltaurate/VP Copolymer, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Arginine, Ethylhexylglycerin, Sodium Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Polyisobutene, Disodium EDTA, Borage Extract, Molokhia Leaf Extract, Carrot Extract, Mate Leaf Extract, Melia Azadirachta Flower Extract, Melia Azadirachta Leaf Extract, Betaine, Caprylyl/Capryl Glucoside, Sorbitan Oleate, Ivy Gourd Fruit Extract, Corallina Officinalis Extract",
           "specs_h": "Produktdaten",
           "specs": [
             "Volumen: 30 ml",
+            "Hauttyp: für alle Hauttypen",
             "Haltbarkeit: 3 Jahre ungeöffnet, 12 Monate nach Anbruch."
           ],
           "test_h": "Irritationstest",
@@ -901,16 +1090,25 @@
           "actives": [
             {
               "name": "ADN sodique",
-              "value": "15,000 ppm"
+              "value": "1.5% (15,000 ppm)"
+            },
+            {
+              "name": "Eau de racine de ginseng",
+              "value": "42% (421,400 ppm)"
+            },
+            {
+              "name": "NB-P Complex",
+              "value": "1% (10,000 ppm)"
             }
           ],
           "usage_h": "Mode d'emploi",
-          "usage": "Appliquer quelques gouttes sur une peau nettoyée et tonifiée, matin et soir, tapoter pour faire pénétrer puis poursuivre avec l'étape suivante de la routine.",
+          "usage": "Prélevez une quantité appropriée, étalez-la délicatement sur tout le visage, puis massez.",
           "inci_h": "INCI complète",
           "inci": "Ginseng Root Water, Water, Butylene Glycol, Caprylic/Capric Triglyceride, Glycerin, 1,2-Hexanediol, Vinyldimethicone, Sodium DNA (15,000 ppm), Ammonium Acryloyldimethyltaurate/VP Copolymer, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Arginine, Ethylhexylglycerin, Sodium Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Polyisobutene, Disodium EDTA, Borage Extract, Molokhia Leaf Extract, Carrot Extract, Mate Leaf Extract, Melia Azadirachta Flower Extract, Melia Azadirachta Leaf Extract, Betaine, Caprylyl/Capryl Glucoside, Sorbitan Oleate, Ivy Gourd Fruit Extract, Corallina Officinalis Extract",
           "specs_h": "Caractéristiques",
           "specs": [
             "Volume : 30 ml",
+            "Type de peau : tous types de peau",
             "Durée de conservation : 3 ans non ouvert, 12 mois après ouverture."
           ],
           "test_h": "Test d'irritation",
@@ -937,16 +1135,25 @@
           "actives": [
             {
               "name": "Sodyum DNA",
-              "value": "15,000 ppm"
+              "value": "1.5% (15,000 ppm)"
+            },
+            {
+              "name": "Ginseng kökü suyu",
+              "value": "42% (421,400 ppm)"
+            },
+            {
+              "name": "NB-P Complex",
+              "value": "1% (10,000 ppm)"
             }
           ],
           "usage_h": "Nasıl kullanılır",
-          "usage": "Temizlenmiş ve tonlanmış cilde sabah ve akşam birkaç damla uygulayın, hafifçe bastırarak emdirin ve rutinin bir sonraki adımına geçin.",
+          "usage": "Uygun miktarda alıp tüm yüze nazikçe yayın ve masaj yaparak uygulayın.",
           "inci_h": "Tam INCI listesi",
           "inci": "Ginseng Root Water, Water, Butylene Glycol, Caprylic/Capric Triglyceride, Glycerin, 1,2-Hexanediol, Vinyldimethicone, Sodium DNA (15,000 ppm), Ammonium Acryloyldimethyltaurate/VP Copolymer, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Arginine, Ethylhexylglycerin, Sodium Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Polyisobutene, Disodium EDTA, Borage Extract, Molokhia Leaf Extract, Carrot Extract, Mate Leaf Extract, Melia Azadirachta Flower Extract, Melia Azadirachta Leaf Extract, Betaine, Caprylyl/Capryl Glucoside, Sorbitan Oleate, Ivy Gourd Fruit Extract, Corallina Officinalis Extract",
           "specs_h": "Özellikler",
           "specs": [
             "Hacim: 30 ml",
+            "Cilt tipi: tüm cilt tipleri için",
             "Raf ömrü: açılmamış halde 3 yıl, açıldıktan sonra 12 ay."
           ],
           "test_h": "İrritasyon testi",
@@ -973,16 +1180,25 @@
           "actives": [
             {
               "name": "ADN sódico",
-              "value": "15,000 ppm"
+              "value": "1.5% (15,000 ppm)"
+            },
+            {
+              "name": "Agua de raíz de ginseng",
+              "value": "42% (421,400 ppm)"
+            },
+            {
+              "name": "NB-P Complex",
+              "value": "1% (10,000 ppm)"
             }
           ],
           "usage_h": "Cómo se usa",
-          "usage": "Aplicar unas gotas sobre la piel limpia y tonificada por la mañana y por la noche, dar pequeños toques para favorecer la absorción y continuar con el siguiente paso de la rutina.",
+          "usage": "Toma la cantidad adecuada, extiéndela suavemente por todo el rostro y masajea.",
           "inci_h": "INCI completo",
           "inci": "Ginseng Root Water, Water, Butylene Glycol, Caprylic/Capric Triglyceride, Glycerin, 1,2-Hexanediol, Vinyldimethicone, Sodium DNA (15,000 ppm), Ammonium Acryloyldimethyltaurate/VP Copolymer, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Arginine, Ethylhexylglycerin, Sodium Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Polyisobutene, Disodium EDTA, Borage Extract, Molokhia Leaf Extract, Carrot Extract, Mate Leaf Extract, Melia Azadirachta Flower Extract, Melia Azadirachta Leaf Extract, Betaine, Caprylyl/Capryl Glucoside, Sorbitan Oleate, Ivy Gourd Fruit Extract, Corallina Officinalis Extract",
           "specs_h": "Características",
           "specs": [
             "Volumen: 30 ml",
+            "Tipo de piel: todos los tipos de piel",
             "Caducidad: 3 años sin abrir, 12 meses tras la apertura."
           ],
           "test_h": "Prueba de irritación",
@@ -1009,16 +1225,25 @@
           "actives": [
             {
               "name": "DNA sódico",
-              "value": "15,000 ppm"
+              "value": "1.5% (15,000 ppm)"
+            },
+            {
+              "name": "Água de raiz de ginseng",
+              "value": "42% (421,400 ppm)"
+            },
+            {
+              "name": "NB-P Complex",
+              "value": "1% (10,000 ppm)"
             }
           ],
           "usage_h": "Como usar",
-          "usage": "Aplicar algumas gotas na pele limpa e tonificada, de manhã e à noite, dar leves batidinhas para absorver e seguir para o próximo passo da rotina.",
+          "usage": "Retire a quantidade adequada, espalhe suavemente por todo o rosto e massageie.",
           "inci_h": "INCI completo",
           "inci": "Ginseng Root Water, Water, Butylene Glycol, Caprylic/Capric Triglyceride, Glycerin, 1,2-Hexanediol, Vinyldimethicone, Sodium DNA (15,000 ppm), Ammonium Acryloyldimethyltaurate/VP Copolymer, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Arginine, Ethylhexylglycerin, Sodium Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Polyisobutene, Disodium EDTA, Borage Extract, Molokhia Leaf Extract, Carrot Extract, Mate Leaf Extract, Melia Azadirachta Flower Extract, Melia Azadirachta Leaf Extract, Betaine, Caprylyl/Capryl Glucoside, Sorbitan Oleate, Ivy Gourd Fruit Extract, Corallina Officinalis Extract",
           "specs_h": "Características",
           "specs": [
             "Volume: 30 ml",
+            "Tipo de pele: todos os tipos de pele",
             "Validade: 3 anos fechado, 12 meses após aberto."
           ],
           "test_h": "Teste de irritação",
@@ -1045,16 +1270,25 @@
           "actives": [
             {
               "name": "DNA נתרן",
-              "value": "15,000 ppm"
+              "value": "1.5% (15,000 ppm)"
+            },
+            {
+              "name": "מי שורש ג׳ינסנג",
+              "value": "42% (421,400 ppm)"
+            },
+            {
+              "name": "NB-P Complex",
+              "value": "1% (10,000 ppm)"
             }
           ],
           "usage_h": "אופן השימוש",
-          "usage": "למרוח מספר טיפות על עור נקי ולאחר טונר, בוקר וערב, לטפוח בעדינות לספיגה ולהמשיך לשלב הבא בשגרה.",
+          "usage": "יש לקחת כמות מתאימה, לפזר בעדינות על פני כל הפנים ולעסות.",
           "inci_h": "רשימת INCI מלאה",
           "inci": "Ginseng Root Water, Water, Butylene Glycol, Caprylic/Capric Triglyceride, Glycerin, 1,2-Hexanediol, Vinyldimethicone, Sodium DNA (15,000 ppm), Ammonium Acryloyldimethyltaurate/VP Copolymer, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Arginine, Ethylhexylglycerin, Sodium Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Polyisobutene, Disodium EDTA, Borage Extract, Molokhia Leaf Extract, Carrot Extract, Mate Leaf Extract, Melia Azadirachta Flower Extract, Melia Azadirachta Leaf Extract, Betaine, Caprylyl/Capryl Glucoside, Sorbitan Oleate, Ivy Gourd Fruit Extract, Corallina Officinalis Extract",
           "specs_h": "מפרט",
           "specs": [
             "נפח: 30 מ\"ל",
+            "סוג עור: לכל סוגי העור",
             "חיי מדף: 3 שנים סגור, 12 חודשים לאחר הפתיחה."
           ],
           "test_h": "בדיקת גירוי",
@@ -1081,16 +1315,25 @@
           "actives": [
             {
               "name": "सोडियम डीएनए",
-              "value": "15,000 ppm"
+              "value": "1.5% (15,000 ppm)"
+            },
+            {
+              "name": "जिनसेंग रूट वाटर",
+              "value": "42% (421,400 ppm)"
+            },
+            {
+              "name": "NB-P Complex",
+              "value": "1% (10,000 ppm)"
             }
           ],
           "usage_h": "कैसे इस्तेमाल करें",
-          "usage": "क्लींज़िंग और टोनर के बाद सुबह-शाम कुछ बूँदें त्वचा पर लगाएँ, हल्के हाथों से थपथपाकर सोखें और रूटीन के अगले चरण पर जाएँ।",
+          "usage": "उचित मात्रा लें, इसे पूरे चेहरे पर धीरे से फैलाएं और मालिश करें।",
           "inci_h": "पूर्ण संघटन (INCI)",
           "inci": "Ginseng Root Water, Water, Butylene Glycol, Caprylic/Capric Triglyceride, Glycerin, 1,2-Hexanediol, Vinyldimethicone, Sodium DNA (15,000 ppm), Ammonium Acryloyldimethyltaurate/VP Copolymer, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Arginine, Ethylhexylglycerin, Sodium Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Polyisobutene, Disodium EDTA, Borage Extract, Molokhia Leaf Extract, Carrot Extract, Mate Leaf Extract, Melia Azadirachta Flower Extract, Melia Azadirachta Leaf Extract, Betaine, Caprylyl/Capryl Glucoside, Sorbitan Oleate, Ivy Gourd Fruit Extract, Corallina Officinalis Extract",
           "specs_h": "विशेषताएँ",
           "specs": [
             "मात्रा: 30 मिली",
+            "त्वचा का प्रकार: सभी प्रकार की त्वचा के लिए",
             "शेल्फ लाइफ: बिना खोले 3 वर्ष, खोलने के बाद 12 महीने।"
           ],
           "test_h": "जलन परीक्षण",
@@ -1117,16 +1360,25 @@
           "actives": [
             {
               "name": "دي إن إيه الصوديوم",
-              "value": "15,000 ppm"
+              "value": "1.5% (15,000 ppm)"
+            },
+            {
+              "name": "ماء جذر الجينسنغ",
+              "value": "42% (421,400 ppm)"
+            },
+            {
+              "name": "NB-P Complex",
+              "value": "1% (10,000 ppm)"
             }
           ],
           "usage_h": "طريقة الاستخدام",
-          "usage": "ضعي بضع قطرات على بشرة نظيفة ومتوّنة صباحًا ومساءً، مع التربيت الخفيف لامتصاصها، ثم أكملي الخطوة التالية من روتين العناية.",
+          "usage": "تؤخذ كمية مناسبة وتوزع برفق على الوجه بالكامل ثم تُدلّك.",
           "inci_h": "القائمة الكاملة لمكونات INCI",
           "inci": "Ginseng Root Water, Water, Butylene Glycol, Caprylic/Capric Triglyceride, Glycerin, 1,2-Hexanediol, Vinyldimethicone, Sodium DNA (15,000 ppm), Ammonium Acryloyldimethyltaurate/VP Copolymer, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Arginine, Ethylhexylglycerin, Sodium Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Polyisobutene, Disodium EDTA, Borage Extract, Molokhia Leaf Extract, Carrot Extract, Mate Leaf Extract, Melia Azadirachta Flower Extract, Melia Azadirachta Leaf Extract, Betaine, Caprylyl/Capryl Glucoside, Sorbitan Oleate, Ivy Gourd Fruit Extract, Corallina Officinalis Extract",
           "specs_h": "المواصفات",
           "specs": [
             "الحجم: 30 مل",
+            "نوع البشرة: لجميع أنواع البشرة",
             "مدة الصلاحية: 3 سنوات مغلق، 12 شهرًا بعد الفتح."
           ],
           "test_h": "اختبار التهيّج",
@@ -1146,8 +1398,8 @@
     "items": [
       {
         "name": "Hyaluronic Hydra Drop",
-        "img": "/img/suppliers/aoi/products/hydra-drop-hero.png",
-        "img2": "/img/suppliers/aoi/products/hydra-drop.png",
+        "img": "/img/suppliers/aoi/products/hydra-drop-hero.webp",
+        "img2": "/img/suppliers/aoi/products/hydra-drop.webp",
         "gallery": "/img/suppliers/aoi/gallery/hydra-drop-green-tea.jpg",
         "volume": "30 ml",
         "certs": [
@@ -1218,44 +1470,25 @@
           "actives": [
             {
               "name": "Гиалуронат натрия",
-              "value": "5,008 ppm"
+              "value": "0.5% (5,008 ppm)"
             },
             {
-              "name": "Гиалуроновая кислота",
-              "value": "0.3 ppm"
+              "name": "Вода камелии китайской",
+              "value": "45% (451,200 ppm)"
             },
             {
-              "name": "Гидролизованная гиалуроновая кислота",
-              "value": "0.3 ppm"
-            },
-            {
-              "name": "Гидролизованный гиалуронат натрия",
-              "value": "0.3 ppm"
-            },
-            {
-              "name": "Гидроксипропилтримониум гиалуронат",
-              "value": "0.3 ppm"
-            },
-            {
-              "name": "Гиалуронат калия",
-              "value": "0.3 ppm"
-            },
-            {
-              "name": "Кросс-полимер гиалуроната натрия",
-              "value": "0.3 ppm"
-            },
-            {
-              "name": "Ацетилированный гиалуронат натрия",
-              "value": "0.1 ppm"
+              "name": "Calmgreen",
+              "value": "2% (20,000 ppm)"
             }
           ],
           "usage_h": "Как применять",
-          "usage": "Наносить несколько капель на очищенную и тонизированную кожу утром и вечером, вбить подушечками пальцев и продолжить уходом следующего шага.",
+          "usage": "Нанесите нужное количество, мягко распределите по всему лицу и помассируйте.",
           "inci_h": "Полный состав (INCI)",
           "inci": "Camellia Sinensis Leaf Water, Water, Butylene Glycol, Propanediol, 1,2-Hexanediol, Glycerin, Meadowfoam Seed Oil, Trehalose, Sodium Hyaluronate (5,008 ppm), Polyacrylate Crosspolymer-6, Pentylene Glycol, Caprylyl Glycol, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Disodium EDTA, Melia Azadirachta Leaf Extract, Melia Azadirachta Flower Extract, Ivy Gourd Fruit Extract, Apple Mint Leaf Extract, Aloe Vera Flower Extract, Green Tea Extract, Eggplant Fruit Extract, Thyme Leaf Extract, Holy Basil Leaf Extract, Corallina Officinalis Extract, Turmeric Root Extract, Hyaluronic Acid (0.3 ppm), Hydrolyzed Hyaluronic Acid (0.3 ppm), Hydrolyzed Sodium Hyaluronate (0.3 ppm), Hydroxypropyltrimonium Hyaluronate (0.3 ppm), Potassium Hyaluronate (0.3 ppm), Sodium Hyaluronate Crosspolymer (0.3 ppm), Sodium Acetylated Hyaluronate (0.1 ppm)",
           "specs_h": "Характеристики",
           "specs": [
             "Объём: 30 мл",
+            "Тип кожи: для всех типов кожи",
             "Срок годности: 3 года до вскрытия, 12 месяцев после вскрытия."
           ],
           "test_h": "Тест на раздражение",
@@ -1282,44 +1515,25 @@
           "actives": [
             {
               "name": "Sodium Hyaluronate",
-              "value": "5,008 ppm"
+              "value": "0.5% (5,008 ppm)"
             },
             {
-              "name": "Hyaluronic Acid",
-              "value": "0.3 ppm"
+              "name": "Camellia Sinensis Water",
+              "value": "45% (451,200 ppm)"
             },
             {
-              "name": "Hydrolyzed Hyaluronic Acid",
-              "value": "0.3 ppm"
-            },
-            {
-              "name": "Hydrolyzed Sodium Hyaluronate",
-              "value": "0.3 ppm"
-            },
-            {
-              "name": "Hydroxypropyltrimonium Hyaluronate",
-              "value": "0.3 ppm"
-            },
-            {
-              "name": "Potassium Hyaluronate",
-              "value": "0.3 ppm"
-            },
-            {
-              "name": "Sodium Hyaluronate Crosspolymer",
-              "value": "0.3 ppm"
-            },
-            {
-              "name": "Sodium Acetylated Hyaluronate",
-              "value": "0.1 ppm"
+              "name": "Calmgreen",
+              "value": "2% (20,000 ppm)"
             }
           ],
           "usage_h": "How to use",
-          "usage": "Apply a few drops onto cleansed, toned skin morning and evening, pat in and follow with the next step of the routine.",
+          "usage": "Take an appropriate amount, spread it gently over the entire face, and massage it in.",
           "inci_h": "Full INCI",
           "inci": "Camellia Sinensis Leaf Water, Water, Butylene Glycol, Propanediol, 1,2-Hexanediol, Glycerin, Meadowfoam Seed Oil, Trehalose, Sodium Hyaluronate (5,008 ppm), Polyacrylate Crosspolymer-6, Pentylene Glycol, Caprylyl Glycol, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Disodium EDTA, Melia Azadirachta Leaf Extract, Melia Azadirachta Flower Extract, Ivy Gourd Fruit Extract, Apple Mint Leaf Extract, Aloe Vera Flower Extract, Green Tea Extract, Eggplant Fruit Extract, Thyme Leaf Extract, Holy Basil Leaf Extract, Corallina Officinalis Extract, Turmeric Root Extract, Hyaluronic Acid (0.3 ppm), Hydrolyzed Hyaluronic Acid (0.3 ppm), Hydrolyzed Sodium Hyaluronate (0.3 ppm), Hydroxypropyltrimonium Hyaluronate (0.3 ppm), Potassium Hyaluronate (0.3 ppm), Sodium Hyaluronate Crosspolymer (0.3 ppm), Sodium Acetylated Hyaluronate (0.1 ppm)",
           "specs_h": "Specifications",
           "specs": [
             "Volume: 30 ml",
+            "Skin type: all skin types",
             "Shelf life: 3 years unopened, 12 months after opening."
           ],
           "test_h": "Irritation test",
@@ -1345,45 +1559,26 @@
           "actives_h": "핵심 성분",
           "actives": [
             {
-              "name": "히알루론산나트륨",
-              "value": "5,008 ppm"
+              "name": "소듐하이알루로네이트",
+              "value": "0.5% (5,008 ppm)"
             },
             {
-              "name": "히알루론산",
-              "value": "0.3 ppm"
+              "name": "녹차수",
+              "value": "45% (451,200 ppm)"
             },
             {
-              "name": "가수분해히알루론산",
-              "value": "0.3 ppm"
-            },
-            {
-              "name": "가수분해히알루론산나트륨",
-              "value": "0.3 ppm"
-            },
-            {
-              "name": "하이드록시프로필트리모늄히알루로네이트",
-              "value": "0.3 ppm"
-            },
-            {
-              "name": "히알루론산칼륨",
-              "value": "0.3 ppm"
-            },
-            {
-              "name": "히알루론산나트륨크로스폴리머",
-              "value": "0.3 ppm"
-            },
-            {
-              "name": "아세틸히알루론산나트륨",
-              "value": "0.1 ppm"
+              "name": "Calmgreen",
+              "value": "2% (20,000 ppm)"
             }
           ],
           "usage_h": "사용 방법",
-          "usage": "세안 후 토너 단계 다음, 아침저녁으로 몇 방울을 바르고 가볍게 두드려 흡수시킨 뒤 다음 단계로 이어가세요.",
+          "usage": "적당량을 덜어 얼굴 전체에 부드럽게 펴 바른 후 마사지합니다.",
           "inci_h": "전성분(INCI)",
           "inci": "Camellia Sinensis Leaf Water, Water, Butylene Glycol, Propanediol, 1,2-Hexanediol, Glycerin, Meadowfoam Seed Oil, Trehalose, Sodium Hyaluronate (5,008 ppm), Polyacrylate Crosspolymer-6, Pentylene Glycol, Caprylyl Glycol, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Disodium EDTA, Melia Azadirachta Leaf Extract, Melia Azadirachta Flower Extract, Ivy Gourd Fruit Extract, Apple Mint Leaf Extract, Aloe Vera Flower Extract, Green Tea Extract, Eggplant Fruit Extract, Thyme Leaf Extract, Holy Basil Leaf Extract, Corallina Officinalis Extract, Turmeric Root Extract, Hyaluronic Acid (0.3 ppm), Hydrolyzed Hyaluronic Acid (0.3 ppm), Hydrolyzed Sodium Hyaluronate (0.3 ppm), Hydroxypropyltrimonium Hyaluronate (0.3 ppm), Potassium Hyaluronate (0.3 ppm), Sodium Hyaluronate Crosspolymer (0.3 ppm), Sodium Acetylated Hyaluronate (0.1 ppm)",
           "specs_h": "제품 정보",
           "specs": [
             "용량: 30ml",
+            "피부 타입: 모든 피부 타입",
             "사용기한: 미개봉 3년, 개봉 후 12개월."
           ],
           "test_h": "자극 테스트",
@@ -1410,44 +1605,25 @@
           "actives": [
             {
               "name": "透明质酸钠",
-              "value": "5,008 ppm"
+              "value": "0.5% (5,008 ppm)"
             },
             {
-              "name": "透明质酸",
-              "value": "0.3 ppm"
+              "name": "山茶水",
+              "value": "45% (451,200 ppm)"
             },
             {
-              "name": "水解透明质酸",
-              "value": "0.3 ppm"
-            },
-            {
-              "name": "水解透明质酸钠",
-              "value": "0.3 ppm"
-            },
-            {
-              "name": "羟丙基三甲基氯化铵透明质酸酯",
-              "value": "0.3 ppm"
-            },
-            {
-              "name": "透明质酸钾",
-              "value": "0.3 ppm"
-            },
-            {
-              "name": "交联透明质酸钠",
-              "value": "0.3 ppm"
-            },
-            {
-              "name": "乙酰化透明质酸钠",
-              "value": "0.1 ppm"
+              "name": "Calmgreen",
+              "value": "2% (20,000 ppm)"
             }
           ],
           "usage_h": "使用方法",
-          "usage": "洁面爽肤后，早晚各取数滴涂于肌肤，轻拍吸收，再进行护肤程序的下一步。",
+          "usage": "取适量，轻轻涂抹于全脸，然后按摩至吸收。",
           "inci_h": "全成分（INCI）",
           "inci": "Camellia Sinensis Leaf Water, Water, Butylene Glycol, Propanediol, 1,2-Hexanediol, Glycerin, Meadowfoam Seed Oil, Trehalose, Sodium Hyaluronate (5,008 ppm), Polyacrylate Crosspolymer-6, Pentylene Glycol, Caprylyl Glycol, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Disodium EDTA, Melia Azadirachta Leaf Extract, Melia Azadirachta Flower Extract, Ivy Gourd Fruit Extract, Apple Mint Leaf Extract, Aloe Vera Flower Extract, Green Tea Extract, Eggplant Fruit Extract, Thyme Leaf Extract, Holy Basil Leaf Extract, Corallina Officinalis Extract, Turmeric Root Extract, Hyaluronic Acid (0.3 ppm), Hydrolyzed Hyaluronic Acid (0.3 ppm), Hydrolyzed Sodium Hyaluronate (0.3 ppm), Hydroxypropyltrimonium Hyaluronate (0.3 ppm), Potassium Hyaluronate (0.3 ppm), Sodium Hyaluronate Crosspolymer (0.3 ppm), Sodium Acetylated Hyaluronate (0.1 ppm)",
           "specs_h": "产品规格",
           "specs": [
             "容量：30毫升",
+            "肤质：适合所有肤质",
             "保质期：未开封3年，开封后12个月。"
           ],
           "test_h": "刺激性测试",
@@ -1474,44 +1650,25 @@
           "actives": [
             {
               "name": "ヒアルロン酸Na",
-              "value": "5,008 ppm"
+              "value": "0.5% (5,008 ppm)"
             },
             {
-              "name": "ヒアルロン酸",
-              "value": "0.3 ppm"
+              "name": "チャノキ水",
+              "value": "45% (451,200 ppm)"
             },
             {
-              "name": "加水分解ヒアルロン酸",
-              "value": "0.3 ppm"
-            },
-            {
-              "name": "加水分解ヒアルロン酸Na",
-              "value": "0.3 ppm"
-            },
-            {
-              "name": "ヒドロキシプロピルトリモニウムヒアルロン酸",
-              "value": "0.3 ppm"
-            },
-            {
-              "name": "ヒアルロン酸K",
-              "value": "0.3 ppm"
-            },
-            {
-              "name": "ヒアルロン酸Naクロスポリマー",
-              "value": "0.3 ppm"
-            },
-            {
-              "name": "アセチル化ヒアルロン酸Na",
-              "value": "0.1 ppm"
+              "name": "Calmgreen",
+              "value": "2% (20,000 ppm)"
             }
           ],
           "usage_h": "使用方法",
-          "usage": "洗顔・化粧水の後、朝晩数滴を肌にのせて軽く押さえながらなじませ、次のステップに進んでください。",
+          "usage": "適量を取り、顔全体に優しく伸ばしてからマッサージしてください。",
           "inci_h": "全成分（INCI）",
           "inci": "Camellia Sinensis Leaf Water, Water, Butylene Glycol, Propanediol, 1,2-Hexanediol, Glycerin, Meadowfoam Seed Oil, Trehalose, Sodium Hyaluronate (5,008 ppm), Polyacrylate Crosspolymer-6, Pentylene Glycol, Caprylyl Glycol, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Disodium EDTA, Melia Azadirachta Leaf Extract, Melia Azadirachta Flower Extract, Ivy Gourd Fruit Extract, Apple Mint Leaf Extract, Aloe Vera Flower Extract, Green Tea Extract, Eggplant Fruit Extract, Thyme Leaf Extract, Holy Basil Leaf Extract, Corallina Officinalis Extract, Turmeric Root Extract, Hyaluronic Acid (0.3 ppm), Hydrolyzed Hyaluronic Acid (0.3 ppm), Hydrolyzed Sodium Hyaluronate (0.3 ppm), Hydroxypropyltrimonium Hyaluronate (0.3 ppm), Potassium Hyaluronate (0.3 ppm), Sodium Hyaluronate Crosspolymer (0.3 ppm), Sodium Acetylated Hyaluronate (0.1 ppm)",
           "specs_h": "仕様",
           "specs": [
             "容量：30ml",
+            "肌タイプ：全ての肌タイプ",
             "使用期限：未開封で3年、開封後12カ月。"
           ],
           "test_h": "刺激性試験",
@@ -1538,44 +1695,25 @@
           "actives": [
             {
               "name": "Sodio ialuronato",
-              "value": "5,008 ppm"
+              "value": "0.5% (5,008 ppm)"
             },
             {
-              "name": "Acido ialuronico",
-              "value": "0.3 ppm"
+              "name": "Acqua di camellia sinensis",
+              "value": "45% (451,200 ppm)"
             },
             {
-              "name": "Acido ialuronico idrolizzato",
-              "value": "0.3 ppm"
-            },
-            {
-              "name": "Sodio ialuronato idrolizzato",
-              "value": "0.3 ppm"
-            },
-            {
-              "name": "Idrossipropiltrimonio ialuronato",
-              "value": "0.3 ppm"
-            },
-            {
-              "name": "Potassio ialuronato",
-              "value": "0.3 ppm"
-            },
-            {
-              "name": "Sodio ialuronato crosspolimero",
-              "value": "0.3 ppm"
-            },
-            {
-              "name": "Sodio ialuronato acetilato",
-              "value": "0.1 ppm"
+              "name": "Calmgreen",
+              "value": "2% (20,000 ppm)"
             }
           ],
           "usage_h": "Come si usa",
-          "usage": "Applicare alcune gocce sulla pelle detersa e tonificata, mattina e sera, picchiettare per favorire l'assorbimento e proseguire con il passaggio successivo della routine.",
+          "usage": "Prelevare una quantità adeguata, distribuirla delicatamente su tutto il viso e massaggiare.",
           "inci_h": "INCI completo",
           "inci": "Camellia Sinensis Leaf Water, Water, Butylene Glycol, Propanediol, 1,2-Hexanediol, Glycerin, Meadowfoam Seed Oil, Trehalose, Sodium Hyaluronate (5,008 ppm), Polyacrylate Crosspolymer-6, Pentylene Glycol, Caprylyl Glycol, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Disodium EDTA, Melia Azadirachta Leaf Extract, Melia Azadirachta Flower Extract, Ivy Gourd Fruit Extract, Apple Mint Leaf Extract, Aloe Vera Flower Extract, Green Tea Extract, Eggplant Fruit Extract, Thyme Leaf Extract, Holy Basil Leaf Extract, Corallina Officinalis Extract, Turmeric Root Extract, Hyaluronic Acid (0.3 ppm), Hydrolyzed Hyaluronic Acid (0.3 ppm), Hydrolyzed Sodium Hyaluronate (0.3 ppm), Hydroxypropyltrimonium Hyaluronate (0.3 ppm), Potassium Hyaluronate (0.3 ppm), Sodium Hyaluronate Crosspolymer (0.3 ppm), Sodium Acetylated Hyaluronate (0.1 ppm)",
           "specs_h": "Caratteristiche",
           "specs": [
             "Volume: 30 ml",
+            "Tipo di pelle: tutti i tipi di pelle",
             "Durata: 3 anni non aperto, 12 mesi dopo l'apertura."
           ],
           "test_h": "Test di irritazione",
@@ -1602,44 +1740,25 @@
           "actives": [
             {
               "name": "Natriumhyaluronat",
-              "value": "5,008 ppm"
+              "value": "0.5% (5,008 ppm)"
             },
             {
-              "name": "Hyaluronsäure",
-              "value": "0.3 ppm"
+              "name": "Camellia-sinensis-Wasser",
+              "value": "45% (451,200 ppm)"
             },
             {
-              "name": "Hydrolysierte Hyaluronsäure",
-              "value": "0.3 ppm"
-            },
-            {
-              "name": "Hydrolysiertes Natriumhyaluronat",
-              "value": "0.3 ppm"
-            },
-            {
-              "name": "Hydroxypropyltrimoniumhyaluronat",
-              "value": "0.3 ppm"
-            },
-            {
-              "name": "Kaliumhyaluronat",
-              "value": "0.3 ppm"
-            },
-            {
-              "name": "Natriumhyaluronat-Crosspolymer",
-              "value": "0.3 ppm"
-            },
-            {
-              "name": "Natriumacetylhyaluronat",
-              "value": "0.1 ppm"
+              "name": "Calmgreen",
+              "value": "2% (20,000 ppm)"
             }
           ],
           "usage_h": "Anwendung",
-          "usage": "Einige Tropfen morgens und abends auf gereinigte, getonte Haut auftragen, einklopfen und mit dem nächsten Pflegeschritt fortfahren.",
+          "usage": "Eine angemessene Menge auftragen, sanft im gesamten Gesicht verteilen und einmassieren.",
           "inci_h": "Vollständige INCI-Liste",
           "inci": "Camellia Sinensis Leaf Water, Water, Butylene Glycol, Propanediol, 1,2-Hexanediol, Glycerin, Meadowfoam Seed Oil, Trehalose, Sodium Hyaluronate (5,008 ppm), Polyacrylate Crosspolymer-6, Pentylene Glycol, Caprylyl Glycol, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Disodium EDTA, Melia Azadirachta Leaf Extract, Melia Azadirachta Flower Extract, Ivy Gourd Fruit Extract, Apple Mint Leaf Extract, Aloe Vera Flower Extract, Green Tea Extract, Eggplant Fruit Extract, Thyme Leaf Extract, Holy Basil Leaf Extract, Corallina Officinalis Extract, Turmeric Root Extract, Hyaluronic Acid (0.3 ppm), Hydrolyzed Hyaluronic Acid (0.3 ppm), Hydrolyzed Sodium Hyaluronate (0.3 ppm), Hydroxypropyltrimonium Hyaluronate (0.3 ppm), Potassium Hyaluronate (0.3 ppm), Sodium Hyaluronate Crosspolymer (0.3 ppm), Sodium Acetylated Hyaluronate (0.1 ppm)",
           "specs_h": "Produktdaten",
           "specs": [
             "Volumen: 30 ml",
+            "Hauttyp: für alle Hauttypen",
             "Haltbarkeit: 3 Jahre ungeöffnet, 12 Monate nach Anbruch."
           ],
           "test_h": "Irritationstest",
@@ -1666,44 +1785,25 @@
           "actives": [
             {
               "name": "Hyaluronate de sodium",
-              "value": "5,008 ppm"
+              "value": "0.5% (5,008 ppm)"
             },
             {
-              "name": "Acide hyaluronique",
-              "value": "0.3 ppm"
+              "name": "Eau de camellia sinensis",
+              "value": "45% (451,200 ppm)"
             },
             {
-              "name": "Acide hyaluronique hydrolysé",
-              "value": "0.3 ppm"
-            },
-            {
-              "name": "Hyaluronate de sodium hydrolysé",
-              "value": "0.3 ppm"
-            },
-            {
-              "name": "Hyaluronate d'hydroxypropyltrimonium",
-              "value": "0.3 ppm"
-            },
-            {
-              "name": "Hyaluronate de potassium",
-              "value": "0.3 ppm"
-            },
-            {
-              "name": "Hyaluronate de sodium crosspolymère",
-              "value": "0.3 ppm"
-            },
-            {
-              "name": "Hyaluronate de sodium acétylé",
-              "value": "0.1 ppm"
+              "name": "Calmgreen",
+              "value": "2% (20,000 ppm)"
             }
           ],
           "usage_h": "Mode d'emploi",
-          "usage": "Appliquer quelques gouttes sur une peau nettoyée et tonifiée, matin et soir, tapoter pour faire pénétrer puis poursuivre avec l'étape suivante de la routine.",
+          "usage": "Prélevez une quantité appropriée, étalez-la délicatement sur tout le visage, puis massez.",
           "inci_h": "INCI complète",
           "inci": "Camellia Sinensis Leaf Water, Water, Butylene Glycol, Propanediol, 1,2-Hexanediol, Glycerin, Meadowfoam Seed Oil, Trehalose, Sodium Hyaluronate (5,008 ppm), Polyacrylate Crosspolymer-6, Pentylene Glycol, Caprylyl Glycol, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Disodium EDTA, Melia Azadirachta Leaf Extract, Melia Azadirachta Flower Extract, Ivy Gourd Fruit Extract, Apple Mint Leaf Extract, Aloe Vera Flower Extract, Green Tea Extract, Eggplant Fruit Extract, Thyme Leaf Extract, Holy Basil Leaf Extract, Corallina Officinalis Extract, Turmeric Root Extract, Hyaluronic Acid (0.3 ppm), Hydrolyzed Hyaluronic Acid (0.3 ppm), Hydrolyzed Sodium Hyaluronate (0.3 ppm), Hydroxypropyltrimonium Hyaluronate (0.3 ppm), Potassium Hyaluronate (0.3 ppm), Sodium Hyaluronate Crosspolymer (0.3 ppm), Sodium Acetylated Hyaluronate (0.1 ppm)",
           "specs_h": "Caractéristiques",
           "specs": [
             "Volume : 30 ml",
+            "Type de peau : tous types de peau",
             "Durée de conservation : 3 ans non ouvert, 12 mois après ouverture."
           ],
           "test_h": "Test d'irritation",
@@ -1730,44 +1830,25 @@
           "actives": [
             {
               "name": "Sodyum hiyalüronat",
-              "value": "5,008 ppm"
+              "value": "0.5% (5,008 ppm)"
             },
             {
-              "name": "Hiyalüronik asit",
-              "value": "0.3 ppm"
+              "name": "Camellia sinensis suyu",
+              "value": "45% (451,200 ppm)"
             },
             {
-              "name": "Hidrolize hiyalüronik asit",
-              "value": "0.3 ppm"
-            },
-            {
-              "name": "Hidrolize sodyum hiyalüronat",
-              "value": "0.3 ppm"
-            },
-            {
-              "name": "Hidroksipropiltrimonyum hiyalüronat",
-              "value": "0.3 ppm"
-            },
-            {
-              "name": "Potasyum hiyalüronat",
-              "value": "0.3 ppm"
-            },
-            {
-              "name": "Sodyum hiyalüronat çapraz polimer",
-              "value": "0.3 ppm"
-            },
-            {
-              "name": "Sodyum asetillenmiş hiyalüronat",
-              "value": "0.1 ppm"
+              "name": "Calmgreen",
+              "value": "2% (20,000 ppm)"
             }
           ],
           "usage_h": "Nasıl kullanılır",
-          "usage": "Temizlenmiş ve tonlanmış cilde sabah ve akşam birkaç damla uygulayın, hafifçe bastırarak emdirin ve rutinin bir sonraki adımına geçin.",
+          "usage": "Uygun miktarda alıp tüm yüze nazikçe yayın ve masaj yaparak uygulayın.",
           "inci_h": "Tam INCI listesi",
           "inci": "Camellia Sinensis Leaf Water, Water, Butylene Glycol, Propanediol, 1,2-Hexanediol, Glycerin, Meadowfoam Seed Oil, Trehalose, Sodium Hyaluronate (5,008 ppm), Polyacrylate Crosspolymer-6, Pentylene Glycol, Caprylyl Glycol, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Disodium EDTA, Melia Azadirachta Leaf Extract, Melia Azadirachta Flower Extract, Ivy Gourd Fruit Extract, Apple Mint Leaf Extract, Aloe Vera Flower Extract, Green Tea Extract, Eggplant Fruit Extract, Thyme Leaf Extract, Holy Basil Leaf Extract, Corallina Officinalis Extract, Turmeric Root Extract, Hyaluronic Acid (0.3 ppm), Hydrolyzed Hyaluronic Acid (0.3 ppm), Hydrolyzed Sodium Hyaluronate (0.3 ppm), Hydroxypropyltrimonium Hyaluronate (0.3 ppm), Potassium Hyaluronate (0.3 ppm), Sodium Hyaluronate Crosspolymer (0.3 ppm), Sodium Acetylated Hyaluronate (0.1 ppm)",
           "specs_h": "Özellikler",
           "specs": [
             "Hacim: 30 ml",
+            "Cilt tipi: tüm cilt tipleri için",
             "Raf ömrü: açılmamış halde 3 yıl, açıldıktan sonra 12 ay."
           ],
           "test_h": "İrritasyon testi",
@@ -1794,44 +1875,25 @@
           "actives": [
             {
               "name": "Hialuronato de sodio",
-              "value": "5,008 ppm"
+              "value": "0.5% (5,008 ppm)"
             },
             {
-              "name": "Ácido hialurónico",
-              "value": "0.3 ppm"
+              "name": "Agua de camelia sinensis",
+              "value": "45% (451,200 ppm)"
             },
             {
-              "name": "Ácido hialurónico hidrolizado",
-              "value": "0.3 ppm"
-            },
-            {
-              "name": "Hialuronato de sodio hidrolizado",
-              "value": "0.3 ppm"
-            },
-            {
-              "name": "Hidroxipropiltrimonio hialuronato",
-              "value": "0.3 ppm"
-            },
-            {
-              "name": "Hialuronato de potasio",
-              "value": "0.3 ppm"
-            },
-            {
-              "name": "Hialuronato de sodio reticulado",
-              "value": "0.3 ppm"
-            },
-            {
-              "name": "Hialuronato de sodio acetilado",
-              "value": "0.1 ppm"
+              "name": "Calmgreen",
+              "value": "2% (20,000 ppm)"
             }
           ],
           "usage_h": "Cómo se usa",
-          "usage": "Aplicar unas gotas sobre la piel limpia y tonificada por la mañana y por la noche, dar pequeños toques para favorecer la absorción y continuar con el siguiente paso de la rutina.",
+          "usage": "Toma la cantidad adecuada, extiéndela suavemente por todo el rostro y masajea.",
           "inci_h": "INCI completo",
           "inci": "Camellia Sinensis Leaf Water, Water, Butylene Glycol, Propanediol, 1,2-Hexanediol, Glycerin, Meadowfoam Seed Oil, Trehalose, Sodium Hyaluronate (5,008 ppm), Polyacrylate Crosspolymer-6, Pentylene Glycol, Caprylyl Glycol, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Disodium EDTA, Melia Azadirachta Leaf Extract, Melia Azadirachta Flower Extract, Ivy Gourd Fruit Extract, Apple Mint Leaf Extract, Aloe Vera Flower Extract, Green Tea Extract, Eggplant Fruit Extract, Thyme Leaf Extract, Holy Basil Leaf Extract, Corallina Officinalis Extract, Turmeric Root Extract, Hyaluronic Acid (0.3 ppm), Hydrolyzed Hyaluronic Acid (0.3 ppm), Hydrolyzed Sodium Hyaluronate (0.3 ppm), Hydroxypropyltrimonium Hyaluronate (0.3 ppm), Potassium Hyaluronate (0.3 ppm), Sodium Hyaluronate Crosspolymer (0.3 ppm), Sodium Acetylated Hyaluronate (0.1 ppm)",
           "specs_h": "Características",
           "specs": [
             "Volumen: 30 ml",
+            "Tipo de piel: todos los tipos de piel",
             "Caducidad: 3 años sin abrir, 12 meses tras la apertura."
           ],
           "test_h": "Prueba de irritación",
@@ -1858,44 +1920,25 @@
           "actives": [
             {
               "name": "Hialuronato de sódio",
-              "value": "5,008 ppm"
+              "value": "0.5% (5,008 ppm)"
             },
             {
-              "name": "Ácido hialurônico",
-              "value": "0.3 ppm"
+              "name": "Água de camellia sinensis",
+              "value": "45% (451,200 ppm)"
             },
             {
-              "name": "Ácido hialurônico hidrolisado",
-              "value": "0.3 ppm"
-            },
-            {
-              "name": "Hialuronato de sódio hidrolisado",
-              "value": "0.3 ppm"
-            },
-            {
-              "name": "Hidroxipropiltrimônio hialuronato",
-              "value": "0.3 ppm"
-            },
-            {
-              "name": "Hialuronato de potássio",
-              "value": "0.3 ppm"
-            },
-            {
-              "name": "Hialuronato de sódio reticulado",
-              "value": "0.3 ppm"
-            },
-            {
-              "name": "Hialuronato de sódio acetilado",
-              "value": "0.1 ppm"
+              "name": "Calmgreen",
+              "value": "2% (20,000 ppm)"
             }
           ],
           "usage_h": "Como usar",
-          "usage": "Aplicar algumas gotas na pele limpa e tonificada, de manhã e à noite, dar leves batidinhas para absorver e seguir para o próximo passo da rotina.",
+          "usage": "Retire a quantidade adequada, espalhe suavemente por todo o rosto e massageie.",
           "inci_h": "INCI completo",
           "inci": "Camellia Sinensis Leaf Water, Water, Butylene Glycol, Propanediol, 1,2-Hexanediol, Glycerin, Meadowfoam Seed Oil, Trehalose, Sodium Hyaluronate (5,008 ppm), Polyacrylate Crosspolymer-6, Pentylene Glycol, Caprylyl Glycol, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Disodium EDTA, Melia Azadirachta Leaf Extract, Melia Azadirachta Flower Extract, Ivy Gourd Fruit Extract, Apple Mint Leaf Extract, Aloe Vera Flower Extract, Green Tea Extract, Eggplant Fruit Extract, Thyme Leaf Extract, Holy Basil Leaf Extract, Corallina Officinalis Extract, Turmeric Root Extract, Hyaluronic Acid (0.3 ppm), Hydrolyzed Hyaluronic Acid (0.3 ppm), Hydrolyzed Sodium Hyaluronate (0.3 ppm), Hydroxypropyltrimonium Hyaluronate (0.3 ppm), Potassium Hyaluronate (0.3 ppm), Sodium Hyaluronate Crosspolymer (0.3 ppm), Sodium Acetylated Hyaluronate (0.1 ppm)",
           "specs_h": "Características",
           "specs": [
             "Volume: 30 ml",
+            "Tipo de pele: todos os tipos de pele",
             "Validade: 3 anos fechado, 12 meses após aberto."
           ],
           "test_h": "Teste de irritação",
@@ -1922,44 +1965,25 @@
           "actives": [
             {
               "name": "נתרן היאלורונאט",
-              "value": "5,008 ppm"
+              "value": "0.5% (5,008 ppm)"
             },
             {
-              "name": "חומצה היאלורונית",
-              "value": "0.3 ppm"
+              "name": "מי קמליה סינית",
+              "value": "45% (451,200 ppm)"
             },
             {
-              "name": "חומצה היאלורונית הידרוליזית",
-              "value": "0.3 ppm"
-            },
-            {
-              "name": "נתרן היאלורונאט הידרוליזי",
-              "value": "0.3 ppm"
-            },
-            {
-              "name": "הידרוקסיפרופילטרימוניום היאלורונאט",
-              "value": "0.3 ppm"
-            },
-            {
-              "name": "אשלגן היאלורונאט",
-              "value": "0.3 ppm"
-            },
-            {
-              "name": "נתרן היאלורונאט קרוספולימר",
-              "value": "0.3 ppm"
-            },
-            {
-              "name": "נתרן היאלורונאט מאוצטל",
-              "value": "0.1 ppm"
+              "name": "Calmgreen",
+              "value": "2% (20,000 ppm)"
             }
           ],
           "usage_h": "אופן השימוש",
-          "usage": "למרוח מספר טיפות על עור נקי ולאחר טונר, בוקר וערב, לטפוח בעדינות לספיגה ולהמשיך לשלב הבא בשגרה.",
+          "usage": "יש לקחת כמות מתאימה, לפזר בעדינות על פני כל הפנים ולעסות.",
           "inci_h": "רשימת INCI מלאה",
           "inci": "Camellia Sinensis Leaf Water, Water, Butylene Glycol, Propanediol, 1,2-Hexanediol, Glycerin, Meadowfoam Seed Oil, Trehalose, Sodium Hyaluronate (5,008 ppm), Polyacrylate Crosspolymer-6, Pentylene Glycol, Caprylyl Glycol, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Disodium EDTA, Melia Azadirachta Leaf Extract, Melia Azadirachta Flower Extract, Ivy Gourd Fruit Extract, Apple Mint Leaf Extract, Aloe Vera Flower Extract, Green Tea Extract, Eggplant Fruit Extract, Thyme Leaf Extract, Holy Basil Leaf Extract, Corallina Officinalis Extract, Turmeric Root Extract, Hyaluronic Acid (0.3 ppm), Hydrolyzed Hyaluronic Acid (0.3 ppm), Hydrolyzed Sodium Hyaluronate (0.3 ppm), Hydroxypropyltrimonium Hyaluronate (0.3 ppm), Potassium Hyaluronate (0.3 ppm), Sodium Hyaluronate Crosspolymer (0.3 ppm), Sodium Acetylated Hyaluronate (0.1 ppm)",
           "specs_h": "מפרט",
           "specs": [
             "נפח: 30 מ\"ל",
+            "סוג עור: לכל סוגי העור",
             "חיי מדף: 3 שנים סגור, 12 חודשים לאחר הפתיחה."
           ],
           "test_h": "בדיקת גירוי",
@@ -1986,44 +2010,25 @@
           "actives": [
             {
               "name": "सोडियम हायल्यूरोनेट",
-              "value": "5,008 ppm"
+              "value": "0.5% (5,008 ppm)"
             },
             {
-              "name": "हायल्यूरोनिक एसिड",
-              "value": "0.3 ppm"
+              "name": "कैमेलिया साइनेंसिस जल",
+              "value": "45% (451,200 ppm)"
             },
             {
-              "name": "हाइड्रोलाइज़्ड हायल्यूरोनिक एसिड",
-              "value": "0.3 ppm"
-            },
-            {
-              "name": "हाइड्रोलाइज़्ड सोडियम हायल्यूरोनेट",
-              "value": "0.3 ppm"
-            },
-            {
-              "name": "हाइड्रॉक्सीप्रोपाइलट्राइमोनियम हायल्यूरोनेट",
-              "value": "0.3 ppm"
-            },
-            {
-              "name": "पोटैशियम हायल्यूरोनेट",
-              "value": "0.3 ppm"
-            },
-            {
-              "name": "सोडियम हायल्यूरोनेट क्रॉसपॉलिमर",
-              "value": "0.3 ppm"
-            },
-            {
-              "name": "सोडियम एसिटिलेटेड हायल्यूरोनेट",
-              "value": "0.1 ppm"
+              "name": "Calmgreen",
+              "value": "2% (20,000 ppm)"
             }
           ],
           "usage_h": "कैसे इस्तेमाल करें",
-          "usage": "क्लींज़िंग और टोनर के बाद सुबह-शाम कुछ बूँदें त्वचा पर लगाएँ, हल्के हाथों से थपथपाकर सोखें और रूटीन के अगले चरण पर जाएँ।",
+          "usage": "उचित मात्रा लें, इसे पूरे चेहरे पर धीरे से फैलाएं और मालिश करें।",
           "inci_h": "पूर्ण संघटन (INCI)",
           "inci": "Camellia Sinensis Leaf Water, Water, Butylene Glycol, Propanediol, 1,2-Hexanediol, Glycerin, Meadowfoam Seed Oil, Trehalose, Sodium Hyaluronate (5,008 ppm), Polyacrylate Crosspolymer-6, Pentylene Glycol, Caprylyl Glycol, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Disodium EDTA, Melia Azadirachta Leaf Extract, Melia Azadirachta Flower Extract, Ivy Gourd Fruit Extract, Apple Mint Leaf Extract, Aloe Vera Flower Extract, Green Tea Extract, Eggplant Fruit Extract, Thyme Leaf Extract, Holy Basil Leaf Extract, Corallina Officinalis Extract, Turmeric Root Extract, Hyaluronic Acid (0.3 ppm), Hydrolyzed Hyaluronic Acid (0.3 ppm), Hydrolyzed Sodium Hyaluronate (0.3 ppm), Hydroxypropyltrimonium Hyaluronate (0.3 ppm), Potassium Hyaluronate (0.3 ppm), Sodium Hyaluronate Crosspolymer (0.3 ppm), Sodium Acetylated Hyaluronate (0.1 ppm)",
           "specs_h": "विशेषताएँ",
           "specs": [
             "मात्रा: 30 मिली",
+            "त्वचा का प्रकार: सभी प्रकार की त्वचा के लिए",
             "शेल्फ लाइफ: बिना खोले 3 वर्ष, खोलने के बाद 12 महीने।"
           ],
           "test_h": "जलन परीक्षण",
@@ -2050,44 +2055,25 @@
           "actives": [
             {
               "name": "هيالورونات الصوديوم",
-              "value": "5,008 ppm"
+              "value": "0.5% (5,008 ppm)"
             },
             {
-              "name": "حمض الهيالورونيك",
-              "value": "0.3 ppm"
+              "name": "ماء الكاميليا سينينسيس",
+              "value": "45% (451,200 ppm)"
             },
             {
-              "name": "حمض الهيالورونيك المتحلل مائيًا",
-              "value": "0.3 ppm"
-            },
-            {
-              "name": "هيالورونات الصوديوم المتحللة مائيًا",
-              "value": "0.3 ppm"
-            },
-            {
-              "name": "هيالورونات هيدروكسي بروبيل تريمونيوم",
-              "value": "0.3 ppm"
-            },
-            {
-              "name": "هيالورونات البوتاسيوم",
-              "value": "0.3 ppm"
-            },
-            {
-              "name": "بوليمر هيالورونات الصوديوم المتشابك",
-              "value": "0.3 ppm"
-            },
-            {
-              "name": "هيالورونات الصوديوم المؤستلة",
-              "value": "0.1 ppm"
+              "name": "Calmgreen",
+              "value": "2% (20,000 ppm)"
             }
           ],
           "usage_h": "طريقة الاستخدام",
-          "usage": "ضعي بضع قطرات على بشرة نظيفة ومتوّنة صباحًا ومساءً، مع التربيت الخفيف لامتصاصها، ثم أكملي الخطوة التالية من روتين العناية.",
+          "usage": "تؤخذ كمية مناسبة وتوزع برفق على الوجه بالكامل ثم تُدلّك.",
           "inci_h": "القائمة الكاملة لمكونات INCI",
           "inci": "Camellia Sinensis Leaf Water, Water, Butylene Glycol, Propanediol, 1,2-Hexanediol, Glycerin, Meadowfoam Seed Oil, Trehalose, Sodium Hyaluronate (5,008 ppm), Polyacrylate Crosspolymer-6, Pentylene Glycol, Caprylyl Glycol, Hydrogenated Lecithin, Polyglyceryl-10 Oleate, Polyglyceryl-3 Methylglucose Distearate, Ethylhexylglycerin, Disodium EDTA, Melia Azadirachta Leaf Extract, Melia Azadirachta Flower Extract, Ivy Gourd Fruit Extract, Apple Mint Leaf Extract, Aloe Vera Flower Extract, Green Tea Extract, Eggplant Fruit Extract, Thyme Leaf Extract, Holy Basil Leaf Extract, Corallina Officinalis Extract, Turmeric Root Extract, Hyaluronic Acid (0.3 ppm), Hydrolyzed Hyaluronic Acid (0.3 ppm), Hydrolyzed Sodium Hyaluronate (0.3 ppm), Hydroxypropyltrimonium Hyaluronate (0.3 ppm), Potassium Hyaluronate (0.3 ppm), Sodium Hyaluronate Crosspolymer (0.3 ppm), Sodium Acetylated Hyaluronate (0.1 ppm)",
           "specs_h": "المواصفات",
           "specs": [
             "الحجم: 30 مل",
+            "نوع البشرة: لجميع أنواع البشرة",
             "مدة الصلاحية: 3 سنوات مغلق، 12 شهرًا بعد الفتح."
           ],
           "test_h": "اختبار التهيّج",
