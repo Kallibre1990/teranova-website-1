@@ -1,62 +1,117 @@
 {
   "content": {
-    "tagline": "Dermocuidado calmante para pele sensível e reativa",
-    "descriptor": "DR. MOSSEA, marca sul-coreana de dermocuidado calmante para pele sensível, linha Jinjung, 3 SKUs",
+    "tagline": "Estabilidade antes da intensidade",
+    "descriptor": "Dermocosmética coreana para pele sensível: limpador, tónico e creme numa única linha, Jinjung",
     "origin": "Coreia",
     "about": [
-      "DR. MOSSEA é uma marca coreana de dermocuidado, a linha Jinjung: um limpador em espuma, um tônico balance e um creme balance para acalmar a pele sensível e reativa."
+      "A DR. MOSSEA é uma marca coreana de dermocosmética criada para o momento em que a pele se torna sensível. Nasceu de um padrão que a pele sensível repete vezes sem conta: repuxamento após a limpeza, vermelhidão e uma calma que não dura.",
+      "A marca responde com uma estrutura mais estável, em vez de ingredientes mais fortes. A limpeza assenta em tensioativos do tipo betaína, a base calmante combina centela, houttuynia e pantenol, e um refinamento suave ocupa o lugar da esfoliação excessiva.",
+      "A filosofia cabe numa frase: estabilidade antes da intensidade. A DR. MOSSEA prefere apoiar a pele de forma constante a transformá-la depressa. A calma é uma direção, não um instante."
     ],
     "facts": [
-      "Uma marca coreana de dermocuidado calmante, DR. MOSSEA",
-      "3 SKUs na linha Jinjung: limpador em espuma, tônico balance e creme balance"
+      "Três produtos sem perfume",
+      "Uma só linha: Jinjung",
+      "Centela, houttuynia e pantenol em todas as fórmulas",
+      "Listas completas de ingredientes publicadas"
     ],
     "channels": [
-      "Importadores e distribuidores de cosméticos",
-      "Redes de varejo, lojas de departamento e pop-ups de beleza",
-      "Marketplaces online e marcas de e-commerce",
-      "Varejo farmacêutico e dermocosmético"
+      "Importadores e distribuidores de cosmética",
+      "Farmácias e lojas de dermocosmética",
+      "Cadeias de perfumaria e grandes armazéns",
+      "Lojas online e marketplaces"
     ],
     "lines": [
       {
-        "name": "Dr. MOSSEA Jinjung — dermocuidado calmante",
-        "note": "Uma sublinha de dermocuidado calmante: limpador em espuma, tônico balance e creme balance para acalmar a pele sensível e reativa."
+        "name": "Jinjung Foaming Cleanser",
+        "note": "Uma espuma ligeiramente ácida remove o excesso de oleosidade e as impurezas sem esfregar."
+      },
+      {
+        "name": "Jinjung Balance Toner",
+        "note": "Um tónico aquoso acalma e hidrata a pele depois da limpeza. Serve também como máscara breve com disco de algodão."
+      },
+      {
+        "name": "Jinjung Balance Cream",
+        "note": "Um creme de barreira com ceramida NP conclui a rotina e ajuda a reter a hidratação."
       }
     ],
     "tech": [
       {
-        "name": "Dr. MOSSEA Jinjung — dermocuidado calmante",
-        "note": "Uma sublinha de dermocuidado calmante: limpador em espuma, tônico balance e creme balance para acalmar a pele sensível e reativa. Os detalhes de produção e eventuais personalizações são confirmados na fase de negociação através da Teranova."
+        "name": "Uma base de limpeza suave",
+        "note": "A lauril betaína e o decil glucosídeo formam uma espuma fina e densa. O limpador contém 0,5 % de ácido salicílico e é ligeiramente ácido."
+      },
+      {
+        "name": "Uma mesma base calmante em toda a linha",
+        "note": "Centella asiatica, houttuynia (Houttuynia cordata) e pantenol estão presentes nos três produtos, pelo que cada passo dá continuidade ao anterior."
+      },
+      {
+        "name": "Cuidado da barreira no último passo",
+        "note": "O creme combina ceramida NP e fitoesfingosina com alantoína e fermento de Lactobacillus."
       }
     ],
     "formats": [
-      "Limpador em espuma, 150 ml",
-      "Tônico, 300 ml",
-      "Creme, 150 ml"
+      "Limpador em espuma, frasco com bomba de 150 ml",
+      "Tónico, frasco de 300 ml",
+      "Creme, tubo de 150 ml"
     ],
-    "exportNote": "Os mercados de exportação e o status dos registros da marca DR. MOSSEA são confirmados na fase de negociação através da Teranova.",
+    "exportNote": "A Teranova coordena os pedidos de produtos DR. MOSSEA: amostras, preços de grossista e documentos dos produtos. Indique-nos o país, os produtos de que precisa e a quantidade aproximada, e levaremos o pedido à marca.",
     "catalog_notes": [
-      "Um limpador em espuma Jinjung para uma limpeza suave e calmante.",
-      "Um tônico balance Jinjung para acalmar e reequilibrar a pele sensível.",
-      "Um creme balance Jinjung para uma hidratação diária calmante."
+      "Para a limpeza diária da pele seca e sensível. Espuma fina e densa.",
+      "Para pele seca ou sensível, incluindo a que parece brilhante mas se sente seca. Absorve-se sem deixar sensação pegajosa.",
+      "Para adolescentes e adultos com pele sensível. Creme suave que se espalha com facilidade."
     ],
-    "seoTitle": "DR. MOSSEA — dermocuidado calmante · Teranova",
-    "seoDesc": "DR. MOSSEA — marca sul-coreana de dermocuidado calmante para pele sensível: limpador, tônico e creme da linha Jinjung."
+    "faq": [
+      {
+        "q": "Para que tipo de pele foi pensada a DR. MOSSEA?",
+        "a": "A linha Jinjung foi concebida para pele sensível e seca. O tónico também é adequado para a pele que parece brilhante mas se sente seca por dentro, e o creme destina-se a adolescentes e adultos."
+      },
+      {
+        "q": "Por que ordem se usam os produtos?",
+        "a": "Primeiro o limpador em espuma, depois o tónico e por fim o creme. O tónico pode ser aplicado em várias camadas leves, e o creme pode ser sobreposto nas zonas muito secas."
+      },
+      {
+        "q": "Os produtos têm perfume?",
+        "a": "Nenhum dos três produtos tem perfume. A lista completa de ingredientes consta da página de cada produto."
+      },
+      {
+        "q": "É possível pedir amostras?",
+        "a": "Envie um pedido através da Teranova e indique os produtos e o país de entrega. Esclareceremos as condições das amostras com a marca e responderemos."
+      }
+    ],
+    "seoTitle": "DR. MOSSEA: cosmética coreana para pele sensível · Teranova",
+    "seoDesc": "DR. MOSSEA, marca coreana de dermocosmética: limpador, tónico e creme da linha Jinjung para pele sensível, com ingredientes completos e modo de uso."
   },
   "ui": {
     "profile_sup": "Perfil do fornecedor",
-    "about_h": "Sobre a empresa",
-    "for_whom": "Para quem é:",
-    "lines_h": "Linhas de produtos",
+    "about_h": "Sobre a marca",
+    "for_whom": "A quem se destina:",
+    "lines_h": "Uma rotina em três passos",
     "catalog_h": "Catálogo de produtos",
-    "tech_h": "Abordagem e fabricação",
-    "products_h": "Produtos",
-    "formats_h": "Formatos de produto",
-    "export_h": "Exportação e mercados",
-    "cta_h": "Interessado neste fornecedor?",
-    "cta_d": "Entre em contato — a Teranova organiza as negociações, a due diligence e o apoio ao negócio desde o primeiro contato até a entrega.",
-    "cta_btn": "Contatar através da Teranova",
-    "more": "Abrir perfil →",
+    "tech_h": "Como são construídas as fórmulas",
+    "products_h": "Embalagem e textura",
+    "products_note": "Embalagem branca, uma faixa azul-marinho com o nome do produto e uma cruz vermelha: os três produtos reconhecem-se facilmente como um conjunto. O limpador vem em frasco com bomba, o tónico em frasco e o creme em tubo.",
+    "formats_h": "Formatos dos produtos",
+    "export_h": "Amostras e encomendas",
+    "gallery_h": "Fotografias dos produtos",
+    "faq_h": "Perguntas e respostas",
+    "pres_btn": "Descarregar a apresentação (PDF)",
+    "cta_h": "Interessado na DR. MOSSEA?",
+    "cta_d": "Entre em contacto connosco. A Teranova organiza as negociações, a verificação e o acompanhamento do negócio, desde o primeiro contacto até à entrega.",
+    "cta_btn": "Contactar através da Teranova",
+    "more": "Abrir a página do produto →",
     "verified_suppliers": "Fornecedores verificados",
-    "products_note": "Dermocuidado calmante DR. MOSSEA, linha Jinjung: limpador em espuma, tônico balance e creme balance para acalmar a pele sensível e reativa."
+    "product": {
+      "step": "Passo",
+      "volume": "Volume",
+      "skin": "Tipo de pele",
+      "texture": "Textura",
+      "pack": "Embalagem",
+      "purpose": "Para que serve",
+      "actives": "Ingredientes principais",
+      "howto": "Modo de uso",
+      "inci": "Ingredientes completos (INCI)",
+      "caution": "Precauções",
+      "photos": "Fotografias",
+      "routine": "A rotina completa"
+    }
   }
 }

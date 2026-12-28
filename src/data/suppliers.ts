@@ -62,7 +62,7 @@ import oanicTr from './suppliers-i18n/oanic.tr.json';
 import oanicAr from './suppliers-i18n/oanic.ar.json';
 import oanicCatalog from './suppliers-i18n/oanic.catalog.json';
 import oanicLines from './suppliers-i18n/oanic.lines.json';
-/* Real suppliers published WITH written consent — the opposite of demoSuppliers.
+/* Real suppliers published WITH written consent.
    First entry: SANTE COSMETICS / Dr.SANTE (InterCHARM Korea 2026; written consent
    to publish logo, product images and catalogs on the Teranova platform, 2026-07-20).
 
@@ -780,6 +780,7 @@ import chaewunCatalog from './suppliers-i18n/chaewun.catalog.json';
 import chaewunLines from './suppliers-i18n/chaewun.lines.json';
 import koyLines from './suppliers-i18n/koy.lines.json';
 import doctorsSecretLines from './suppliers-i18n/doctors-secret.lines.json';
+import uglyLabLines from './suppliers-i18n/ugly-lab.lines.json';
 import glowPumpkinRu from './suppliers-i18n/glow-pumpkin.ru.json';
 import glowPumpkinEn from './suppliers-i18n/glow-pumpkin.en.json';
 import glowPumpkinKo from './suppliers-i18n/glow-pumpkin.ko.json';
@@ -1058,6 +1059,7 @@ import licorneHe from './suppliers-i18n/licorne.he.json';
 import licorneHi from './suppliers-i18n/licorne.hi.json';
 import licorneAr from './suppliers-i18n/licorne.ar.json';
 import drMosseaCatalog from './suppliers-i18n/dr-mossea.catalog.json';
+import drMosseaLines from './suppliers-i18n/dr-mossea.lines.json';
 import drMosseaRu from './suppliers-i18n/dr-mossea.ru.json';
 import drMosseaEn from './suppliers-i18n/dr-mossea.en.json';
 import drMosseaKo from './suppliers-i18n/dr-mossea.ko.json';
@@ -1129,6 +1131,8 @@ export interface SupplierUI {
   video_h?: string;
   video_note?: string;
   faq_h?: string;
+  /** Labels of the single-product pages (SupplierProductDetail). */
+  product?: Record<'step' | 'volume' | 'skin' | 'texture' | 'pack' | 'purpose' | 'actives' | 'howto' | 'inci' | 'caution' | 'photos' | 'routine', string>;
 }
 export interface SupplierContent {
   tagline: string;
@@ -2512,12 +2516,42 @@ export const suppliers: SupplierProfile[] = [
     name: 'NOVAGELAB Co., Ltd.',
     brand: 'DR. MOSSEA',
     status: 'provided',
-    legalRole: 'manufacturer',
-    /* Спокойная клиническая сине-зелёная гамма — отличается от зелёного LICORNE,
-       соответствует позиционированию dermacare. */
-    brandColors: { deep: '#2d4a5c', sky: '#aecbd6', accent: '#4a90a4', bg: '#eef5f7' },
+    /* Кто производит, марка не сообщила: NOVAGELAB указана на её сайте как компания
+       марки, поэтому здесь владелец, а не производитель (T-20261227-086). */
+    legalRole: 'owner',
+    /* Цвета упаковки марки: тёмно-синяя полоса, голубой студийный фон. Красный
+       крест живёт точечно в стилях: в градиентах обложек он даёт фиолетовый. */
+    brandColors: { deep: '#1b1f52', sky: '#a9c3e6', accent: '#4a6ea9', bg: '#eff4fb' },
     voice: 'clinical',
-    catalog: drMosseaCatalog as { line: string; items: { name: string; img: string; volume?: string; certs?: string[] }[] }[],
+    logoUrl: '/img/suppliers/dr-mossea/logo.png',
+    lineShots: {
+      'Jinjung Foaming Cleanser': '/img/suppliers/dr-mossea/cutout/jinjung-foaming-cleanser.webp',
+      'Jinjung Balance Toner': '/img/suppliers/dr-mossea/cutout/jinjung-balance-toner.webp',
+      'Jinjung Balance Cream': '/img/suppliers/dr-mossea/cutout/jinjung-balance-cream.webp',
+    },
+    catalog: drMosseaCatalog as SupplierProfile['catalog'],
+    gallery: [
+      '/img/suppliers/dr-mossea/gallery/foaming-cleanser-close.jpg',
+      '/img/suppliers/dr-mossea/gallery/balance-toner-glass.jpg',
+      '/img/suppliers/dr-mossea/gallery/balance-cream-drops.jpg',
+      '/img/suppliers/dr-mossea/gallery/foam-texture.jpg',
+    ],
+    presFile: {
+      ru: '/docs/dr-mossea-presentation-ru.pdf',
+      en: '/docs/dr-mossea-presentation-en.pdf',
+      ko: '/docs/dr-mossea-presentation-ko.pdf',
+      zh: '/docs/dr-mossea-presentation-zh.pdf',
+      ja: '/docs/dr-mossea-presentation-ja.pdf',
+      it: '/docs/dr-mossea-presentation-it.pdf',
+      de: '/docs/dr-mossea-presentation-de.pdf',
+      fr: '/docs/dr-mossea-presentation-fr.pdf',
+      tr: '/docs/dr-mossea-presentation-tr.pdf',
+      es: '/docs/dr-mossea-presentation-es.pdf',
+      pt: '/docs/dr-mossea-presentation-pt.pdf',
+      he: '/docs/dr-mossea-presentation-he.pdf',
+      hi: '/docs/dr-mossea-presentation-hi.pdf',
+      ar: '/docs/dr-mossea-presentation-ar.pdf',
+    },
     i18n: {
       ru: mk(drMosseaRu as any),
       en: mk(drMosseaEn as any),
@@ -3039,10 +3073,10 @@ export const suppliers: SupplierProfile[] = [
     brandColors: { deep: '#1f5f45', sky: '#8fc7ac', accent: '#3e9b72', bg: '#edf6f1' },
     voice: 'natural',
     catalog: loobeeCatalog as { line: string; items: { name: string; img: string; volume?: string; certs?: string[] }[] }[],
-    /* Знаки с их материалов, оба нейтральны к языку страницы. Протоколы —
-       на стадии сделки: в согласии от 18.08.2026 они этого не запрещают, но и
-       копий не прикладывали. */
-    certs: ['Vegan', 'Dermatest® EXCELLENT'],
+    /* Отчёт Dermatest есть только по Red Mask, поэтому знак назван вместе с
+       ней. Веганский знак марка (07.09.2026) просит показывать лишь у четырёх
+       сертифицированных позиций — он стоит на их карточках в каталоге. */
+    certs: ['Dermatest® EXCELLENT · Signal Light Red Mask'],
     /* priceFile нет и не будет: пункт 5 письменного согласия — экспортный
        прайс EXW конфиденциален и не публикуется ни на площадке, ни в любом
        другом открытом канале. */
@@ -4107,7 +4141,7 @@ export const suppliers: SupplierProfile[] = [
     catalog: doctorsSecretCatalog,
     termsFile: { ru: '/docs/doctors-secret-terms-ru.pdf', en: '/docs/doctors-secret-terms-en.pdf', ko: '/docs/doctors-secret-terms-ko.pdf', zh: '/docs/doctors-secret-terms-zh.pdf', ja: '/docs/doctors-secret-terms-ja.pdf', it: '/docs/doctors-secret-terms-it.pdf', de: '/docs/doctors-secret-terms-de.pdf', fr: '/docs/doctors-secret-terms-fr.pdf', tr: '/docs/doctors-secret-terms-tr.pdf', es: '/docs/doctors-secret-terms-es.pdf', pt: '/docs/doctors-secret-terms-pt.pdf', he: '/docs/doctors-secret-terms-he.pdf', hi: '/docs/doctors-secret-terms-hi.pdf', ar: '/docs/doctors-secret-terms-ar.pdf' },
     presFile: { ru: '/docs/doctors-secret-presentation-ru.pdf', en: '/docs/doctors-secret-presentation-en.pdf', ko: '/docs/doctors-secret-presentation-ko.pdf', zh: '/docs/doctors-secret-presentation-zh.pdf', ja: '/docs/doctors-secret-presentation-ja.pdf', it: '/docs/doctors-secret-presentation-it.pdf', de: '/docs/doctors-secret-presentation-de.pdf', fr: '/docs/doctors-secret-presentation-fr.pdf', tr: '/docs/doctors-secret-presentation-tr.pdf', es: '/docs/doctors-secret-presentation-es.pdf', pt: '/docs/doctors-secret-presentation-pt.pdf', he: '/docs/doctors-secret-presentation-he.pdf', hi: '/docs/doctors-secret-presentation-hi.pdf', ar: '/docs/doctors-secret-presentation-ar.pdf' },
-    certs: ['FDA (USA)', 'PIF (EU)', 'BPOM (Indonesia)', 'MFDS-certified PGA ingredient (Korea)'],
+    certs: ['FDA (USA)', 'PIF (Taiwan)', 'BPOM (Indonesia)', 'MFDS-certified PGA ingredient (Korea)'],
     i18n: {
       ru: mk(doctorsSecretRu as any), en: mk(doctorsSecretEn as any), ko: mk(doctorsSecretKo as any), zh: mk(doctorsSecretZh as any), ja: mk(doctorsSecretJa as any), it: mk(doctorsSecretIt as any), de: mk(doctorsSecretDe as any), fr: mk(doctorsSecretFr as any), tr: mk(doctorsSecretTr as any), es: mk(doctorsSecretEs as any), pt: mk(doctorsSecretPt as any), he: mk(doctorsSecretHe as any), hi: mk(doctorsSecretHi as any), ar: mk(doctorsSecretAr as any),
     },
@@ -4565,14 +4599,14 @@ export const suppliers: SupplierProfile[] = [
     // publication and use of materials in social media allowed; wholesale
     // prices must not be listed. No prices, MOQ or direct contacts here.
     slug: 'sioris', category: 'cosmetics', country: 'kr',
-    name: 'Zenkos Cosmetics Co., Ltd.', brand: 'SIORIS',
+    name: 'ZENKOSMETIKOS Co., Ltd.', brand: 'SIORIS',
     status: 'provided', legalRole: 'owner',
     brandColors: { deep: '#2b2a26', sky: '#d9d2c0', accent: '#8a7f5f', bg: '#f7f5ef' },
     voice: 'minimal',
     logoUrl: '/img/suppliers/sioris/logo.png',
     logoAlt: 'SIORIS',
     catalog: siorisCatalog as { line: string; items: { name: string; img: string }[] }[],
-    certs: ['COSMOS ORGANIC', 'The Vegan Society', '1% For The Planet', 'CPNP', 'SCPN', 'MoCRA'],
+    certs: ['COSMOS', 'The Vegan Society', '1% For The Planet', 'CPNP', 'SCPN', 'MoCRA'],
     i18n: {
       ru: mk(siorisRu as any),
       en: mk(siorisEn as any),
@@ -4619,16 +4653,14 @@ export const suppliers: SupplierProfile[] = [
 
   {
     slug: 'ugly-lab', category: 'cosmetics', country: 'kr',
-    name: 'JBT International', brand: 'Ugly Lab',
+    name: 'Ugly Lab', brand: 'Ugly Lab',
     status: 'provided', legalRole: 'owner',
     /* Согласие на публикацию профиля — письмо 02.12.2026 («프로필 노출에 동의»).
        Согласие на соцсети запрошено 03.12.2026, ответа нет — в соцсетях не
-       использовать. Бренд ведут Onggijonggi (주식회사 옹기종기) и JBT
-       International (제이비티인터내셔널), один владелец — Ким Эбун (JIN AIFEN,
-       Jennifer Kim), письмо 04.12.2026 (msg 1a23ea7e7139a5dc). Сайт марки
-       www.uglylab.co.kr; футер сайта называет JBT International 상호
-       (юрлицо-держатель). Сертификатов и регистраций в материалах нет;
-       оптовых цен и MOQ марка не публиковала. */
+       использовать. Под каким названием показывать компанию, марка не ответила:
+       до ответа name = бренд, сноски о владельце нет. Год основания,
+       производство, сертификаты и страны продаж тоже не сообщены. Условий
+       сотрудничества марка не присылала — termsFile нет. Цен и MOQ нет. */
     brandColors: { deep: '#3a2a28', sky: '#e8b9b0', accent: '#d8576a', bg: '#fdf6f3' },
     voice: 'playful',
     catalog: uglyLabCatalog as SupplierProfile['catalog'],
@@ -4638,8 +4670,31 @@ export const suppliers: SupplierProfile[] = [
       '/img/suppliers/ugly-lab/gallery/mela-texture.jpg',
       '/img/suppliers/ugly-lab/gallery/peach-blossom-lifestyle.jpg',
       '/img/suppliers/ugly-lab/gallery/bubble-hand-wash-lineup.jpg',
+      '/img/suppliers/ugly-lab/gallery/flower-foam-five-bottles.jpg',
+      '/img/suppliers/ugly-lab/gallery/flower-foam-strawberry.jpg',
+      '/img/suppliers/ugly-lab/gallery/flower-foam-peach-blossom.jpg',
+      '/img/suppliers/ugly-lab/gallery/flower-foam-cherry-blossom.jpg',
+      '/img/suppliers/ugly-lab/gallery/refill-pouch-pour.jpg',
+      '/img/suppliers/ugly-lab/gallery/peach-blossom-in-hand.jpg',
+      '/img/suppliers/ugly-lab/gallery/mela-spot-cream-boxes.jpg',
     ],
     certs: [],
+    presFile: {
+      ru: '/docs/ugly-lab-presentation-ru.pdf',
+      en: '/docs/ugly-lab-presentation-en.pdf',
+      ko: '/docs/ugly-lab-presentation-ko.pdf',
+      zh: '/docs/ugly-lab-presentation-zh.pdf',
+      ja: '/docs/ugly-lab-presentation-ja.pdf',
+      it: '/docs/ugly-lab-presentation-it.pdf',
+      de: '/docs/ugly-lab-presentation-de.pdf',
+      fr: '/docs/ugly-lab-presentation-fr.pdf',
+      tr: '/docs/ugly-lab-presentation-tr.pdf',
+      es: '/docs/ugly-lab-presentation-es.pdf',
+      pt: '/docs/ugly-lab-presentation-pt.pdf',
+      he: '/docs/ugly-lab-presentation-he.pdf',
+      hi: '/docs/ugly-lab-presentation-hi.pdf',
+      ar: '/docs/ugly-lab-presentation-ar.pdf',
+    },
     i18n: {
       ru: mk(uglyLabRu as any), en: mk(uglyLabEn as any), ko: mk(uglyLabKo as any), zh: mk(uglyLabZh as any), ja: mk(uglyLabJa as any), it: mk(uglyLabIt as any), de: mk(uglyLabDe as any), fr: mk(uglyLabFr as any), tr: mk(uglyLabTr as any), es: mk(uglyLabEs as any), pt: mk(uglyLabPt as any), he: mk(uglyLabHe as any), hi: mk(uglyLabHi as any), ar: mk(uglyLabAr as any),
     },
@@ -4699,6 +4754,7 @@ export interface SupplierLineContent {
   detail?: SupplierLineDetail;
   /** Heading for the "other products from this supplier" cross-link block. */
   otherProductsHeading?: string;
+  product?: { volume: string; skin: string; texture: string; pack: string; actives: string[]; howto: string[]; caution: string };
 }
 export interface SupplierLinePage {
   slug: string;
@@ -4707,6 +4763,8 @@ export interface SupplierLinePage {
   /** Display name of the line, e.g. "Azulene Soother". */
   lineName?: string;
   items: SupplierLineItem[];
+  /** Set when the page is about one product: rendered by SupplierProductDetail. INCI is language-neutral. */
+  product?: { photo: string; cutout: string; gallery: string[]; inci: string };
   i18n: Partial<Record<Lang, SupplierLineContent>>;
   /** Opt-in: show links to this supplier's other line pages at the bottom.
    * Off by default so existing multi-item line pages render unchanged. */
@@ -4731,6 +4789,8 @@ export const linePages: SupplierLinePage[] = [
   ...(koyLines as SupplierLinePage[]),
   ...(doctorsSecretLines as SupplierLinePage[]),
   ...(aoiLines as SupplierLinePage[]),
+  ...(uglyLabLines as SupplierLinePage[]),
+  ...(drMosseaLines as SupplierLinePage[]),
 ] as SupplierLinePage[];
 /** Lines of one supplier, in catalog order — used to link them from the profile. */
 export const linePagesBySupplier = (slug: string): SupplierLinePage[] =>

@@ -6,14 +6,14 @@
     "about": [
       "LOOBEE, cilt bakımı sunan ve aynı zamanda üretici olarak çalışan bir Kore markasıdır: formül geliştirme, üretim, ihracat ve OEM, ODM ile özel marka hizmetleri. Alıcı hazır LOOBEE markasını alabilir ya da kendi markasıyla gelebilir.",
       "Şirket LOOBEE'nin konumlandırmasını hassas ciltler için yumuşak formüller üzerine kuruyor. Vegan sertifikası ürünlerin bir bölümünü kapsıyor: Sertifika serinin tamamına uzanmıyor. Markanın fikri tek: bakım cilde sakin, içerikte dürüst olmalı.",
-      "Ürün grubu farklı görevleri olan iki seriye ayrılıyor. Panthenolca Repair bariyer ve kuruluk üzerinde çalışıyor: pantenol, TECA, PDRN ve seramid NP. Signal Light günlük akışı kapatıyor: temizlik, güneş koruma ve her biri kendi ihtiyacına göre ayrılmış maskeler.",
+      "Ürün grubu farklı görevleri olan iki seriye ayrılıyor. Panthenolca Repair bariyer ve kuruluk üzerinde çalışıyor: pantenol, TECA, PDRN ve seramid NP. Signal Light günlük akışı kapsıyor: temizlik, güneş koruma ve her biri kendi ihtiyacına göre ayrılmış maskeler.",
       "Bugün ihracat ağırlıkla Çin ve ABD'ye gidiyor ve satışlar büyük ölçüde çevrimiçi yürüyor: Çin'de Taobao ve Pinduoduo, ABD'de TikTok Shop. Şirket başka pazarlara da açık ve özellikle Latin Amerika ile Kuzey Amerika'yı belirtiyor; oralarda ithalatçı, distribütör ve perakende zincirleri arıyor."
     ],
     "facts": [
       "Kendi markası LOOBEE ile birlikte geliştirme, üretim ve ihracat",
       "Alıcı markası için OEM, ODM ve özel marka",
-      "Vegan sertifikası serinin tamamını değil, ürünlerin bir bölümünü kapsıyor",
-      "Dermatolojik test ve Dermatest® EXCELLENT değerlendirmesi",
+      "Dört üründe vegan sertifikası var: Signal Light Cleansing Oil, Signal Light Cleansing Foam, Essence Tone-Up Sun Cream, Panthenolca Repair Mask",
+      "Signal Light Red Mask: dermatolojik olarak test edildi, Dermatest® EXCELLENT değerlendirmesi",
       "Çin ve ABD'ye ihracat; Taobao, Pinduoduo ve TikTok Shop üzerinden çevrimiçi satış",
       "Öncelikli pazarlar olarak Latin Amerika ve Kuzey Amerika"
     ],
@@ -27,11 +27,11 @@
     "lines": [
       {
         "name": "Panthenolca Repair",
-        "note": "Hassas cilt ve zedelenmiş bariyer için seri. Formülün temeli pantenol, TECA, PDRN ve seramid NP. Beş ürün bütün akışı kapsıyor: bir ile üç dakika bekletilip durulanan maske-temizleyici; yıkamadan sonra bakım öncesi kullanılan köpük serum; makyaj üzerine de uygulanabilen krem mist; aydınlık ve kırışıklık için niasinamit içeren yoğun PDRN krem; ve bambu kumaşlı maske. Ürünler dermatolojik testleri ve hassas cilt testlerini geçti."
+        "note": "Hassas cilt ve zedelenmiş bariyer için seri. Formülün temeli pantenol, TECA, PDRN ve seramid NP. Beş ürün bütün akışı kapsıyor: bir ile üç dakika bekletilip durulanan maske-temizleyici; yıkamadan sonra bakım öncesi kullanılan köpük serum; makyaj üzerine de uygulanabilen krem mist; aydınlık ve kırışıklık için niasinamit içeren yoğun PDRN krem; ve bambu kumaşlı maske."
       },
       {
         "name": "Signal Light",
-        "note": "Altı üründen oluşan günlük seri. Temizlik iki adımda: %50 ayçiçek yağı içeren vegan temizleme yağı ve ektoin, pantenol ile centella temelli hafif asidik köpük. Güneş koruma, mineral filtreli esans tipi SPF 50+ PA++++; beyaz iz bırakmadan ton eşitliyor. Bir de ihtiyaca göre ayrılmış üç maske: RED nem ve yatıştırma, YELLOW donuk cilt ve aydınlık, GREEN hidrolize kolajenle sıkılık; sonuncusu çıkışa hazırlanıyor."
+        "note": "Beş üründen oluşan günlük seri. Temizlik iki adımda: %50 ayçiçek yağı içeren vegan temizleme yağı ve ektoin, pantenol ile centella temelli hafif asidik köpük. Güneş koruma, mineral filtreli esans tipi SPF 50+ PA++++; ton eşitleyici etkisi var. Bir de ihtiyaca göre ayrılmış iki maske: RED nem ve yatıştırma, YELLOW donuk cilt ve aydınlık."
       }
     ],
     "tech": [
@@ -45,11 +45,11 @@
       },
       {
         "name": "Vegan sertifikası",
-        "note": "Vegan işareti yalnızca sertifikayı almış ürünler için geçerlidir. Signal Light Red Mask vegan bir ürün değildir."
+        "note": "Vegan sertifikası olan ve işareti taşıyan dört ürün var: Signal Light Cleansing Oil, Signal Light Cleansing Foam, Essence Tone-Up Sun Cream ve Panthenolca Repair Mask. Diğer formüller de vegan; tek istisna Signal Light Red Mask: vegan bir ürün değildir."
       },
       {
         "name": "Testler",
-        "note": "Dermatolojik test, Dermatest® EXCELLENT değerlendirmesi ve hassas cilt testi. Rapor kopyaları işlem aşamasında istenir."
+        "note": "Signal Light Red Mask, Alman laboratuvarı Dermatest GmbH'de yama testinden geçti: farklı cilt tiplerinden 30 katılımcı, Dermatest® EXCELLENT değerlendirmesi. Rapor kopyası işlem aşamasında istenir."
       },
       {
         "name": "Başka marka için üretim",
@@ -82,7 +82,7 @@
       },
       {
         "label": "Asgari sipariş",
-        "value": "Asgari parti ürüne ve iş birliği biçimine göre değişir; şirket somut bir liste üzerinden onaylar."
+        "value": "İlk kez alım yapanlar için küçük miktarlı deneme siparişleri mümkündür. Miktar, alıcının pazar testi ihtiyacına göre görüşülebilir."
       },
       {
         "label": "Süreç",
@@ -95,15 +95,14 @@
     "catalog_notes": [
       "Panthenolca Repair PDRN Pack Cleanser: yıkamadan önce kuru cilde uygulanan, bir ile üç dakika bekletilip durulanan maske-temizleyici. Pantenol, TECA ve seramid NP ile yumuşak arındırma; her gün kullanıma uygun.",
       "Panthenolca Repair Bubble Serum: temizlikten sonra kullanılan bakım öncesi serum. Yüksek yoğunlukta pantenol, köpük dokusu; katmanlar hâlinde uygulandıkça nemli bir parlaklık bırakıyor.",
-      "Panthenolca Repair Mist: krem ile mistin melezi. Temizlikten hemen sonra püskürtülüyor, makyaj üzerine de kullanılabiliyor. Pantenol, TECA ve Centella asiatica özütü.",
-      "Panthenolca Repair Cream: aydınlık ve kırışıklık bakımını birlikte yapan yoğun çift işlevli krem. Niasinamit, dermatolojik test tamam.",
-      "Panthenolca Repair Mask: iyi yapışan bambu kumaşlı maske. Pantenol, TECA ve seramid. Hassas ciltler için düşük tahriş testi yapılmış.",
+      "Panthenolca Repair Cream Mist: krem ile mistin melezi. Temizlikten hemen sonra püskürtülüyor, makyaj üzerine de kullanılabiliyor. Pantenol, TECA ve Centella asiatica özütü.",
+      "Panthenolca Repair Cream: aydınlık ve kırışıklık bakımını birlikte yapan yoğun çift işlevli krem. Niasinamit içeriyor.",
+      "Panthenolca Repair Mask: iyi yapışan bambu kumaşlı maske. Pantenol, TECA ve seramid.",
       "Signal Light Cleansing Oil: %50 ayçiçek yağı içeren vegan temizleme yağı. Makyajı çözüyor, göz çevresinde yumuşak kalıyor. Yeşil çay çekirdeği ve jojoba yağları.",
       "Signal Light Cleansing Foam: ektoin, pantenol ve Centella asiatica özütü dahil yedi ana bileşenli hafif asidik köpük. Vegan yüzey aktif maddeler, yıkama sonrası gerginlik yok.",
-      "Signal Light Tone-up Sun Cream: mineral filtreli esans tipi SPF 50+ PA++++ güneş koruyucu. Niasinamit, adenozin ve tokoferol. Beyaz iz bırakmayan ton eşitleme.",
+      "Essence Tone-Up Sun Cream: mineral filtreli esans tipi SPF 50+ PA++++ güneş koruyucu. Niasinamit, adenozin ve tokoferol.",
       "Signal Light RED Mask: kızarıklık ve kuruluk anları için nemlendirici maske. Gliserin, trehaloz, hyalüronik asit, alantoin ve beta-glukan.",
-      "Signal Light YELLOW Mask: donuk cilt için maske. Pantenol, niasinamit, hyalüronik asit, tokoferol ve deniz topalağı meyve özütü.",
-      "Signal Light Green Mask: hidrolize kolajene trehaloz ve hyaluronik asit eklenmiş kolajen maske. GREEN COLLAGEN sürümünün çıkış tarihini şirket ayrıca bildirecek."
+      "Signal Light YELLOW Mask: donuk cilt için maske. Pantenol, niasinamit, hyalüronik asit, tokoferol ve deniz topalağı meyve özütü."
     ]
   },
   "ui": {
@@ -114,7 +113,7 @@
     "catalog_h": "Ürün kataloğu",
     "tech_h": "Yaklaşım ve üretim",
     "products_h": "Ürünler",
-    "products_note": "Hassas ciltler için iki seri hâlinde vegan bakım. Panthenolca Repair: pantenol, TECA, PDRN ve seramid NP ile yıkanan maske-temizleyici, köpük serum, krem mist, krem ve bambu kumaşlı maske. Signal Light: temizleme yağı, hafif asidik köpük, SPF 50+ PA++++ ton eşitleyici güneş koruma ve ihtiyaca göre ayrılmış üç maske: nem, aydınlık, sıkılık.",
+    "products_note": "Hassas ciltler için iki seri hâlinde bakım. Panthenolca Repair: pantenol, TECA, PDRN ve seramid NP ile yıkanan maske-temizleyici, köpük serum, krem mist, krem ve bambu kumaşlı maske. Signal Light: temizleme yağı, hafif asidik köpük, SPF 50+ PA++++ ton eşitleyici güneş koruma ve ihtiyaca göre ayrılmış iki maske: nem ve aydınlık.",
     "formats_h": "Ürün formatları",
     "export_h": "İhracat ve pazarlar",
     "terms_h": "İşbirliği koşulları",
@@ -127,6 +126,6 @@
     "more": "Profili aç →",
     "verified_suppliers": "Doğrulanmış tedarikçiler",
     "certs_h": "Sertifikalar ve tesciller",
-    "certs_note": "Vegan formül, dermatolojik test ve Dermatest® EXCELLENT değerlendirmesi, hassas cilt testi. Rapor ve sertifika kopyaları işlem aşamasında Teranova üzerinden istenir. Vegan işareti Signal Light Red Mask için geçerli değildir."
+    "certs_note": "Vegan sertifikası: Signal Light Cleansing Oil, Signal Light Cleansing Foam, Essence Tone-Up Sun Cream, Panthenolca Repair Mask. Dermatest® EXCELLENT değerlendirmesi: Signal Light Red Mask (vegan bir ürün değildir). Rapor ve sertifika kopyaları işlem aşamasında Teranova üzerinden istenir."
   }
 }

@@ -79,7 +79,6 @@ const de: DeepPartial<UIDict> = {
     sup: "Katalog",
     title: "Was wir aus Korea liefern",
     sub: "Der Katalog enthält das, was wir bereits geprüft haben. Was nicht dabei ist, beschaffen wir auf Anfrage. Nutz-, Personen- und Spezialfahrzeuge sind ein eigener Bereich; Pkw für Endverbraucher liegen außerhalb unseres Profils.",
-    demo_note: "Der Katalog wird befüllt — einige Daten dienen derzeit nur zur Veranschaulichung.",
     more: "Mehr erfahren",
     groups: [
       { key: "marine", name: "Schiffsausrüstung", blurb: "Vollständige Ausrüstung für Schiffe und Werften.", items: ["Motoren & Ersatzteile", "Deckausrüstung", "Propeller, Ruder, Strahlruder", "Navigation & Kommunikation", "Rettungs- & Brandschutztechnik", "Lacke & Beschichtungen"] },
@@ -268,7 +267,7 @@ const de: DeepPartial<UIDict> = {
     },
     catalog: {
       title: "Katalog der Bereiche",
-      sub: "Sieben Beschaffungsbereiche aus Korea. Öffnen Sie einen Bereich, um Nischen und geprüfte Lieferanten zu sehen. Der Katalog wird befüllt — einige Karten sind Demonstrationsbeispiele.",
+      sub: "Sieben Beschaffungsbereiche aus Korea. Öffnen Sie einen Bereich, um Nischen und geprüfte Lieferanten zu sehen.",
       view: "Lieferanten ansehen",
     },
     group: {
@@ -471,7 +470,7 @@ const de: DeepPartial<UIDict> = {
     loc: "Korea",
     joint_brand: "Teranova Group — eine gemeinsame Marke von AIA Group Ltd und Teranova Group Ltd.",
     disclaimer:
-      "Der Katalog wird befüllt; einige Daten dienen der Veranschaulichung. Preise sind Richtwerte und stellen kein Angebot dar. Die Teranova Group koordiniert und begleitet Geschäfte über vertrauenswürdige Partner und ist kein Hersteller.",
+      "Preise sind Richtwerte und stellen kein Angebot dar. Die Teranova Group koordiniert und begleitet Geschäfte über vertrauenswürdige Partner und ist kein Hersteller.",
     rights: "© 2025 Teranova Group",
   },
 

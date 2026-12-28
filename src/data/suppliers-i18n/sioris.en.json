@@ -9,12 +9,12 @@
     ],
     "facts": [
       "Seoul, Korea: home of the SIORIS brand",
-      "COSMOS ORGANIC certified since 2026",
-      "The Vegan Society registered: no animal-derived ingredients, no animal testing",
+      "Part of the range is COSMOS certified, ORGANIC or NATURAL depending on the product; the certificate is valid through May 2027. Cleanse Me Softly, Let Me Refresh and My Soft Grain are not covered",
+      "The Vegan Society mark applies to part of the range. Enriched By Nature Cream, Back To My Memories Hand Cream, More Than Lip Balm and Lipsafer Color Balm do not carry it",
       "Member of 1% For The Planet: 1% of revenue donated to environmental organizations every year",
       "Registrations: CPNP, SCPN, MoCRA",
       "Ingredients bought from organic farms since 2017",
-      "Over 20% organic ingredients and over 95% naturally derived raw materials"
+      "Organic content of the COSMOS-certified products ranges from 3% to 95.5%; over 95% of raw materials overall are naturally derived"
     ],
     "channels": [
       "Importers and distributors",
@@ -73,7 +73,7 @@
     ],
     "consentNote": "SIORIS allowed the publication of its profile on the Teranova website on 1 December 2026.",
     "seoTitle": "SIORIS — organic skincare from Korea · Teranova",
-    "seoDesc": "SIORIS: organic skincare on seasonal Korean ingredients. COSMOS ORGANIC, The Vegan Society, 1% For The Planet. Terms on request via Teranova."
+    "seoDesc": "SIORIS: organic skincare on seasonal Korean ingredients. COSMOS-certified products, 1% For The Planet. Terms on request via Teranova."
   },
   "ui": {
     "profile_sup": "Supplier profile",
@@ -93,8 +93,8 @@
     "cta_btn": "Contact via Teranova",
     "more": "Open profile →",
     "verified_suppliers": "Verified suppliers",
-    "certs_h": "Certifications",
-    "certs_note": "",
+    "certs_h": "Certifications and registrations",
+    "certs_note": "COSMOS and The Vegan Society apply to specific products in the range, not the whole brand. CPNP, SCPN and MoCRA are registrations, not certifications.",
     "products_h": "Products",
     "products_note": ""
   }

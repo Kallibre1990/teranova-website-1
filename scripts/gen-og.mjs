@@ -119,7 +119,7 @@ const SUPPLIERS = {
   multifit: { eyebrow: 'Supplier profile', title: 'MULTIFIT — solar panel cleaning robots & brushes', accent: '#f2b21c' },
   sunpure: { eyebrow: 'Supplier profile', title: 'Sunpure Extracts — standardised botanical actives from India', accent: '#4e9a5f' },
   biopt: { eyebrow: 'Supplier profile', title: 'VENDERMA by BIOPT — Korean exosome derma skincare', accent: '#c0392b' },
-  loobee: { eyebrow: 'Supplier profile', title: 'LOOBEE by SEUNGGUN COSMETICS — Korean vegan skincare', accent: '#3e9b72' },
+  loobee: { eyebrow: 'Supplier profile', title: 'LOOBEE — Korean skincare for sensitive skin', accent: '#3e9b72' },
   'slow-lounge': { eyebrow: 'Supplier profile', title: 'SLOW LOUNGE by TeamPass — Korean hand, body and lip care', accent: '#B8823C' },
   aberede: { eyebrow: 'Supplier profile', title: 'ABEREDE by Lubedecacorn Global — Korean vegan derma-cosmetics', accent: '#CE3A32' },
   aoi: { eyebrow: 'Supplier profile', title: 'aoi by Red Purple Blue — Korean skincare with concentrations shown openly', accent: '#D96A93' },
@@ -156,6 +156,8 @@ const SUPPLIERS = {
   toptrend: { eyebrow: 'Supplier profile', title: 'Toptrend Packaging — company profile', accent: '#5E6F7C' },
   'moz-science': { eyebrow: 'Supplier profile', title: 'Moz Science — Korean distributor of laboratory equipment', accent: '#4F6E8C' },
   cheon365: { eyebrow: 'Supplier profile', title: 'Scott Hamish (Cheon365) — Korean men’s grooming care brand', accent: '#2B4C7E' },
+  'dr-mossea': { officialAsset: '../src/assets/suppliers/dr-mossea/og.png' },
+  'ugly-lab': { eyebrow: 'Supplier profile', title: 'Ugly Lab — Korean flower-foam hand wash and vegan hand care', accent: '#d8576a' },
   'doctors-secret': { eyebrow: 'Supplier profile', title: 'Doctor’s Secret by Yuhwa Bio Cosmetic — Korean patented PGA scalp & hair care', accent: '#153650' },
 };
 

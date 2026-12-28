@@ -10,7 +10,7 @@ export const donggukTechnologies = [
   { id: 'SMK-04', group: 1, stage: 1, applications: '10-2022-0170523', registrations: '10-2747200 (2024-12-23)' },
   { id: 'SMK-05', group: 0, stage: 0, applications: '10-2025-0142972', registrations: null },
   { id: 'SMK-06', group: 0, stage: 3, applications: '10-2023-0112872 | 10-2023-0112873', registrations: null },
-  { id: 'SMK-07', group: 3, stage: 4, applications: '10-2022-0098101', registrations: '10-2887356' },
+  { id: 'SMK-07', group: 3, stage: 4, applications: '10-2022-0098101', registrations: '10-2887356 (2025-11-11)' },
   { id: 'SMK-08', group: 2, stage: 5, applications: '10-2023-0101569 | 10-2023-0070206', registrations: '10-2851566 (2025-08-25) | 10-2851565 (2025-08-25)' },
   { id: 'SMK-09', group: 0, stage: 0, applications: '10-2022-0076616 | 10-2022-0076615', registrations: '10-2730556 (2024-11-12) | 10-2974430 (2026-06-02)' },
   { id: 'SMK-10', group: 3, stage: 6, applications: '10-2026-0069002; PCT/KR2026/005500 (2026-04-21)', registrations: null },

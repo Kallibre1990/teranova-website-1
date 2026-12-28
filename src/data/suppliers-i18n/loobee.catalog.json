@@ -15,8 +15,8 @@
         "volume": "90 ml"
       },
       {
-        "name": "Panthenolca Repair Mist",
-        "img": "/img/suppliers/loobee/products/panthenolca-repair-mist.jpg",
+        "name": "Panthenolca Repair Cream Mist",
+        "img": "/img/suppliers/loobee/products/panthenolca-cream-mist.jpg",
         "certs": [],
         "volume": "70 ml"
       },
@@ -29,7 +29,9 @@
       {
         "name": "Panthenolca Repair Mask",
         "img": "/img/suppliers/loobee/products/panthenolca-repair-mask.jpg",
-        "certs": [],
+        "certs": [
+          "Vegan"
+        ],
         "volume": "25 ml / sheet"
       }
     ]
@@ -40,36 +42,38 @@
       {
         "name": "Signal Light Cleansing Oil",
         "img": "/img/suppliers/loobee/products/signal-light-cleansing-oil.jpg",
-        "certs": [],
+        "certs": [
+          "Vegan"
+        ],
         "volume": "200 ml"
       },
       {
         "name": "Signal Light Cleansing Foam",
         "img": "/img/suppliers/loobee/products/signal-light-cleansing-foam.jpg",
-        "certs": [],
+        "certs": [
+          "Vegan"
+        ],
         "volume": "120 ml"
       },
       {
         "name": "Essence Tone-Up Sun Cream",
         "img": "/img/suppliers/loobee/products/essence-tone-up-sun-cream.jpg",
-        "certs": [],
+        "certs": [
+          "Vegan"
+        ],
         "volume": "50 ml"
       },
       {
         "name": "Signal Light Red Mask",
         "img": "/img/suppliers/loobee/products/signal-light-red-mask.jpg",
-        "certs": [],
+        "certs": [
+          "Dermatest® EXCELLENT"
+        ],
         "volume": "27 ml / sheet"
       },
       {
         "name": "Signal Light Yellow Mask",
         "img": "/img/suppliers/loobee/products/signal-light-yellow-mask.jpg",
-        "certs": [],
-        "volume": "30 ml / sheet"
-      },
-      {
-        "name": "Signal Light Green Mask",
-        "img": "/img/suppliers/loobee/products/signal-light-green-mask.jpg",
         "certs": [],
         "volume": "30 ml / sheet"
       }

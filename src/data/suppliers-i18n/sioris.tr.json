@@ -9,12 +9,12 @@
     ],
     "facts": [
       "Seul, Kore: SIORIS markasının doğduğu şehir",
-      "2026’dan beri COSMOS ORGANIC sertifikalı",
-      "The Vegan Society kayıtlı: hayvansal kökenli içerik yok, hayvan testi yok",
+      "Ürünlerin bir bölümü, ürüne göre ORGANIC veya NATURAL düzeyinde COSMOS sertifikalıdır; sertifika Mayıs 2027’ye kadar geçerlidir. Cleanse Me Softly, Let Me Refresh ve My Soft Grain kapsam dışındadır",
+      "The Vegan Society işareti ürünlerin bir bölümü için geçerlidir. Enriched By Nature Cream, Back To My Memories Hand Cream, More Than Lip Balm ve Lipsafer Color Balm bu işareti taşımaz",
       "1% For The Planet üyesi: her yıl cironun %1’i çevre kuruluşlarına bağışlanır",
       "Kayıtlar: CPNP, SCPN, MoCRA",
       "İçerikler 2017’den beri organik çiftliklerden satın alınıyor",
-      "%20’nin üzerinde organik içerik ve %95’in üzerinde doğal kökenli hammadde"
+      "COSMOS sertifikalı ürünlerde organik içerik oranı %3 ile %95,5 arasındadır; toplamda hammaddelerin %95’inden fazlası doğal kökenlidir"
     ],
     "channels": [
       "İthalatçılar ve distribütörler",
@@ -73,7 +73,7 @@
     ],
     "consentNote": "SIORIS, 1 Aralık 2026’da kendi profilinin Teranova web sitesinde yayımlanmasına izin verdi.",
     "seoTitle": "SIORIS — Kore’den organik cilt bakımı · Teranova",
-    "seoDesc": "SIORIS: mevsimlik Kore içerikleriyle organik cilt bakımı. COSMOS ORGANIC, The Vegan Society, 1% For The Planet. Koşullar Teranova aracılığıyla talep üzerine."
+    "seoDesc": "SIORIS: mevsimlik Kore içerikleriyle organik cilt bakımı. COSMOS sertifikalı ürünler, 1% For The Planet. Koşullar Teranova aracılığıyla talep üzerine."
   },
   "ui": {
     "profile_sup": "Tedarikçi profili",
@@ -93,8 +93,8 @@
     "cta_btn": "Teranova üzerinden iletişime geçin",
     "more": "Profili aç →",
     "verified_suppliers": "Doğrulanmış tedarikçiler",
-    "certs_h": "Sertifikalar",
-    "certs_note": "",
+    "certs_h": "Sertifikalar ve kayıtlar",
+    "certs_note": "COSMOS ve The Vegan Society markanın tamamı için değil, ürün yelpazesindeki belirli ürünler için geçerlidir. CPNP, SCPN ve MoCRA sertifika değil, kayıttır.",
     "products_h": "Ürünler",
     "products_note": ""
   }

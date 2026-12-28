@@ -8,7 +8,7 @@ const { lang } = Astro.props;
 const c = donggukContent(lang);
 const platforms = c.platformNames;
 const photos = ['imaging-ms', 'imaging-facs', 'imaging-hts'];
-import { profileSourceNote } from '../../i18n/profile-source-note.mjs';
+import { donggukSourceNote } from '../../i18n/dongguk-source-note.mjs';
 ---
 
 <article class="dg">
@@ -38,7 +38,7 @@ import { profileSourceNote } from '../../i18n/profile-source-note.mjs';
     <div class="wrap dg-section">
       <h2 id="dg-infra">{c.infrastructure}</h2>
       <div class="dg-platforms">
-        {platforms.map((name, i) => <figure class="dg-platform">
+        {platforms.map((name, i) => i > 0 && <figure class="dg-platform">
           <div class="dg-platform__photo"><img src={`/images/dongguk/${photos[i]}.png`} alt={name} width="560" height="560" loading="lazy" /></div>
           <figcaption><h3>{name}</h3><p>{c.platforms[i]}</p></figcaption>
         </figure>)}
@@ -68,11 +68,11 @@ import { profileSourceNote } from '../../i18n/profile-source-note.mjs';
   </section>
 
   <section class="dg-cooperation" aria-labelledby="dg-cooperation">
-    <div class="wrap dg-section dg-cooperation__layout"><div><h2 id="dg-cooperation">{c.cooperation}</h2><p>{c.cooperationNote}</p><a class="dg-link" href={localizePath('/contacts', lang)}>{c.discuss}<span aria-hidden="true">↗</span></a></div>
+    <div class="wrap dg-section dg-cooperation__layout"><div><h2 id="dg-cooperation">{c.cooperation}</h2><p>{c.cooperationNote}</p><a class="dg-link dg-link--cta" href={localizePath('/contacts', lang)}>{c.discuss}<span aria-hidden="true">↗</span></a></div>
       <ol>{c.steps.map(step => <li>{step}</li>)}</ol>
     </div>
   </section>
-  <footer class="wrap dg-source"><p>{profileSourceNote(lang)}</p></footer>
+  <footer class="wrap dg-source"><p>{donggukSourceNote(lang)}</p></footer>
 </article>
 
 <style>
@@ -93,6 +93,7 @@ import { profileSourceNote } from '../../i18n/profile-source-note.mjs';
   .dg-logo { display: block; width: 210px; height: auto; max-width: 100%; margin-bottom: 24px; }
   .dg-lead { margin-top: 24px!important; max-width: 42ch; font-size: 1.15rem; line-height: 1.6; }
   .dg-link { display: inline-flex; align-items: center; gap: 20px; padding-block: 12px; border-bottom: 1px solid var(--dg-accent); margin-top: 22px; font-weight: 600; text-decoration: none; max-width: 100%; overflow-wrap: anywhere; }
+  .dg-link--cta { border-bottom: none; background: var(--dg-accent); color: white; padding: 14px 26px; border-radius: 999px; gap: 14px; }
   .dg-link span { flex-shrink: 0; }
   .dg-hero__image { padding: 24px; background: white; }
   .dg-hero__image img { width: 100%; height: auto; display: block; }
@@ -105,7 +106,7 @@ import { profileSourceNote } from '../../i18n/profile-source-note.mjs';
   .dg-fields ul { margin: 20px 0 0; padding-inline-start: 20px; columns: 2; column-gap: 32px; }
   .dg-fields li { break-inside: avoid; margin-bottom: 12px; padding-inline-start: 4px; }
   .dg-infra { background: oklch(95% .012 80); }
-  .dg-platforms { margin-top: 44px; display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 36px; }
+  .dg-platforms { margin-top: 44px; display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 36px; max-width: 760px; }
   .dg-platform__photo { background: white; aspect-ratio: 1; padding: 24px; display: flex; align-items: center; }
   .dg-platform img { display: block; width: 100%; height: 100%; object-fit: contain; }
   .dg-platform h3 { margin-top: 22px; }
@@ -139,12 +140,12 @@ import { profileSourceNote } from '../../i18n/profile-source-note.mjs';
   .dg-cooperation { background: oklch(94% .018 80); }
   .dg-cooperation__layout { display: grid; grid-template-columns: 1fr 1fr; gap: 10%; }
   .dg-cooperation p { margin-top: 24px; color: var(--dg-muted); max-width: 55ch; }
-  .dg-cooperation ol { margin: 0; padding-inline-start: 26px; }
+  .dg-cooperation ol { list-style: decimal; margin: 0; padding-inline-start: 26px; }
   .dg-cooperation li { padding-inline-start: 12px; margin-bottom: 22px; }
   .dg-cooperation li::marker { color: var(--dg-accent); }
   .dg-source { padding-block: 32px; color: var(--dg-muted); font-size: .85rem; }
   #technologies { scroll-margin-top: 90px; }
-  @media (hover:hover) { .dg-link:hover, .dg-nav a:hover { color: var(--dg-accent); } .dg-tech summary:hover .dg-tech__title { color: var(--dg-accent); } }
+  @media (hover:hover) { .dg-link:hover, .dg-nav a:hover { color: var(--dg-accent); } .dg-link--cta:hover { color: white; opacity: .9; } .dg-tech summary:hover .dg-tech__title { color: var(--dg-accent); } }
   @media (max-width: 840px) { .dg-hero__layout { gap: 24px; } .dg-platforms { gap: 24px; } .dg-overview, .dg-portfolio__head { gap: 30px 5%; } .dg-fields ul { columns: 1; } }
   @media (max-width: 600px) { .dg-hero { padding-block: 28px 40px; } .dg-hero__layout, .dg-overview, .dg-portfolio__head, .dg-cooperation__layout { grid-template-columns: 1fr; gap: 28px; } .dg-hero__image { max-width: 380px; width: 100%; margin-top: 8px; } .dg-hero__image img { max-height: 280px; object-fit: contain; } .dg-logo { width: 170px; margin-bottom: 18px; } .dg-back { margin-bottom: 14px; } .dg-section { padding-block: 50px; } .dg-fields { grid-column: auto; } .dg-platforms { grid-template-columns: 1fr; gap: 36px; margin-top: 28px; } .dg-platform__photo { max-width: 360px; padding: 18px; } .dg-tech summary { grid-template-columns: 1fr 20px; gap: 8px 12px; } .dg-tech__id { grid-column: 1; } .dg-tech__title { grid-column: 1; } .dg-plus { grid-column: 2; grid-row: 2; } .dg-tech__body, :global([dir=rtl]) .dg-tech__body { padding: 0 0 24px; } .dg-tech dl > div { grid-template-columns: 1fr; gap: 4px; } .dg-tech__title { font-size: 1.05rem; } }
 </style>

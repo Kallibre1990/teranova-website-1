@@ -12,8 +12,8 @@
     "facts": [
       "自社ブランド LOOBEE に加えて開発・生産・輸出",
       "バイヤーのブランドのための OEM・ODM・プライベートラベル",
-      "ヴィーガン認証はライン全体ではなく一部の品目に適用",
-      "皮膚科テストと Dermatest® EXCELLENT の評価",
+      "ヴィーガン認証を取得した四品目：Signal Light Cleansing Oil、Signal Light Cleansing Foam、Essence Tone-Up Sun Cream、Panthenolca Repair Mask",
+      "Signal Light Red Mask：皮膚科テスト済み、Dermatest® EXCELLENT の評価",
       "中国と米国への輸出、タオバオ・ピンドゥオドゥオ・TikTok Shop でのオンライン販売",
       "拡大の優先市場としてラテンアメリカと北米を明示"
     ],
@@ -27,11 +27,11 @@
     "lines": [
       {
         "name": "Panthenolca Repair",
-        "note": "敏感な肌と崩れたバリアのためのラインです。処方の土台はパンテノール、TECA、PDRN、セラミド NP。五つの製品がひととおりを覆います。一〜三分置いて洗い流すパッククレンザー、洗顔後のブースターとして使うバブル美容液、メイクの上からも使えるクリームミスト、ナイアシンアミド配合で明るさとしわのケアを兼ねる濃厚な PDRN クリーム、そして竹シートのマスクです。皮膚科テストと敏感肌テストを終えています。"
+        "note": "敏感な肌と崩れたバリアのためのラインです。処方の土台はパンテノール、TECA、PDRN、セラミド NP。五つの製品がひととおりを覆います。一〜三分置いて洗い流すパッククレンザー、洗顔後のブースターとして使うバブル美容液、メイクの上からも使えるクリームミスト、ナイアシンアミド配合で明るさとしわのケアを兼ねる濃厚な PDRN クリーム、そして竹シートのマスクです。"
       },
       {
         "name": "Signal Light",
-        "note": "六品目からなるデイリーラインです。クレンジングは二段階。ひまわり種子油 50% のヴィーガンクレンジングオイルと、エクトイン・パンテノール・ツボクサを土台にした弱酸性フォーム。日焼け止めはノンケミカルのエッセンスタイプ SPF 50+ PA++++ で、白浮きせずにトーンアップします。さらに悩み別に分かれたシートマスクが三種。RED は保湿と鎮静、YELLOW はくすみと明るさ、GREEN は加水分解コラーゲンでハリを担います。最後のひとつは発売準備中です。"
+        "note": "五品目からなるデイリーラインです。クレンジングは二段階。ひまわり種子油 50% のヴィーガンクレンジングオイルと、エクトイン・パンテノール・ツボクサを土台にした弱酸性フォーム。日焼け止めはノンケミカルのエッセンスタイプ SPF 50+ PA++++ で、トーンアップ効果があります。さらに悩み別に分かれたシートマスクが二種。RED は保湿と鎮静、YELLOW はくすみと明るさを担います。"
       }
     ],
     "tech": [
@@ -45,11 +45,11 @@
       },
       {
         "name": "ヴィーガン認証",
-        "note": "ヴィーガンのマークは認証を取得した品目にのみ適用されます。Signal Light Red Mask はヴィーガン製品ではありません。"
+        "note": "ヴィーガン認証を取得し、マークを表示するのは Signal Light Cleansing Oil、Signal Light Cleansing Foam、Essence Tone-Up Sun Cream、Panthenolca Repair Mask の四品目です。そのほかの処方もヴィーガンですが、Signal Light Red Mask だけはヴィーガン製品ではありません。"
       },
       {
         "name": "試験",
-        "note": "皮膚科テスト、Dermatest® EXCELLENT の評価、敏感肌テスト。報告書の写しは取引段階で請求します。"
+        "note": "Signal Light Red Mask は、ドイツの試験機関 Dermatest GmbH でさまざまな肌タイプの被験者 30 名を対象としたパッチテストを受け、Dermatest® EXCELLENT の評価を得ました。報告書の写しは取引段階で請求します。"
       },
       {
         "name": "他社ブランドの生産",
@@ -82,7 +82,7 @@
       },
       {
         "label": "最小ロット",
-        "value": "最小ロットは品目と協力の形によって変わり、具体的なリストに対して同社が確認します。"
+        "value": "初めてのバイヤーは、少量のテスト注文が可能です。数量は、バイヤーの市場テストの必要に応じて相談できます。"
       },
       {
         "label": "進め方",
@@ -91,19 +91,18 @@
     ],
     "consentNote": "資料、画像、素材は SEUNGGUN COSMETICS CO., LTD. から提供され、2026 年 8 月 18 日付の書面による同意に基づいて掲載しています。同意は非独占であり、Teranova はブランドの代理人、ブローカー、ディストリビューターではありません。同社スタッフの個人連絡先は掲載しません。Teranova が取引を調整し、支援します。",
     "seoTitle": "LOOBEE — 敏感な肌のための韓国スキンケア · Teranova",
-    "seoDesc": "LOOBEE は、敏感な肌のための韓国のスキンケアです。パンテノール・TECA・PDRN を土台にした Panthenolca Repair ライン.",
+    "seoDesc": "LOOBEE は、敏感な肌のための韓国のスキンケアです。パンテノール・TECA・PDRN を土台にした Panthenolca Repair ラインを展開しています。",
     "catalog_notes": [
       "Panthenolca Repair PDRN Pack Cleanser — 洗い流すパッククレンザー。洗顔前の乾いた肌に塗り、一〜三分置いてすすぎます。パンテノール、TECA、セラミド NP に穏やかな角質ケアを添えて、毎日使えます。",
       "Panthenolca Repair Bubble Serum — 洗顔後のブースター美容液。高濃度パンテノールのバブルテクスチャーで、重ねるほどにみずみずしい艶が出ます。",
-      "Panthenolca Repair Mist — クリームとミストのハイブリッド。洗顔直後に吹きつけ、メイクの上からも使えます。パンテノール、TECA、ツボクサエキス。",
-      "Panthenolca Repair Cream — 明るさとしわのケアを兼ねる濃厚な二重機能クリーム。ナイアシンアミド配合、皮膚科テスト済み。",
-      "Panthenolca Repair Mask — 密着のよい竹シートのマスク。パンテノール、TECA、セラミド。敏感肌向けの低刺激テスト済み。",
+      "Panthenolca Repair Cream Mist — クリームとミストのハイブリッド。洗顔直後に吹きつけ、メイクの上からも使えます。パンテノール、TECA、ツボクサエキス。",
+      "Panthenolca Repair Cream — 明るさとしわのケアを兼ねる濃厚な二重機能クリーム。ナイアシンアミド配合。",
+      "Panthenolca Repair Mask — 密着のよい竹シートのマスク。パンテノール、TECA、セラミド。",
       "Signal Light Cleansing Oil — ひまわり種子油 50% のヴィーガンクレンジングオイル。メイクを溶かし、目もとでも穏やかです。緑茶種子油とホホバ油を配合。",
       "Signal Light Cleansing Foam — エクトイン、パンテノール、ツボクサエキスなど七つの主要成分による弱酸性フォーム。ヴィーガン界面活性剤で、洗い上がりにつっぱりません。",
-      "Signal Light Tone-up Sun Cream — ノンケミカルのエッセンスタイプ SPF 50+ PA++++ 日焼け止め。ナイアシンアミド、アデノシン、トコフェロール。白浮きしないトーンアップ。",
+      "Essence Tone-Up Sun Cream — ノンケミカルのエッセンスタイプ SPF 50+ PA++++ 日焼け止め。ナイアシンアミド、アデノシン、トコフェロール。",
       "Signal Light RED Mask — 赤みと乾燥を感じるときのための保湿マスク。グリセリン、トレハロース、ヒアルロン酸、アラントイン、β-グルカン。",
-      "Signal Light YELLOW Mask — くすんだ肌のためのマスク。パンテノール、ナイアシンアミド、ヒアルロン酸、トコフェロール、シーバックソーン果実エキス。",
-      "Signal Light Green Mask — 加水分解コラーゲンにトレハロースとヒアルロン酸を合わせたコラーゲンマスク。GREEN COLLAGEN 版の発売日は同社が別途知らせます。"
+      "Signal Light YELLOW Mask — くすんだ肌のためのマスク。パンテノール、ナイアシンアミド、ヒアルロン酸、トコフェロール、シーバックソーン果実エキス。"
     ]
   },
   "ui": {
@@ -114,7 +113,7 @@
     "catalog_h": "製品カタログ",
     "tech_h": "アプローチと製造",
     "products_h": "製品",
-    "products_note": "敏感な肌のためのヴィーガンスキンケア、二つのラインです。Panthenolca Repair — パンテノール、TECA、PDRN、セラミド NP による洗い流すパッククレンザー、バブル美容液、クリームミスト、クリーム、竹シートのマスク。Signal Light — クレンジングオイル、弱酸性フォーム、SPF 50+ PA++++ のトーンアップ日焼け止め、そして保湿・明るさ・ハリで分けた三種のシートマスク。",
+    "products_note": "敏感な肌のためのスキンケア、二つのラインです。Panthenolca Repair — パンテノール、TECA、PDRN、セラミド NP による洗い流すパッククレンザー、バブル美容液、クリームミスト、クリーム、竹シートのマスク。Signal Light — クレンジングオイル、弱酸性フォーム、SPF 50+ PA++++ のトーンアップ日焼け止め、そして保湿と明るさで分けた二種のシートマスク。",
     "formats_h": "製品フォーマット",
     "export_h": "輸出と市場",
     "terms_h": "協業条件",
@@ -127,6 +126,6 @@
     "more": "プロフィールを開く →",
     "verified_suppliers": "認証済みサプライヤー",
     "certs_h": "認証と登録",
-    "certs_note": "ヴィーガン処方、皮膚科テストと Dermatest® EXCELLENT の評価、敏感肌テスト。試験報告書と証明書の写しは取引段階で Teranova を通じて請求します。ヴィーガンのマークは Signal Light Red Mask には適用されません。"
+    "certs_note": "ヴィーガン認証：Signal Light Cleansing Oil、Signal Light Cleansing Foam、Essence Tone-Up Sun Cream、Panthenolca Repair Mask。Dermatest® EXCELLENT の評価：Signal Light Red Mask（ヴィーガン製品ではありません）。試験報告書と証明書の写しは取引段階で Teranova を通じて請求します。"
   }
 }

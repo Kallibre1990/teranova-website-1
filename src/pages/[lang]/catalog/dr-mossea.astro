@@ -1,7 +1,5 @@
 ---
-/* Supplier profile: dr-mossea — non-default locales.
-   Internal draft (T-20261223-016): not published, pending NOVAGELAB's own
-   brand materials and explicit publication confirmation. */
+/* Supplier profile: dr-mossea — non-default locales. */
 import Base from '../../../layouts/Base.astro';
 import SupplierProfile from '../../../components/pages/SupplierProfile.astro';
 import { supplierBySlug, supplierContent } from '../../../data/suppliers';
@@ -20,6 +18,6 @@ const c = supplierContent(profile, lang);
 const jsonLd = supplierJsonLd(lang, profile);
 ---
 
-<Base lang={lang} path={`/catalog/${profile.slug}`} title={c.seoTitle} description={c.seoDesc} image="/img/suppliers/dr-mossea/products/jinjung-foaming-cleanser.jpg" jsonLd={jsonLd}>
+<Base lang={lang} path={`/catalog/${profile.slug}`} title={c.seoTitle} description={c.seoDesc} image="/brand/og-dr-mossea.png" jsonLd={jsonLd}>
   <SupplierProfile lang={lang} profile={profile} />
 </Base>

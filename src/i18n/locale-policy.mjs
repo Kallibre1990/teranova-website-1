@@ -50,7 +50,10 @@ export function pageLocaleCodes(path) {
   if (/^\/blog\/exsolu-/.test(clean) && !fullLocaleExsoluArticles.has(clean)) {
     return publicLocaleCodes.filter(code => code !== 'he' && code !== 'hi');
   }
-  const supplierSlug = clean.match(/^\/catalog\/([a-z0-9-]+)(?:\/|$)/)?.[1];
+  /* Статьи снятого поставщика скрываются вместе с профилем: их slug начинается
+     со slug поставщика (`/blog/tonever-…`). */
+  const supplierSlug = clean.match(/^\/catalog\/([a-z0-9-]+)(?:\/|$)/)?.[1]
+    ?? Object.keys(supplierHiddenLocales).find((slug) => clean.startsWith(`/blog/${slug}-`));
   const hidden = supplierSlug && supplierHiddenLocales[supplierSlug];
   if (hidden) return publicLocaleCodes.filter(code => !hidden.includes(code));
   return publicLocaleCodes;

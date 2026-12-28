@@ -102,6 +102,12 @@ import cellahealHero from '../../assets/suppliers/cellaheal/hero.jpg';
 import feelodyHero from '../../assets/suppliers/feelody/hero.jpg';
 import feelodyProducts from '../../assets/suppliers/feelody/products.jpg';
 import feelodyDrops from '../../assets/suppliers/feelody/drops.jpg';
+import uglyLabHero from '../../assets/suppliers/ugly-lab/hero.jpg';
+import uglyLabProducts from '../../assets/suppliers/ugly-lab/products.jpg';
+import uglyLabDrops from '../../assets/suppliers/ugly-lab/drops.jpg';
+import drMosseaHero from '../../assets/suppliers/dr-mossea/hero.jpg';
+import drMosseaProducts from '../../assets/suppliers/dr-mossea/products.jpg';
+import drMosseaDrops from '../../assets/suppliers/dr-mossea/drops.jpg';
 
 interface Props {
   lang: Lang;
@@ -135,6 +141,8 @@ const media: Record<string, { hero: ImageMetadata; products: ImageMetadata; drop
   cheon365: { hero: cheon365Hero, products: cheon365Hero, drops: cheon365Hero },
   cellaheal: { hero: cellahealHero, products: cellahealHero, drops: cellahealHero },
   feelody: { hero: feelodyHero, products: feelodyProducts, drops: feelodyDrops },
+  'ugly-lab': { hero: uglyLabHero, products: uglyLabProducts, drops: uglyLabDrops },
+  'dr-mossea': { hero: drMosseaHero, products: drMosseaProducts, drops: drMosseaDrops },
 };
 const m = media[profile.slug];
 /* Some supplied-material profiles keep their optimised cut-outs in /public
@@ -155,11 +163,21 @@ const termsDoc = pickDoc(profile.termsFile, lang);
 const priceDoc = pickDoc(profile.priceFile, lang);
 const presDoc = pickDoc(profile.presFile, lang);
 /* Research profiles can publish documents without commercial terms. Their
-   already-localised program lines are the accurate, price-free summary. */
-const profileTerms = c.terms?.length ? c.terms : ((termsDoc || priceDoc || presDoc)
+   already-localised program lines are the accurate, price-free summary.
+   When that fallback is what's actually in the document, the heading and
+   button must say "lines", not "terms" (T-20261216-027, Codex review) — a
+   buyer clicking "Download terms" expects commercial terms, not a product
+   catalogue, and the downloaded PDF itself is titled from ui.lines_h. */
+const usingLinesFallback = !c.terms?.length && Boolean(termsDoc || priceDoc || presDoc);
+/* Only a presentation, no terms and no price sheet: the block is just the
+   download button. Repeating the product lines under it would duplicate the
+   section above (T-20261216-027). */
+const presentationOnly = !c.terms?.length && !termsDoc && !priceDoc && Boolean(presDoc);
+const profileTerms = c.terms?.length ? c.terms : (usingLinesFallback && !presentationOnly
   ? c.lines.map((line) => ({ label: line.name, value: line.note })) : []);
-const termsTitle = c.ui.terms_h || c.ui.export_h;
-const documentLabel = c.ui.download_btn || t.supplierDocs.download_terms;
+const termsTitle = c.ui.terms_h || (usingLinesFallback ? c.ui.lines_h : c.ui.export_h);
+const documentLabel = c.ui.download_btn
+  || (usingLinesFallback ? `${c.ui.lines_h} (PDF)` : t.supplierDocs.download_terms);
 const presentationLabel = c.ui.pres_btn || t.supplierDocs.download_presentation;
 const priceLabel = c.ui.price_btn ?? ((profile.slug === 'cheon365' || profile.slug === 'koy' || profile.slug === 'acfit' || profile.slug === 'agingtarget' || profile.slug === 'ooznary' || profile.slug === 'plk-lift' || profile.slug === 'dailycomma' || profile.slug === 'cellaheal') ? `${c.ui.catalog_h} (PDF)` : undefined);
 /* AgingTarget's documents are the useful evidence here. Keep the closing
@@ -210,9 +228,7 @@ const ruLines = supplierContent(profile, 'ru').lines ?? [];
    end of the page content, right before the site footer — never near the
    H1/title/catalog card (R-087). See brandFootnote below. */
 const h1Name = profile.brand;
-const brandFootnote = profile.slug === 'dr-mossea' && profile.legalRole === 'manufacturer'
-  ? `${t.verify.role_manufacturer} — ${profile.name}`
-  : brandOwnerFootnote(lang, profile.brand, profile.name);
+const brandFootnote = brandOwnerFootnote(lang, profile.brand, profile.name);
 
 /* --ds-ink-auto: читаемый на белом и на фоне марки оттенок sky (T-20261201-132);
    совпадает с sky, если тот и так читается. Цвет текста везде берётся из --ds-ink. */
@@ -655,18 +671,18 @@ function monogram(name: string): string {
   </section>
 
   <!-- TERMS -->
-  {profileTerms.length > 0 && (
+  {(profileTerms.length > 0 || presentationOnly) && (
     <section class="sp-sec sp-sec--tint">
       <div class="wrap sp-narrow">
-        <span class="sp-lvl">{termsTitle}</span>
-        <dl class="sp-terms">
+        {!presentationOnly && <span class="sp-lvl">{termsTitle}</span>}
+        {profileTerms.length > 0 && <dl class="sp-terms">
           {profileTerms.map((row) => (
             <div class="sp-terms__row">
               <dt>{row.label}</dt>
               <dd>{row.value}</dd>
             </div>
           ))}
-        </dl>
+        </dl>}
         <div class="sp-terms__dls">
           {termsDoc && (
             <a class="sp-terms__dl" href={termsDoc.href} hreflang={termsDoc.lang} download>
@@ -776,8 +792,8 @@ function monogram(name: string): string {
         <a class="btn btn--primary btn--lg" href={anchorHref('ondemand', lang)}>{c.ui.cta_btn}</a>
       </div>
       {/* Один общий ярлычок вместо сноски из данных профиля (Антон, 01.12.2026).
-         Кроме неопубликованного черновика DR. MOSSEA: согласие компании не
-         подтверждено, заявлять его нельзя (T-20261223-018). */}
+         Кроме DR. MOSSEA: письменного согласия компании нет, заявлять его
+         нельзя (T-20261223-018, T-20261227-086). */}
       {profile.slug !== 'dr-mossea' && <p class="sp-consent sp-source-note">{profileSourceNote(lang)}</p>}
     </div>
   </section>
@@ -1248,7 +1264,26 @@ function monogram(name: string): string {
      two-column grid, leaving the second row half-empty (HQ 2026-12-27). */
   .sp[data-supplier='aoi'] .sp-lines { grid-template-columns: repeat(3, 1fr); }
   .sp[data-supplier='acfit'] .sp-line__shot { position: relative; display: block; }
+  /* Ugly Lab: the cream photo is portrait and spilled over the line title. */
+  .sp[data-supplier='ugly-lab'] .sp-line__shot { position: relative; overflow: hidden; }
+  .sp[data-supplier='ugly-lab'] .sp-line__shot img { position: absolute; inset: 7%; width: 86%; height: 86%; object-fit: contain; }
   .sp[data-supplier='acfit'] .sp-line__shot img { position: absolute; inset: 7%; width: 86%; height: 86%; object-fit: contain; }
+  /* DR. MOSSEA: three products, one routine — three equal columns with full packshots,
+     numbered because the order is the content. Red comes from the cross on the pack. */
+  .sp[data-supplier='dr-mossea'] .sp-logo img { width: 240px; height: auto; }
+  .sp[data-supplier='dr-mossea'] .sp-lines { grid-template-columns: repeat(3, minmax(0, 1fr)); counter-reset: step; }
+  .sp[data-supplier='dr-mossea'] .sp-line { counter-increment: step; min-width: 0; display: flex; flex-direction: column; border-radius: 6px; }
+  .sp[data-supplier='dr-mossea'] .sp-line__shot { position: relative; display: block; width: 100%; height: 230px; margin-bottom: 18px; border: 0; border-radius: 4px; background: var(--ds-bg); }
+  .sp[data-supplier='dr-mossea'] .sp-line__shot img { position: absolute; inset: 14px 0; width: 100%; height: calc(100% - 28px); object-fit: contain; mix-blend-mode: normal; }
+  .sp[data-supplier='dr-mossea'] .sp-line__nm::before { content: counter(step); display: block; width: 2rem; margin-bottom: 8px; border-bottom: 3px solid #d9201f; font-size: 1.5rem; line-height: 1.35; }
+  .sp[data-supplier='dr-mossea'] .sp-line__more { margin-top: auto; padding-top: 14px; }
+  .sp[data-supplier='dr-mossea'] .sp-tech { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .sp[data-supplier='dr-mossea'] .sp-catgrp__grid .sp-prod { flex: 1 0 200px; min-width: 0; }
+  .sp[data-supplier='dr-mossea'] .sp-visit__i { aspect-ratio: 4 / 5; }
+  @media (max-width: 820px) {
+    .sp[data-supplier='dr-mossea'] .sp-lines,
+    .sp[data-supplier='dr-mossea'] .sp-tech { grid-template-columns: minmax(0, 1fr); }
+  }
   .sp-line__ic { width: 40px; height: 40px; border-radius: 11px; display: grid; place-items: center; color: var(--ds-ink); background: color-mix(in srgb, var(--ds-sky) 12%, #fff); border: 1px solid color-mix(in srgb, var(--ds-sky) 26%, transparent); margin-bottom: 14px; }
   .sp-line__ic svg { width: 22px; height: 22px; }
   .sp-line__nm { font-size: 1.12rem; font-weight: 800; color: var(--ds-deep); letter-spacing: -0.01em; }

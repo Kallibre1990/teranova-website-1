@@ -12,8 +12,8 @@
     "facts": [
       "Marca propia LOOBEE junto a desarrollo, producción y exportación",
       "OEM, ODM y marca blanca bajo la marca del comprador",
-      "La certificación vegana cubre una parte de las referencias, no toda la línea",
-      "Pruebas dermatológicas y calificación Dermatest® EXCELLENT",
+      "Cuatro productos tienen el certificado vegano: Signal Light Cleansing Oil, Signal Light Cleansing Foam, Essence Tone-Up Sun Cream, Panthenolca Repair Mask",
+      "Signal Light Red Mask: probada dermatológicamente, calificación Dermatest® EXCELLENT",
       "Exportación a China y Estados Unidos; venta online en Taobao, Pinduoduo y TikTok Shop",
       "América Latina y América del Norte señaladas como mercados prioritarios"
     ],
@@ -27,11 +27,11 @@
     "lines": [
       {
         "name": "Panthenolca Repair",
-        "note": "La línea para piel sensible y barrera dañada. La fórmula se apoya en pantenol, TECA, PDRN y ceramida NP. Cinco productos cubren el ciclo completo: una limpiadora-mascarilla que se deja de uno a tres minutos y se aclara; un sérum de burbujas como booster tras el lavado; una bruma-crema que funciona también sobre el maquillaje; una crema PDRN densa con niacinamida para luminosidad y arrugas; y una mascarilla en tejido de bambú. Los productos superaron pruebas dermatológicas y pruebas en piel sensible."
+        "note": "La línea para piel sensible y barrera dañada. La fórmula se apoya en pantenol, TECA, PDRN y ceramida NP. Cinco productos cubren el ciclo completo: una limpiadora-mascarilla que se deja de uno a tres minutos y se aclara; un sérum de burbujas como booster tras el lavado; una bruma-crema que funciona también sobre el maquillaje; una crema PDRN densa con niacinamida para luminosidad y arrugas; y una mascarilla en tejido de bambú."
       },
       {
         "name": "Signal Light",
-        "note": "La línea diaria, seis productos. Limpieza en dos pasos: un aceite desmaquillante vegano con 50 % de aceite de girasol y una espuma de pH ligeramente ácido con ectoína, pantenol y centella. Protección solar tipo esencia SPF 50+ PA++++ con filtros minerales, con efecto tono unificado y sin velo blanco. Y tres mascarillas separadas por necesidad: RED para hidratación y calma, YELLOW para falta de luminosidad, GREEN para firmeza con colágeno hidrolizado; esta última está en preparación."
+        "note": "La línea diaria, cinco productos. Limpieza en dos pasos: un aceite desmaquillante vegano con 50 % de aceite de girasol y una espuma de pH ligeramente ácido con ectoína, pantenol y centella. Protección solar tipo esencia SPF 50+ PA++++ con filtros minerales, con efecto tono unificado. Y dos mascarillas separadas por necesidad: RED para hidratación y calma, y YELLOW para falta de luminosidad."
       }
     ],
     "tech": [
@@ -45,11 +45,11 @@
       },
       {
         "name": "Certificación vegana",
-        "note": "El sello vegano solo vale para las referencias que tienen el certificado. La Signal Light Red Mask no es un producto vegano."
+        "note": "Cuatro productos tienen el certificado vegano y llevan el sello: Signal Light Cleansing Oil, Signal Light Cleansing Foam, Essence Tone-Up Sun Cream y Panthenolca Repair Mask. Las demás fórmulas también son veganas, salvo la Signal Light Red Mask: no es un producto vegano."
       },
       {
         "name": "Ensayos",
-        "note": "Pruebas dermatológicas, calificación Dermatest® EXCELLENT y pruebas en piel sensible. Las copias de los informes se solicitan en la etapa de la operación."
+        "note": "La Signal Light Red Mask superó una prueba de parche en el laboratorio alemán Dermatest GmbH: 30 participantes con distintos tipos de piel, calificación Dermatest® EXCELLENT. La copia del informe se solicita en la etapa de la operación."
       },
       {
         "name": "Producción para otras marcas",
@@ -82,7 +82,7 @@
       },
       {
         "label": "Pedido mínimo",
-        "value": "El lote mínimo depende de la referencia y de la forma de colaboración, y lo confirma la empresa sobre una lista concreta."
+        "value": "Se admiten pedidos de prueba en pequeñas cantidades para quienes compran por primera vez. La cantidad puede acordarse según lo que el comprador necesite para probar su mercado."
       },
       {
         "label": "Cómo funciona",
@@ -95,15 +95,14 @@
     "catalog_notes": [
       "Panthenolca Repair PDRN Pack Cleanser: limpiadora-mascarilla que se aplica sobre piel seca antes del lavado, se deja de uno a tres minutos y se aclara. Pantenol, TECA y ceramida NP, con exfoliación suave, apta para uso diario.",
       "Panthenolca Repair Bubble Serum: sérum booster tras la limpieza. Pantenol en alta concentración con textura de burbujas, se acumula en capas hasta un acabado jugoso.",
-      "Panthenolca Repair Mist: híbrido de crema y bruma. Se pulveriza justo tras la limpieza y también sirve sobre el maquillaje. Pantenol, TECA y extracto de Centella asiatica.",
-      "Panthenolca Repair Cream: crema densa de doble función para luminosidad y arrugas. Niacinamida, probada dermatológicamente.",
-      "Panthenolca Repair Mask: mascarilla en tejido de bambú con buena adherencia. Pantenol, TECA y ceramida. Probada de baja irritación para piel sensible.",
+      "Panthenolca Repair Cream Mist: híbrido de crema y bruma. Se pulveriza justo tras la limpieza y también sirve sobre el maquillaje. Pantenol, TECA y extracto de Centella asiatica.",
+      "Panthenolca Repair Cream: crema densa de doble función para luminosidad y arrugas. Con niacinamida.",
+      "Panthenolca Repair Mask: mascarilla en tejido de bambú con buena adherencia. Pantenol, TECA y ceramida.",
       "Signal Light Cleansing Oil: aceite desmaquillante vegano con 50 % de aceite de girasol. Disuelve el maquillaje y se comporta con suavidad en el contorno de ojos. Aceites de semilla de té verde y jojoba.",
       "Signal Light Cleansing Foam: espuma de pH ligeramente ácido con siete componentes clave: ectoína, pantenol y extracto de Centella asiatica. Tensioactivos veganos, sin sensación de tirantez.",
-      "Signal Light Tone-up Sun Cream: protector solar tipo esencia SPF 50+ PA++++ con filtros minerales. Niacinamida, adenosina y tocoferol. Tono unificado sin velo blanco.",
+      "Essence Tone-Up Sun Cream: protector solar tipo esencia SPF 50+ PA++++ con filtros minerales. Niacinamida, adenosina y tocoferol.",
       "Signal Light RED Mask: mascarilla hidratante para momentos de rojeces y sequedad. Glicerina, trehalosa, ácido hialurónico, alantoína y betaglucano.",
-      "Signal Light YELLOW Mask: mascarilla para piel apagada. Pantenol, niacinamida, ácido hialurónico, tocoferol y extracto de fruto de espino amarillo.",
-      "Signal Light Green Mask: mascarilla de colágeno hidrolizado con trehalosa y ácido hialurónico. La fecha de lanzamiento de la versión GREEN COLLAGEN se comunicará por separado."
+      "Signal Light YELLOW Mask: mascarilla para piel apagada. Pantenol, niacinamida, ácido hialurónico, tocoferol y extracto de fruto de espino amarillo."
     ]
   },
   "ui": {
@@ -114,7 +113,7 @@
     "catalog_h": "Catálogo de productos",
     "tech_h": "Enfoque y fabricación",
     "products_h": "Productos",
-    "products_note": "Cuidado vegano para piel sensible en dos líneas. Panthenolca Repair: pantenol, TECA, PDRN y ceramida NP en una limpiadora-mascarilla, un sérum de burbujas, una bruma-crema, una crema y una mascarilla en tejido de bambú. Signal Light: aceite desmaquillante, espuma de pH ligeramente ácido, protector solar SPF 50+ PA++++ con efecto tono unificado y tres mascarillas por necesidad: hidratación, luminosidad, firmeza.",
+    "products_note": "Cuidado para piel sensible en dos líneas. Panthenolca Repair: pantenol, TECA, PDRN y ceramida NP en una limpiadora-mascarilla, un sérum de burbujas, una bruma-crema, una crema y una mascarilla en tejido de bambú. Signal Light: aceite desmaquillante, espuma de pH ligeramente ácido, protector solar SPF 50+ PA++++ con efecto tono unificado y dos mascarillas por necesidad: hidratación y luminosidad.",
     "formats_h": "Formatos de producto",
     "export_h": "Exportación y mercados",
     "terms_h": "Condiciones de cooperación",
@@ -127,6 +126,6 @@
     "more": "Abrir perfil →",
     "verified_suppliers": "Proveedores verificados",
     "certs_h": "Certificaciones y registros",
-    "certs_note": "Fórmula vegana, pruebas dermatológicas y calificación Dermatest® EXCELLENT, y pruebas en piel sensible. Las copias de los informes y certificados se solicitan en la etapa de la operación a través de Teranova. El sello vegano no cubre la Signal Light Red Mask."
+    "certs_note": "Certificado vegano: Signal Light Cleansing Oil, Signal Light Cleansing Foam, Essence Tone-Up Sun Cream, Panthenolca Repair Mask. Calificación Dermatest® EXCELLENT: Signal Light Red Mask, que no es un producto vegano. Las copias del informe y de los certificados se solicitan en la etapa de la operación a través de Teranova."
   }
 }

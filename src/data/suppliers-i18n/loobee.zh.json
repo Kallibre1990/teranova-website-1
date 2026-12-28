@@ -12,8 +12,8 @@
     "facts": [
       "自有品牌 LOOBEE，同时具备研发、生产与出口能力",
       "面向买家品牌的 OEM、ODM 与自有品牌服务",
-      "纯素认证覆盖部分单品，并非整条产品线",
-      "皮肤科测试与 Dermatest® EXCELLENT 评级",
+      "四款产品持有纯素认证：Signal Light Cleansing Oil、Signal Light Cleansing Foam、Essence Tone-Up Sun Cream、Panthenolca Repair Mask",
+      "Signal Light Red Mask：通过皮肤科测试，获 Dermatest® EXCELLENT 评级",
       "出口中国与美国；线上销售覆盖淘宝、拼多多、TikTok Shop",
       "将拉丁美洲与北美列为优先拓展市场"
     ],
@@ -27,11 +27,11 @@
     "lines": [
       {
         "name": "Panthenolca Repair",
-        "note": "面向敏感肌与受损屏障的产品线。配方以泛醇、TECA、PDRN 与神经酰胺 NP 为基础。五款产品覆盖完整流程：停留一到三分钟后冲洗的涂抹式洁面膜；洁面后作为导入的泡泡精华；可叠加在妆容之上的面霜喷雾；含烟酰胺、兼顾提亮与抗皱的厚质 PDRN 面霜；以及竹纤维面膜。产品已完成皮肤科测试与敏感肌测试。"
+        "note": "面向敏感肌与受损屏障的产品线。配方以泛醇、TECA、PDRN 与神经酰胺 NP 为基础。五款产品覆盖完整流程：停留一到三分钟后冲洗的涂抹式洁面膜；洁面后作为导入的泡泡精华；可叠加在妆容之上的面霜喷雾；含烟酰胺、兼顾提亮与抗皱的厚质 PDRN 面霜；以及竹纤维面膜。"
       },
       {
         "name": "Signal Light",
-        "note": "由六款产品组成的日常线。清洁分两步：含 50% 葵花籽油的纯素卸妆油，以及以依克多因、泛醇与积雪草为基础的弱酸性洁面泡沫。防晒为物理防晒剂的精华质地 SPF 50+ PA++++，提亮而不泛白。另有三款按需求划分的面膜：RED 补水舒缓，YELLOW 针对暗沉提亮，GREEN 以水解胶原蛋白做紧致；最后一款正在准备上市。"
+        "note": "由五款产品组成的日常线。清洁分两步：含 50% 葵花籽油的纯素卸妆油，以及以依克多因、泛醇与积雪草为基础的弱酸性洁面泡沫。防晒为物理防晒剂的精华质地 SPF 50+ PA++++，具有提亮效果。另有两款按需求划分的面膜：RED 补水舒缓，YELLOW 针对暗沉提亮。"
       }
     ],
     "tech": [
@@ -45,11 +45,11 @@
       },
       {
         "name": "纯素认证",
-        "note": "纯素标识仅适用于已取得认证的单品。Signal Light Red Mask 并非纯素产品。"
+        "note": "持有纯素认证并使用纯素标识的产品有四款：Signal Light Cleansing Oil、Signal Light Cleansing Foam、Essence Tone-Up Sun Cream 与 Panthenolca Repair Mask。其余配方同样为纯素，唯一例外是 Signal Light Red Mask，它并非纯素产品。"
       },
       {
         "name": "检测",
-        "note": "皮肤科测试、Dermatest® EXCELLENT 评级与敏感肌测试。报告副本在交易阶段索取。"
+        "note": "Signal Light Red Mask 在德国实验室 Dermatest GmbH 通过斑贴测试：30 名不同肤质的受试者，获 Dermatest® EXCELLENT 评级。报告副本在交易阶段索取。"
       },
       {
         "name": "为他人品牌生产",
@@ -82,7 +82,7 @@
       },
       {
         "label": "最小订量",
-        "value": "最小批量取决于品项与合作形式，由公司针对具体清单确认。"
+        "value": "首次采购的买家可以下小批量测试订单，具体数量可根据买家的市场测试需求协商。"
       },
       {
         "label": "流程",
@@ -95,15 +95,14 @@
     "catalog_notes": [
       "Panthenolca Repair PDRN Pack Cleanser —— 涂抹式洁面膜：洁面前涂于干燥肌肤，停留一到三分钟后冲洗。泛醇、TECA 与神经酰胺 NP，附带温和去角质，适合每日使用。",
       "Panthenolca Repair Bubble Serum —— 洁面后的导入精华。高浓度泛醇，泡泡质地，可叠加至水润光泽。",
-      "Panthenolca Repair Mist —— 面霜与喷雾的混合形态。洁面后即可喷用，也可叠加在妆容之上。泛醇、TECA 与积雪草提取物。",
-      "Panthenolca Repair Cream —— 兼顾提亮与抗皱的厚质双效面霜。含烟酰胺，通过皮肤科测试。",
-      "Panthenolca Repair Mask —— 贴合度良好的竹纤维面膜。泛醇、TECA 与神经酰胺。已通过敏感肌低刺激测试。",
+      "Panthenolca Repair Cream Mist —— 面霜与喷雾的混合形态。洁面后即可喷用，也可叠加在妆容之上。泛醇、TECA 与积雪草提取物。",
+      "Panthenolca Repair Cream —— 兼顾提亮与抗皱的厚质双效面霜。含烟酰胺。",
+      "Panthenolca Repair Mask —— 贴合度良好的竹纤维面膜。泛醇、TECA 与神经酰胺。",
       "Signal Light Cleansing Oil —— 含 50% 葵花籽油的纯素卸妆油。溶解彩妆，眼周使用亦温和。含绿茶籽油与荷荷巴油。",
       "Signal Light Cleansing Foam —— 以依克多因、泛醇与积雪草提取物等七种核心成分构成的弱酸性洁面泡沫。纯素表面活性剂，洗后不紧绷。",
-      "Signal Light Tone-up Sun Cream —— 物理防晒剂的精华质地 SPF 50+ PA++++ 防晒。含烟酰胺、腺苷与生育酚。提亮不泛白。",
+      "Essence Tone-Up Sun Cream —— 物理防晒剂的精华质地 SPF 50+ PA++++ 防晒。含烟酰胺、腺苷与生育酚。",
       "Signal Light RED Mask —— 针对泛红与干燥时刻的补水面膜。甘油、海藻糖、透明质酸、尿囊素与β-葡聚糖。",
-      "Signal Light YELLOW Mask —— 针对暗沉肌肤的面膜。泛醇、烟酰胺、透明质酸、生育酚与沙棘果提取物。",
-      "Signal Light Green Mask —— 以水解胶原蛋白搭配海藻糖与透明质酸的胶原面膜。GREEN COLLAGEN 版本的上市日期将由公司另行告知。"
+      "Signal Light YELLOW Mask —— 针对暗沉肌肤的面膜。泛醇、烟酰胺、透明质酸、生育酚与沙棘果提取物。"
     ]
   },
   "ui": {
@@ -114,7 +113,7 @@
     "catalog_h": "产品目录",
     "tech_h": "方法与生产",
     "products_h": "产品",
-    "products_note": "面向敏感肌的纯素护肤，分为两条产品线。Panthenolca Repair —— 泛醇、TECA、PDRN 与神经酰胺 NP：涂抹式洁面膜、泡泡精华、面霜喷雾、面霜和竹纤维面膜。Signal Light —— 卸妆油、弱酸性洁面泡沫、SPF 50+ PA++++ 提亮防晒，以及按需求划分的三款面膜：补水、提亮、紧致。",
+    "products_note": "面向敏感肌的护肤，分为两条产品线。Panthenolca Repair —— 泛醇、TECA、PDRN 与神经酰胺 NP：涂抹式洁面膜、泡泡精华、面霜喷雾、面霜和竹纤维面膜。Signal Light —— 卸妆油、弱酸性洁面泡沫、SPF 50+ PA++++ 提亮防晒，以及按需求划分的两款面膜：补水与提亮。",
     "formats_h": "产品规格",
     "export_h": "出口与市场",
     "terms_h": "合作条款",
@@ -127,6 +126,6 @@
     "more": "查看简介 →",
     "verified_suppliers": "已核实供应商",
     "certs_h": "认证与注册",
-    "certs_note": "纯素配方、皮肤科测试与 Dermatest® EXCELLENT 评级、敏感肌测试。报告与证书副本在交易阶段通过 Teranova 索取。纯素标识不适用于 Signal Light Red Mask。"
+    "certs_note": "纯素认证：Signal Light Cleansing Oil、Signal Light Cleansing Foam、Essence Tone-Up Sun Cream、Panthenolca Repair Mask。Dermatest® EXCELLENT 评级：Signal Light Red Mask（该面膜并非纯素产品）。报告与证书副本在交易阶段通过 Teranova 索取。"
   }
 }

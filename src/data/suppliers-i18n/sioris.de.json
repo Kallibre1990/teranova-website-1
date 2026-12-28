@@ -9,12 +9,12 @@
     ],
     "facts": [
       "Seoul, Korea: Heimat der Marke SIORIS",
-      "COSMOS ORGANIC zertifiziert seit 2026",
-      "Bei The Vegan Society registriert: keine Zutaten tierischen Ursprungs, keine Tierversuche",
+      "Ein Teil des Sortiments ist COSMOS-zertifiziert, je nach Produkt ORGANIC oder NATURAL; das Zertifikat gilt bis Mai 2027. Cleanse Me Softly, Let Me Refresh und My Soft Grain sind nicht erfasst",
+      "Das Siegel der Vegan Society gilt für einen Teil des Sortiments. Enriched By Nature Cream, Back To My Memories Hand Cream, More Than Lip Balm und Lipsafer Color Balm tragen es nicht",
       "Mitglied bei 1% For The Planet: Jedes Jahr gehen 1 % des Umsatzes an Umweltorganisationen",
       "Registrierungen: CPNP, SCPN, MoCRA",
       "Zutaten von Bio-Höfen seit 2017",
-      "Über 20 % Bio-Zutaten und über 95 % Rohstoffe natürlichen Ursprungs"
+      "Der Bio-Anteil der COSMOS-zertifizierten Produkte liegt zwischen 3 % und 95,5 %; insgesamt sind über 95 % der Rohstoffe natürlichen Ursprungs"
     ],
     "channels": [
       "Importeure und Distributoren",
@@ -73,7 +73,7 @@
     ],
     "consentNote": "SIORIS hat am 1. Dezember 2026 der Veröffentlichung des eigenen Profils auf der Teranova-Website zugestimmt.",
     "seoTitle": "SIORIS — Bio-Hautpflege aus Korea · Teranova",
-    "seoDesc": "SIORIS: Bio-Hautpflege mit saisonalen koreanischen Zutaten. COSMOS ORGANIC, The Vegan Society, 1% For The Planet. Konditionen auf Anfrage über Teranova."
+    "seoDesc": "SIORIS: Bio-Hautpflege mit saisonalen koreanischen Zutaten. COSMOS-zertifizierte Produkte, 1% For The Planet. Konditionen auf Anfrage über Teranova."
   },
   "ui": {
     "profile_sup": "Lieferantenprofil",
@@ -93,8 +93,8 @@
     "cta_btn": "Über Teranova kontaktieren",
     "more": "Profil öffnen →",
     "verified_suppliers": "Geprüfte Lieferanten",
-    "certs_h": "Zertifizierungen",
-    "certs_note": "",
+    "certs_h": "Zertifizierungen und Registrierungen",
+    "certs_note": "COSMOS und The Vegan Society gelten für einzelne Produkte des Sortiments, nicht für die gesamte Marke. CPNP, SCPN und MoCRA sind Registrierungen, keine Zertifizierungen.",
     "products_h": "Produkte",
     "products_note": ""
   }

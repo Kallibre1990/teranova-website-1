@@ -100,7 +100,6 @@ export const ko: UIDict = {
     sup: '카탈로그',
     title: '한국에서 공급하는 분야',
     sub: '카탈로그는 이미 검증된 항목입니다. 없는 것은 맞춤 소싱으로 찾습니다. 상용·승용·특수 차량은 별도 분야이며, 승용차는 취급하지 않습니다.',
-    demo_note: '카탈로그는 준비 중이며 현재 일부 데이터는 데모용입니다.',
     more: '자세히 보기',
     groups: [
       { key: 'marine', name: '선박 용품', blurb: '선박·조선소 전반 공급.', items: ['엔진 및 부품', '데크 장비', '프로펠러·러더·스러스터', '항법 및 통신', '구명 및 소방', '도료 및 코팅'] },
@@ -248,7 +247,7 @@ export const ko: UIDict = {
     },
     catalog: {
       title: '분야 카탈로그',
-      sub: '한국 소싱 7개 분야. 분야를 열면 세부 분야와 검증된 공급업체가 보입니다. 카탈로그는 준비 중이며 일부 카드는 데모 샘플입니다.',
+      sub: '한국 소싱 7개 분야. 분야를 열면 세부 분야와 검증된 공급업체가 보입니다.',
       view: '공급업체 보기',
     },
     group: {
@@ -520,7 +519,7 @@ export const ko: UIDict = {
     loc: '한국',
     joint_brand: 'Teranova Group — AIA Group Ltd와 Teranova Group Ltd의 공동 브랜드.',
     disclaimer:
-      '카탈로그는 준비 중이며 일부 데이터는 데모용입니다. 가격은 참고용이며 청약이 아닙니다. Teranova Group은 검증된 파트너를 통해 거래를 조율·지원하며 제조사가 아닙니다.',
+      '가격은 참고용이며 청약이 아닙니다. Teranova Group은 검증된 파트너를 통해 거래를 조율·지원하며 제조사가 아닙니다.',
     rights: '© 2025 Teranova Group',
     marine_title: '또 다른 사업',
     marine_name: 'Teranova Marine',

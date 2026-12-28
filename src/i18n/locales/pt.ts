@@ -108,7 +108,6 @@ export const pt: UIDict = {
     sup: 'Catálogo',
     title: 'O que fornecemos da Coreia',
     sub: 'O catálogo é o que já verificamos. O que não está nele — buscamos sob demanda. Veículos comerciais, de passageiros e especiais são uma frente à parte; automóveis de passeio estão fora do escopo.',
-    demo_note: 'O catálogo está em preenchimento — parte dos dados é, no momento, demonstrativa.',
     more: 'Saiba mais',
     groups: [
       { key: 'marine', name: 'Suprimento naval', blurb: 'Suprimento completo para navios e estaleiros.', items: ['motores e peças de reposição', 'equipamentos de convés', 'hélices, lemes, propulsores', 'navegação e comunicações', 'salvatagem e combate a incêndio', 'tintas e revestimentos'] },
@@ -261,7 +260,7 @@ export const pt: UIDict = {
     },
     catalog: {
       title: 'Catálogo de frentes',
-      sub: 'Sete frentes de sourcing da Coreia. Abra uma frente para ver os subnichos e os fornecedores verificados. O catálogo está em preenchimento — alguns cards são amostras demonstrativas.',
+      sub: 'Sete frentes de sourcing da Coreia. Abra uma frente para ver os subnichos e os fornecedores verificados.',
       view: 'Ver fornecedores',
     },
     group: {
@@ -533,7 +532,7 @@ export const pt: UIDict = {
     loc: 'Coreia',
     joint_brand: 'Teranova Group — marca conjunta de AIA Group Ltd e Teranova Group Ltd.',
     disclaimer:
-      'O catálogo está em preenchimento; parte dos dados é demonstrativa. Os preços são orientativos e não constituem oferta. A Teranova Group coordena e acompanha as operações por meio de parceiros de confiança e não é fabricante.',
+      'Os preços são orientativos e não constituem oferta. A Teranova Group coordena e acompanha as operações por meio de parceiros de confiança e não é fabricante.',
     rights: '© 2025 Teranova Group',
     marine_title: 'Outra frente',
     marine_name: 'Teranova Marine',

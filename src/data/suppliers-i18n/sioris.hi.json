@@ -9,12 +9,12 @@
     ],
     "facts": [
       "सियोल, कोरिया — SIORIS ब्रांड का जन्मस्थान",
-      "2026 से COSMOS ORGANIC प्रमाणित",
-      "The Vegan Society में पंजीकृत: पशु-स्रोत वाली सामग्री नहीं, पशुओं पर परीक्षण नहीं",
+      "कुछ उत्पाद COSMOS-प्रमाणित हैं, उत्पाद के अनुसार ORGANIC या NATURAL; प्रमाणपत्र मई 2027 तक मान्य है। Cleanse Me Softly, Let Me Refresh और My Soft Grain इसमें शामिल नहीं हैं",
+      "The Vegan Society का चिह्न कुछ उत्पादों पर लागू होता है। Enriched By Nature Cream, Back To My Memories Hand Cream, More Than Lip Balm और Lipsafer Color Balm पर यह चिह्न नहीं है",
       "1% For The Planet की सदस्य: हर साल राजस्व का 1% पर्यावरण संगठनों को दान",
       "पंजीकरण: CPNP, SCPN, MoCRA",
       "2017 से ऑर्गेनिक खेतों से सामग्री की खरीद",
-      "20% से अधिक ऑर्गेनिक सामग्री और 95% से अधिक प्राकृतिक स्रोत वाला कच्चा माल"
+      "COSMOS-प्रमाणित उत्पादों में ऑर्गेनिक सामग्री का अनुपात 3% से 95.5% तक है; कुल मिलाकर 95% से अधिक कच्चा माल प्राकृतिक स्रोत का है"
     ],
     "channels": [
       "आयातक और वितरक",
@@ -73,7 +73,7 @@
     ],
     "consentNote": "SIORIS ने 1 दिसंबर 2026 को Teranova वेबसाइट पर अपनी प्रोफ़ाइल प्रकाशित करने की अनुमति दी।",
     "seoTitle": "SIORIS — कोरिया का ऑर्गेनिक स्किनकेयर · Teranova",
-    "seoDesc": "SIORIS: मौसमी कोरियाई सामग्रियों से बना ऑर्गेनिक स्किनकेयर। COSMOS ORGANIC, The Vegan Society, 1% For The Planet। शर्तें अनुरोध पर Teranova के माध्यम से।"
+    "seoDesc": "SIORIS: मौसमी कोरियाई सामग्रियों से बना ऑर्गेनिक स्किनकेयर। COSMOS-प्रमाणित उत्पाद, 1% For The Planet। शर्तें अनुरोध पर Teranova के माध्यम से।"
   },
   "ui": {
     "profile_sup": "आपूर्तिकर्ता प्रोफ़ाइल",
@@ -93,8 +93,8 @@
     "cta_btn": "Teranova के माध्यम से संपर्क करें",
     "more": "प्रोफ़ाइल खोलें →",
     "verified_suppliers": "सत्यापित आपूर्तिकर्ता",
-    "certs_h": "प्रमाणन",
-    "certs_note": "",
+    "certs_h": "प्रमाणन और पंजीकरण",
+    "certs_note": "COSMOS और The Vegan Society पूरे ब्रांड पर नहीं, बल्कि रेंज के कुछ विशिष्ट उत्पादों पर लागू होते हैं। CPNP, SCPN और MoCRA प्रमाणन नहीं, पंजीकरण हैं।",
     "products_h": "उत्पाद",
     "products_note": ""
   }

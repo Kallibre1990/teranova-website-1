@@ -79,7 +79,6 @@ const it: DeepPartial<UIDict> = {
     sup: "Catalogo",
     title: "Cosa forniamo dalla Corea",
     sub: "Il catalogo è ciò che abbiamo già verificato. Ciò che non c'è — lo cerchiamo su richiesta. I veicoli commerciali, passeggeri e speciali sono una direzione a parte; le auto per privati sono fuori ambito.",
-    demo_note: "Il catalogo è in fase di popolamento — al momento alcuni dati sono dimostrativi.",
     more: "Scopri di più",
     groups: [
       { key: "marine", name: "Forniture navali", blurb: "Fornitura completa per navi e cantieri navali.", items: ["motori e ricambi", "attrezzature di coperta", "eliche, timoni, propulsori", "navigazione e comunicazioni", "salvataggio e antincendio", "vernici e rivestimenti"] },
@@ -200,7 +199,7 @@ const it: DeepPartial<UIDict> = {
     },
     catalog: {
       title: "Catalogo delle direzioni",
-      sub: "Sette direzioni di sourcing dalla Corea. Aprite una direzione per vedere le sotto-nicchie e i fornitori verificati. Il catalogo è in fase di popolamento — alcune schede sono campioni dimostrativi.",
+      sub: "Sette direzioni di sourcing dalla Corea. Aprite una direzione per vedere le sotto-nicchie e i fornitori verificati.",
       view: "Vedi i fornitori",
     },
     group: {
@@ -471,7 +470,7 @@ const it: DeepPartial<UIDict> = {
     loc: "Corea",
     joint_brand: "Teranova Group — marchio congiunto di AIA Group Ltd e Teranova Group Ltd.",
     disclaimer:
-      "Il catalogo è in fase di popolamento; alcuni dati sono dimostrativi. I prezzi sono indicativi e non costituiscono un'offerta. Teranova Group coordina e segue le trattative tramite partner di fiducia e non è un produttore.",
+      "I prezzi sono indicativi e non costituiscono un'offerta. Teranova Group coordina e segue le trattative tramite partner di fiducia e non è un produttore.",
     rights: "© 2025 Teranova Group",
   },
 

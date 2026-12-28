@@ -353,7 +353,7 @@ const SUPPLIERS = [
     basis: 'EXW Korea', noPrice: true,
     colors: { deep: '#1f5f45', sky: '#3e9b72', bg: '#edf6f1', line: '#dbe9e1' },
     pres: true,
-    certs: ['Vegan', 'Dermatest® EXCELLENT'],
+    certs: ['Dermatest® EXCELLENT · Signal Light Red Mask'],
   },
   {
     /* noPrice — экспортный прайс TeamPass пометки «конфиденциально» не несёт,
@@ -633,7 +633,7 @@ const SUPPLIERS = [
     basis: 'B2B · terms on request', noPrice: true, catalogOnly: true,
     colors: { deep: '#153650', sky: '#5FA0C9', bg: '#EEF5FA', line: '#D9E6EC' },
     pres: true,
-    certs: ['FDA (USA)', 'PIF (EU)', 'BPOM (Indonesia)', 'MFDS-certified PGA ingredient (Korea)'],
+    certs: ['FDA (USA)', 'PIF (Taiwan)', 'BPOM (Indonesia)', 'MFDS-certified PGA ingredient (Korea)'],
   },
   {
     /* Jelly Ko: written consent from Lauren Lee, 24.11.2026. The wholesale price
@@ -686,6 +686,24 @@ const SUPPLIERS = [
        from those images rather than the plain name/volume table (T-20261107-056). */
     catalogPhotos: true,
     certs: ['EU CPNP', 'FDA MoCRA', 'KR Patent 10-2991658'],
+  },
+  {
+    /* Ugly Lab: письменное согласие на профиль от 02.12.2026. Цен, MOQ и условий
+       сотрудничества марка не присылала — собираем только презентацию (noTerms). */
+    id: 'ugly-lab', json: 'ugly-lab', supplier: 'Ugly Lab', brand: 'Ugly Lab',
+    basis: '', noPrice: true, noTerms: true,
+    colors: { deep: '#3a2a28', sky: '#e8b9b0', accent: '#d8576a', bg: '#fdf6f3' },
+    pres: true,
+    certs: [],
+  },
+  {
+    /* DR. MOSSEA: условия и цены марка показывать не разрешила — только презентация. */
+    id: 'dr-mossea', json: 'dr-mossea', supplier: 'NOVAGELAB Co., Ltd.', brand: 'DR. MOSSEA',
+    basis: '', noPrice: true, noTerms: true, compactTech: true, productPages: true,
+    logo: '/img/suppliers/dr-mossea/logo.png',
+    colors: { deep: '#1b1f52', sky: '#a9c3e6', accent: '#4a6ea9', bg: '#eff4fb' },
+    pres: true,
+    certs: [],
   },
 ];
 
@@ -987,12 +1005,23 @@ function linesWithPhotos(cfg, lines) {
   });
 }
 
+/* Страницы продуктов презентации берутся из того же файла, что и страницы сайта. */
+function productPagesOf(cfg, lang) {
+  const all = JSON.parse(fs.readFileSync(path.join(DATA, `${cfg.json}.lines.json`), 'utf8'));
+  return all.map((x) => {
+    const t = x.i18n[lang];
+    return { name: x.lineName, tagline: t.tagline, about: t.about, ...t.product,
+      inci: x.product.inci, abs: path.join(ROOT, 'public', x.product.photo.replace(/^\//, '')) };
+  });
+}
+
 function presData(cfg, lang) {
   const c = currentContent(cfg, lang), u = currentUI(cfg, lang);
   return {
     tagline: c.tagline, descriptor: c.descriptor, about: c.about, facts: c.facts, lines: linesWithPhotos(cfg, c.lines),
     tech: c.tech, formats: c.formats, exportNote: c.exportNote, certs: cfg.certs,
     catalogNotes: c.catalog_notes || [],
+    products: cfg.productPages ? productPagesOf(cfg, lang) : [],
     certs_note: u.certs_note || '', ui: { certs_h: 'Certifications', ...u },
   };
 }
@@ -1162,8 +1191,11 @@ for (const cfg of targets) {
     : JSON.parse(fs.readFileSync(path.join(DATA, `${cfg.json}.price.json`), 'utf8'));
   process.stdout.write(`\n${cfg.id}:`);
   for (const lang of LANGS) {
-    await toPDF(termsHTML(cfg, lang), path.join(OUT, `${cfg.id}-terms-${lang}.pdf`));
-    n += 1;
+    /* noTerms — марка не прислала условий: файла условий не должно быть вовсе. */
+    if (!cfg.noTerms) {
+      await toPDF(termsHTML(cfg, lang), path.join(OUT, `${cfg.id}-terms-${lang}.pdf`));
+      n += 1;
+    }
     if (cfg.catalogOnly) {
       await toPDF(catalogHTML(cfg, lang, catalogOf(cfg, lang) || []), path.join(OUT, `${cfg.id}-catalog-${lang}.pdf`));
       n += 1;

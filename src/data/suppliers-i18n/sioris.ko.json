@@ -9,12 +9,12 @@
     ],
     "facts": [
       "대한민국 서울 — SIORIS 브랜드의 고향",
-      "2026년부터 COSMOS ORGANIC 인증",
-      "The Vegan Society 등록: 동물 유래 성분 및 동물실험 없음",
+      "일부 제품이 COSMOS 인증(제품에 따라 ORGANIC 또는 NATURAL)을 받았으며, 인증서는 2027년 5월까지 유효합니다. Cleanse Me Softly, Let Me Refresh, My Soft Grain은 포함되지 않습니다",
+      "The Vegan Society 마크는 일부 제품에만 적용됩니다. Enriched By Nature Cream, Back To My Memories Hand Cream, More Than Lip Balm, Lipsafer Color Balm에는 해당 마크가 없습니다",
       "1% For The Planet 회원: 매년 매출의 1%를 환경 단체에 기부",
       "등록: CPNP, SCPN, MoCRA",
       "2017년부터 유기농 농장에서 원료 구매",
-      "유기농 성분 20% 초과, 천연 유래 원료 95% 초과"
+      "COSMOS 인증 제품의 유기농 성분 비율은 3%~95.5%이며, 전체 원료의 95% 이상이 천연 유래입니다"
     ],
     "channels": [
       "수입사 및 유통사",
@@ -73,7 +73,7 @@
     ],
     "consentNote": "SIORIS는 2026년 12월 1일 Teranova 웹사이트에 자사 프로필을 게재하는 것에 동의했습니다.",
     "seoTitle": "SIORIS — 한국 유기농 스킨케어 · Teranova",
-    "seoDesc": "SIORIS: 제철 한국 원료로 만든 유기농 스킨케어. COSMOS ORGANIC, The Vegan Society, 1% For The Planet. 조건은 Teranova를 통해 문의하세요."
+    "seoDesc": "SIORIS: 제철 한국 원료로 만든 유기농 스킨케어. COSMOS 인증 제품, 1% For The Planet. 조건은 Teranova를 통해 문의하세요."
   },
   "ui": {
     "profile_sup": "공급업체 프로필",
@@ -93,8 +93,8 @@
     "cta_btn": "Teranova를 통해 문의",
     "more": "프로필 열기 →",
     "verified_suppliers": "검증된 공급업체",
-    "certs_h": "인증",
-    "certs_note": "",
+    "certs_h": "인증 및 등록",
+    "certs_note": "COSMOS와 The Vegan Society는 브랜드 전체가 아닌 일부 제품에 해당합니다. CPNP, SCPN, MoCRA는 인증이 아닌 등록입니다.",
     "products_h": "제품",
     "products_note": ""
   }

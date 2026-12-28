@@ -4,9 +4,12 @@ import Base from '../../layouts/Base.astro';
 import BlogPostView from '../../components/pages/BlogPost.astro';
 import { posts, postContent, type BlogPost } from '../../data/blog';
 import { blogPostJsonLd } from '../../data/jsonld';
+import { pageLocaleCodes } from '../../i18n/locale-policy.mjs';
 
 export function getStaticPaths() {
-  return posts.map((post) => ({ params: { post: post.slug }, props: { post } }));
+  return posts
+    .filter((post) => (pageLocaleCodes(`/blog/${post.slug}`) as string[]).includes('ru'))
+    .map((post) => ({ params: { post: post.slug }, props: { post } }));
 }
 
 const lang = 'ru' as const;

@@ -1,25 +1,70 @@
 [
- {
-  "line": "Jinjung",
-  "items": [
-   {
-    "name": "Jinjung Foaming Cleanser",
-    "img": "/img/suppliers/dr-mossea/products/jinjung-foaming-cleanser.jpg",
-    "volume": "150 ml",
-    "certs": []
-   },
-   {
-    "name": "Jinjung Balance Toner",
-    "img": "/img/suppliers/dr-mossea/products/jinjung-balance-toner.jpg",
-    "volume": "300 ml",
-    "certs": []
-   },
-   {
-    "name": "Jinjung Balance Cream",
-    "img": "/img/suppliers/dr-mossea/products/jinjung-balance-cream.jpg",
-    "volume": "150 ml",
-    "certs": []
-   }
-  ]
- }
+  {
+    "line": "Jinjung",
+    "items": [
+      {
+        "name": "Jinjung Foaming Cleanser",
+        "img": "/img/suppliers/dr-mossea/products/jinjung-foaming-cleanser.jpg",
+        "volume": "150 ml",
+        "volumeI18n": {
+          "ru": "150 мл",
+          "ko": "150 ml",
+          "zh": "150 毫升",
+          "ja": "150 ml",
+          "it": "150 ml",
+          "de": "150 ml",
+          "fr": "150 ml",
+          "tr": "150 ml",
+          "es": "150 ml",
+          "pt": "150 ml",
+          "he": "150 מ״ל",
+          "hi": "150 मिली",
+          "ar": "150 مل"
+        },
+        "certs": []
+      },
+      {
+        "name": "Jinjung Balance Toner",
+        "img": "/img/suppliers/dr-mossea/products/jinjung-balance-toner.jpg",
+        "volume": "300 ml",
+        "volumeI18n": {
+          "ru": "300 мл",
+          "ko": "300 ml",
+          "zh": "300 毫升",
+          "ja": "300 ml",
+          "it": "300 ml",
+          "de": "300 ml",
+          "fr": "300 ml",
+          "tr": "300 ml",
+          "es": "300 ml",
+          "pt": "300 ml",
+          "he": "300 מ״ל",
+          "hi": "300 मिली",
+          "ar": "300 مل"
+        },
+        "certs": []
+      },
+      {
+        "name": "Jinjung Balance Cream",
+        "img": "/img/suppliers/dr-mossea/products/jinjung-balance-cream.jpg",
+        "volume": "150 ml",
+        "volumeI18n": {
+          "ru": "150 мл",
+          "ko": "150 ml",
+          "zh": "150 毫升",
+          "ja": "150 ml",
+          "it": "150 ml",
+          "de": "150 ml",
+          "fr": "150 ml",
+          "tr": "150 ml",
+          "es": "150 ml",
+          "pt": "150 ml",
+          "he": "150 מ״ל",
+          "hi": "150 मिली",
+          "ar": "150 مل"
+        },
+        "certs": []
+      }
+    ]
+  }
 ]

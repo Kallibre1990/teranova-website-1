@@ -81,7 +81,6 @@ const es: DeepPartial<UIDict> = {
     sup: "Catálogo",
     title: "Lo que suministramos desde Corea",
     sub: "El catálogo es lo que ya hemos verificado. Lo que no está, lo buscamos bajo pedido. Los vehículos comerciales, de pasajeros y especiales son una línea aparte; los automóviles de consumo quedan fuera de nuestro alcance.",
-    demo_note: "El catálogo se está completando — algunos datos se muestran actualmente a modo de demostración.",
     more: "Saber más",
     groups: [
       { key: "marine", name: "Suministro naval", blurb: "Suministro completo para buques y astilleros.", items: ["motores y repuestos", "equipos de cubierta", "hélices, timones, propulsores", "navegación y comunicaciones", "salvamento y contraincendios", "pinturas y revestimientos"] },
@@ -237,7 +236,7 @@ const es: DeepPartial<UIDict> = {
     },
     catalog: {
       title: "Catálogo de áreas",
-      sub: "Siete áreas de aprovisionamiento desde Corea. Abra un área para ver los subnichos y los proveedores verificados. El catálogo se está completando: algunas fichas son muestras de demostración.",
+      sub: "Siete áreas de aprovisionamiento desde Corea. Abra un área para ver los subnichos y los proveedores verificados.",
       view: "Ver proveedores",
     },
     group: {
@@ -508,7 +507,7 @@ const es: DeepPartial<UIDict> = {
     loc: "Corea",
     joint_brand: "Teranova Group — marca conjunta de AIA Group Ltd y Teranova Group Ltd.",
     disclaimer:
-      "El catálogo se está completando; algunos datos son de demostración. Los precios son orientativos y no constituyen una oferta. Teranova Group coordina y acompaña las operaciones a través de socios de confianza y no es un fabricante.",
+      "Los precios son orientativos y no constituyen una oferta. Teranova Group coordina y acompaña las operaciones a través de socios de confianza y no es un fabricante.",
     rights: "© 2025 Teranova Group",
   },
 

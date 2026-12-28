@@ -5,7 +5,6 @@
     "origin": "Güney Kore",
     "about": [
       "Ugly Lab (어글리랩), Koreli bir el ve yüz bakımı markasıdır, \"eller için nazik bir laboratuvar\".",
-      "Marka, Onggijonggi (주식회사 옹기종기) tarafından yönetilir; sahibi Kim Ae-bun (JIN AIFEN, Jennifer Kim) adına kayıtlıdır.",
       "LovelyJoi Blossom Bubble serisi, 250 ml'lik köpüklü bir el sabunudur: pompa, köpüğü elde kalan bir çiçek şekline dönüştürür. Seride çilek, şeftali çiçeği, kiraz çiçeği ve bebek pudrası kokuları ile bir yedek (refill) formatı bulunur.",
       "Yangban Gat-Cat serisi, kompakt bir seyahat tüpünde, geleneksel Kore gat şapkası takan kedi şeklinde bir anahtarlık figürüyle gelen 30 g'lık vegan, durulanarak kullanılan bir el bakım ürünüdür. Kokusu nektarin ve sedir ağacıdır.",
       "Seri ayrıca ton eşitleme ve kırışıklık bakımı için niasinamid, Purple Complex H ve JEJU 4 Complex içeren 40 g'lık bir yüz kremi olan Botanical Mela Spot Cream'i de içerir."
@@ -16,17 +15,38 @@
       "Yangban Gat-Cat: 30 g vegan durulanan el bakım ürünü (Wash Off Hand Treatment), nektarin ve sedir ağacı kokusu",
       "Botanical Mela Spot Cream 40 g: niasinamid, Purple Complex H, JEJU 4 Complex"
     ],
-    "channels": ["Teranova üzerinden uluslararası B2B tedarik"],
+    "channels": [
+      "Teranova üzerinden uluslararası B2B tedarik"
+    ],
     "lines": [
-      {"name": "LovelyJoi Blossom Bubble", "note": "Köpüklü el sabunu, 250 ml. Pompa, köpüğü elde bir çiçek şekline sokar. Kokular: çilek, şeftali çiçeği, kiraz çiçeği, bebek pudrası; bir yedek (refill) formatı da mevcuttur."},
-      {"name": "Yangban Gat-Cat", "note": "Vegan durulanan el bakım ürünü (Wash Off Hand Treatment), 30 g, nektarin ve sedir ağacı kokusu. Geleneksel Kore gat şapkası takan kedi şeklinde anahtarlık figürlü, kompakt bir seyahat tüpü."},
-      {"name": "Botanical Mela Spot Cream", "note": "Ton eşitleme ve kırışıklık bakımı için 40 g'lık yüz kremi. Etken bileşenler: niasinamid, Purple Complex H, JEJU 4 Complex."}
+      {
+        "name": "LovelyJoi Blossom Bubble",
+        "note": "Köpüklü el sabunu, 250 ml. Pompa, köpüğü elde bir çiçek şekline sokar. Kokular: çilek, şeftali çiçeği, kiraz çiçeği, bebek pudrası; bir yedek (refill) formatı da mevcuttur."
+      },
+      {
+        "name": "Yangban Gat-Cat",
+        "note": "Vegan durulanan el bakım ürünü (Wash Off Hand Treatment), 30 g, nektarin ve sedir ağacı kokusu. Geleneksel Kore gat şapkası takan kedi şeklinde anahtarlık figürlü, kompakt bir seyahat tüpü."
+      },
+      {
+        "name": "Botanical Mela Spot Cream",
+        "note": "Ton eşitleme ve kırışıklık bakımı için 40 g'lık yüz kremi. Etken bileşenler: niasinamid, Purple Complex H, JEJU 4 Complex."
+      }
     ],
     "tech": [
-      {"name": "Çiçek baskılı pompa", "note": "LovelyJoi Blossom Bubble pompası, köpüğü elde kalan bir çiçek şekline dönüştürür — \"elde çiçek baskısı\" (Flower stamp on hand) etkisi."},
-      {"name": "Seyahat anahtarlık formatı", "note": "Yangban Gat-Cat Butter Hand Treatment, kedi şeklinde bir anahtarlık figürüyle gelen, taşımaya uygun kompakt 30 g'lık bir tüpte sunulur."}
+      {
+        "name": "Çiçek baskılı pompa",
+        "note": "LovelyJoi Blossom Bubble pompası, köpüğü elde kalan bir çiçek şekline dönüştürür — \"elde çiçek baskısı\" (Flower stamp on hand) etkisi."
+      },
+      {
+        "name": "Seyahat anahtarlık formatı",
+        "note": "Yangban Gat-Cat Butter Hand Treatment, kedi şeklinde bir anahtarlık figürüyle gelen, taşımaya uygun kompakt 30 g'lık bir tüpte sunulur."
+      }
     ],
-    "formats": ["Köpük el sabunu", "Durulanan el bakım ürünü", "Yüz kremi"],
+    "formats": [
+      "Köpük el sabunu",
+      "Durulanan el bakım ürünü",
+      "Yüz kremi"
+    ],
     "exportNote": "Ticari koşullar, Teranova aracılığıyla alıcılarla görüşülür.",
     "consentNote": "Profilin yayımlanmasına onay 2 Aralık 2026'da alınmıştır.",
     "catalog_notes": [

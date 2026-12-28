@@ -79,7 +79,6 @@ const zh: DeepPartial<UIDict> = {
     sup: "产品目录",
     title: "我们从韩国供应什么",
     sub: "目录中所列均为我们已核验的内容。目录中没有的——我们按需为您寻源。商用车、客运车辆与特种车辆为独立方向；乘用车（私家车）不在业务范围内。",
-    demo_note: "目录正在完善中——目前部分数据用于演示。",
     more: "了解更多",
     groups: [
       { key: "marine", name: "船舶补给", blurb: "为船舶与船厂提供全面补给。", items: ["发动机与备件", "甲板设备", "螺旋桨、舵、推进器", "导航与通信", "救生与消防", "涂料与涂层"] },
@@ -200,7 +199,7 @@ const zh: DeepPartial<UIDict> = {
     },
     catalog: {
       title: "业务方向目录",
-      sub: "来自韩国的七大寻源方向。打开任一方向，即可查看细分领域与经核验的供应商。目录正在完善中——部分卡片为演示样例。",
+      sub: "来自韩国的七大寻源方向。打开任一方向，即可查看细分领域与经核验的供应商。",
       view: "查看供应商",
     },
     group: {
@@ -471,7 +470,7 @@ const zh: DeepPartial<UIDict> = {
     loc: "韩国",
     joint_brand: "Teranova Group — AIA Group Ltd 与 Teranova Group Ltd 的联合品牌。",
     disclaimer:
-      "目录正在完善中；部分数据用于演示。价格仅供参考，不构成要约。Teranova Group 通过可信赖的合作伙伴协调并支持交易，本身并非制造商。",
+      "价格仅供参考，不构成要约。Teranova Group 通过可信赖的合作伙伴协调并支持交易，本身并非制造商。",
     rights: "© 2025 Teranova Group",
   },
 

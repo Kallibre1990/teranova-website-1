@@ -9,12 +9,12 @@
     ],
     "facts": [
       "Seúl, Corea: hogar de la marca SIORIS",
-      "Certificada COSMOS ORGANIC desde 2026",
-      "Registrada en The Vegan Society: sin ingredientes de origen animal ni pruebas en animales",
+      "Parte de la gama cuenta con certificación COSMOS, ORGANIC o NATURAL según el producto; el certificado es válido hasta mayo de 2027. Cleanse Me Softly, Let Me Refresh y My Soft Grain no están incluidos",
+      "El sello de The Vegan Society se aplica a parte de la gama. Enriched By Nature Cream, Back To My Memories Hand Cream, More Than Lip Balm y Lipsafer Color Balm no lo llevan",
       "Miembro de 1% For The Planet: cada año el 1 % de los ingresos se dona a organizaciones ambientales",
       "Registros: CPNP, SCPN, MoCRA",
       "Ingredientes comprados a granjas orgánicas desde 2017",
-      "Más del 20 % de ingredientes orgánicos y más del 95 % de materias primas de origen natural"
+      "En los productos con certificación COSMOS, la proporción de ingredientes orgánicos va del 3 % al 95,5 %; en conjunto, más del 95 % de las materias primas son de origen natural"
     ],
     "channels": [
       "Importadores y distribuidores",
@@ -73,7 +73,7 @@
     ],
     "consentNote": "SIORIS autorizó el 1 de diciembre de 2026 la publicación de su perfil en el sitio web de Teranova.",
     "seoTitle": "SIORIS — cuidado orgánico de la piel de Corea · Teranova",
-    "seoDesc": "SIORIS: cuidado orgánico con ingredientes coreanos de temporada. COSMOS ORGANIC, The Vegan Society, 1% For The Planet. Condiciones bajo petición a través de Teranova."
+    "seoDesc": "SIORIS: cuidado orgánico con ingredientes coreanos de temporada. Productos con certificación COSMOS, 1% For The Planet. Condiciones bajo petición a través de Teranova."
   },
   "ui": {
     "profile_sup": "Perfil de proveedor",
@@ -93,8 +93,8 @@
     "cta_btn": "Contactar a través de Teranova",
     "more": "Abrir perfil →",
     "verified_suppliers": "Proveedores verificados",
-    "certs_h": "Certificaciones",
-    "certs_note": "",
+    "certs_h": "Certificaciones y registros",
+    "certs_note": "COSMOS y The Vegan Society se aplican a productos concretos de la gama, no a toda la marca. CPNP, SCPN y MoCRA son registros, no certificaciones.",
     "products_h": "Productos",
     "products_note": ""
   }

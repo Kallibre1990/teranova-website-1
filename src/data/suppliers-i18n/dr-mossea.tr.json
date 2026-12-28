@@ -1,62 +1,117 @@
 {
   "content": {
-    "tagline": "Hassas, reaktif cilt için yatıştırıcı derma bakımı",
-    "descriptor": "DR. MOSSEA, hassas ciltler için Güney Koreli yatıştırıcı derma bakımı markası, Jinjung serisi, 3 SKU",
+    "tagline": "Yoğunluktan önce istikrar",
+    "descriptor": "Hassas ciltler için Kore dermokozmetik cilt bakımı: tek bir Jinjung serisinde temizleyici, tonik ve krem",
     "origin": "Kore",
     "about": [
-      "DR. MOSSEA, Güney Koreli bir derma bakım markasıdır; Jinjung serisi, hassas ve reaktif cildi sakinleştiren bir köpük temizleyici, balance tonik ve balance kremden oluşur."
+      "DR. MOSSEA, cildin hassaslaştığı an için geliştirilmiş Koreli bir dermokozmetik markasıdır. Çıkış noktası, hassas cildin sürekli tekrarlayan bir örüntüsüydü: yıkamadan sonra gerginlik, kızarıklık ve uzun sürmeyen bir sakinlik.",
+      "Marka buna daha güçlü içeriklerle değil, daha dengeli bir yapıyla yanıt verir. Temizlik betain türü yüzey aktif maddelere dayanır, sakinleştirici baz centella, houttuynia ve pantenolü bir araya getirir; aşırı peelingin yerini nazik bir düzenleme alır.",
+      "Felsefesi üç sözcüğe sığar: Yoğunluktan önce istikrar. DR. MOSSEA, cildi hızla değiştirmek yerine istikrarlı biçimde desteklemeyi tercih eder. Sakinlik bir an değil, bir yöndür."
     ],
     "facts": [
-      "Güney Koreli yatıştırıcı derma bakımı markası DR. MOSSEA",
-      "Jinjung serisinde 3 SKU: köpük temizleyici, balance tonik ve balance krem"
+      "Kokusuz üç ürün",
+      "Tek seri: Jinjung",
+      "Her formülde centella, houttuynia ve pantenol",
+      "Tam içerik listeleri yayımlanmıştır"
     ],
     "channels": [
       "Kozmetik ithalatçıları ve distribütörleri",
-      "Perakende zincirleri, mağazalar ve güzellik pop-up'ları",
-      "Online pazar yerleri ve e-ticaret markaları",
-      "Eczane ve dermokozmetik perakende"
+      "Eczaneler ve dermokozmetik mağazaları",
+      "Güzellik perakende zincirleri ve büyük mağazalar",
+      "Çevrimiçi mağazalar ve pazar yeri platformları"
     ],
     "lines": [
       {
-        "name": "Dr. MOSSEA Jinjung — yatıştırıcı derma bakımı",
-        "note": "Yatıştırıcı bir derma bakımı alt serisi: hassas, reaktif cildi sakinleştirmek için köpük temizleyici, balance tonik ve balance krem."
+        "name": "Jinjung Foaming Cleanser",
+        "note": "Hafif asidik köpük, ovalamadan fazla yağı ve kirleri temizler."
+      },
+      {
+        "name": "Jinjung Balance Toner",
+        "note": "Sulu yapılı tonik, temizlikten sonra cildi yatıştırır ve nemlendirir. Pamukla uygulanan kısa süreli bir maske olarak da kullanılır."
+      },
+      {
+        "name": "Jinjung Balance Cream",
+        "note": "Seramid NP içeren bir bariyer kremi rutini tamamlar ve nemin korunmasına yardımcı olur."
       }
     ],
     "tech": [
       {
-        "name": "Dr. MOSSEA Jinjung — yatıştırıcı derma bakımı",
-        "note": "Yatıştırıcı bir derma bakımı alt serisi: hassas, reaktif cildi sakinleştirmek için köpük temizleyici, balance tonik ve balance krem. Üretim detayları ve olası özelleştirmeler, Teranova üzerinden anlaşma aşamasında teyit edilir."
+        "name": "Nazik bir temizlik bazı",
+        "note": "Lauril betain ve desil glukozit ince ve yoğun bir köpük oluşturur. Temizleyici %0,5 salisilik asit içerir ve hafif asidiktir."
+      },
+      {
+        "name": "Tüm seride tek bir sakinleştirici baz",
+        "note": "Centella asiatica, houttuynia (Houttuynia cordata) ve pantenol üç üründe de bulunur; böylece her adım bir öncekinin devamı olur."
+      },
+      {
+        "name": "Son adımda bariyer bakımı",
+        "note": "Krem, seramid NP ve fitosfingosini alantoin ve Lactobacillus fermentiyle bir araya getirir."
       }
     ],
     "formats": [
-      "Köpük temizleyici, 150 ml",
-      "Tonik, 300 ml",
-      "Krem, 150 ml"
+      "Köpük temizleyici, 150 ml pompalı şişe",
+      "Tonik, 300 ml şişe",
+      "Krem, 150 ml tüp"
     ],
-    "exportNote": "DR. MOSSEA markasının ihracat pazarları ve tescil durumu, Teranova üzerinden anlaşma aşamasında teyit edilir.",
+    "exportNote": "Teranova, DR. MOSSEA ürünlerine ilişkin talepleri koordine eder: numuneler, toptan fiyatlar ve ürün belgeleri. Ülkeyi, ihtiyaç duyduğunuz ürünleri ve yaklaşık miktarı bize bildirin; talebi markaya iletelim.",
     "catalog_notes": [
-      "Nazik, yatıştırıcı temizlik için bir Jinjung köpük temizleyici.",
-      "Hassas cildi sakinleştirip yeniden dengelemek için bir Jinjung balance tonik.",
-      "Yatıştırıcı günlük nem için bir Jinjung balance krem."
+      "Kuru ve hassas cildin günlük temizliği için. İnce ve yoğun köpük.",
+      "Kuru veya hassas ciltler için; parlak görünüp kuru hisseden cilt de dahil. Yapışkan his bırakmadan emilir.",
+      "Hassas cilde sahip gençler ve yetişkinler için. Kolay yayılan yumuşak krem."
     ],
-    "seoTitle": "DR. MOSSEA — yatıştırıcı derma bakımı · Teranova",
-    "seoDesc": "DR. MOSSEA — hassas ciltler için Güney Koreli yatıştırıcı derma bakımı markası: Jinjung serisinin temizleyicisi, toniği ve kremi."
+    "faq": [
+      {
+        "q": "DR. MOSSEA hangi cilt tipi için geliştirilmiştir?",
+        "a": "Jinjung serisi hassas ve kuru cilt için tasarlanmıştır. Tonik, parlak görünüp içten kuru hisseden cilde de uygundur; krem ise gençler ve yetişkinler içindir."
+      },
+      {
+        "q": "Ürünler hangi sırayla kullanılır?",
+        "a": "Önce köpük temizleyici, sonra tonik, en son krem. Tonik birkaç hafif kat halinde uygulanabilir; krem çok kuru bölgelerde üst üste sürülebilir."
+      },
+      {
+        "q": "Ürünler koku içerir mi?",
+        "a": "Üç ürün de kokusuzdur. Tam içerik listesi her ürünün sayfasında verilmiştir."
+      },
+      {
+        "q": "Numune sipariş edebilir miyim?",
+        "a": "Teranova üzerinden bir talep gönderin ve ürünleri ile teslimat ülkesini belirtin. Numune koşullarını marka ile netleştirip size yanıt vereceğiz."
+      }
+    ],
+    "seoTitle": "DR. MOSSEA: hassas cilt için Kore cilt bakımı · Teranova",
+    "seoDesc": "DR. MOSSEA, Kore dermokozmetik cilt bakımı markası: hassas cilt için Jinjung serisinden köpük temizleyici, tonik ve krem; tam içerik listesiyle."
   },
   "ui": {
     "profile_sup": "Tedarikçi profili",
-    "about_h": "Şirket hakkında",
-    "for_whom": "Kimler için:",
-    "lines_h": "Ürün serileri",
+    "about_h": "Marka hakkında",
+    "for_whom": "Kimler için uygun:",
+    "lines_h": "Üç adımlı bir rutin",
     "catalog_h": "Ürün kataloğu",
-    "tech_h": "Yaklaşım ve üretim",
-    "products_h": "Ürünler",
+    "tech_h": "Formüller nasıl kurgulanmıştır",
+    "products_h": "Ambalaj ve doku",
+    "products_note": "Beyaz ambalaj, üzerinde ürün adı bulunan lacivert bir bant ve kırmızı bir artı simgesi: üç ürün tek bir set olarak kolayca tanınır. Temizleyici pompalı şişede, tonik şişede, krem ise tüpte sunulur.",
     "formats_h": "Ürün formatları",
-    "export_h": "İhracat ve pazarlar",
-    "cta_h": "Bu tedarikçiyle ilgileniyor musunuz?",
-    "cta_d": "İletişime geçin — Teranova, ilk temastan teslimata kadar müzakereleri, durum tespitini ve anlaşma desteğini düzenler.",
-    "cta_btn": "Teranova aracılığıyla iletişime geçin",
-    "more": "Profili aç →",
+    "export_h": "Numuneler ve siparişler",
+    "gallery_h": "Ürün fotoğrafları",
+    "faq_h": "Sorular ve yanıtlar",
+    "pres_btn": "Sunumu indirin (PDF)",
+    "cta_h": "DR. MOSSEA ilginizi çekti mi?",
+    "cta_d": "Bizimle iletişime geçin. Teranova, ilk temastan teslimata kadar görüşmeleri, doğrulamayı ve anlaşma desteğini organize eder.",
+    "cta_btn": "Teranova üzerinden iletişime geçin",
+    "more": "Ürün sayfasını açın →",
     "verified_suppliers": "Doğrulanmış tedarikçiler",
-    "products_note": "DR. MOSSEA yatıştırıcı derma bakımı, Jinjung serisi: hassas, reaktif cildi sakinleştiren köpük temizleyici, balance tonik ve balance krem."
+    "product": {
+      "step": "Adım",
+      "volume": "Hacim",
+      "skin": "Cilt tipi",
+      "texture": "Doku",
+      "pack": "Ambalaj",
+      "purpose": "Ne işe yarar",
+      "actives": "Başlıca içerikler",
+      "howto": "Kullanım şekli",
+      "inci": "Tam içerik listesi (INCI)",
+      "caution": "Önlemler",
+      "photos": "Fotoğraflar",
+      "routine": "Tüm rutin"
+    }
   }
 }
