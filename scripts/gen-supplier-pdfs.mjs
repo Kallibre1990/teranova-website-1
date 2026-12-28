@@ -23,6 +23,7 @@ import { spawn, spawnSync } from 'node:child_process';
 import { build } from 'esbuild';
 import { pdfOwnerNote } from './supplier-pdf-disclosure.mjs';
 import { deckHTML } from './pres-deck.mjs';
+import { supplierHiddenLocales } from '../src/i18n/locale-policy.mjs';
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
@@ -707,8 +708,9 @@ const SUPPLIERS = [
   },
   {
     /* TONEVER: цены по запросу (noPrice) — только презентация и условия.
-       ru/ja сняты с публикации (T-20261223-005), PDF для них не собираются:
-       PDF_LANGS ограничивает прогон 12 публичными языками (T-20261227-059). */
+       ru/ja сняты с публикации (T-20261223-005): generator filters them out
+       via supplierHiddenLocales for every run, with or without PDF_LANGS
+       (T-20261227-059, codex review). */
     id: 'tonever', json: 'tonever', supplier: 'TONEVER', brand: 'TONEVER',
     basis: '', noPrice: true,
     colors: { deep: '#2d2821', sky: '#bfab8b', accent: '#675132', bg: '#fcf8f0', line: '#e7e1d4' },
@@ -1199,8 +1201,14 @@ for (const cfg of targets) {
   const priceLines = cfg.noPrice
     ? null
     : JSON.parse(fs.readFileSync(path.join(DATA, `${cfg.json}.price.json`), 'utf8'));
+  /* supplierHiddenLocales (src/i18n/locale-policy.mjs) is the single source of
+     truth for locales a supplier is withdrawn from (T-20261223-005): enforced
+     here so the generator itself never writes ru/ja for tonever, regardless of
+     PDF_LANGS or a future full run without it (codex review, T-20261227-059). */
+  const hidden = supplierHiddenLocales[cfg.id] || [];
+  const cfgLangs = LANGS.filter((lang) => !hidden.includes(lang));
   process.stdout.write(`\n${cfg.id}:`);
-  for (const lang of LANGS) {
+  for (const lang of cfgLangs) {
     /* noTerms — марка не прислала условий: файла условий не должно быть вовсе. */
     if (!cfg.noTerms) {
       await toPDF(termsHTML(cfg, lang), path.join(OUT, `${cfg.id}-terms-${lang}.pdf`));
