@@ -83,11 +83,23 @@ export const toneverItems = [
   { slug: 'aurora-serum', name: 'AURORA SERUM' },
 ];
 
+// T-20261227-058: AURORA SERUM has no release date yet (brochure shows a
+// placeholder silhouette, not a photograph) — a separate, clearly labelled
+// group keeps it out of the regular catalog grid until TONEVER confirms sale.
+const toneverComingSoonLabel = {
+  ru: 'Coming soon', en: 'Coming soon', ko: '출시 예정', zh: '即将推出', ja: 'Coming soon',
+  it: 'In arrivo', de: 'Demnächst', fr: 'Bientôt disponible', tr: 'Yakında geliyor',
+  es: 'Próximamente', pt: 'Em breve', he: 'בקרוב', hi: 'जल्द आने वाला', ar: 'قريبًا',
+};
+
 export const toneverProfile: SupplierProfile = {
   slug: 'tonever', name: 'TONEVER', brand: 'TONEVER', category: 'cosmetics', country: 'kr',
   status: 'provided', voice: 'premium',
   brandColors: { deep: 'oklch(28% 0.015 75)', sky: 'oklch(75% 0.05 80)', accent: 'oklch(45% 0.055 75)', bg: 'oklch(98% 0.012 85)' },
-  catalog: [{ line: 'TONEVER', items: toneverItems }],
+  catalog: [
+    { line: 'TONEVER', items: toneverItems.slice(0, -1) },
+    { line: 'Coming soon', lineI18n: toneverComingSoonLabel, items: toneverItems.slice(-1) },
+  ],
   i18n: translations,
 };
 
