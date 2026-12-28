@@ -705,6 +705,16 @@ const SUPPLIERS = [
     pres: true,
     certs: [],
   },
+  {
+    /* TONEVER: цены по запросу (noPrice) — только презентация и условия.
+       ru/ja сняты с публикации (T-20261223-005), PDF для них не собираются:
+       PDF_LANGS ограничивает прогон 12 публичными языками (T-20261227-059). */
+    id: 'tonever', json: 'tonever', supplier: 'TONEVER', brand: 'TONEVER',
+    basis: '', noPrice: true,
+    colors: { deep: '#2d2821', sky: '#bfab8b', accent: '#675132', bg: '#fcf8f0', line: '#e7e1d4' },
+    pres: true,
+    certs: [],
+  },
 ];
 
 /* Price-sheet headings per language. 9 langs are the exact strings from the existing
