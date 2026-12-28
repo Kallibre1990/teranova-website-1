@@ -45,7 +45,10 @@ const translations = Object.fromEntries(publicLocaleCodes.map((lang) => {
   return [lang, {
     ...payload.content,
     about: [...payload.content.about.slice(0, 3), extension.profileIntro, ...payload.content.about.slice(3)],
-    lines,
+    // T-20261227-058: this block duplicated the PRODUCT CATALOG section below
+    // (same 9 items, same notes) word for word; keep the notes for that
+    // section via catalog_notes and drop the redundant "lines" listing.
+    lines: [],
     catalog_notes: lines.map((line) => line.note),
     tech: extension.tech.map((item) => ({ name: item.title, note: item.note })),
     ui: { ...payload.ui, tech_note: extension.ingredientsNote },
@@ -54,8 +57,23 @@ const translations = Object.fromEntries(publicLocaleCodes.map((lang) => {
 
 export const toneverItems = [
   { slug: 'the-pamin', name: 'THE PAMIN', volume: tonever2026.en.products['the-pamin'].format, volumeI18n: Object.fromEntries(publicLocaleCodes.map((lang) => [lang, tonever2026[lang as Lang].products['the-pamin'].format])), img: '/img/suppliers/tonever/the-pamin.png', actives: ['Human Adipocyte Conditioned Media Extract', 'Sodium DNA', 'Hydrolyzed Collagen', 'Niacinamide', 'Madecassoside', 'Panthenol', 'Ceramide NP'] },
-  { slug: 'lumilook', name: 'LUMILOOK', volume: '7 ml + 7 ml', img: '/img/suppliers/tonever/lumilook.png' },
-  { slug: 'rebelook', name: 'REBELOOK', img: '/img/suppliers/tonever/rebelook.png' },
+  { slug: 'lumilook', name: 'LUMILOOK', volume: '10 × 7 ml + 10 × 7 ml', img: '/img/suppliers/tonever/lumilook.png' },
+  { slug: 'rebelook', name: 'REBELOOK', volume: "Special Set: 10 vials = 10 treatments", volumeI18n: {
+    ru: "Special Set: 10 vials = 10 treatments",
+    en: "Special Set: 10 vials = 10 treatments",
+    ko: "스페셜 세트: 바이알 10개 = 10회 시술분",
+    zh: "特别套装：10支安瓿 = 10次护理",
+    ja: "Special Set: 10 vials = 10 treatments",
+    it: "Special Set: 10 fiale = 10 trattamenti",
+    de: "Special Set: 10 Ampullen = 10 Anwendungen",
+    fr: "Coffret Special Set : 10 ampoules = 10 soins",
+    tr: "Özel Set: 10 ampul = 10 uygulama",
+    es: "Special Set: 10 ampollas = 10 tratamientos",
+    pt: "Special Set: 10 ampolas = 10 tratamentos",
+    he: "Special Set: 10 אמפולות = 10 טיפולים",
+    hi: "स्पेशल सेट: 10 शीशियाँ = 10 उपचार",
+    ar: "المجموعة الخاصة: 10 أمبولات = 10 جلسات",
+  }, img: '/img/suppliers/tonever/rebelook.png' },
   { slug: 'ready-booster', name: 'READY BOOSTER', volume: '200 ml', img: '/img/suppliers/tonever/ready-booster.png' },
   { slug: 'axis-ampoule', name: 'AXIS AMPOULE', volume: '100 ml', img: '/img/suppliers/tonever/axis-ampoule.png' },
   { slug: '72k-film-ampoule', name: '72K FILM AMPOULE', volume: '50 ml', img: '/img/suppliers/tonever/72k-film-ampoule.png' },

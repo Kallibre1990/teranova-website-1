@@ -46,12 +46,20 @@
       },
       {
         "name": "AURORA SERUM",
-        "note": "AURORA SERUM es un sérum con colágeno hidrolizado para el cuidado hidratante. También contiene agua de hojas de centella, componentes de centella y extracto de hojas de aloe."
+        "note": "AURORA SERUM es un sérum con colágeno hidrolizado para el cuidado hidratante. También contiene agua de hojas de centella, componentes de centella y extracto de hojas de aloe. TONEVER todavía no ha lanzado este producto a la venta."
       }
     ],
     "tech": [],
-    "formats": [],
-    "exportNote": "Para nuestros socios, ofrecemos programas de cuidado profesional, formación, protocolos de aplicación y desarrollo del surtido. Las conversaciones sobre productos concretos, documentación y suministro se realizan a través de Teranova. La composición, el etiquetado y las alegaciones permitidas se comprueban para el mercado correspondiente.",
+    "formats": [
+      "Sistemas de ampollas liofilizadas de dos componentes",
+      "Programas en ampollas de dos pasos secuenciales",
+      "Tónico en espuma",
+      "Ampollas con pipeta",
+      "Ampolla filmógena",
+      "Cremas",
+      "Crema de acabado"
+    ],
+    "exportNote": "TONEVER trabaja con Teranova en la verificación, las negociaciones y el acompañamiento de las operaciones con compradores internacionales, desde la primera consulta hasta la entrega. Las fórmulas, el etiquetado y las declaraciones del producto se comprueban conforme a los requisitos del mercado de destino antes de confirmar un pedido.",
     "consentNote": "Los materiales fueron proporcionados por TONEVER y se utilizan con el consentimiento de la empresa. Teranova atiende las consultas de colaboración.",
     "catalog_notes": [
       "Sistema profesional compuesto por Black Signature liofilizado y Black Enhancer líquido. Es un cuidado intensivo de la hidratación, la firmeza y el aspecto de la piel. El componente seco viene en un vial de 500 mg y el líquido en uno de 7 ml; el conjunto consta de tres pares de viales.",

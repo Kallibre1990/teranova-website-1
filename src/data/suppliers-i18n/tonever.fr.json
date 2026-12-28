@@ -46,12 +46,20 @@
       },
       {
         "name": "AURORA SERUM",
-        "note": "AURORA SERUM est un sérum contenant Hydrolyzed Collagen destiné au soin hydratant. Il contient aussi de l’eau de feuilles de centella, des composants de centella et de l’extrait de feuilles d’aloès."
+        "note": "AURORA SERUM est un sérum contenant Hydrolyzed Collagen destiné au soin hydratant. Il contient aussi de l’eau de feuilles de centella, des composants de centella et de l’extrait de feuilles d’aloès. TONEVER n'a pas encore lancé ce produit à la vente."
       }
     ],
     "tech": [],
-    "formats": [],
-    "exportNote": "Nous proposons à nos partenaires des programmes de soins professionnels, des formations, des protocoles d’application et le développement de notre gamme. Les échanges concernant les produits, les documents et les livraisons passent par Teranova. La composition, l’étiquetage et les allégations autorisées sont vérifiés pour le marché concerné.",
+    "formats": [
+      "Systèmes d'ampoules lyophilisées à deux composants",
+      "Programmes en ampoules en deux étapes séquentielles",
+      "Lotion tonique moussante",
+      "Ampoules à pipette",
+      "Ampoule filmogène",
+      "Crèmes",
+      "Crème de finition"
+    ],
+    "exportNote": "TONEVER travaille avec Teranova pour la vérification, les négociations et l'accompagnement des transactions avec les acheteurs internationaux, du premier contact à la livraison. Les formules, l'étiquetage et les allégations produit sont vérifiés par rapport aux exigences du marché de destination avant la confirmation d'une commande.",
     "consentNote": "Les documents ont été fournis par TONEVER et sont utilisés avec son accord. Teranova prend en charge les demandes de collaboration.",
     "catalog_notes": [
       "Un système professionnel associant Black Signature lyophilisé et Black Enhancer liquide. C’est un soin intensif pour l’hydratation, la fermeté et l’apparence de la peau. Le composant sec est présenté dans un flacon de 500 mg et le composant liquide dans un flacon de 7 ml ; le coffret comprend trois paires de flacons.",

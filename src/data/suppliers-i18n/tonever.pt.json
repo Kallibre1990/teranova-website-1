@@ -46,12 +46,20 @@
       },
       {
         "name": "AURORA SERUM",
-        "note": "AURORA SERUM é um sérum com colágeno hidrolisado para cuidados de hidratação. Também contém água de folhas de centella, componentes de centella e extrato de folhas de aloe."
+        "note": "AURORA SERUM é um sérum com colágeno hidrolisado para cuidados de hidratação. Também contém água de folhas de centella, componentes de centella e extrato de folhas de aloe. A TONEVER ainda não lançou este produto para venda."
       }
     ],
     "tech": [],
-    "formats": [],
-    "exportNote": "Para parceiros, oferecemos programas de cuidados profissionais, treinamento, protocolos de aplicação e desenvolvimento do portfólio. As conversas sobre produtos específicos, documentos e fornecimento são conduzidas por meio da Teranova. A composição, a rotulagem e as alegações permitidas sobre os produtos são verificadas para o mercado correspondente.",
+    "formats": [
+      "Sistemas de ampolas liofilizadas de dois componentes",
+      "Programas em ampolas de duas etapas sequenciais",
+      "Tônico em espuma",
+      "Ampolas com conta-gotas",
+      "Ampola formadora de filme",
+      "Cremes",
+      "Creme de acabamento"
+    ],
+    "exportNote": "A TONEVER trabalha com a Teranova na verificação, nas negociações e no apoio às transações com compradores internacionais, desde o primeiro contato até a entrega. Fórmulas, rotulagem e alegações do produto são verificadas de acordo com os requisitos do mercado de destino antes da confirmação de um pedido.",
     "consentNote": "Os materiais foram fornecidos pela TONEVER e são utilizados com o consentimento da empresa. A Teranova atende às consultas de colaboração.",
     "catalog_notes": [
       "Sistema profissional que combina Black Signature liofilizado e Black Enhancer líquido. É um cuidado intensivo da hidratação, da firmeza e da aparência da pele. O componente seco vem em um frasco de 500 mg e o líquido em um frasco de 7 ml; o conjunto tem três pares de frascos.",

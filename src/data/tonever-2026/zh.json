@@ -11,7 +11,7 @@
     "the-pamin": {
       "format": "Black Signature：500 mg 干燥组分；Black Enhancer：7 ml 液体组分",
       "about": [
-        "THE PAMIN 由冻干的 Black Signature 和液态 Black Enhancer 组成。Black Signature 标注的 500 mg 是干燥内容物的质量；Black Enhancer 含有 7 ml 液体。这是两种不同的计量方式，并非单瓶或整套产品的容量。",
+        "THE PAMIN 由冻干的 Black Signature 和液态 Black Enhancer 组成。Black Signature 标注的 500 mg 是干燥内容物的质量；Black Enhancer 含有 7 ml 液体。套装由三对瓶组成：3瓶 Black Signature 和 3瓶 Black Enhancer。",
         "Black Signature 列出的成分包括 Human Adipocyte Conditioned Media Extract、Sodium DNA（PDRN）、水解胶原、SH-Oligopeptide-1、Acetyl Hexapeptide-8 和 Palmitoyl Tetrapeptide-7。另列有烟酰胺、羟基积雪草苷、泛醇、Ceramide NP、甘油和丁二醇。",
         "Black Enhancer 含有红没药醇、补骨脂酚、透明质酸类成分、银耳、乳酸钠、九肽复合物、腺苷和 Anemarrhena 根提取物。这是主要成分列表。",
         "涂抹前，将全部 Black Enhancer 倒入 Black Signature，装上随附的锥形瓶盖，摇匀后使用。使用顺序为爽肤水之后、面霜之前。混合后的产品建议冷藏，并尽可能在一周内用完。"
@@ -29,7 +29,7 @@
     "ready-booster": {
       "format": "按压泵式泡沫爽肤水，200 ml",
       "about": [
-        "Repair Ready Toner De Rose Bubble Booster 是一款 200 ml 按压泵式泡沫爽肤水。玫瑰花水与泡沫质地构成其特点，用于洁面后的第一步护理。",
+        "Repair Ready Toner De Rose Bubble Booster 是一款 200 ml 按压泵式泡沫爽肤水。玫瑰花水与泡沫质地构成其特点，用于洁面后的第一步护理。TONEVER 将该产品归类为兼具美白与抗皱护理的双重功效居家护理产品。",
         "配方列有烟酰胺、腺苷、AQUA TECA 1000T、COOLIF、BIO Marine Summer、BIORAN EX Infla Care 和 CeraPlex 5。AQUA TECA 包含积雪草、羟基积雪草苷、羟基积雪草酸、积雪草苷和积雪草酸。CeraPlex 5 列有神经酰胺 NP、EOP、NS、AS 和 AP。",
         "保湿成分组包括 HYAL 11、羟乙基脲、甜菜碱、Saccharide Isomerate、泛醇和尿囊素。配方中还列有肽复合物 Matrixyl 3000。",
         "植物类成分包括 Melia azadirachta 的花和叶、Coccinia 与茄子的果实、姜黄根、芦荟花、圣罗勒叶以及 Corallina officinalis。按压泵头两至三次，将产品涂于肌肤，以手掌轻轻按压至吸收，再使用下一步产品。"
@@ -38,7 +38,7 @@
     "72k-film-ampoule": {
       "format": "成膜安瓶，50 ml",
       "about": [
-        "72K FILM AMPOULE 是一款 50 ml 家居护理产品，采用成膜质地。72K 属于产品名称，并不表示效果持续时间或黄金含量。",
+        "72K FILM AMPOULE 是一款 50 ml 家居护理产品，采用成膜质地。72K 是产品名称的一部分。TONEVER 将该产品归类为兼具美白与抗皱护理的双重功效居家护理产品。",
         "配方列有 Abelmoschus manihot 花提取物、薰衣草水、氨甲环酸、木槿、烟酰胺和腺苷。CENTELLA QUATRO 包含积雪草苷、羟基积雪草苷、羟基积雪草酸和积雪草酸；另列有甘草酸二钾。",
         "保湿成分组包括透明质酸钠、水解透明质酸、甜菜碱、银耳、泛醇、芦荟叶提取物和尿囊素。肽类成分中列有 Dipeptide Diaminobutyroyl Benzylamide Diacetate。",
         "使用爽肤水后，将产品涂于面部；干燥部位可再叠加一层。我们的 FAQ 介绍了每日使用方式，包括化妆前使用。爽肤水与安瓶分别用于不同护理步骤。"
@@ -49,6 +49,6 @@
     {"slug": "tonever-the-pamin-two-components", "title": "THE PAMIN：护理前混合的双组分系统", "excerpt": "了解 500 mg Black Signature 与 7 ml Black Enhancer 的区别、所含成分以及使用顺序。", "heads": ["干燥组分的质量与液体的体积", "Black Signature", "Black Enhancer", "混合方式与护理步骤"]},
     {"slug": "tonever-rebelook-two-step", "title": "REBELOOK：Gold Signature 与 Highlighter 的分步护理", "excerpt": "了解 REBELOOK 专业护理方案中两款产品的独立成分与顺序涂抹方式。", "heads": ["两个步骤的使用顺序", "Gold Signature 的成分", "Highlighter 的成分", "方案的化妆品护理用途"]},
     {"slug": "tonever-home-care-textures", "title": "TONEVER 家居护理：泡沫爽肤水与成膜安瓶", "excerpt": "READY BOOSTER 与 72K FILM AMPOULE 的剂型、成分和护理步骤各有不同。本文介绍使用说明与主要成分。", "heads": ["READY BOOSTER：第一步", "爽肤水的复合成分", "72K：成膜质地", "72K 的成分与涂抹方式"]},
-    {"slug": "tonever-botanical-processing", "title": "植物原料处理：PSM、增溶及蛋白组分", "excerpt": "PSM、增溶与蛋白组分处理：了解成分制备相关内容，以及如何阅读研究资料。", "heads": ["PSM 与植物原料", "增溶与蛋白组分", "原料研究与成品配方", "使用演示"], "paragraphs": ["在 REBELOOK 和 72K 章节中，我们介绍了针对 Abelmoschus manihot 植物原料的 PSM 方法。72K 章节还单独说明了多糖组分与成膜质地的关系。这些内容是在介绍我们处理该成分的方法。", "植物原料的制备包括增溶和蛋白组分处理。这些步骤有助于理解我们如何开展配方工作；我们不与竞品比较渗透能力，也不声称具有数值上的优势。", "部分研究涉及单独成分的细胞测试。此类测试的对象是在特定条件下的原料，而非日常使用状态下的化妆品成品。", "使用前后照片属于我们的演示资料。此处介绍的是成分、剂型和使用说明，不作数值化的功效承诺。"]}
+    {"slug": "tonever-botanical-processing", "title": "植物原料处理：PSM、增溶及蛋白组分", "excerpt": "PSM、增溶与蛋白组分处理：了解成分制备相关内容，以及如何阅读研究资料。", "heads": ["PSM 与植物原料", "增溶与蛋白组分", "原料研究与成品配方", "使用演示"], "paragraphs": ["在 REBELOOK 和 72K 章节中，我们介绍了针对 Abelmoschus manihot 植物原料的 PSM 方法。72K 章节还单独说明了多糖组分与成膜质地的关系。这些内容是在介绍我们处理该成分的方法。", "植物原料的制备包括增溶和蛋白组分处理。这些步骤有助于理解我们如何开展配方工作：选择原料、进行加工并确定成品质地。", "部分研究涉及单独成分的细胞测试。此类测试的对象是在特定条件下的原料，而非日常使用状态下的化妆品成品。", "使用前后照片属于我们的演示资料。此处介绍的是成分、剂型和使用说明，不作数值化的功效承诺。"]}
   ]
 }
