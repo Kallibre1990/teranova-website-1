@@ -82,7 +82,7 @@
       },
       {
         "label": "Минимальный заказ",
-        "value": "Для первых покупателей доступны небольшие тестовые заказы. Количество обсуждается с учётом того, какой объём нужен покупателю для проверки рынка."
+        "value": "Для тех, кто покупает впервые, доступны небольшие тестовые заказы. Количество можно обсудить с учётом того, какой объём нужен покупателю для проверки рынка."
       },
       {
         "label": "Как идёт работа",
@@ -126,6 +126,6 @@
     "more": "Открыть профиль →",
     "verified_suppliers": "Проверенные поставщики",
     "certs_h": "Сертификации и регистрации",
-    "certs_note": "Веганский сертификат: Signal Light Cleansing Oil, Signal Light Cleansing Foam, Essence Tone-Up Sun Cream, Panthenolca Repair Mask. Оценка Dermatest® EXCELLENT: Signal Light Red Mask, эта маска веганским продуктом не является. Копии протокола и сертификатов запрашиваются на стадии сделки через Teranova."
+    "certs_note": "Веганский сертификат: Signal Light Cleansing Oil, Signal Light Cleansing Foam, Essence Tone-Up Sun Cream, Panthenolca Repair Mask. Оценка Dermatest® EXCELLENT: Signal Light Red Mask (не веганский продукт). Копии протокола и сертификатов запрашиваются на стадии сделки через Teranova."
   }
 }
