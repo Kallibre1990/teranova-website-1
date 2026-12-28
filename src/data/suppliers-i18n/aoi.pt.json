@@ -50,8 +50,8 @@
         "note": "A Regen Drop contém Sodium DNA 1,5% (15.000 ppm) e água de raiz de ginseng 42% (421.400 ppm), além do seu complexo próprio NB-P 1% (10.000 ppm). A ação é o apoio à barreira e a renovação."
       },
       {
-        "name": "Ácido hialurônico e água de camellia sinensis",
-        "note": "A Hydra Drop contém hialuronato de sódio 0,5% (5.008 ppm) e água de camellia sinensis 45% (451.200 ppm), mais o complexo Calmgreen 2% (20.000 ppm) de folha de chá verde, hortelã-maçã e tomilho. A ação é acalmar e reter a hidratação."
+        "name": "Ácido hialurônico e água de chá verde",
+        "note": "A Hydra Drop contém hialuronato de sódio 0,5% (5.008 ppm) e água de chá verde 45% (451.200 ppm), mais o complexo Calmgreen 2% (20.000 ppm) de folha de chá verde, hortelã-maçã e tomilho. A ação é acalmar e reter a hidratação."
       },
       {
         "name": "Ensaio de irritação cutânea",
@@ -101,7 +101,7 @@
     "catalog_notes": [
       "Niacinamide Lumi Drop — ampola com niacinamida 5% (50.000 ppm) sobre água de farelo de arroz 41% e filtrado de fermento de arroz Riferm-NPG 10%. Trabalha um tom uniforme e a luminosidade. Índice de irritação no ensaio: 0,00.",
       "PDRN Regen Drop — ampola com Sodium DNA 1,5% (15.000 ppm) sobre água de raiz de ginseng 42% e complexo próprio NB-P 1% (10.000 ppm). Apoia a barreira e favorece a renovação. Índice de irritação: 0,00.",
-      "Hyaluronic Hydra Drop — ampola com hialuronato de sódio 0,5% (5.008 ppm) sobre água de camellia sinensis 45% e complexo Calmgreen 2% de chá verde, hortelã-maçã e tomilho. Acalma e retém a hidratação. Índice de irritação: 0,00."
+      "Hyaluronic Hydra Drop — ampola com hialuronato de sódio 0,5% (5.008 ppm) sobre água de chá verde 45% e complexo Calmgreen 2% de chá verde, hortelã-maçã e tomilho. Acalma e retém a hidratação. Índice de irritação: 0,00."
     ]
   },
   "ui": {
