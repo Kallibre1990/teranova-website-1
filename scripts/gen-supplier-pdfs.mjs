@@ -633,7 +633,7 @@ const SUPPLIERS = [
     basis: 'B2B · terms on request', noPrice: true, catalogOnly: true,
     colors: { deep: '#153650', sky: '#5FA0C9', bg: '#EEF5FA', line: '#D9E6EC' },
     pres: true,
-    certs: ['FDA (USA)', 'PIF (EU)', 'BPOM (Indonesia)', 'MFDS-certified PGA ingredient (Korea)'],
+    certs: ['FDA (USA)', 'PIF (Taiwan)', 'BPOM (Indonesia)', 'MFDS-certified PGA ingredient (Korea)'],
   },
   {
     /* Jelly Ko: written consent from Lauren Lee, 24.11.2026. The wholesale price
