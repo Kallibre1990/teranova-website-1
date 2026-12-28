@@ -4558,7 +4558,7 @@ export const suppliers: SupplierProfile[] = [
     logoUrl: '/img/suppliers/sioris/logo.png',
     logoAlt: 'SIORIS',
     catalog: siorisCatalog as { line: string; items: { name: string; img: string }[] }[],
-    certs: ['COSMOS ORGANIC', 'The Vegan Society', '1% For The Planet', 'CPNP', 'SCPN', 'MoCRA'],
+    certs: ['COSMOS', 'The Vegan Society', '1% For The Planet', 'CPNP', 'SCPN', 'MoCRA'],
     i18n: {
       ru: mk(siorisRu as any),
       en: mk(siorisEn as any),
